@@ -15,7 +15,7 @@ CONFIG=${DNSBL_CONFIG:-/etc/default/dns-blocklist-builder}
 # shellcheck source=/dev/null
 [ -f "$CONFIG" ] && . "$CONFIG"
 INSTALL_DIR=${INSTALL_DIR:-$(cd "$(dirname "$0")/.." && pwd)}
-LOCK_FILE=${LOCK_FILE:-/run/lock/dns-blocklist-update.lock}
+LOCK_FILE=${LOCK_FILE:-/run/dns-blocklist/update.lock}
 BRANCH=${BRANCH:-main}
 TELEGRAM_CFG="$INSTALL_DIR/.telegram"
 
@@ -52,9 +52,24 @@ Review, then: sudo $INSTALL_DIR/scripts/update-software.sh --apply"
 fi
 
 old=$(git -C "$INSTALL_DIR" rev-parse HEAD)
-# lists/ is replaced by every data update and differs from HEAD: put it back first
-git -C "$INSTALL_DIR" checkout --quiet -- lists/ index.html data/domains.json 2>/dev/null || true
-git -C "$INSTALL_DIR" merge --ff-only --quiet "origin/$BRANCH"
+# lists/ is replaced by every data update and differs from HEAD. git needs a
+# clean tree for the merge, but the live lists must stay live (HEAD's copy can be
+# weeks old) and the data update after it must gate against them: keep them aside.
+KEEP=$(mktemp -d)
+cp -a "$INSTALL_DIR/lists" "$KEEP/lists"
+restore_lists() { rm -rf "$INSTALL_DIR/lists.keep" && cp -a "$KEEP/lists" "$INSTALL_DIR/lists.keep" &&
+  rm -rf "$INSTALL_DIR/lists" && mv "$INSTALL_DIR/lists.keep" "$INSTALL_DIR/lists"; }
+if ! { git -C "$INSTALL_DIR" checkout --quiet -- lists/ index.html data/domains.json 2>/dev/null || true; } ||
+   ! git -C "$INSTALL_DIR" merge --ff-only --quiet "origin/$BRANCH"; then
+  restore_lists
+  rm -rf "$KEEP"
+  log "software update failed (merge); the code and the live lists are as before"
+  send_telegram "🔴 <b>Blocklist software update failed</b>
+git merge --ff-only did not work; code and lists are unchanged."
+  exit 1
+fi
+restore_lists
+rm -rf "$KEEP"
 log "software updated: $old -> $(git -C "$INSTALL_DIR" rev-parse HEAD)"
 if git -C "$INSTALL_DIR" diff --name-only "$old" HEAD | grep -qE '^(setup-pi5\.sh|ops/|bot-listener\.js)'; then
   log "setup-pi5.sh, ops/ or the bot changed: run setup-pi5.sh again to refresh the systemd units"

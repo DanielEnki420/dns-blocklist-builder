@@ -24,13 +24,12 @@ test('the bot runs as its own user, never as root', () => {
   assert.deepEqual(rw, ['ReadWritePaths=/run/dns-blocklist/trigger'], 'the bot may write only its request directory');
 });
 
-test('the bot can only request the one update service, with fixed arguments and a start limit', () => {
+test('the bot can only request the one update service, with fixed arguments', () => {
   const p = unit('dns-blocklist-update.path'), s = unit('dns-blocklist-update.service');
   assert.match(p, /^PathExists=\/run\/dns-blocklist\/trigger\/update$/m);
   assert.match(p, /^Unit=dns-blocklist-update\.service$/m);
   assert.match(s, /^ExecStartPre=\/bin\/rm -f \/run\/dns-blocklist\/trigger\/update$/m);
   assert.match(s, /^ExecStart=@INSTALL_DIR@\/scripts\/update-data\.sh$/m, 'no argument from the bot');
-  assert.match(s, /^StartLimitBurst=\d+$/m);
   assert.match(unit('dns-blocklist.tmpfiles.conf'), /\/run\/dns-blocklist\/trigger\s+0770 dnsbl-bot dnsbl-bot/);
 });
 
@@ -51,6 +50,21 @@ test('/update creates the request file once, and again only after the pause', ()
     assert.match(bot.requestUpdate({ trigger, now: 1e12 + 11 * 60000 }), /requested/);
     assert.match(bot.requestUpdate({ trigger, now: 1e12 + 30 * 60000 }), /already requested/, 'the service has not picked it up yet');
   } finally { rm(d); }
+});
+
+test('the 10-minute pause survives a restart of the bot', () => {
+  const d = tmp('bot-'); const trigger = path.join(d, 'update');
+  try {
+    bot.requestUpdate.reset();
+    assert.match(bot.requestUpdate({ trigger, now: 2e12 }), /requested/);
+    fs.rmSync(trigger);
+    bot.requestUpdate.reset(); // what a restart does to the memory
+    assert.match(bot.requestUpdate({ trigger, now: 2e12 + 60000 }), /please wait/);
+  } finally { rm(d); }
+});
+
+test('the update service has no start limit (it would stop the path unit for good)', () => {
+  assert.doesNotMatch(unit('dns-blocklist-update.service'), /^StartLimitBurst=/m);
 });
 
 test('messages from other chats are ignored', () => {

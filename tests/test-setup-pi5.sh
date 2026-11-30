@@ -146,6 +146,18 @@ rm -f "$log/curl.log"
 same "a second run with nothing new runs through" "$(update pihole)" 0
 lacks "  ... without a Telegram message every 6 hours" "$log/curl.log" "Blocklist updated"
 
+echo "rollback on the Pi"
+fresh
+cp -R "$tmp/inst/lists" "$tmp/old-lists"
+(INSTALL_DIR=$tmp/inst STATE_DIR=$tmp/state; eval "$(fn verify_lists)"; verify_lists) >"$log/verify" 2>&1
+has "setup checks the lists and keeps them as the first snapshot" "$log/verify" "quality gate passed"
+same "the update runs through" "$(update pihole)" 0
+(cd "$tmp/inst" && node scripts/rollback.js --lkg "$tmp/state/lkg" --to "$(node scripts/rollback.js --lkg "$tmp/state/lkg" --list | tail -1)" --lists "$tmp/inst/lists" --no-db) >"$log/rb" 2>&1
+same "rolling back to the setup's snapshot works" "$?" 0
+same "  ... and the old lists are live again" "$(diff -r "$tmp/old-lists" "$tmp/inst/lists" >/dev/null && echo same || echo different)" same
+same "  ... without touching code, database or index.html" "$(git -C "$tmp/inst" status --porcelain | grep -v '^?? \(.telegram\|update-pi5.sh\)' | grep -c .)" 0
+rm -rf "$tmp/old-lists"
+
 echo "data update with Prometheus metrics"
 FRESH_METRICS=$tmp/m.prom fresh
 same "the update runs through" "$(update pihole)" 0
@@ -191,6 +203,13 @@ same "the update stops (exit 3)" "$(update pihole)" 3
 same "  ... the old lists stay" "$(git -C "$tmp/inst" status --porcelain lists | grep -c .)" 0
 has "  ... and Telegram asks for a software update" "$log/curl.log" "update-software.sh --apply"
 
+echo "data update, a symlink in the published lists"
+fresh
+ln -s /etc/hosts "$tmp/up/lists/stolen.txt"
+"${G[@]}" -C "$tmp/up" add lists/stolen.txt && "${G[@]}" -C "$tmp/up" commit -qm "link"
+same "the update is refused (exit 1)" "$(update pihole)" 1
+same "  ... nothing of it reaches the lists" "$([ -e "$tmp/inst/lists/stolen.txt" ] && echo there || echo absent)" absent
+
 echo "data update, another update holds the lock"
 fresh
 if [ -n "$REAL_FLOCK" ]; then
@@ -224,6 +243,20 @@ lacks "  ... counting no list commits as software" "$log/out" "auto-update block
 (cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh" --apply) >"$log/out" 2>&1
 same "--apply moves the code to upstream" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
 same "  ... and the data update after it leaves a clean tree" "$(git -C "$tmp/inst" status --porcelain | grep -v '^?? .telegram' | grep -c .)" 0
+
+echo "software update, merge not possible"
+fresh
+(update pihole) >/dev/null
+live=$(cat "$tmp/inst/lists/manifest.json")
+# a local commit on the Pi: origin/main can no longer be fast-forwarded to
+echo "# local" >>"$tmp/inst/CONTRIBUTING.md" && "${G[@]}" -C "$tmp/inst" commit -qm "local change" -- CONTRIBUTING.md
+OLD_HEAD=$(head_of "$tmp/inst")
+echo "# new" >>"$tmp/up/README.md" && "${G[@]}" -C "$tmp/up" commit -qam "a software change"
+(cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh" --apply) >"$log/out" 2>&1
+same "--apply fails without a fast-forward" "$?" 1
+same "  ... the code stays" "$(head_of "$tmp/inst")" "$OLD_HEAD"
+same "  ... and the live (updated) lists stay live, not HEAD's old copy" "$(cat "$tmp/inst/lists/manifest.json")" "$live"
+has "  ... and Telegram is told" "$log/curl.log" "software update failed"
 
 echo "the generated files"
 fresh

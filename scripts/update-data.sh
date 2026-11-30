@@ -22,7 +22,7 @@ CONFIG=${DNSBL_CONFIG:-/etc/default/dns-blocklist-builder}
 [ -f "$CONFIG" ] && . "$CONFIG"
 INSTALL_DIR=${INSTALL_DIR:-$(cd "$(dirname "$0")/.." && pwd)}
 STATE_DIR=${STATE_DIR:-/var/lib/dns-blocklist}
-LOCK_FILE=${LOCK_FILE:-/run/lock/dns-blocklist-update.lock}
+LOCK_FILE=${LOCK_FILE:-/run/dns-blocklist/update.lock}
 LOG_FILE=${LOG_FILE:-/var/log/dns-blocklist-update.log}
 BRANCH=${BRANCH:-main}
 PIHOLE_CONTAINER=${PIHOLE_CONTAINER:-pihole}
@@ -81,6 +81,7 @@ pihole_container_running() {
 
 STARTED=$(date +%s)
 STAGING=""
+PROMOTED=0
 cleanup() { [ -z "$STAGING" ] || rm -rf "$STAGING"; }
 trap cleanup EXIT
 
@@ -91,8 +92,10 @@ on_error() {
   trap - ERR
   log "FAILED: exit $rc at line $line"
   write_state error "$(count_domains)" || true
+  local which="The previous lists stay active."
+  [ "$PROMOTED" = 1 ] && which="The new lists are already active (they passed the quality gate); only the step after it failed."
   send_telegram "🔴 <b>Blocklist update failed</b>
-Exit ${rc} at line ${line} of update-data.sh, details in ${LOG_FILE}. The previous lists stay active.
+Exit ${rc} at line ${line} of update-data.sh, details in ${LOG_FILE}. ${which}
 📅 $(date -u '+%Y-%m-%d %H:%M') UTC"
   exit "$rc"
 }
@@ -113,6 +116,15 @@ log "Starting data update (current: $BEFORE domains)"
 git -C "$INSTALL_DIR" fetch --quiet origin "$BRANCH"
 STAGING=$(mktemp -d)
 git -C "$INSTALL_DIR" archive "origin/$BRANCH" lists | tar -x -C "$STAGING"
+# only plain files and directories: a symlink would make this root process read
+# whatever it points to into lists/
+if [ -n "$(find "$STAGING" ! -type f ! -type d -print -quit)" ]; then
+  log "the published lists contain a link or special file: refused"
+  write_state rejected "$(count_domains)"
+  send_telegram "🔴 <b>Blocklist update rejected</b>
+The published lists contain a link or special file. The previous lists stay active."
+  exit 1
+fi
 
 remote_schema=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).schema_version)' "$STAGING/lists/manifest.json")
 local_schema=$(node -e 'console.log(require(process.argv[1]).SCHEMA_VERSION)' "$INSTALL_DIR/lib/db.js")
@@ -136,6 +148,7 @@ The published lists failed the quality gate (details: $STATE_DIR/last-gate.json)
   exit 1
 fi
 
+PROMOTED=1
 AFTER=$(count_domains)
 DELTA=$((AFTER - BEFORE))
 PIHOLE_LINE=""

@@ -25,25 +25,32 @@ If a domain was added by mistake (e.g. legitimate site), open an issue with the 
 - Title: `[remove] example.com`
 - Why it should be removed, and what breaks while it is blocked
 
-Domains in tracking, malware and phishing come from public lists every week, so
-deleting them in `index.html` does not last. They go into `allowlist.txt` instead
+Domains in tracking, malware and phishing come from public lists several times a
+day, so deleting them in `data/domains.json` does not last. They go into `allowlist.txt` instead
 (one exact domain per line, with the reason and the issue); a push of that file
 rebuilds the lists. A pull request that adds such a line is welcome.
 
-Do not edit `auto-domains.json` by hand: the update keeps it, and it decides which
-domains may expire. Domains you add to `index.html` yourself are not in it and stay.
+Do not edit the records with `"origin": "auto"` by hand: the update keeps their
+sources and counters, which decide when they expire. Domains added by hand
+(`"origin": "hand"`) never expire.
 
 ## Pull Requests
 
-Pull requests for domain additions are welcome. Please:
-- Edit only the `CATS` array in `index.html`
+Pull requests for domain additions are welcome. The domains live in
+`data/domains.json` (one record per line); `index.html` and `lists/` are generated from
+it. Please:
+- Add one record per domain to a hand-curated category, with a `reason` and at least
+  one source you checked yourself, for example
+  `{"domain":"example.com","category":"conspiracy","origin":"hand","reason":"…","sources":[{"name":"Fact check by …","url":"https://…","seen":"2026-12-01"}],"first_seen":"2026-12-01","last_seen":"2026-12-01","last_reviewed":"2026-12-01","confidence":"medium"}`
 - Keep one category per PR if possible
-- Add domains alphabetically within a category
-- Include sources in the PR description
+- Then run `node scripts/publish.js` (builds the lists and `index.html` and runs the
+  quality gate; it refuses invalid names, duplicates, public suffixes, hosting
+  platforms and protected hosts) and `node --test tests/*.js`, and commit the result
 
 ## Code Contributions
 
-For UI/code changes:
+For UI/code changes (run `node --test tests/*.js` and `bash tests/test-setup-pi5.sh`;
+they change nothing outside a temporary directory):
 - Open an issue first to discuss the change
 - Keep the tool dependency-free and offline-capable
 - Do not add external scripts, fonts, or trackers

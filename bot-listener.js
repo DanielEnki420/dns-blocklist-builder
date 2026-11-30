@@ -74,12 +74,17 @@ function statsText({ listsDir = LISTS_DIR } = {}) {
   return `📊 <b>Domains by category</b>\n\n${rows.join('\n')}\n\n📦 Total: ${m.domains}`;
 }
 
-// requestUpdate - creates the request file; never runs anything itself
+// requestUpdate - creates the request file; never runs anything itself.
+// The time of the last request is kept next to it (.last), so a restart of
+// the bot does not lift the 10-minute limit.
 let lastRequest = 0;
 function requestUpdate({ trigger = TRIGGER, now = Date.now() } = {}) {
-  if (now - lastRequest < MIN_UPDATE_GAP_MS) return '⏳ An update was requested a few minutes ago — please wait';
+  const stamp = path.join(path.dirname(trigger), '.last');
+  const last = Math.max(lastRequest, Number(fs.existsSync(stamp) ? fs.readFileSync(stamp, 'utf8') : 0) || 0);
+  if (now - last < MIN_UPDATE_GAP_MS) return '⏳ An update was requested a few minutes ago — please wait';
   if (fs.existsSync(trigger)) return '⏳ Update already requested';
   fs.writeFileSync(trigger, `${new Date(now).toISOString()}\n`, { mode: 0o600, flag: 'wx' });
+  fs.writeFileSync(stamp, String(now), { mode: 0o600 });
   lastRequest = now;
   return '🔄 Update requested — the result follows as a message';
 }

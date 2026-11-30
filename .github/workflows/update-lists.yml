@@ -43,6 +43,13 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # the branch as it is now: a run that waited in the queue behind one
+          # that pushed builds on that push instead of the commit it was started on
+          ref: ${{ github.ref_name }}
+
+      - name: Remember the base commit
+        run: echo "BASE=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
 
       - name: Setup Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
@@ -106,7 +113,7 @@ jobs:
           git commit -m "chore: $what [$(date -u +%Y-%m-%dT%H:%MZ)]"
           # someone pushed while this ran: do not merge blindly, the next run builds on it
           git fetch -q origin "$GITHUB_REF_NAME"
-          if [ "$(git rev-parse "origin/$GITHUB_REF_NAME")" != "$GITHUB_SHA" ]; then
+          if [ "$(git rev-parse "origin/$GITHUB_REF_NAME")" != "$BASE" ]; then
             echo "::error title=Branch moved::$GITHUB_REF_NAME changed during this run; nothing pushed, the next run builds on it"
             exit 1
           fi

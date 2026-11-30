@@ -6,9 +6,10 @@
 Description=DNS Blocklist Builder data update
 After=network-online.target
 Wants=network-online.target
-# at most 6 requests an hour, whatever the bot does
-StartLimitIntervalSec=3600
-StartLimitBurst=6
+# No StartLimitBurst: once hit, the path unit would stop watching for good.
+# The bot allows one request per 10 minutes (kept in a file, so a restart
+# does not reset it), and the script's lock prevents overlapping runs.
+StartLimitIntervalSec=0
 
 [Service]
 Type=oneshot

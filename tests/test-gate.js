@@ -271,3 +271,14 @@ test('lists/blocklist-all.pihole.txt keeps its path and format (Pi-hole instance
   assert.ok(rules.length >= 1000);
   for (const l of rules) assert.match(l, /^[a-z0-9.-]+$/);
 });
+
+test('snapshots copy only plain files: a symlink in the lists is refused', () => {
+  const lkg = require('../lib/lkg');
+  const d = fs.mkdtempSync(path.join(require('os').tmpdir(), 'lkg-link-'));
+  try {
+    fs.mkdirSync(path.join(d, 'src'));
+    fs.writeFileSync(path.join(d, 'src', 'a.txt'), 'x');
+    fs.symlinkSync('/etc/hosts', path.join(d, 'src', 'b.txt'));
+    assert.throws(() => lkg.copyDir(path.join(d, 'src'), path.join(d, 'dst')), /neither a file nor a directory/);
+  } finally { fs.rmSync(d, { recursive: true, force: true }); }
+});
