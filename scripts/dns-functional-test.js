@@ -1,0 +1,144 @@
+#!/usr/bin/env node
+'use strict';
+// scripts/dns-functional-test.js - does the resolver really block what the lists say?
+//
+//   node scripts/dns-functional-test.js [--server 127.0.0.1] [--port 53]
+//        [--lists lists] [--samples 5] [--control example.com ...]
+//        [--out FILE.json] [--timeout-ms 2000]
+//
+// Asks the resolver (normally the Pi-hole) directly over UDP, for A and AAAA,
+// independent of the list files' syntax:
+//   blocked    N domains drawn from the editorial profile (hand-curated, so they
+//              stay on the list): 0.0.0.0 / ::, NXDOMAIN or an empty answer
+//   controls   names that must resolve to a real address (example.com …)
+//   protected  hosts from config/protected-platforms.json "never" (GitHub raw,
+//              Debian mirrors, public resolvers): must NOT get a null answer
+// A timeout or SERVFAIL is "error", never "blocked": a dead resolver must not
+// look like a working filter. Exit 0 = all passed, 1 = a check failed, 2 = usage.
+// The result (JSON) is read by scripts/metrics.js.
+
+const dgram = require('dgram');
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+
+const root = path.join(__dirname, '..');
+const TYPES = { A: 1, AAAA: 28 };
+const RCODE = { 0: 'NOERROR', 2: 'SERVFAIL', 3: 'NXDOMAIN', 5: 'REFUSED' };
+
+function buildQuery(id, name, type) {
+  const labels = name.split('.').filter(Boolean).map(l => Buffer.concat([Buffer.from([l.length]), Buffer.from(l, 'ascii')]));
+  const head = Buffer.alloc(12);
+  head.writeUInt16BE(id, 0); head.writeUInt16BE(0x0100, 2); head.writeUInt16BE(1, 4); // RD, 1 question
+  const tail = Buffer.alloc(4); tail.writeUInt16BE(TYPES[type], 0); tail.writeUInt16BE(1, 2);
+  return Buffer.concat([head, ...labels, Buffer.from([0]), tail]);
+}
+
+function skipName(buf, off) {
+  for (;;) {
+    const len = buf[off];
+    if (len === undefined) throw new Error('truncated name');
+    if ((len & 0xc0) === 0xc0) return off + 2;
+    if (len === 0) return off + 1;
+    off += len + 1;
+  }
+}
+
+// parseResponse -> { id, rcode, addresses: [..] } (only A/AAAA records of the answer section)
+function parseResponse(buf) {
+  if (buf.length < 12) throw new Error('short answer');
+  const id = buf.readUInt16BE(0), flags = buf.readUInt16BE(2);
+  const qd = buf.readUInt16BE(4), an = buf.readUInt16BE(6);
+  let off = 12;
+  for (let i = 0; i < qd; i++) off = skipName(buf, off) + 4;
+  const addresses = [];
+  for (let i = 0; i < an; i++) {
+    off = skipName(buf, off);
+    const type = buf.readUInt16BE(off), rdlen = buf.readUInt16BE(off + 8);
+    const rd = buf.subarray(off + 10, off + 10 + rdlen);
+    if (type === 1 && rdlen === 4) addresses.push([...rd].join('.'));
+    if (type === 28 && rdlen === 16) addresses.push(normalize6(rd));
+    off += 10 + rdlen;
+  }
+  return { id, rcode: RCODE[flags & 0xf] || `RCODE${flags & 0xf}`, addresses };
+}
+function normalize6(b) {
+  const parts = []; for (let i = 0; i < 16; i += 2) parts.push(b.readUInt16BE(i).toString(16));
+  const s = parts.join(':');
+  return s === '0:0:0:0:0:0:0:0' ? '::' : s;
+}
+
+function query(name, type, { server, port, timeoutMs }) {
+  return new Promise(resolve => {
+    const sock = dgram.createSocket(server.includes(':') ? 'udp6' : 'udp4');
+    const id = crypto.randomInt(0, 65536);
+    const done = r => { clearTimeout(t); sock.close(); resolve(r); };
+    const t = setTimeout(() => done({ rcode: 'TIMEOUT', addresses: [] }), timeoutMs);
+    sock.on('error', e => done({ rcode: 'ERROR', addresses: [], error: e.message }));
+    sock.on('message', msg => {
+      try { const r = parseResponse(msg); if (r.id === id) done(r); } catch (e) { done({ rcode: 'ERROR', addresses: [], error: e.message }); }
+    });
+    sock.send(buildQuery(id, name, type), port, server);
+  });
+}
+
+const NULL_ADDR = new Set(['0.0.0.0', '::']);
+// classify -> 'blocked' | 'resolved' | 'error'
+function classify(r) {
+  if (r.rcode === 'NXDOMAIN') return 'blocked';
+  if (r.rcode !== 'NOERROR') return 'error';
+  if (!r.addresses.length || r.addresses.every(a => NULL_ADDR.has(a))) return 'blocked';
+  return 'resolved';
+}
+
+// samples - N stable domains of the editorial profile (hash order, so the same lists give the same picks)
+function samples(listsDir, n) {
+  const pick = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(l => l && !/^[#!;]/.test(l)) : null;
+  const pool = pick(path.join(listsDir, 'profiles', 'editorial.pihole.txt')) || pick(path.join(listsDir, 'blocklist-all.pihole.txt')) || [];
+  const h = d => crypto.createHash('sha256').update(d).digest('hex');
+  return pool.sort((a, b) => h(a) < h(b) ? -1 : 1).slice(0, n);
+}
+
+async function run(opts) {
+  const o = { server: '127.0.0.1', port: 53, timeoutMs: 2000, samples: 5, lists: path.join(root, 'lists'),
+    controls: ['example.com', 'wikipedia.org'], protectedFile: path.join(root, 'config', 'protected-platforms.json'), ...opts };
+  const prot = o.protectedNames || JSON.parse(fs.readFileSync(o.protectedFile, 'utf8')).never.slice(0, 4);
+  const plan = [
+    ...samples(o.lists, o.samples).map(name => ({ name, expect: 'blocked' })),
+    ...o.controls.map(name => ({ name, expect: 'resolved' })),
+    ...prot.map(name => ({ name, expect: 'not-blocked' })),
+  ];
+  const checks = [];
+  for (const p of plan) for (const type of ['A', 'AAAA']) {
+    const r = await query(p.name, type, o);
+    const got = classify(r);
+    let ok;
+    // an empty AAAA answer is also what a domain without IPv6 gets: it shows
+    // blocking only when the A answer of the same name was blocked too
+    const emptyAAAA = type === 'AAAA' && r.rcode === 'NOERROR' && !r.addresses.length;
+    const aBlocked = checks.find(c => c.name === p.name && c.type === 'A')?.got === 'blocked';
+    if (p.expect === 'blocked') ok = got === 'blocked' && (!emptyAAAA || aBlocked);
+    else if (p.expect === 'resolved') ok = got === 'resolved' || (type === 'AAAA' && got === 'blocked' && r.rcode === 'NOERROR' && !r.addresses.length);
+    else ok = got !== 'error' && !r.addresses.some(a => NULL_ADDR.has(a)) && r.rcode !== 'NXDOMAIN';
+    checks.push({ name: p.name, type, expect: p.expect, rcode: r.rcode, addresses: r.addresses, got, ok });
+  }
+  return { checked_at: new Date().toISOString(), server: `${o.server}:${o.port}`, status: checks.every(c => c.ok) ? 'pass' : 'fail', checks };
+}
+
+async function main(argv = process.argv.slice(2)) {
+  const arg = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : d; };
+  const controls = argv.flatMap((a, i) => a === '--control' ? [argv[i + 1]] : []);
+  const res = await run({
+    server: arg('--server', '127.0.0.1'), port: Number(arg('--port', 53)), timeoutMs: Number(arg('--timeout-ms', 2000)),
+    samples: Number(arg('--samples', 5)), lists: path.resolve(arg('--lists', path.join(root, 'lists'))),
+    ...(controls.length ? { controls } : {}),
+  });
+  for (const c of res.checks) console.log(`${c.ok ? '✓' : '✗'} ${c.expect.padEnd(11)} ${c.type.padEnd(4)} ${c.name} -> ${c.rcode} ${c.addresses.join(' ')}`);
+  console.log(`DNS functional test: ${res.status.toUpperCase()} (${res.server})`);
+  const out = arg('--out');
+  if (out) { fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true }); fs.writeFileSync(out + '.tmp', JSON.stringify(res, null, 1) + '\n'); fs.renameSync(out + '.tmp', out); }
+  return res.status === 'pass' ? 0 : 1;
+}
+
+module.exports = { buildQuery, parseResponse, classify, samples, run, main };
+if (require.main === module) main().then(c => process.exit(c), e => { console.error(e.message); process.exit(2); });

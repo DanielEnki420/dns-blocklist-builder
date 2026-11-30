@@ -10,6 +10,7 @@
 #   SOFTWARE_CHECK="0 4 * * 1"              Weekly check for new software (reports only)
 #   STATE_DIR=/var/lib/dns-blocklist         State, last-known-good snapshots
 #   METRICS_FILE=<path>.prom                 Prometheus textfile (node_exporter textfile collector)
+#   DNS_TEST_SERVER=127.0.0.1                Resolver for the hourly DNS functional test
 #   SKIP_PIHOLE=1                            Skip Pi-hole gravity integration
 #   SKIP_CRON=1                              Skip cron job installation
 #   PIHOLE_CONTAINER=pihole                  Name of a Pi-hole Docker container (default shown)
@@ -26,6 +27,7 @@ STATE_DIR="${STATE_DIR:-/var/lib/dns-blocklist}"
 LOCK_FILE="/run/lock/dns-blocklist-update.lock"
 CONFIG_FILE="/etc/default/dns-blocklist-builder"
 METRICS_FILE="${METRICS_FILE:-}"
+DNS_TEST_SERVER="${DNS_TEST_SERVER:-127.0.0.1}"
 BOT_USER=dnsbl-bot
 SKIP_PIHOLE="${SKIP_PIHOLE:-0}"
 SKIP_CRON="${SKIP_CRON:-0}"
@@ -233,7 +235,7 @@ write_update_script() {
   {
     echo "# written by setup-pi5.sh"
     printf 'INSTALL_DIR=%q\nSTATE_DIR=%q\nLOCK_FILE=%q\nLOG_FILE=%q\n' "$INSTALL_DIR" "$STATE_DIR" "$LOCK_FILE" "$LOG_FILE"
-    printf 'PIHOLE_CONTAINER=%q\nSKIP_PIHOLE=%q\nMETRICS_FILE=%q\nBRANCH=main\n' "$PIHOLE_CONTAINER" "$SKIP_PIHOLE" "$METRICS_FILE"
+    printf 'PIHOLE_CONTAINER=%q\nSKIP_PIHOLE=%q\nMETRICS_FILE=%q\nDNS_TEST_SERVER=%q\nBRANCH=main\n' "$PIHOLE_CONTAINER" "$SKIP_PIHOLE" "$METRICS_FILE" "${DNS_TEST_SERVER:-127.0.0.1}"
   } > "${DNSBL_CONFIG:-$CONFIG_FILE}"
   chmod 644 "${DNSBL_CONFIG:-$CONFIG_FILE}"
   cat > "$script" << 'UPDATESCRIPT'
@@ -242,7 +244,7 @@ write_update_script() {
 # Software: scripts/update-software.sh (--apply). Rollback: scripts/rollback.js
 exec "$(cd "$(dirname "$0")" && pwd)/scripts/update-data.sh" "$@"
 UPDATESCRIPT
-  chmod +x "$script" "$INSTALL_DIR/scripts/update-data.sh" "$INSTALL_DIR/scripts/update-software.sh"
+  chmod +x "$script" "$INSTALL_DIR/scripts/update-data.sh" "$INSTALL_DIR/scripts/update-software.sh" "$INSTALL_DIR/scripts/dns-test.sh"
   ok "Update script: $script (config ${DNSBL_CONFIG:-$CONFIG_FILE})"
 }
 
@@ -274,9 +276,10 @@ setup_cron() {
     return
   fi
   local cron_file="/etc/cron.d/dns-blocklist-builder"
-  printf '# dns-blocklist-builder: data every 6 hours, software check weekly (reports only)\n%s root %s >> %s 2>&1\n%s root %s >> %s 2>&1\n' \
+  printf '# dns-blocklist-builder: data every 6 hours, software check weekly (reports only), DNS test hourly\n%s root %s >> %s 2>&1\n%s root %s >> %s 2>&1\n%s root %s >> %s 2>&1\n' \
     "$CRON_SCHEDULE" "$INSTALL_DIR/update-pi5.sh" "$LOG_FILE" \
-    "$SOFTWARE_CHECK" "$INSTALL_DIR/scripts/update-software.sh" "$LOG_FILE" > "$cron_file"
+    "$SOFTWARE_CHECK" "$INSTALL_DIR/scripts/update-software.sh" "$LOG_FILE" \
+    "35 * * * *" "$INSTALL_DIR/scripts/dns-test.sh" "$LOG_FILE" > "$cron_file"
   chmod 644 "$cron_file"
   ok "Cron jobs installed: $cron_file (data: $CRON_SCHEDULE, software check: $SOFTWARE_CHECK)"
 }

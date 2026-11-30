@@ -1,0 +1,47 @@
+# Prometheus alert rules for the dns-blocklist-builder metrics (scripts/metrics.js,
+# node_exporter textfile collector). Check with: promtool check rules <this file>
+groups:
+  - name: dns-blocklist
+    rules:
+      - alert: DnsBlocklistUpdateStale
+        # data update every 6 h: four missed runs in a row
+        expr: time() - dnsbl_update_last_success_timestamp_seconds > 26 * 3600
+        for: 15m
+        labels: { severity: warning }
+        annotations:
+          summary: "Blocklist data not updated for {{ $value | humanizeDuration }}"
+          description: "See /var/log/dns-blocklist-update.log and /var/lib/dns-blocklist/state.json. The previous lists stay active."
+      - alert: DnsBlocklistGateRefused
+        expr: dnsbl_gate_pass == 0
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "The quality gate refused the published lists"
+          description: "Details: /var/lib/dns-blocklist/last-gate.json. The previous lists stay active."
+      - alert: DnsBlocklistSoftwareTooOld
+        expr: dnsbl_update_result{result="schema"} == 1
+        for: 5m
+        labels: { severity: warning }
+        annotations:
+          summary: "Blocklist data format newer than the installed software"
+          description: "Run: sudo /opt/dns-blocklist-builder/scripts/update-software.sh --apply"
+      - alert: DnsBlocklistDnsTestFailed
+        expr: dnsbl_dns_test_pass == 0
+        for: 30m
+        labels: { severity: critical }
+        annotations:
+          summary: "The resolver does not block listed domains, or blocks protected hosts"
+          description: "Details: /var/lib/dns-blocklist/dns-test.json"
+      - alert: DnsBlocklistDnsTestStale
+        expr: time() - dnsbl_dns_test_timestamp_seconds > 3 * 3600
+        for: 15m
+        labels: { severity: warning }
+        annotations:
+          summary: "The DNS functional test has not run for 3 hours"
+      - alert: DnsBlocklistDomainsDropped
+        # the gate allows at most 30 % fewer domains per update; this catches several steps
+        expr: dnsbl_domains < 0.7 * max_over_time(dnsbl_domains[7d])
+        for: 1h
+        labels: { severity: warning }
+        annotations:
+          summary: "Blocked domains fell below 70 % of the 7-day maximum"

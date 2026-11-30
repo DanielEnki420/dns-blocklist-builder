@@ -114,7 +114,7 @@ fresh() {
   git clone -q "$tmp/src" "$tmp/up"
   git clone -q "$tmp/up" "$tmp/inst"
   (INSTALL_DIR=$tmp/inst PIHOLE_CONTAINER=pihole SKIP_PIHOLE=${1:-0} STATE_DIR=$tmp/state
-    LOCK_FILE=$tmp/lock LOG_FILE=$log/update.log METRICS_FILE="" DNSBL_CONFIG=$tmp/config
+    LOCK_FILE=$tmp/lock LOG_FILE=$log/update.log METRICS_FILE=${FRESH_METRICS:-} DNSBL_CONFIG=$tmp/config
     eval "$(fn write_update_script)"
     write_update_script) >/dev/null
   printf 'BOT_TOKEN=1:fake\nCHAT_ID=1\n' >"$tmp/inst/.telegram"
@@ -145,6 +145,12 @@ has "  ... and the message says so" "$log/curl.log" "Pi-hole gravity refreshed"
 rm -f "$log/curl.log"
 same "a second run with nothing new runs through" "$(update pihole)" 0
 lacks "  ... without a Telegram message every 6 hours" "$log/curl.log" "Blocklist updated"
+
+echo "data update with Prometheus metrics"
+FRESH_METRICS=$tmp/m.prom fresh
+same "the update runs through" "$(update pihole)" 0
+has "  ... and writes the textfile for node_exporter" "$tmp/m.prom" 'dnsbl_update_result{result="ok"} 1'
+has "  ... with the gate result" "$tmp/m.prom" "dnsbl_gate_pass 1"
 
 echo "data update, no Pi-hole"
 fresh
