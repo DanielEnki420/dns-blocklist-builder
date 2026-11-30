@@ -48,11 +48,11 @@ if check "$tmp/abs.rpz" >/dev/null; then bad "absolute owner names are taken"; e
 
 echo "generated RPZ files"
 mkdir "$tmp/repo"
-cp "$root/index.html" "$root/fetch-domains.js" "$tmp/repo/"
+cp -R "$root/index.html" "$root/fetch-domains.js" "$root/lib" "$root/data" "$root/config" "$tmp/repo/"
 cp "$gen" "$tmp/repo/generate-lists.js"
 (cd "$tmp/repo" && node generate-lists.js >/dev/null)
 shopt -s nullglob
-files=("$tmp"/repo/lists/*.rpz.txt "$tmp"/repo/lists/by-category/*.rpz.txt)
+files=("$tmp"/repo/lists/*.rpz.txt "$tmp"/repo/lists/by-category/*.rpz.txt "$tmp"/repo/lists/profiles/*.rpz.txt)
 [ "${#files[@]}" -ge 2 ] || bad "only ${#files[@]} RPZ files generated"
 for f in "${files[@]}"; do
   name=${f#"$tmp/repo/lists/"}

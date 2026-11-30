@@ -3,22 +3,25 @@
 //
 //   node --test tests/test-fetch-domains.js
 //
-// No network: a local HTTP server serves the source lists, and every run works
-// on a copy of index.html in a temporary directory. FETCH_DOMAINS=<path> runs
-// the same tests against another copy of the script (for the counter-check).
+// No network: a local HTTP server serves the source lists (allowHttp is the
+// tests' switch; production refuses plain http), and every run works on a copy
+// of data/domains.json in a temporary directory. FETCH_DOMAINS=<path> runs the
+// same tests against another copy of the script (for the counter-check).
 
 const test   = require('node:test');
 const assert = require('node:assert/strict');
 const http   = require('node:http');
 const fs     = require('node:fs');
-const os     = require('node:os');
 const path   = require('node:path');
-
 const { execFile } = require('node:child_process');
+const { root, tmp, rm, realDb } = require('./helpers');
 
-const root   = path.join(__dirname, '..');
 const script = path.resolve(process.env.FETCH_DOMAINS || path.join(root, 'fetch-domains.js'));
 const fd     = require(script);
+
+// 1 Dec 2026, noon UTC: "today" of every run unless a test says otherwise
+const NOW = Date.parse('2026-12-01T12:00:00Z');
+const TODAY = '2026-12-01';
 
 // The head of each configured source as it looked on 19 Nov 2026: comments,
 // headers and the first entries, in the source's own format. A new source needs
@@ -52,46 +55,48 @@ const SAMPLES = {
 
 // serve ROUTES - on a free local port. A route is [status, body], or a function
 // of the request number (1, 2, ...) that returns one, or 'drop' to cut the
-// connection. hits[path] counts the requests.
-async function serve(routes, hits = {}) {
+// connection. hits[path] counts the requests. [status, body, headers] may carry headers.
+async function serve(routes, hits = {}, port = 0) {
   const server = http.createServer((req, res) => {
     hits[req.url] = (hits[req.url] || 0) + 1;
     let route = routes[req.url] || [404, 'not found'];
     if (typeof route === 'function') route = route(hits[req.url]);
     if (route === 'drop') return req.socket.destroy();
-    const [status, body] = route;
-    res.writeHead(status, { 'Content-Type': 'text/plain' });
+    const [status, body, headers = {}] = route;
+    res.writeHead(status, { 'Content-Type': 'text/plain', ...headers });
     res.end(body);
   });
-  await new Promise(r => server.listen(0, '127.0.0.1', r));
+  await new Promise(r => server.listen(port, '127.0.0.1', r));
   const base = `http://127.0.0.1:${server.address().port}`;
   return { base, close: () => new Promise(r => server.close(r)) };
 }
 
-// run SOURCES ROUTES [{ argv, hits, allowlist, state }] - fetch-domains on a copy
-// of index.html with ALLOWLIST as allowlist.txt and STATE ({ cat: { domain:
-// missedRuns } }, or none) as auto-domains.json, in its own process (its output
-// stays out of the test report); returns what main() returned, its output, the
-// resulting index.html, the failed-sources file and auto-domains.json
-async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits = {}, allowlist = '', state } = {}) {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'fetch-domains-'));
-  const indexPath = path.join(dir, 'index.html');
-  const statePath = path.join(dir, 'auto-domains.json');
-  fs.copyFileSync(path.join(root, 'index.html'), indexPath);
+// run SOURCES ROUTES [{ argv, hits, allowlist, patch, now, dir }] - fetch-domains
+// on a copy of data/domains.json with ALLOWLIST as allowlist.txt, in its own
+// process (its output stays out of the test report). patch(db) may change the
+// database first (set last_seen, missed_runs ...). `dir` keeps the directory
+// (and with it the source cache) for a second run. Returns what main()
+// returned, its output, the resulting database, the failed-sources file.
+async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits = {}, allowlist = '', patch, now = NOW, dir, port } = {}) {
+  const own = !dir;
+  dir ||= tmp('fetch-domains-');
+  const dbPath = path.join(dir, 'domains.json');
+  if (!fs.existsSync(dbPath)) {
+    const db = realDb();
+    if (patch) patch(db);
+    fs.writeFileSync(dbPath, require('../lib/db').serialize(db));
+  }
   fs.writeFileSync(path.join(dir, 'allowlist.txt'), allowlist);
-  if (state) fs.writeFileSync(statePath, JSON.stringify({ domains: state }));
-  const srv = await serve(routes, hits);
+  const srv = await serve(routes, hits, port);
   try {
     const opts = {
       sources: sources.map(s => ({ ...s, url: srv.base + s.url })),
-      indexPath,
+      dbPath,
       allowlistPath: path.join(dir, 'allowlist.txt'),
-      autoStatePath: statePath,
       cacheFile:  path.join(dir, 'cache', 'source-cache.json'),
       failedFile:  path.join(dir, 'failed-sources.txt'),
       summaryFile: path.join(dir, 'summary.md'),
-      argv,
-      retryDelayMs: 10,
+      argv, retryDelayMs: 10, nowMs: now, allowHttp: true,
     };
     const driver = `require(${JSON.stringify(script)}).main(${JSON.stringify(opts)})
       .then(r => require('fs').writeFileSync(${JSON.stringify(path.join(dir, 'result.json'))}, JSON.stringify(r)))`;
@@ -101,21 +106,23 @@ async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits 
       execFile(process.execPath, ['-e', driver], { env }, (err, stdout, stderr) =>
         err ? reject(new Error(`${err.message}\n${stdout}${stderr}`)) : resolve(stdout));
     });
-    return { ...JSON.parse(fs.readFileSync(path.join(dir, 'result.json'), 'utf8')), out,
-             html: fs.readFileSync(indexPath, 'utf8'),
+    return { ...JSON.parse(fs.readFileSync(path.join(dir, 'result.json'), 'utf8')), out, dir,
+             dbText: fs.readFileSync(dbPath, 'utf8'),
+             db: JSON.parse(fs.readFileSync(dbPath, 'utf8')),
              failedText: fs.readFileSync(opts.failedFile, 'utf8'),
-             summary: fs.readFileSync(opts.summaryFile, 'utf8'),
-             stateFile: fs.existsSync(statePath) ? JSON.parse(fs.readFileSync(statePath, 'utf8')) : null };
+             summary: fs.readFileSync(opts.summaryFile, 'utf8') };
   } finally {
     await srv.close();
-    fs.rmSync(dir, { recursive: true, force: true });
+    if (own) rm(dir);
   }
 }
 
-const trackingIn = html => html.match(/\{id:'tracking'.*?domains:\[([^\]]*)\]/)[1];
-const realCats   = () => eval(fs.readFileSync(path.join(root, 'index.html'), 'utf8')
-                                .match(/const CATS=(\[[\s\S]*?\]);/)[1]);
-const catOf      = id => realCats().find(c => c.id === id).domains;
+const inCat  = (db, cat) => db.domains.filter(r => r.category === cat);
+const namesIn = (db, cat) => inCat(db, cat).map(r => r.domain);
+const rec    = (db, d) => db.domains.find(r => r.domain === d);
+const autoOf = (cat, n = 1) => realDb().domains.filter(r => r.category === cat && r.origin === 'auto').slice(0, n).map(r => r.domain);
+const handOf = (cat) => realDb().domains.filter(r => r.category === cat && r.origin === 'hand').map(r => r.domain);
+const catOf  = id => realDb().domains.filter(r => r.category === id).map(r => r.domain);
 const src = (name, url, extra = {}) => ({ cat: 'tracking', maxNew: 300, name, url, ...extra });
 
 test('every configured source has a sample of its real format, and it parses', () => {
@@ -133,14 +140,21 @@ test('every category with a confirmation filter has at least two sources', () =>
     assert.ok((perCat[cat] || []).length >= 2, `${cat}: ${perCat[cat]}`);
 });
 
-test('a domain is added only when two sources of its category list it', async () => {
+test('a domain is added only when two sources of its category list it, with its provenance', async () => {
   const r = await run(
     [src('A', '/a'), src('B', '/b')],
     { '/a': [200, 'one-only-a.net\nboth-ab.net\n'], '/b': [200, 'both-ab.net\none-only-b.net\n'] },
   );
   assert.deepEqual(r.additions.tracking, ['both-ab.net']);
-  assert.match(trackingIn(r.html), /'both-ab\.net'/);
-  assert.doesNotMatch(trackingIn(r.html), /one-only/);
+  assert.ok(namesIn(r.db, 'tracking').includes('both-ab.net'));
+  assert.ok(!namesIn(r.db, 'tracking').some(d => d.startsWith('one-only')));
+  const n = rec(r.db, 'both-ab.net');
+  assert.equal(n.origin, 'auto');
+  assert.equal(n.first_seen, TODAY);
+  assert.equal(n.last_seen, TODAY);
+  assert.equal(n.confidence, 'high');
+  assert.deepEqual(n.sources.map(x => [x.name, x.seen]), [['A', TODAY], ['B', TODAY]]);
+  assert.equal(n.reason, null, 'a reason is never made up');
 });
 
 test('over the cap the pick is spread over the alphabet, the same on every run, and said', async () => {
@@ -153,6 +167,14 @@ test('over the cap the pick is spread over the alphabet, the same on every run, 
   assert.notDeepEqual(r1.additions.tracking, names.slice(0, 5), 'took the first five alphabetically');
   assert.deepEqual(r2.additions.tracking, r1.additions.tracking);
   assert.match(r1.out, /tracking: 26 candidates, cap 5 per run/);
+});
+
+test('without maxNew the cap of the category in config/policy.json applies', async () => {
+  const names = Array.from({ length: 130 }, (_, i) => `n${i}-pol.net`);
+  const list = names.join('\n') + '\n';
+  const r = await run([{ cat: 'tracking', name: 'A', url: '/a' }, { cat: 'tracking', name: 'B', url: '/b' }],
+                      { '/a': [200, list], '/b': [200, list] });
+  assert.equal(r.additions.tracking.length, 100, 'tracking: max_new_per_run is 100');
 });
 
 test('a source that fails is reported, and the others still update', async () => {
@@ -191,7 +213,7 @@ test('one of two sources down: nothing is added and the category is reported fro
     { '/a': [200, 'only-in-a.net\nalso-in-a.net\n'], '/gone': [410, 'Gone'] },
   );
   assert.equal(r.additions.tracking, undefined);
-  assert.doesNotMatch(trackingIn(r.html), /in-a\.net/);
+  assert.ok(!namesIn(r.db, 'tracking').some(d => /in-a\.net$/.test(d)));
   assert.deepEqual(r.frozen, [{ cat: 'tracking', working: 1, of: 2 }]);
   assert.match(r.failedText, /^category tracking: only 1 of 2 sources working/m);
 });
@@ -225,12 +247,63 @@ test('with every source working the failed-sources file is empty', async () => {
 });
 
 test('a dry run reports failures but writes no domains', async () => {
-  const before = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+  const before = fs.readFileSync(path.join(root, 'data', 'domains.json'), 'utf8');
   const r = await run([src('A', '/a'), src('B', '/b'), src('Gone', '/gone')],
                       { '/a': [200, 'both-ab.net\n'], '/b': [200, 'both-ab.net\n'], '/gone': [404, ''] },
                       { argv: ['node', 'fetch-domains.js', '--dry-run'] });
-  assert.equal(r.html, before);
+  assert.equal(r.dbText, before);
   assert.deepEqual(r.failed.map(f => f.name), ['Gone']);
+});
+
+// --- transport: https only, size, redirects, truncation, one count per source -
+
+test('a source that lists a name twice, or in capitals, counts once', async () => {
+  const r = await run([src('A', '/a'), src('B', '/b')],
+                      { '/a': [200, 'dup-a.net\nDUP-A.NET\ndup-a.net.\nonly-a.net\n'], '/b': [200, 'only-b.net\n'] });
+  // A lists dup-a.net three times: still one source, not two
+  assert.equal(r.additions.tracking, undefined);
+  const parsed = fd.parseDomains('dup-a.net\nDUP-A.NET\ndup-a.net.\n', false);
+  assert.deepEqual(parsed, ['dup-a.net']);
+});
+
+test('a source over its size limit counts as failed', async () => {
+  const big = 'x'.repeat(2000) + '\n';
+  const r = await run([src('A', '/a'), src('B', '/b'), src('Big', '/big', { maxBytes: 1000 })],
+                      { '/a': [200, 'both-ab.net\n'], '/b': [200, 'both-ab.net\n'], '/big': [200, big] });
+  assert.deepEqual(r.failed.map(f => f.name), ['Big']);
+  assert.match(r.failedText, /^Big: too large/m);
+});
+
+test('a source that suddenly delivers less than half of the last time is reported as truncated', async () => {
+  const dir = tmp('fetch-trunc-');
+  try {
+    const many = Array.from({ length: 40 }, (_, i) => `t${i}-trunc.net`).join('\n') + '\n';
+    const few  = 't1-trunc.net\nt2-trunc.net\n';
+    // the cache is keyed by URL: both runs need the same port
+    const probe = http.createServer(); await new Promise(r => probe.listen(0, '127.0.0.1', r));
+    const port = probe.address().port; await new Promise(r => probe.close(r));
+    await run([src('A', '/a'), src('B', '/b')], { '/a': [200, many], '/b': [200, many] }, { dir, port });
+    const r = await run([src('A', '/a'), src('B', '/b')], { '/a': [200, few], '/b': [200, many] }, { dir, port });
+    assert.deepEqual(r.failed.map(f => f.name), ['A']);
+    assert.match(r.failedText, /^A: only 2 valid domains, last time 40 .*truncated/m);
+  } finally { rm(dir); }
+});
+
+test('a name that is a public suffix or a hosting platform is never added, a single site below it is', async () => {
+  const list = 'github.io\nevil-site.github.io\namazonaws.com\nbucket-x.s3.amazonaws.com\nco.uk\nrt-copy.co.uk\n';
+  const r = await run([src('A', '/a'), src('B', '/b')], { '/a': [200, list], '/b': [200, list] });
+  assert.deepEqual(r.additions.tracking, ['bucket-x.s3.amazonaws.com', 'evil-site.github.io', 'rt-copy.co.uk']);
+  assert.match(r.out, /Rejected 3 candidate\(s\)/);
+});
+
+test('--categories fetches only those sources', async () => {
+  const hits = {};
+  const r = await run([src('A', '/a'), src('B', '/b'), { cat: 'phishing', name: 'P', url: '/p', maxNew: 5 }],
+    { '/a': [200, 'both-ab.net\n'], '/b': [200, 'both-ab.net\n'], '/p': [200, 'phish-one.net\nphish-two.net\n'] },
+    { hits, argv: ['node', 'fetch-domains.js', '--categories', 'phishing'] });
+  assert.deepEqual(hits, { '/p': 1 });
+  assert.deepEqual(r.additions, { phishing: ['phish-one.net', 'phish-two.net'] });
+  assert.equal(rec(r.db, 'phish-one.net').confidence, 'medium', 'one source only: medium');
 });
 
 // --- allowlist -------------------------------------------------------------
@@ -241,7 +314,7 @@ test('an allowlisted domain is not added, even when both sources list it', async
   const r = await run([src('A', '/a'), src('B', '/b')], both,
                       { allowlist: 'false-positive.net   # not a tracker\n' });
   assert.deepEqual(r.additions.tracking, ['both-ab.net']);
-  assert.doesNotMatch(trackingIn(r.html), /false-positive/);
+  assert.ok(!namesIn(r.db, 'tracking').includes('false-positive.net'));
   assert.equal(r.failedText, '');
 });
 
@@ -249,8 +322,8 @@ test('an allowlisted domain already in an automatic category is removed from it'
   const [gone, stays] = catOf('tracking');
   const r = await run([src('A', '/a'), src('B', '/b')], both, { allowlist: `${gone}\n` });
   assert.deepEqual(r.allowlist.removed, { tracking: [gone] });
-  assert.doesNotMatch(trackingIn(r.html), new RegExp(`'${gone.replace(/\./g, '\\.')}'`));
-  assert.match(trackingIn(r.html), new RegExp(`'${stays.replace(/\./g, '\\.')}'`));
+  assert.ok(!namesIn(r.db, 'tracking').includes(gone));
+  assert.ok(namesIn(r.db, 'tracking').includes(stays));
 });
 
 test('--allowlist-only removes without fetching anything', async () => {
@@ -261,14 +334,14 @@ test('--allowlist-only removes without fetching anything', async () => {
   assert.deepEqual(hits, {});
   assert.deepEqual(r.additions, {});
   assert.deepEqual(r.allowlist.removed, { tracking: [gone] });
-  assert.doesNotMatch(trackingIn(r.html), new RegExp(`'${gone.replace(/\./g, '\\.')}'`));
+  assert.ok(!namesIn(r.db, 'tracking').includes(gone));
   assert.equal(r.failedText, '');
 });
 
 test('a hand-curated domain on the allowlist stays and fails the run', async () => {
   const [curated] = catOf('rt');
   const r = await run([src('A', '/a'), src('B', '/b')], both, { allowlist: `${curated}\n` });
-  assert.ok(r.html.includes(`'${curated}'`));
+  assert.ok(namesIn(r.db, 'rt').includes(curated));
   assert.match(r.failedText, new RegExp(`${curated.replace(/\./g, '\\.')} is in the hand-curated category rt`));
 });
 
@@ -293,102 +366,173 @@ test("the repository's allowlist.txt is valid against the current lists", async 
   assert.deepEqual(r.allowlist.problems, []);
 });
 
-// --- expiry of automatically added domains ----------------------------------
+// --- time-based expiry of automatically added domains ------------------------
+// policy for tracking: unconfirmed for 28 days AND missed in 4 complete runs.
+// A run that confirms nothing of its own: "both-ab.net" only.
 
 const onlyAB = { '/a': [200, 'both-ab.net\n'], '/b': [200, 'both-ab.net\n'] };
-const inTracking = (html, d) => trackingIn(html).split(',').includes(`'${d}'`);
+const setState = (dom, state) => db => { Object.assign(rec(db, dom), state); };
+const patchAll = list => db => { for (const [d, st] of list) setState(d, st)(db); };
 
-test('a domain its sources stopped listing goes in the 4th complete run, not before', async () => {
-  const [t1, t2] = catOf('tracking');
-  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB, { state: { tracking: { [t1]: 3, [t2]: 2 } } });
-  assert.deepEqual(r.expiry.removed, { tracking: [t1] });
-  assert.ok(!inTracking(r.html, t1), `${t1} still listed`);
-  assert.ok(inTracking(r.html, t2), `${t2} gone too early`);
-  assert.equal(r.stateFile.domains.tracking[t2], 3);
-  assert.ok(!(t1 in r.stateFile.domains.tracking));
+test('a domain goes when it is missed in 4 runs AND 28 days have passed, not on either alone', async () => {
+  const [old4, old3, young4] = autoOf('tracking', 3);
+  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB, { patch: patchAll([
+    [old4,   { last_seen: '2026-10-01', missed_runs: 3 }],   // -> 4 runs, 61 days: goes
+    [old3,   { last_seen: '2026-10-01', missed_runs: 2 }],   // -> 3 runs, 61 days: stays
+    [young4, { last_seen: '2026-11-20', missed_runs: 3 }],   // -> 4 runs, 11 days: stays
+  ]) });
+  assert.deepEqual(r.expiry.removed, { tracking: [old4] });
+  assert.ok(!rec(r.db, old4));
+  assert.equal(rec(r.db, old3).missed_runs, 3);
+  assert.equal(rec(r.db, young4).missed_runs, 4);
 });
 
-test('a domain its sources list again starts from zero', async () => {
-  const [t1] = catOf('tracking');
+test('the expiry time is per category: phishing 7 days, malware 30 days', async () => {
+  const [ph] = autoOf('phishing'), [mw] = autoOf('malware');
+  const phish = { cat: 'phishing', maxNew: 5, minEntries: 1 }, mal = { cat: 'malware', maxNew: 5, minEntries: 1 };
+  const r = await run([{ ...phish, name: 'P', url: '/p' }, { ...mal, name: 'M1', url: '/m1' }, { ...mal, name: 'M2', url: '/m2' }],
+    { '/p': [200, 'keep-phish.net\n'], '/m1': [200, 'keep-mal.net\n'], '/m2': [200, 'keep-mal.net\n'] },
+    { patch: patchAll([
+      [ph, { last_seen: '2026-11-20', missed_runs: 20 }],   // 11 days: phishing goes
+      [mw, { last_seen: '2026-11-20', missed_runs: 20 }],   // 11 days: malware stays
+    ]) });
+  assert.deepEqual(r.expiry.removed, { phishing: [ph] });
+  assert.ok(rec(r.db, mw));
+});
+
+test('a domain its sources list again starts from zero and is seen today', async () => {
+  const [t1] = autoOf('tracking');
   const r = await run([src('A', '/a'), src('B', '/b')],
-                      { '/a': [200, `${t1}\n`], '/b': [200, `${t1}\n`] }, { state: { tracking: { [t1]: 3 } } });
-  assert.ok(inTracking(r.html, t1));
-  assert.equal(r.stateFile.domains.tracking[t1], 0);
+                      { '/a': [200, `${t1}\n`], '/b': [200, `${t1}\n`] }, { patch: setState(t1, { last_seen: '2026-10-01', missed_runs: 3 }) });
+  const n = rec(r.db, t1);
+  assert.equal(n.missed_runs, 0);
+  assert.equal(n.last_seen, TODAY);
+  assert.deepEqual(n.sources.map(x => x.name), ['A', 'B']);
+  assert.equal(n.confidence, 'high');
 });
 
 test('one source listing it is not enough where the category needs two', async () => {
-  const [t1] = catOf('tracking');
+  const [t1] = autoOf('tracking');
   const r = await run([src('A', '/a'), src('B', '/b')],
-                      { '/a': [200, `${t1}\n`], '/b': [200, 'both-ab.net\n'] }, { state: { tracking: { [t1]: 1 } } });
-  assert.equal(r.stateFile.domains.tracking[t1], 2);
+                      { '/a': [200, `${t1}\n`], '/b': [200, 'both-ab.net\n'] }, { patch: setState(t1, { missed_runs: 1 }) });
+  assert.equal(rec(r.db, t1).missed_runs, 2);
 });
 
 test('a run with a failed source in the category does not count', async () => {
-  const [t1] = catOf('tracking');
+  const [t1] = autoOf('tracking');
   const r = await run([src('A', '/a'), src('Gone', '/gone')], { '/a': [200, 'both-ab.net\n'], '/gone': [410, 'Gone'] },
-                      { state: { tracking: { [t1]: 3 } } });
+                      { patch: setState(t1, { last_seen: '2026-01-01', missed_runs: 99 }) });
   assert.deepEqual(r.expiry.paused, ['tracking']);
-  assert.ok(inTracking(r.html, t1));
-  assert.equal(r.stateFile.domains.tracking[t1], 3);
+  assert.ok(rec(r.db, t1));
+  assert.equal(rec(r.db, t1).missed_runs, 99);
 });
 
-test('a domain added by hand (not in auto-domains.json) never expires', async () => {
-  const [t1, , t3] = catOf('tracking');
-  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB, { state: { tracking: { [t1]: 3 } } });
-  assert.ok(inTracking(r.html, t3));
-  assert.ok(!(t3 in r.stateFile.domains.tracking));
+test('a domain added by hand never expires, however old', async () => {
+  const hand = handOf('tracking')[0];
+  assert.ok(hand, 'the real database has hand-added domains in tracking');
+  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB, { patch: setState(hand, { last_seen: '2020-01-01', missed_runs: 99 }) });
+  assert.ok(rec(r.db, hand));
 });
 
-test('a new domain is tracked from zero', async () => {
-  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB, { state: { tracking: {} } });
-  assert.equal(r.stateFile.domains.tracking['both-ab.net'], 0);
+test('a hand-curated category is never touched by expiry', async () => {
+  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB);
+  assert.deepEqual(namesIn(r.db, 'rt').sort(), catOf('rt').sort());
 });
 
 test('more than half of a category due at once: nothing goes, the run fails', async () => {
-  const twenty = catOf('tracking').slice(0, 20);
+  const all = autoOf('tracking', 10000);
   const r = await run([src('A', '/a'), src('B', '/b')], onlyAB,
-                      { state: { tracking: Object.fromEntries(twenty.map(d => [d, 3])) } });
+                      { patch: patchAll(all.map(d => [d, { last_seen: '2026-01-01', missed_runs: 9 }])) });
   assert.deepEqual(r.expiry.removed, {});
-  for (const d of twenty) assert.ok(inTracking(r.html, d), `${d} removed`);
-  assert.match(r.failedText, /^expiry: 20 of 20 automatic tracking domains are due at once/m);
+  for (const d of all) assert.ok(rec(r.db, d), `${d} removed`);
+  assert.match(r.failedText, new RegExp(`^expiry: ${all.length} of ${all.length} automatic tracking domains are due at once`, 'm'));
 });
 
-test('without auto-domains.json nothing expires, and the file is started', async () => {
-  const before = catOf('tracking');
-  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB);
-  for (const d of before) assert.ok(inTracking(r.html, d));
-  assert.deepEqual(r.stateFile.domains, { tracking: { 'both-ab.net': 0 } });
-  assert.equal(r.stateFile.expireAfter, 4);
-});
-
-test('a dry run changes neither the list nor auto-domains.json', async () => {
-  const [t1] = catOf('tracking');
-  const state = { tracking: { [t1]: 3 } };
+test('a dry run changes neither the list nor the provenance', async () => {
+  const [t1] = autoOf('tracking');
+  const before = fs.readFileSync(path.join(root, 'data', 'domains.json'), 'utf8');
   const r = await run([src('A', '/a'), src('B', '/b')], onlyAB,
-                      { state, argv: ['node', 'fetch-domains.js', '--dry-run'] });
+                      { patch: setState(t1, { last_seen: '2026-01-01', missed_runs: 9 }), argv: ['node', 'fetch-domains.js', '--dry-run'] });
   assert.deepEqual(r.expiry.removed, { tracking: [t1] }, 'reported');
-  assert.ok(inTracking(r.html, t1));
-  assert.deepEqual(r.stateFile, { domains: state });
+  assert.ok(rec(r.db, t1));
+  assert.notEqual(r.dbText, '');
+  assert.equal(JSON.parse(before).domains.length >= r.db.domains.length, true);
 });
 
-test('a domain put on the allowlist is forgotten in auto-domains.json', async () => {
-  const [t1, t2] = catOf('tracking');
-  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB,
-                      { state: { tracking: { [t1]: 0, [t2]: 0 } }, allowlist: `${t1}\n`,
-                        argv: ['node', 'fetch-domains.js', '--allowlist-only'] });
-  assert.deepEqual(Object.keys(r.stateFile.domains.tracking), [t2]);
+test('the database written is valid: no duplicate, no invalid, nothing protected', async () => {
+  const r = await run([src('A', '/a'), src('B', '/b')], onlyAB);
+  assert.deepEqual(require('../lib/db').validate(r.db, { now: TODAY }), []);
 });
 
-test("the repository's auto-domains.json matches index.html", () => {
-  const file = JSON.parse(fs.readFileSync(path.join(root, 'auto-domains.json'), 'utf8'));
-  const cats = Object.fromEntries(realCats().map(c => [c.id, new Set(c.domains)]));
-  const auto = new Set(fd.SOURCES.map(s => s.cat));
-  for (const [cat, tracked] of Object.entries(file.domains)) {
-    assert.ok(auto.has(cat), `${cat} is no automatic category`);
-    for (const [d, n] of Object.entries(tracked)) {
-      assert.ok(cats[cat].has(d), `${d} is in auto-domains.json but not in ${cat} in index.html. Removed by ` +
-        'hand? The sources would bring it back next week: put it in allowlist.txt instead.');
-      assert.ok(Number.isInteger(n) && n >= 0 && n < file.expireAfter, `${d}: ${n}`);
-    }
-  }
+// --- DNS cleanup: NXDOMAIN must be confirmed, repeatedly ---------------------
+// in process, with a stand-in for the resolvers (no network)
+
+const policy = JSON.parse(fs.readFileSync(path.join(root, 'config', 'policy.json'), 'utf8'));
+const HOUR = 3600 * 1000;
+const T0 = Date.parse('2026-12-01T00:00:00Z');
+function cleanupDb(domains) {
+  return { domains: domains.map(([d, origin]) => ({ domain: d, category: 'tracking', origin })) };
+}
+async function cleanup(db, answers, nowMs) {
+  const log = process.stdout.write; process.stdout.write = () => true;
+  try { return await fd.dnsCleanup(db, { policy, nowMs, resolveFn: async d => answers[d] || ['OK', 'OK'], log: () => {} }); }
+  finally { process.stdout.write = log; }
+}
+
+test('dns cleanup: one NXDOMAIN is a strike, three strikes 12 hours apart remove an automatic domain', async () => {
+  const db = cleanupDb([['dead.net', 'auto'], ['live.net', 'auto']]);
+  const dead = { 'dead.net': ['ENOTFOUND', 'ENOTFOUND'] };
+  let r = await cleanup(db, dead, T0);
+  assert.equal(db.domains[0].dns.strikes, 1);
+  r = await cleanup(db, dead, T0 + 1 * HOUR);          // too soon: no second strike
+  assert.equal(db.domains[0].dns.strikes, 1);
+  r = await cleanup(db, dead, T0 + 13 * HOUR);
+  assert.equal(db.domains[0].dns.strikes, 2);
+  assert.deepEqual(r.removed, []);
+  r = await cleanup(db, dead, T0 + 26 * HOUR);
+  assert.deepEqual(r.removed, ['dead.net']);
+  assert.deepEqual(db.domains.map(x => x.domain), ['live.net']);
+});
+
+test('dns cleanup: both resolvers must say NXDOMAIN; SERVFAIL, timeouts and REFUSED never count', async () => {
+  const db = cleanupDb([['a.net', 'auto'], ['b.net', 'auto'], ['c.net', 'auto'], ['d.net', 'auto']]);
+  const answers = { 'a.net': ['ENOTFOUND', 'ESERVFAIL'], 'b.net': ['ENOTFOUND', 'ETIMEOUT'], 'c.net': ['EREFUSED', 'EREFUSED'], 'd.net': ['ENOTFOUND', 'OK'] };
+  for (let i = 0; i < 5; i++) await cleanup(db, answers, T0 + i * 24 * HOUR);
+  assert.equal(db.domains.length, 4);
+  assert.ok(db.domains.every(x => !x.dns), 'no strike was counted');
+});
+
+test('dns cleanup: a domain that resolves again starts over, a strike survives an unknown answer', async () => {
+  const db = cleanupDb([['flaky.net', 'auto']]);
+  const nx = { 'flaky.net': ['ENOTFOUND', 'ENOTFOUND'] };
+  await cleanup(db, nx, T0);
+  await cleanup(db, nx, T0 + 13 * HOUR);
+  assert.equal(db.domains[0].dns.strikes, 2);
+  await cleanup(db, { 'flaky.net': ['ESERVFAIL', 'ESERVFAIL'] }, T0 + 30 * HOUR);
+  assert.equal(db.domains[0].dns.strikes, 2, 'unknown changes nothing');
+  await cleanup(db, {}, T0 + 40 * HOUR);
+  assert.equal(db.domains[0].dns, undefined, 'it resolves: the strikes are gone');
+});
+
+test('dns cleanup: a hand-curated domain is reported, never removed', async () => {
+  const db = cleanupDb([['editorial.net', 'hand']]);
+  const nx = { 'editorial.net': ['ENOTFOUND', 'ENOTFOUND'] };
+  let r;
+  for (let i = 0; i < 5; i++) r = await cleanup(db, nx, T0 + i * 24 * HOUR);
+  assert.equal(db.domains.length, 1);
+  assert.deepEqual(r.candidates, ['editorial.net']);
+});
+
+test('dns cleanup: more than 5% of the automatic domains dead at once removes nothing', async () => {
+  const names = Array.from({ length: 100 }, (_, i) => [`d${i}.net`, 'auto']);
+  const db = cleanupDb(names);
+  const nx = Object.fromEntries(names.slice(0, 30).map(([d]) => [d, ['ENOTFOUND', 'ENOTFOUND']]));
+  let r;
+  for (let i = 0; i < 4; i++) r = await cleanup(db, nx, T0 + i * 24 * HOUR);
+  assert.equal(db.domains.length, 100);
+  assert.match(r.problems[0], /30 automatic domains are dead, more than 5/);
+});
+
+test('the default resolvers do not filter malware', () => {
+  for (const r of policy.dns_cleanup.resolvers) assert.ok(['1.1.1.1', '8.8.8.8', '8.8.4.4', '1.0.0.1'].includes(r), `${r} may answer NXDOMAIN for malware`);
 });

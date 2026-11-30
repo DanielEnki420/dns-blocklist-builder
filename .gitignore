@@ -1,2 +1,7 @@
-# ETag/domain cache for fetch-domains.js (persisted in CI via actions/cache)
 .cache/
+.lkg/
+build/
+node_modules/
+# written on the Pi by setup-pi5.sh
+.telegram
+update-pi5.sh

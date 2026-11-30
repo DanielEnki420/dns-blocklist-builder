@@ -1,0 +1,20 @@
+{
+  "about": "Update schedule, caps and expiry per automatic category, and the limits of the quality gate. The schedule itself lives in .github/workflows/update-lists.yml; a test keeps the two in step.",
+  "categories": {
+    "phishing": { "schedule": "every 6 hours", "max_new_per_run": 25,  "expire_after_days": 7,  "expire_min_missed_runs": 8 },
+    "malware":  { "schedule": "daily",         "max_new_per_run": 100, "expire_after_days": 30, "expire_min_missed_runs": 5 },
+    "tracking": { "schedule": "weekly",        "max_new_per_run": 100, "expire_after_days": 28, "expire_min_missed_runs": 4 }
+  },
+  "gate": {
+    "min_total_domains": 1000,
+    "min_fraction_of_previous": 0.7,
+    "max_growth_fraction": 0.5,
+    "max_changed_fraction_per_category": 0.5
+  },
+  "dns_cleanup": {
+    "resolvers": ["1.1.1.1", "8.8.8.8"],
+    "strikes_to_remove": 3,
+    "min_hours_between_strikes": 12,
+    "max_removed_fraction": 0.05
+  }
+}

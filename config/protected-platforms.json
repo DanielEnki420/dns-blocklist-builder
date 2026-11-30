@@ -1,0 +1,22 @@
+{
+  "about": "Names that must never end up in a blocklist. dnsmasq, AdGuard, Unbound and RPZ block a name together with everything below it, so listing a platform's own name blocks every site on it. 'never': the name, its parents and everything below it are refused (hosts the lists, Pi-hole and package managers depend on). 'platforms': large providers and shared hosting; one host below them may be blocked (evil.github.io, bucket.storage.googleapis.com, mail-ads.google.com) but never the platform name itself or a parent of it. Public suffixes (github.io, blogspot.com, s3.amazonaws.com ...) are refused as well, through data/public_suffix_list.dat. The list is deliberately short and conservative, not exhaustive; extend it through a pull request.",
+  "never": [
+    "raw.githubusercontent.com", "codeload.github.com", "api.github.com", "objects.githubusercontent.com",
+    "www.googleapis.com", "dns.google", "one.one.one.one", "dns.quad9.net",
+    "deb.debian.org", "security.debian.org", "archive.raspberrypi.com", "registry.npmjs.org",
+    "registry-1.docker.io", "api.telegram.org", "publicsuffix.org", "phishing.army", "deb.nodesource.com",
+    "pgl.yoyo.org", "malware-filter.gitlab.io"
+  ],
+  "platforms": [
+    "github.com", "githubusercontent.com", "github.io", "gitlab.com", "gitlab.io", "bitbucket.io", "codeberg.org",
+    "google.com", "googleapis.com", "storage.googleapis.com", "gstatic.com", "googleusercontent.com", "googlevideo.com",
+    "microsoft.com", "windowsupdate.com", "azurewebsites.net", "azureedge.net", "sharepoint.com", "onedrive.com",
+    "apple.com", "icloud.com", "cloudflare.com", "cloudfront.net", "amazonaws.com", "amazon.com", "fastly.net", "akamaihd.net",
+    "blogspot.com", "wordpress.com", "herokuapp.com", "vercel.app", "netlify.app", "pages.dev", "workers.dev",
+    "web.app", "firebaseapp.com", "appspot.com", "r2.dev", "ufs.sh", "imgix.net", "aliyuncs.com",
+    "myshopify.com", "wixsite.com", "weebly.com", "tumblr.com", "medium.com", "notion.site", "dropbox.com",
+    "digitaloceanspaces.com", "backblazeb2.com", "supabase.co", "glitch.me", "repl.co", "replit.app",
+    "debian.org", "ubuntu.com", "raspberrypi.com", "raspberrypi.org", "docker.com", "docker.io",
+    "npmjs.org", "nodejs.org", "pi-hole.net", "letsencrypt.org", "telegram.org", "t.me"
+  ]
+}

@@ -14,7 +14,8 @@
 - **11 categories** – eight curated by hand (Russian propaganda, Epoch Times/Falun Gong, Far-right DACH, Far-right International, Conspiracy theories, Anti-vax, Chinese state media, Climate denial) and three filled from public lists (Ad tracking & data brokers, Investment fraud & crypto scams, Malware & adware)
 - **6 formats** – dnsmasq, hosts file, Pi-hole, AdGuard Home, Unbound, RPZ Zone
 - **6 languages** – DE, EN, IT, ES, FR, PT
-- **More than 1,000 domains**, updated every week from the public lists; once a month, domains that no longer resolve are dropped
+- **4 profiles** – Security Core, Privacy & Security, Editorial Filter, Complete Protection (ready-made files in [`lists/profiles/`](lists/profiles/))
+- **More than 2,000 domains**: phishing updated every 6 hours, malware daily, tracking weekly; every release passes an automatic quality gate first
 - **Zero dependencies** – pure HTML/CSS/JS, works offline
 - **Open Source** – MIT License, contributions welcome
 
@@ -31,21 +32,41 @@ git clone https://github.com/DanielEnki420/dns-blocklist-builder
 
 ## Raspberry Pi 5 Quickstart
 
-One command installs everything: clones the repo, generates all blocklist formats, configures Pi-hole, and sets up a weekly auto-update.
+One command installs everything: clones the repo, checks the published lists, configures Pi-hole, and sets up automatic updates every 6 hours.
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder/main/setup-pi5.sh | sudo bash
 ```
 
 **What it does:**
-1. Installs git and Node.js 24 LTS if needed (an installed Node.js 22 or newer is kept)
+1. Installs git, flock and Node.js 24 LTS if needed (an installed Node.js 22 or newer is kept)
 2. Clones the repo to `/opt/dns-blocklist-builder`
-3. Generates all 6 blocklist formats locally
+3. Checks the lists with the quality gate and keeps them as the first rollback snapshot
 4. Adds the blocklist to Pi-hole and updates gravity: Pi-hole installed on the host gets the
    local file, Pi-hole in a Docker container (named `pihole`, see `PIHOLE_CONTAINER`) gets the
    published list by URL
-5. Installs a weekly cron job (`/etc/cron.d/dns-blocklist-builder`) for automatic updates
-6. With Telegram set up: a message after every update, and a bot service (`dns-blocklist-bot`)
+5. Installs cron jobs (`/etc/cron.d/dns-blocklist-builder`): data update every 6 hours,
+   a weekly check for new software (reports only), an hourly DNS functional test
+6. With Telegram set up: a message when the lists change or an update fails, and a bot
+   (`dns-blocklist-bot`) that runs as its own unprivileged user
+
+**Data and software are updated separately.** The data update (`update-pi5.sh` →
+[`scripts/update-data.sh`](scripts/update-data.sh)) takes only the published `lists/`
+from GitHub, never new code; it runs under a lock (`flock`), checks the lists with the
+quality gate, keeps the previous ones if the check fails, and saves the last 10 good
+versions in `/var/lib/dns-blocklist/lkg`. New code runs as root, so it is never pulled
+in automatically: the weekly check only tells you, and you apply it yourself:
+```bash
+sudo /opt/dns-blocklist-builder/scripts/update-software.sh --apply
+```
+Back to an earlier version of the lists (the newest snapshot, or `--to ID`; `--list`
+shows them):
+```bash
+sudo node /opt/dns-blocklist-builder/scripts/rollback.js --lkg /var/lib/dns-blocklist/lkg --lists /opt/dns-blocklist-builder/lists --no-db
+```
+Pi-hole in Docker subscribes to the list on GitHub by URL; for it, the quality gate in
+the GitHub workflow is the protection, and a rollback on the Pi does not change what
+gravity downloads.
 
 **Prerequisites:** Raspberry Pi OS (or any Debian/Ubuntu system), Pi-hole already installed
 (on the host or in Docker).
@@ -55,14 +76,18 @@ curl -fsSL https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder
 | Variable | Default | Description |
 |---|---|---|
 | `INSTALL_DIR` | `/opt/dns-blocklist-builder` | Where to clone the repo |
-| `CRON_SCHEDULE` | `0 3 * * 1` | Cron schedule for auto-updates |
+| `CRON_SCHEDULE` | `20 */6 * * *` | Cron schedule for the data update |
+| `SOFTWARE_CHECK` | `0 4 * * 1` | Cron schedule for the software check (reports only) |
+| `STATE_DIR` | `/var/lib/dns-blocklist` | State, quality gate report, rollback snapshots |
+| `METRICS_FILE` | _(unset)_ | Prometheus textfile for node_exporter, e.g. `/var/lib/node_exporter/textfile/dns_blocklist.prom` |
+| `DNS_TEST_SERVER` | `127.0.0.1` | Resolver the hourly DNS functional test asks |
 | `SKIP_PIHOLE` | `0` | Set to `1` to skip Pi-hole integration |
 | `SKIP_CRON` | `0` | Set to `1` to skip cron job installation |
 | `PIHOLE_CONTAINER` | `pihole` | Name of your Pi-hole Docker container |
 | `TELEGRAM_BOT_TOKEN` | _(unset)_ | Telegram bot token for update notifications |
 | `TELEGRAM_CHAT_ID` | _(unset)_ | Telegram chat/user ID |
 
-After each weekly update you get a Telegram message like:
+When an update changes the lists you get a Telegram message like:
 ```
 🛡 Blocklist updated
 ➕ +100 domains added
@@ -72,7 +97,19 @@ After each weekly update you get a Telegram message like:
 ```
 
 If an update fails, the message says `🔴 Blocklist update failed`, with the exit code and
-the line, instead of the update stopping without a word.
+the line; if the quality gate refuses the new lists, `🔴 Blocklist update rejected`. In
+both cases the previous lists stay active.
+
+The Telegram bot answers `/status`, `/stats`, `/update` and `/help`. It runs as the user
+`dnsbl-bot` without any privileges: `/update` only drops a request file, and a systemd
+path unit starts the update service (see [`ops/systemd/`](ops/systemd/)).
+
+**Monitoring:** with `METRICS_FILE` set, every update and DNS test writes Prometheus
+metrics ([`scripts/metrics.js`](scripts/metrics.js)). A Perses dashboard and alert rules
+are in [`ops/perses/`](ops/perses/) and [`ops/prometheus/`](ops/prometheus/). The DNS
+functional test ([`scripts/dns-functional-test.js`](scripts/dns-functional-test.js)) asks
+the resolver for A and AAAA: listed domains must be blocked, controls and protected hosts
+(GitHub, Debian mirrors, public resolvers) must resolve.
 
 Example — with Telegram notifications:
 ```bash
@@ -99,12 +136,21 @@ ssh root@ROUTER_IP "/etc/init.d/dnsmasq restart"
 ### Pi-hole
 Add this URL as an adlist (Pi-hole 6: Lists; Pi-hole 5: Group Management → Adlists),
 then update gravity. It always
-serves the latest weekly list:
+serves the latest list that passed the quality gate:
 ```
 https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder/main/lists/blocklist-all.pihole.txt
 ```
-Only some categories? Use the files in [`lists/by-category/`](lists/by-category/), or pick
-them in the tool and download the result.
+Only some categories? Use a profile from [`lists/profiles/`](lists/profiles/) or the files
+in [`lists/by-category/`](lists/by-category/), or pick them in the tool and download the result.
+
+| Profile | Categories | File (Pi-hole format) |
+|---|---|---|
+| Security Core | malware, phishing | `lists/profiles/security-core.pihole.txt` |
+| Privacy & Security | malware, phishing, tracking | `lists/profiles/privacy-security.pihole.txt` |
+| Editorial Filter | the eight hand-curated categories | `lists/profiles/editorial.pihole.txt` |
+| Complete Protection | all 11 | `lists/profiles/complete.pihole.txt` (same domains as `blocklist-all`) |
+
+Every profile exists in all six formats.
 
 ### AdGuard Home
 Go to Filters → DNS blocklists → Add blocklist → Add a custom list, with this URL:
@@ -137,8 +183,9 @@ cat blocklist_*.txt | sudo tee -a /etc/hosts >/dev/null
 
 ## Categories
 
-Counts as of 19 November 2026. The current number is in the header of every file in
-`lists/` (`# Domains: …`).
+Counts as of 19 November 2026 (the automatic categories have grown since). The
+current number is in the header of every file in `lists/` (`# Domains: …`) and in
+[`lists/manifest.json`](lists/manifest.json).
 
 | Category | Domains | Description |
 |----------|---------|-------------|
@@ -150,21 +197,45 @@ Counts as of 19 November 2026. The current number is in the header of every file
 | 💉 Anti-Vax / Medical Disinfo | 31 | Impfkritik, Mercola, CHD, NVIC |
 | 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |
 | 🌡️ Climate Denial | 26 | EIKE, Heartland, GWPF, Watts Up |
-| 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists, up to 100 new per week |
-| 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army, up to 100 new per week |
-| 🦠 Malware & Adware Distributors | 314 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds, up to 300 new per week |
+| 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
+| 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army; every 6 hours, up to 25 new per run |
+| 🦠 Malware & Adware Distributors | 314 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |
 
 The eight editorial categories are curated by hand. The last three are filled
 automatically: a domain must appear in at least two sources of its category before
 it is added (where the category has two or more). For tracking the second source is
 a filter more than an independent check: Hagezi uses yoyo.org as one of its inputs
-and keeps only popular, well-checked domains. A domain the update added leaves again
-once its sources have not confirmed it for four weekly runs in a row; a run in which
-one of the category's sources failed does not count. Domains added by hand never
-expire. [`auto-domains.json`](auto-domains.json) keeps the count. On the first Monday
-of each month the update also drops domains that no longer resolve.
+and keeps only popular, well-checked domains. A domain the update added expires when
+its sources have stopped confirming it, both for a number of runs and for a number of
+days (phishing 8 runs and 7 days, malware 5 runs and 30 days, tracking 4 runs and 28
+days, see [`config/policy.json`](config/policy.json)); a run in which one of the
+category's sources failed does not count. Domains added by hand never expire. The daily
+malware run also checks whether automatic domains still exist: only a domain that two
+public resolvers (1.1.1.1, 8.8.8.8) answered with NXDOMAIN on three runs at least 12
+hours apart is dropped, at most 5 % per run; a timeout or SERVFAIL never counts.
 
-If a source fails or suddenly delivers almost nothing, the weekly update still
+### Where the data lives and how a release is checked
+
+Every domain is a record in [`data/domains.json`](data/domains.json): category, whether
+it was added by hand or by the update, its sources (name, URL, when seen), reason,
+first and last seen, last reviewed, and confidence. Domains that existed before
+30 November 2026 carry no sources or reason (none were recorded then) and the
+confidence `unreviewed`; nothing was filled in after the fact. `index.html` gets its
+data from this file ([`scripts/build-web.js`](scripts/build-web.js)).
+
+[`scripts/publish.js`](scripts/publish.js) builds all files and runs the quality gate
+([`lib/gate.js`](lib/gate.js)) before anything is published. It reads every file back
+and checks: the sha256 sums in [`lists/manifest.json`](lists/manifest.json); the syntax
+of each format; no domain twice; the same domains in all six combined formats, in every
+category and every profile; valid names only; no public suffix
+([Public Suffix List](data/public_suffix_list.dat)), whole hosting platform (github.io,
+blogspot.com, …) or protected host ([`config/protected-platforms.json`](config/protected-platforms.json));
+the RPZ zone loads in BIND; and the size against the previous release (at least 70 %,
+at most +50 %, at most half of a category changed). The result is in
+[`lists/quality-report.json`](lists/quality-report.json). A refused release is not
+published and the workflow turns red.
+
+If a source fails or suddenly delivers almost nothing, the update still
 builds the lists from the others, and the run is marked as failed so it gets fixed.
 Until 19 November 2026 this went unnoticed: the Hagezi tracking list had moved
 (August 2026), URLhaus ended its free host file (October 2026) and the Disconnect
@@ -187,15 +258,12 @@ Something does not work? → [Open a GitHub Issue](https://github.com/DanielEnki
 
 ## Contributing
 
-1. Fork this repo
-2. Edit `index.html` – the domain lists are in the `CATS` array in the `<script>` section
-3. Make sure domains are valid (no spaces, correct TLD)
-4. Open a Pull Request
-
-Changing `setup-pi5.sh`? Run its tests first (they need git and Node.js, and change
-nothing outside a temporary directory):
+See [CONTRIBUTING.md](CONTRIBUTING.md). In short: domains are added in
+`data/domains.json` (not in `index.html`), then
 
 ```bash
+node scripts/publish.js     # builds lists/ and index.html, runs the quality gate
+node --test tests/*.js      # all tests
 bash tests/test-setup-pi5.sh
 ```
 
@@ -215,7 +283,8 @@ phishing). They are selected from the public lists below: a domain is included o
 if it is in the first source and, for tracking and malware, also in a second source
 that serves only as a filter. Single domain names are facts, but the source lists
 may be protected as collections. If you redistribute these categories (the files in
-`lists/` or the automatic categories in `index.html`), check the terms below. None
+`lists/`, the automatic categories in `index.html` or in `data/domains.json`), check
+the terms below. None
 of these maintainers endorse this project. Every file in `lists/` says in its header
 which license applies to it.
 

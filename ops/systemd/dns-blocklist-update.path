@@ -1,0 +1,10 @@
+# Starts dns-blocklist-update.service when the bot creates the request file.
+[Unit]
+Description=Data update requested by the DNS Blocklist Builder bot
+
+[Path]
+PathExists=/run/dns-blocklist/trigger/update
+Unit=dns-blocklist-update.service
+
+[Install]
+WantedBy=multi-user.target

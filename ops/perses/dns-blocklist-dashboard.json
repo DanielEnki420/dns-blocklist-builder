@@ -1,0 +1,514 @@
+{
+  "kind": "Dashboard",
+  "metadata": {
+    "name": "dns-blocklist",
+    "project": "homelab"
+  },
+  "spec": {
+    "display": {
+      "name": "DNS Blocklist",
+      "description": "dns-blocklist-builder on the Pi: lists, data updates, quality gate, rollback snapshots, DNS functional test (scripts/metrics.js)"
+    },
+    "duration": "7d",
+    "refreshInterval": "5m",
+    "variables": [],
+    "panels": {
+      "domains": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Domains blocked"
+          },
+          "plugin": {
+            "kind": "StatChart",
+            "spec": {
+              "calculation": "last-number",
+              "format": {
+                "unit": "decimal"
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_domains"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "lastSuccess": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Hours since last successful update",
+            "description": "Data update every 6 h; alert after 26 h"
+          },
+          "plugin": {
+            "kind": "StatChart",
+            "spec": {
+              "calculation": "last-number",
+              "format": {
+                "unit": "decimal"
+              },
+              "thresholds": {
+                "steps": [
+                  {
+                    "value": 0,
+                    "color": "#30a46c"
+                  },
+                  {
+                    "value": 12,
+                    "color": "#f5a524"
+                  },
+                  {
+                    "value": 26,
+                    "color": "#e5484d"
+                  }
+                ]
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "(time() - dnsbl_update_last_success_timestamp_seconds) / 3600"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "gate": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Quality gate (last update)",
+            "description": "1 = passed, 0 = refused (previous lists stay active)"
+          },
+          "plugin": {
+            "kind": "StatChart",
+            "spec": {
+              "calculation": "last-number",
+              "format": {
+                "unit": "decimal"
+              },
+              "thresholds": {
+                "steps": [
+                  {
+                    "value": 0,
+                    "color": "#e5484d"
+                  },
+                  {
+                    "value": 1,
+                    "color": "#30a46c"
+                  }
+                ]
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_gate_pass"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "dnsTest": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "DNS functional test",
+            "description": "1 = listed domains blocked, controls and protected hosts resolve (A and AAAA)"
+          },
+          "plugin": {
+            "kind": "StatChart",
+            "spec": {
+              "calculation": "last-number",
+              "format": {
+                "unit": "decimal"
+              },
+              "thresholds": {
+                "steps": [
+                  {
+                    "value": 0,
+                    "color": "#e5484d"
+                  },
+                  {
+                    "value": 1,
+                    "color": "#30a46c"
+                  }
+                ]
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_dns_test_pass"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "lkg": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Rollback snapshots"
+          },
+          "plugin": {
+            "kind": "StatChart",
+            "spec": {
+              "calculation": "last-number",
+              "format": {
+                "unit": "decimal"
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_lkg_snapshots"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "categories": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Domains per category"
+          },
+          "plugin": {
+            "kind": "TimeSeriesChart",
+            "spec": {
+              "legend": {
+                "position": "bottom",
+                "mode": "list"
+              },
+              "yAxis": {
+                "format": {
+                  "unit": "decimal"
+                }
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_category_domains",
+                    "seriesNameFormat": "{{category}}"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "profiles": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Domains per profile"
+          },
+          "plugin": {
+            "kind": "TimeSeriesChart",
+            "spec": {
+              "legend": {
+                "position": "bottom",
+                "mode": "list"
+              },
+              "yAxis": {
+                "format": {
+                  "unit": "decimal"
+                }
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_profile_domains",
+                    "seriesNameFormat": "{{profile}}"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "result": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Update result",
+            "description": "ok / error / rejected (quality gate) / schema (software too old)"
+          },
+          "plugin": {
+            "kind": "TimeSeriesChart",
+            "spec": {
+              "legend": {
+                "position": "bottom",
+                "mode": "list"
+              },
+              "yAxis": {
+                "format": {
+                  "unit": "decimal"
+                }
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_update_result == 1",
+                    "seriesNameFormat": "{{result}}"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "dnsChecks": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "DNS test checks"
+          },
+          "plugin": {
+            "kind": "TimeSeriesChart",
+            "spec": {
+              "legend": {
+                "position": "bottom",
+                "mode": "list"
+              },
+              "yAxis": {
+                "format": {
+                  "unit": "decimal"
+                }
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_dns_test_checks",
+                    "seriesNameFormat": "{{expect}} {{type}} {{outcome}}"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "duration": {
+        "kind": "Panel",
+        "spec": {
+          "display": {
+            "name": "Update duration"
+          },
+          "plugin": {
+            "kind": "TimeSeriesChart",
+            "spec": {
+              "legend": {
+                "position": "bottom",
+                "mode": "list"
+              },
+              "yAxis": {
+                "format": {
+                  "unit": "seconds"
+                }
+              }
+            }
+          },
+          "queries": [
+            {
+              "kind": "TimeSeriesQuery",
+              "spec": {
+                "plugin": {
+                  "kind": "PrometheusTimeSeriesQuery",
+                  "spec": {
+                    "query": "dnsbl_update_duration_seconds",
+                    "seriesNameFormat": "duration"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "layouts": [
+      {
+        "kind": "Grid",
+        "spec": {
+          "display": {
+            "title": "Status"
+          },
+          "items": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 5,
+              "height": 4,
+              "content": {
+                "$ref": "#/spec/panels/domains"
+              }
+            },
+            {
+              "x": 5,
+              "y": 0,
+              "width": 5,
+              "height": 4,
+              "content": {
+                "$ref": "#/spec/panels/lastSuccess"
+              }
+            },
+            {
+              "x": 10,
+              "y": 0,
+              "width": 5,
+              "height": 4,
+              "content": {
+                "$ref": "#/spec/panels/gate"
+              }
+            },
+            {
+              "x": 15,
+              "y": 0,
+              "width": 5,
+              "height": 4,
+              "content": {
+                "$ref": "#/spec/panels/dnsTest"
+              }
+            },
+            {
+              "x": 20,
+              "y": 0,
+              "width": 4,
+              "height": 4,
+              "content": {
+                "$ref": "#/spec/panels/lkg"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Grid",
+        "spec": {
+          "display": {
+            "title": "Lists"
+          },
+          "items": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 12,
+              "height": 8,
+              "content": {
+                "$ref": "#/spec/panels/categories"
+              }
+            },
+            {
+              "x": 12,
+              "y": 0,
+              "width": 12,
+              "height": 8,
+              "content": {
+                "$ref": "#/spec/panels/profiles"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "kind": "Grid",
+        "spec": {
+          "display": {
+            "title": "Updates and DNS test"
+          },
+          "items": [
+            {
+              "x": 0,
+              "y": 0,
+              "width": 8,
+              "height": 7,
+              "content": {
+                "$ref": "#/spec/panels/result"
+              }
+            },
+            {
+              "x": 8,
+              "y": 0,
+              "width": 8,
+              "height": 7,
+              "content": {
+                "$ref": "#/spec/panels/dnsChecks"
+              }
+            },
+            {
+              "x": 16,
+              "y": 0,
+              "width": 8,
+              "height": 7,
+              "content": {
+                "$ref": "#/spec/panels/duration"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

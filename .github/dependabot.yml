@@ -1,0 +1,10 @@
+# The actions are pinned to full commit SHAs; Dependabot proposes the updates
+# as pull requests (SHA and version comment), which pass the tests like any PR.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci

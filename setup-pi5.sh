@@ -6,7 +6,11 @@
 #
 # Env-var overrides:
 #   INSTALL_DIR=/opt/dns-blocklist-builder   Clone location (default shown)
-#   CRON_SCHEDULE="0 3 * * 1"               Weekly update schedule (default: Mon 03:00 UTC)
+#   CRON_SCHEDULE="20 */6 * * *"            Data update schedule (default: every 6 hours)
+#   SOFTWARE_CHECK="0 4 * * 1"              Weekly check for new software (reports only)
+#   STATE_DIR=/var/lib/dns-blocklist         State, last-known-good snapshots
+#   METRICS_FILE=<path>.prom                 Prometheus textfile (node_exporter textfile collector)
+#   DNS_TEST_SERVER=127.0.0.1                Resolver for the hourly DNS functional test
 #   SKIP_PIHOLE=1                            Skip Pi-hole gravity integration
 #   SKIP_CRON=1                              Skip cron job installation
 #   PIHOLE_CONTAINER=pihole                  Name of a Pi-hole Docker container (default shown)
@@ -17,7 +21,14 @@ set -euo pipefail
 
 REPO_URL="https://github.com/DanielEnki420/dns-blocklist-builder.git"
 INSTALL_DIR="${INSTALL_DIR:-/opt/dns-blocklist-builder}"
-CRON_SCHEDULE="${CRON_SCHEDULE:-0 3 * * 1}"
+CRON_SCHEDULE="${CRON_SCHEDULE:-20 */6 * * *}"
+SOFTWARE_CHECK="${SOFTWARE_CHECK:-0 4 * * 1}"
+STATE_DIR="${STATE_DIR:-/var/lib/dns-blocklist}"
+LOCK_FILE="/run/dns-blocklist/update.lock"  # root-owned: /run/lock is writable by every user
+CONFIG_FILE="/etc/default/dns-blocklist-builder"
+METRICS_FILE="${METRICS_FILE:-}"
+DNS_TEST_SERVER="${DNS_TEST_SERVER:-127.0.0.1}"
+BOT_USER=dnsbl-bot
 SKIP_PIHOLE="${SKIP_PIHOLE:-0}"
 SKIP_CRON="${SKIP_CRON:-0}"
 PIHOLE_CONTAINER="${PIHOLE_CONTAINER:-pihole}"
@@ -91,13 +102,20 @@ install_sqlite3() {
   ok "sqlite3 installed"
 }
 
+install_flock() {
+  command -v flock &>/dev/null && { ok "flock"; return; }
+  info "Installing util-linux (flock)…"
+  apt-get install -y -qq util-linux
+  ok "flock installed"
+}
+
 # ── Repository ────────────────────────────────────────────────────────────────
 setup_repo() {
   if [ -d "$INSTALL_DIR/.git" ]; then
     info "Updating repo at $INSTALL_DIR…"
     # lists/ is regenerated locally and always differs from upstream (at least
     # the "# Generated:" date); without this the pull refuses to overwrite it.
-    git -C "$INSTALL_DIR" checkout --quiet -- lists/
+    git -C "$INSTALL_DIR" checkout --quiet -- lists/ index.html data/domains.json 2>/dev/null || true
     git -C "$INSTALL_DIR" pull --ff-only --quiet
     ok "Repo updated"
   else
@@ -107,13 +125,20 @@ setup_repo() {
   fi
 }
 
-# ── Blocklist generation ──────────────────────────────────────────────────────
-generate_lists() {
-  info "Generating blocklist files…"
-  node "$INSTALL_DIR/generate-lists.js"
+# ── Blocklists ────────────────────────────────────────────────────────────────
+# The lists come built and checked from the repository; here they are checked
+# again (quality gate, without the database) and become the first
+# last-known-good snapshot.
+verify_lists() {
+  info "Checking the blocklists (quality gate)…"
+  mkdir -p "$STATE_DIR"
+  node "$INSTALL_DIR/scripts/quality-gate.js" --lists "$INSTALL_DIR/lists" --no-db --no-zone >/dev/null \
+    || die "the lists in $INSTALL_DIR/lists fail the quality gate: node $INSTALL_DIR/scripts/quality-gate.js --no-db"
+  node -e 'require(process.argv[1]).snapshot(process.argv[2], process.argv[3], { keep: 10, note: "setup" })' \
+    "$INSTALL_DIR/lib/lkg.js" "$INSTALL_DIR/lists" "$STATE_DIR/lkg" >/dev/null
   local count
   count=$(grep -c '^[^#[:space:]]' "$INSTALL_DIR/lists/blocklist-all.pihole.txt" 2>/dev/null || echo "?")
-  ok "$count domains written to $INSTALL_DIR/lists/"
+  ok "$count domains, quality gate passed, snapshot in $STATE_DIR/lkg"
 }
 
 # ── Pi-hole integration ───────────────────────────────────────────────────────
@@ -170,8 +195,11 @@ configure_telegram() {
   fi
 
   local cfg="$INSTALL_DIR/.telegram"
-  printf 'BOT_TOKEN=%s\nCHAT_ID=%s\n' "$TELEGRAM_BOT_TOKEN" "$TELEGRAM_CHAT_ID" > "$cfg"
-  chmod 600 "$cfg"
+  ensure_bot_user
+  ( umask 077; printf 'BOT_TOKEN=%s\nCHAT_ID=%s\n' "$TELEGRAM_BOT_TOKEN" "$TELEGRAM_CHAT_ID" > "$cfg" )
+  # root writes it, the bot may only read it: it is data, never sourced as code
+  chown "root:$BOT_USER" "$cfg"
+  chmod 640 "$cfg"
   ok "Telegram credentials saved to $cfg"
 
   local domain_count
@@ -191,159 +219,55 @@ configure_telegram() {
     || warn "Test notification failed — check BOT_TOKEN and CHAT_ID"
 }
 
-# ── Auto-update script ────────────────────────────────────────────────────────
+# ── Bot user ──────────────────────────────────────────────────────────────────
+ensure_bot_user() {
+  id "$BOT_USER" &>/dev/null && return
+  useradd --system --no-create-home --home-dir /nonexistent --shell /usr/sbin/nologin "$BOT_USER"
+  ok "system user $BOT_USER created"
+}
+
+# ── Update scripts and config ─────────────────────────────────────────────────
+# The data update (scripts/update-data.sh) and the software update
+# (scripts/update-software.sh) are files of the repository; this writes their
+# configuration and keeps update-pi5.sh as the name people and cron know.
 write_update_script() {
   local script="$INSTALL_DIR/update-pi5.sh"
-
-  # Single-quoted heredoc: no variable expansion — everything is literal in the
-  # generated script (variables are resolved at runtime, not at write time).
+  {
+    echo "# written by setup-pi5.sh"
+    printf 'INSTALL_DIR=%q\nSTATE_DIR=%q\nLOCK_FILE=%q\nLOG_FILE=%q\n' "$INSTALL_DIR" "$STATE_DIR" "$LOCK_FILE" "$LOG_FILE"
+    printf 'PIHOLE_CONTAINER=%q\nSKIP_PIHOLE=%q\nMETRICS_FILE=%q\nDNS_TEST_SERVER=%q\nBRANCH=main\n' "$PIHOLE_CONTAINER" "$SKIP_PIHOLE" "$METRICS_FILE" "${DNS_TEST_SERVER:-127.0.0.1}"
+  } > "${DNSBL_CONFIG:-$CONFIG_FILE}"
+  chmod 644 "${DNSBL_CONFIG:-$CONFIG_FILE}"
   cat > "$script" << 'UPDATESCRIPT'
 #!/usr/bin/env bash
-# Auto-generated by setup-pi5.sh — updates blocklists and refreshes Pi-hole gravity
-set -Eeuo pipefail
-
-INSTALL_DIR="$(cd "$(dirname "$0")" && pwd)"
-TELEGRAM_CFG="$INSTALL_DIR/.telegram"
-PIHOLE_LIST="$INSTALL_DIR/lists/blocklist-all.pihole.txt"
-LOG_FILE=/var/log/dns-blocklist-update.log
-# Filled in by setup-pi5.sh with the values of the setup run
-PIHOLE_CONTAINER="${PIHOLE_CONTAINER:-@PIHOLE_CONTAINER@}"
-SKIP_PIHOLE="${SKIP_PIHOLE:-@SKIP_PIHOLE@}"
-
-log() { echo "[$(date -u +%Y-%m-%dT%H:%M:%SZ)] $*"; }
-
-# ── Telegram ──────────────────────────────────────────────────────────────────
-send_telegram() {
-  local msg="$1"
-  [ -f "$TELEGRAM_CFG" ] || return 0
-  # shellcheck source=/dev/null
-  source "$TELEGRAM_CFG"
-  [ -n "${BOT_TOKEN:-}" ] && [ -n "${CHAT_ID:-}" ] || return 0
-  curl -fsSL -X POST \
-    "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
-    --data-urlencode "chat_id=${CHAT_ID}" \
-    --data-urlencode "text=${msg}" \
-    --data-urlencode "parse_mode=HTML" \
-    -o /dev/null || true
-}
-
-count_domains() {
-  # grep -c prints 0 and fails on no match; "|| echo 0" would then print 0 twice
-  local n
-  n=$(grep -c '^[^#[:space:]]' "$PIHOLE_LIST" 2>/dev/null || true)
-  echo "${n:-0}"
-}
-
-# pihole_container_running - is the Docker container $PIHOLE_CONTAINER up?
-# Not "docker ps | grep -q": under pipefail, grep leaving early can fail the pipe.
-pihole_container_running() {
-  local names
-  command -v docker &>/dev/null || return 1
-  names=$(docker ps --format '{{.Names}}' 2>/dev/null) || return 1
-  grep -qx "$PIHOLE_CONTAINER" <<<"$names"
-}
-
-# Any failing command ends this script (set -e). Say so instead of going quiet:
-# a refused "git pull" once stopped every weekly update without a word.
-on_error() {
-  local rc=$? line=$1
-  trap - ERR
-  log "FAILED: exit $rc at line $line"
-  send_telegram "🔴 <b>Blocklist update failed</b>
-Exit ${rc} at line ${line} of update-pi5.sh, details in ${LOG_FILE}
-📅 $(date -u '+%Y-%m-%d %H:%M') UTC"
-  exit "$rc"
-}
-trap 'on_error $LINENO' ERR
-
-# ── Update ────────────────────────────────────────────────────────────────────
-BEFORE=$(count_domains)
-log "Starting update (current: $BEFORE domains)"
-
-# lists/ is regenerated below and always differs from upstream (at least the
-# "# Generated:" date): put it back first, or the pull refuses to run.
-git -C "$INSTALL_DIR" checkout --quiet -- lists/
-git -C "$INSTALL_DIR" pull --ff-only --quiet
-node "$INSTALL_DIR/generate-lists.js"
-
-AFTER=$(count_domains)
-DELTA=$((AFTER - BEFORE))
-PIHOLE_LINE=""
-
-if [ "$SKIP_PIHOLE" = 1 ]; then
-  :
-elif command -v pihole &>/dev/null && [ -f /etc/pihole/gravity.db ]; then
-  pihole -g
-  PIHOLE_LINE=$'\n✅ Pi-hole gravity refreshed'
-  log "Pi-hole gravity updated"
-elif pihole_container_running; then
-  docker exec "$PIHOLE_CONTAINER" pihole -g
-  PIHOLE_LINE=$'\n✅ Pi-hole gravity refreshed'
-  log "Pi-hole gravity updated (container $PIHOLE_CONTAINER)"
-else
-  PIHOLE_LINE=$'\n⚠️ No Pi-hole found, gravity not refreshed'
-  log "No Pi-hole found (host or container $PIHOLE_CONTAINER), gravity not refreshed"
-fi
-
-log "Done — $AFTER domains total (Δ $DELTA)"
-
-# ── Notification ──────────────────────────────────────────────────────────────
-if [ "$DELTA" -gt 0 ]; then
-  DELTA_STR="➕ +${DELTA} domains added"
-elif [ "$DELTA" -lt 0 ]; then
-  DELTA_STR="➖ ${DELTA#-} domains removed"
-else
-  DELTA_STR="↔️  No domain changes"
-fi
-
-send_telegram "🛡 <b>Blocklist updated</b>
-${DELTA_STR}
-📊 Total: ${AFTER} domains
-📅 $(date -u '+%Y-%m-%d %H:%M') UTC${PIHOLE_LINE}"
+# Written by setup-pi5.sh. The data update: new lists, never new code.
+# Software: scripts/update-software.sh (--apply). Rollback: scripts/rollback.js
+exec "$(cd "$(dirname "$0")" && pwd)/scripts/update-data.sh" "$@"
 UPDATESCRIPT
-
-  # Cron starts the script without this environment: write the values in
-  local body
-  body=$(<"$script")
-  body=${body//@PIHOLE_CONTAINER@/$PIHOLE_CONTAINER}
-  body=${body//@SKIP_PIHOLE@/$SKIP_PIHOLE}
-  printf '%s\n' "$body" > "$script"
-  chmod +x "$script"
-  ok "Update script: $script"
+  chmod +x "$script" "$INSTALL_DIR/scripts/update-data.sh" "$INSTALL_DIR/scripts/update-software.sh" "$INSTALL_DIR/scripts/dns-test.sh"
+  ok "Update script: $script (config ${DNSBL_CONFIG:-$CONFIG_FILE})"
 }
 
 install_bot_service() {
-  local service_file="/etc/systemd/system/dns-blocklist-bot.service"
-  # Without .telegram the bot exits at once, and Restart=always would start it
-  # again every 10 seconds, forever
+  # Without .telegram the bot exits at once: no service then
   if [ ! -f "$INSTALL_DIR/.telegram" ]; then
     warn "Telegram bot service skipped (Telegram not configured)"
     return
   fi
-
-  cat > "$service_file" << UNIT
-[Unit]
-Description=DNS Blocklist Builder Telegram Bot
-After=network-online.target
-Wants=network-online.target
-
-[Service]
-Type=simple
-ExecStart=/usr/bin/node $INSTALL_DIR/bot-listener.js
-Restart=always
-RestartSec=10
-User=root
-WorkingDirectory=$INSTALL_DIR
-StandardOutput=journal
-StandardError=journal
-
-[Install]
-WantedBy=multi-user.target
-UNIT
-
+  ensure_bot_user
+  local f
+  for f in dns-blocklist-bot.service dns-blocklist-update.service dns-blocklist-update.path; do
+    sed "s#@INSTALL_DIR@#$INSTALL_DIR#g" "$INSTALL_DIR/ops/systemd/$f" > "/etc/systemd/system/$f"
+    chmod 644 "/etc/systemd/system/$f"
+  done
+  install -m 644 "$INSTALL_DIR/ops/systemd/dns-blocklist.tmpfiles.conf" /etc/tmpfiles.d/dns-blocklist.conf
+  systemd-tmpfiles --create /etc/tmpfiles.d/dns-blocklist.conf
+  chown "root:$BOT_USER" "$INSTALL_DIR/.telegram" && chmod 640 "$INSTALL_DIR/.telegram"
   systemctl daemon-reload
-  systemctl enable --now dns-blocklist-bot
-  ok "Bot service installed and started (dns-blocklist-bot)"
+  systemctl enable --now dns-blocklist-update.path
+  systemctl enable dns-blocklist-bot
+  systemctl restart dns-blocklist-bot
+  ok "Bot service runs as $BOT_USER (not root); /update goes through dns-blocklist-update.path"
 }
 
 setup_cron() {
@@ -351,15 +275,13 @@ setup_cron() {
     warn "Cron setup skipped (SKIP_CRON=1)"
     return
   fi
-
-  write_update_script
-
-  local cron_line="$CRON_SCHEDULE root $INSTALL_DIR/update-pi5.sh >> $LOG_FILE 2>&1"
   local cron_file="/etc/cron.d/dns-blocklist-builder"
-
-  printf "# dns-blocklist-builder auto-update\n%s\n" "$cron_line" > "$cron_file"
+  printf '# dns-blocklist-builder: data every 6 hours, software check weekly (reports only), DNS test hourly\n%s root %s >> %s 2>&1\n%s root %s >> %s 2>&1\n%s root %s >> %s 2>&1\n' \
+    "$CRON_SCHEDULE" "$INSTALL_DIR/update-pi5.sh" "$LOG_FILE" \
+    "$SOFTWARE_CHECK" "$INSTALL_DIR/scripts/update-software.sh" "$LOG_FILE" \
+    "35 * * * *" "$INSTALL_DIR/scripts/dns-test.sh" "$LOG_FILE" > "$cron_file"
   chmod 644 "$cron_file"
-  ok "Cron job installed: $cron_file ($CRON_SCHEDULE)"
+  ok "Cron jobs installed: $cron_file (data: $CRON_SCHEDULE, software check: $SOFTWARE_CHECK)"
 }
 
 # ── Summary ───────────────────────────────────────────────────────────────────
@@ -378,7 +300,9 @@ print_summary() {
     printf "  %-24s %s\n" "Auto-update:"     "cron ($CRON_SCHEDULE) → $LOG_FILE"
   fi
   printf "\n"
-  info "Update manually:   sudo $INSTALL_DIR/update-pi5.sh"
+  info "Update data now:   sudo $INSTALL_DIR/update-pi5.sh"
+  info "Update software:   sudo $INSTALL_DIR/scripts/update-software.sh --apply"
+  info "Roll back lists:   sudo node $INSTALL_DIR/scripts/rollback.js --lkg $STATE_DIR/lkg --lists $INSTALL_DIR/lists"
   info "Blocklist files:   $INSTALL_DIR/lists/"
 }
 
@@ -391,12 +315,13 @@ main() {
   install_git
   install_node
   install_sqlite3
+  install_flock
 
   header "2/7  Repository"
   setup_repo
 
-  header "3/7  Generate blocklists"
-  generate_lists
+  header "3/7  Check blocklists"
+  verify_lists
 
   header "4/7  Pi-hole integration"
   configure_pihole
@@ -404,7 +329,8 @@ main() {
   header "5/7  Telegram notifications"
   configure_telegram
 
-  header "6/7  Auto-update cron job"
+  header "6/7  Update scripts and cron jobs"
+  write_update_script
   setup_cron
 
   header "7/7  Telegram bot service"
