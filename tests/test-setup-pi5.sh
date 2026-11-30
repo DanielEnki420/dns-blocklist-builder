@@ -213,10 +213,12 @@ same "  ... nothing of it reaches the lists" "$([ -e "$tmp/inst/lists/stolen.txt
 echo "data update, another update holds the lock"
 fresh
 if [ -n "$REAL_FLOCK" ]; then
-  "$REAL_FLOCK" "$tmp/lock" sleep 5 & holder=$!
-  sleep 0.5
+  # hold the lock in this shell and let go of it right after: a background
+  # "flock … sleep" would keep it (through sleep) into the following tests
+  exec 8>>"$tmp/lock"
+  "$REAL_FLOCK" -n 8 || fail_ "could not take the lock for the test"
   rc=$(update pihole)
-  kill "$holder" 2>/dev/null; wait "$holder" 2>/dev/null
+  exec 8>&-
 else
   rc=$(FAKE_FLOCK_HELD=1 update pihole)
 fi
@@ -231,12 +233,14 @@ rc=$(update)
 # the live lists no longer match their manifest: the gate compares with them,
 # but a broken live list must never block the way back to good ones
 same "a list without domains is counted as 0, not '0 0', and replaced" "$rc" 0
+lacks "  ... by a real run, not skipped for a held lock" "$log/out" "another update is running"
 
 echo "software update"
 fresh
 echo "# new line" >>"$tmp/up/README.md"
 "${G[@]}" -C "$tmp/up" commit -qam "docs: a software change"
 (cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh") >"$log/out" 2>&1
+lacks "the software check is not skipped for a held lock" "$log/out" "an update is running"
 same "the weekly check does not move the code" "$(head_of "$tmp/inst")" "$OLD_HEAD"
 has "  ... but reports the new commit on Telegram" "$log/curl.log" "software update available"
 lacks "  ... counting no list commits as software" "$log/out" "auto-update blocklists"
