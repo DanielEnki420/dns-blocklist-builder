@@ -1,17 +1,35 @@
 name: Update Blocklists
 
+# Builds the lists everyone's Pi-holes subscribe to (raw URL of lists/ on main).
+# Nothing is pushed unless the tests pass and the quality gate (scripts/publish.js)
+# accepts the new lists; a refused run is red and changes nothing.
+#
+# Schedules (config/policy.json says the same; tests/test-workflows.js checks it):
+#   phishing  every 6 hours
+#   malware   daily, with the DNS cleanup (3 confirmed NXDOMAIN strikes)
+#   tracking  weekly (Monday), together with the other two
 on:
   schedule:
-    - cron: '0 3 * * 1'  # Every Monday at 03:00 UTC
-  workflow_dispatch:       # Manual trigger via GitHub UI
-  push:                    # a new false positive: apply allowlist.txt right away
+    - cron: '17 */6 * * *'   # phishing
+    - cron: '41 2 * * *'     # malware + DNS cleanup
+    - cron: '0 3 * * 1'      # all automatic categories (tracking is weekly)
+  workflow_dispatch:
+    inputs:
+      categories:
+        description: 'Automatic categories, comma separated (empty: all)'
+        required: false
+        default: ''
+      allow_delta:
+        description: 'Publish despite a failed delta check: the reason (recorded in the run report)'
+        required: false
+        default: ''
+  push:                      # a new false positive: apply allowlist.txt right away
     branches: [main]
     paths: [allowlist.txt]
 
-permissions:
-  contents: write
+permissions: {}
 
-# a push and the Monday run at the same time would race for the push to main
+# one group for every trigger: two runs never race for the push to main
 concurrency:
   group: update-lists
   cancel-in-progress: false
@@ -19,18 +37,28 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
+    permissions:
+      contents: write        # the push of the new lists, nothing else
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Setup Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: '24'   # Node 20 reached end of life on 30 April 2026
+          node-version: '24'
+
+      - name: BIND tools (the gate loads the RPZ zone)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bind9-utils >/dev/null
+
+      - name: Tests
+        run: node --test tests/*.js
 
       - name: Restore ETag cache
-        uses: actions/cache@v6
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .cache
           key: source-cache-${{ runner.os }}-${{ github.run_id }}
@@ -38,33 +66,60 @@ jobs:
             source-cache-${{ runner.os }}-
 
       - name: Fetch new domains from external sources
-        # Run --cleanup on the first Monday of each month (day 1-7) to remove dead domains.
         # Failed sources are skipped and written to FAILED_SOURCES_FILE (empty: all fine).
+        # Inputs reach the script as environment variables, never pasted into it.
         env:
           FAILED_SOURCES_FILE: ${{ runner.temp }}/failed-sources.txt
+          SCHEDULE: ${{ github.event.schedule }}
+          INPUT_CATEGORIES: ${{ github.event.inputs.categories }}
         run: |
-          DAY=$(date +%d)
-          if [ "$GITHUB_EVENT_NAME" = push ]; then
-            echo "allowlist.txt changed — applying it, fetching nothing"
-            node fetch-domains.js --allowlist-only
-          elif [ "$DAY" -le 7 ]; then
-            echo "First Monday of month — running with --cleanup"
-            node fetch-domains.js --cleanup
-          else
-            node fetch-domains.js
-          fi
+          args=()
+          case "$GITHUB_EVENT_NAME:$SCHEDULE" in
+            push:*)               args=(--allowlist-only) ;;
+            'schedule:17 */6 * * *') args=(--categories phishing) ;;
+            'schedule:41 2 * * *')   args=(--categories malware --cleanup) ;;
+            schedule:*)           args=() ;;
+            workflow_dispatch:*)
+              if [ -n "$INPUT_CATEGORIES" ]; then
+                [[ "$INPUT_CATEGORIES" =~ ^[a-z_]+(,[a-z_]+)*$ ]] || { echo "::error::categories: a,b,c"; exit 1; }
+                args=(--categories "$INPUT_CATEGORIES")
+              fi ;;
+          esac
+          echo "node fetch-domains.js ${args[*]}"
+          node fetch-domains.js "${args[@]}"
 
-      - name: Generate blocklist files
-        run: node generate-lists.js
+      - name: Build, check and stage the lists (quality gate)
+        env:
+          ALLOW_DELTA: ${{ github.event.inputs.allow_delta }}
+        run: |
+          args=(--run-report "$RUNNER_TEMP/quality-gate-run.json")
+          [ -z "$ALLOW_DELTA" ] || args+=(--allow-delta "$ALLOW_DELTA")
+          node scripts/publish.js "${args[@]}"
 
-      - name: Commit updated lists
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add index.html lists/ auto-domains.json
+          git add index.html lists/ data/domains.json
+          if git diff --staged --quiet; then echo "nothing changed"; exit 0; fi
           if [ "$GITHUB_EVENT_NAME" = push ]; then what="apply allowlist"; else what="auto-update blocklists"; fi
-          git diff --staged --quiet || git commit -m "chore: $what [$(date -u +%Y-%m-%d)]"
-          git push
+          git commit -m "chore: $what [$(date -u +%Y-%m-%dT%H:%MZ)]"
+          # someone pushed while this ran: do not merge blindly, the next run builds on it
+          git fetch -q origin "$GITHUB_REF_NAME"
+          if [ "$(git rev-parse "origin/$GITHUB_REF_NAME")" != "$GITHUB_SHA" ]; then
+            echo "::error title=Branch moved::$GITHUB_REF_NAME changed during this run; nothing pushed, the next run builds on it"
+            exit 1
+          fi
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: Keep the run report
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: quality-gate-${{ github.run_id }}
+          path: ${{ runner.temp }}/quality-gate-run.json
+          if-no-files-found: ignore
+          retention-days: 30
 
       # The lists above were built and pushed from the sources that worked. A red
       # run is what makes GitHub send an e-mail; a skipped source alone went
