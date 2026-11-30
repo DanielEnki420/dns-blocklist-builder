@@ -2,7 +2,7 @@
 # DNS Blocklist Builder – Far-Right (DACH)
 # Category: compact
 # Format: Pi-hole adlist
-# Generated: 2026-11-23
+# Generated: 2026-11-30
 # Domains: 48
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
