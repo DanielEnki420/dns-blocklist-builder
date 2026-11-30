@@ -36,12 +36,13 @@ function main() {
   const result = runGate({ listsDir: from, db, previousManifest, policy, allowDelta: arg('--allow-delta'), zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
   const icon = { pass: '✓', fail: '✗', warn: '!', skip: '-' };
   for (const c of result.checks) console.log(`${icon[c.status]} ${c.id.padEnd(11)} ${c.message}`);
-  if (arg('--run-report')) fs.writeFileSync(arg('--run-report'), JSON.stringify({ ...result, checked_at: new Date().toISOString() }, null, 1) + '\n');
+  if (arg('--run-report')) fs.mkdirSync(path.dirname(path.resolve(arg('--run-report'))), { recursive: true }), fs.writeFileSync(arg('--run-report'), JSON.stringify({ ...result, checked_at: new Date().toISOString() }, null, 1) + '\n');
   if (result.status !== 'pass') {
     console.error(`\nquality gate FAILED: ${to} stays as it is`);
     return 1;
   }
-  fs.writeFileSync(path.join(from, 'quality-report.json'), JSON.stringify(deterministic(result), null, 1) + '\n');
+  // the committed report describes the full check (with the database): a lists-only check on the Pi keeps it
+  if (db) fs.writeFileSync(path.join(from, 'quality-report.json'), JSON.stringify(deterministic(result), null, 1) + '\n');
   // the report is a published file like the others: list it in the manifest check by name
   const unchanged = previousManifest && JSON.stringify(previousManifest.files) === JSON.stringify(JSON.parse(fs.readFileSync(path.join(from, 'manifest.json'), 'utf8')).files);
 

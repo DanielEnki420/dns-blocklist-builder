@@ -99,7 +99,7 @@ Exit ${rc} at line ${line} of update-data.sh, details in ${LOG_FILE}. The previo
 trap 'on_error $LINENO' ERR
 
 # ── one at a time ─────────────────────────────────────────────────────────────
-mkdir -p "$(dirname "$LOCK_FILE")"
+mkdir -p "$(dirname "$LOCK_FILE")" "$STATE_DIR"
 exec 9>>"$LOCK_FILE"
 if ! flock -n 9; then
   log "another update is running (lock $LOCK_FILE), nothing to do"

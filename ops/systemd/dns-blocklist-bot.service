@@ -1,0 +1,51 @@
+# Telegram bot of the DNS Blocklist Builder. Installed by setup-pi5.sh
+# (@INSTALL_DIR@ is replaced there). It runs as its own unprivileged user and
+# can do exactly one privileged thing: ask for a data update, by creating the
+# file the path unit dns-blocklist-update.path watches. It cannot choose what
+# runs, with which arguments, or how often (StartLimit on the update service).
+[Unit]
+Description=DNS Blocklist Builder Telegram Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=dnsbl-bot
+Group=dnsbl-bot
+ExecStart=/usr/bin/node @INSTALL_DIR@/bot-listener.js
+Environment=DNSBL_TRIGGER=/run/dns-blocklist/trigger/update
+Environment=DNSBL_STATE_DIR=/var/lib/dns-blocklist
+WorkingDirectory=@INSTALL_DIR@
+Restart=on-failure
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+
+# hardening: no root, no new privileges, read-only system, one writable directory
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+AmbientCapabilities=
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/run/dns-blocklist/trigger
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectControlGroups=yes
+ProtectClock=yes
+ProtectHostname=yes
+ProtectProc=invisible
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallFilter=~@privileged @resources
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

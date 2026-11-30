@@ -1,0 +1,25 @@
+# One data update (scripts/update-data.sh) as root: it writes lists/, the
+# state directory and refreshes Pi-hole (docker). Started by
+# dns-blocklist-update.path when the bot asks for it; cron calls the script
+# directly. The script itself takes the lock, so both never run at once.
+[Unit]
+Description=DNS Blocklist Builder data update
+After=network-online.target
+Wants=network-online.target
+# at most 6 requests an hour, whatever the bot does
+StartLimitIntervalSec=3600
+StartLimitBurst=6
+
+[Service]
+Type=oneshot
+# the request is used up before the update runs, so the path unit does not fire again
+ExecStartPre=/bin/rm -f /run/dns-blocklist/trigger/update
+ExecStart=@INSTALL_DIR@/scripts/update-data.sh
+StandardOutput=append:/var/log/dns-blocklist-update.log
+StandardError=append:/var/log/dns-blocklist-update.log
+TimeoutStartSec=30min
+NoNewPrivileges=yes
+ProtectHome=yes
+PrivateTmp=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
