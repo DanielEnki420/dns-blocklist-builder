@@ -62,7 +62,7 @@ test('the RPZ download is the same zone as the generated RPZ file', () => {
   const root = path.join(__dirname, '..');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'web-rpz-'));
   try {
-    for (const f of ['index.html', 'fetch-domains.js', 'generate-lists.js']) fs.copyFileSync(path.join(root, f), path.join(dir, f));
+    require('./helpers').copyRepo(dir);
     if (process.env.WEB_TOOL) fs.copyFileSync(process.env.WEB_TOOL, path.join(dir, 'index.html'));
     execFileSync(process.execPath, [path.join(dir, 'generate-lists.js')], { cwd: dir, stdio: 'ignore' });
     const zone = text => text.split('\n').filter(l => l && !l.startsWith(';'))

@@ -39,7 +39,8 @@ test('every template has a name, a description and a title', () => {
 });
 
 test('the domain template names every category of the web tool', () => {
-  const cats = eval(read('index.html').match(/const CATS=(\[[\s\S]*?\]);/)[1]);
+  const dbm = require('../lib/db');
+  const cats = dbm.webCats(dbm.load());
   const text = fs.readFileSync(path.join(tdir, 'domain_suggestion.md'), 'utf8').replace(/\s+/g, ' ');
   for (const c of cats) assert.ok(text.includes(c.name.en), `missing: ${c.name.en}`);
 });

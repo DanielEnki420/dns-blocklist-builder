@@ -18,10 +18,9 @@ const os     = require('node:os');
 const path   = require('node:path');
 const { execFileSync } = require('node:child_process');
 
-const root = path.join(__dirname, '..');
+const { root, copyRepo } = require('./helpers');
 const gen  = process.env.GENERATE_LISTS || path.join(root, 'generate-lists.js');
-const tmp  = fs.mkdtempSync(path.join(os.tmpdir(), 'gen-lists-'));
-for (const f of ['index.html', 'fetch-domains.js']) fs.copyFileSync(path.join(root, f), path.join(tmp, f));
+const tmp  = copyRepo(fs.mkdtempSync(path.join(os.tmpdir(), 'gen-lists-')));
 fs.copyFileSync(gen, path.join(tmp, 'generate-lists.js'));
 execFileSync(process.execPath, [path.join(tmp, 'generate-lists.js')], { cwd: tmp, stdio: 'ignore' });
 
@@ -29,15 +28,18 @@ const lists = path.join(tmp, 'lists');
 const files = [
   ...fs.readdirSync(lists).filter(f => f.startsWith('blocklist-all.')).map(f => path.join(lists, f)),
   ...fs.readdirSync(path.join(lists, 'by-category')).map(f => path.join(lists, 'by-category', f)),
+  ...fs.readdirSync(path.join(lists, 'profiles')).map(f => path.join(lists, 'profiles', f)),
 ];
+const PROFILES = JSON.parse(fs.readFileSync(path.join(root, 'config', 'profiles.json'), 'utf8')).profiles;
 const auto  = new Set(require(path.join(root, 'fetch-domains.js')).SOURCES.map(s => s.cat));
-const CATS  = eval(fs.readFileSync(path.join(root, 'index.html'), 'utf8').match(/const CATS=(\[[\s\S]*?\]);/)[1]);
+const dbm   = require('../lib/db');
+const CATS  = dbm.webCats(dbm.load());
 const cmt   = f => f.endsWith('.rpz.txt') ? ';' : '#';
 const head  = f => { const lines = fs.readFileSync(f, 'utf8').split('\n'); return lines.slice(0, lines.indexOf('') + 1 || 12); };
 const LINK  = 'https://github.com/DanielEnki420/dns-blocklist-builder#license';
 
-test('the generator writes 6 combined files and 6 per category', () => {
-  assert.equal(files.length, 6 + 6 * CATS.length);
+test('the generator writes 6 combined files, 6 per category and 6 per profile', () => {
+  assert.equal(files.length, 6 + 6 * CATS.length + 6 * PROFILES.length);
 });
 
 test('every header is a comment in the format of its file', () => {
@@ -85,7 +87,7 @@ const SOA = /^@ IN SOA localhost\. hostmaster\.localhost\. (\d+) 86400 900 25920
 const rpzFiles = files.filter(f => f.endsWith('.rpz.txt'));
 
 test('every RPZ file is a zone: $TTL, SOA and NS before the rules, no $ORIGIN', () => {
-  assert.equal(rpzFiles.length, 1 + CATS.length);
+  assert.equal(rpzFiles.length, 1 + CATS.length + PROFILES.length);
   for (const f of rpzFiles) {
     const lines = fs.readFileSync(f, 'utf8').split('\n').filter(l => l && !l.startsWith(';'));
     assert.equal(lines[0], '$TTL 3600', path.basename(f));
@@ -98,8 +100,7 @@ test('every RPZ file is a zone: $TTL, SOA and NS before the rules, no $ORIGIN', 
 });
 
 test('the RPZ serial stays while the rules stay, and grows when they change', () => {
-  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'gen-serial-'));
-  for (const f of ['index.html', 'fetch-domains.js']) fs.copyFileSync(path.join(root, f), path.join(dir, f));
+  const dir = copyRepo(fs.mkdtempSync(path.join(os.tmpdir(), 'gen-serial-')));
   fs.copyFileSync(gen, path.join(dir, 'generate-lists.js'));
   const runGen = () => execFileSync(process.execPath, [path.join(dir, 'generate-lists.js')], { cwd: dir, stdio: 'ignore' });
   const serial = f => +fs.readFileSync(path.join(dir, 'lists', f), 'utf8').match(/^@ IN SOA \S+ \S+ (\d+) /m)[1];
@@ -109,13 +110,59 @@ test('the RPZ serial stays while the rules stay, and grows when they change', ()
     assert.ok(first.all > 1700000000 && first.all < 2 ** 32, `serial ${first.all}`);
     runGen();
     assert.equal(serial('blocklist-all.rpz.txt'), first.all, 'same rules, new serial');
-    const html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
+    const dbFile = path.join(dir, 'data', 'domains.json');
+    const db = dbm.load(dbFile);
     const one = CATS.find(c => c.id === 'tracking').domains[0];
-    fs.writeFileSync(path.join(dir, 'index.html'), html.replace(`'${one}',`, ''));
+    db.domains = db.domains.filter(r => r.domain !== one);
+    dbm.save(db, dbFile);
     runGen();
     assert.ok(serial('blocklist-all.rpz.txt') > first.all, 'rules changed, serial did not grow');
     assert.equal(serial('by-category/rt.rpz.txt'), first.rt, 'an unchanged category got a new serial');
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+// A second run on unchanged data must change no byte: a 6-hourly update that
+// rewrites 96 files for a new "Generated" date would flood the history.
+test('a second run on the same data writes identical files', () => {
+  const sums = () => Object.fromEntries(files.map(f => [path.relative(lists, f), fs.readFileSync(f, 'utf8')]));
+  const before = sums();
+  execFileSync(process.execPath, [path.join(tmp, 'generate-lists.js')], { cwd: tmp, stdio: 'ignore' });
+  assert.deepEqual(sums(), before);
+});
+
+test('the generator refuses a database with a problem and writes nothing', () => {
+  const dir = copyRepo(fs.mkdtempSync(path.join(os.tmpdir(), 'gen-bad-')));
+  try {
+    const dbFile = path.join(dir, 'data', 'domains.json');
+    const db = dbm.load(dbFile);
+    db.domains.push({ ...db.domains[0] });                       // a duplicate
+    db.domains.push({ ...db.domains[1], domain: 'github.io' });  // a hosting platform
+    dbm.save(db, dbFile);
+    let err;
+    try { execFileSync(process.execPath, [path.join(dir, 'generate-lists.js')], { cwd: dir, stdio: 'pipe' }); } catch (e) { err = e; }
+    assert.ok(err, 'the generator accepted a bad database');
+    assert.match(String(err.stderr), /listed twice/);
+    assert.match(String(err.stderr), /PROTECTED|public suffix/);
+    assert.ok(!fs.existsSync(path.join(dir, 'lists')), 'lists were written');
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+test('every profile holds exactly the domains of its categories', () => {
+  for (const p of PROFILES) {
+    const ids = p.categories === '*' ? CATS.map(c => c.id) : p.categories;
+    const want = [...new Set(CATS.filter(c => ids.includes(c.id)).flatMap(c => c.domains))].sort();
+    const got = fs.readFileSync(path.join(lists, 'profiles', `${p.id}.pihole.txt`), 'utf8').split('\n').filter(l => l && !l.startsWith('#'));
+    assert.deepEqual(got, want, p.id);
+  }
+});
+
+test('the committed lists are what the generator makes of the committed database', () => {
+  const live = path.join(root, 'lists');
+  for (const f of files) {
+    const rel = path.relative(lists, f);
+    const a = fs.readFileSync(f, 'utf8').replace(/^[#;] Generated: .*$/m, ''), b = fs.readFileSync(path.join(live, rel), 'utf8').replace(/^[#;] Generated: .*$/m, '');
+    assert.equal(a.replace(/^@ IN SOA .*$/m, ''), b.replace(/^@ IN SOA .*$/m, ''), `lists/${rel} is stale: run node scripts/publish.js`);
+  }
 });
 
 test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));

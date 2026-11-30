@@ -1,121 +1,169 @@
 #!/usr/bin/env node
-// Generates pre-built blocklist files from index.html domain data.
-// Run: node generate-lists.js
-// Used by: .github/workflows/update-lists.yml
+'use strict';
+// Generates the blocklist files from data/domains.json.
+//
+//   node generate-lists.js                      write lists/ (in place)
+//   node generate-lists.js --out DIR [--base D] write into DIR; D (default DIR)
+//                                               holds the previous lists, which
+//                                               keep their "Generated" date and
+//                                               RPZ serial while the rules stay
+//   node generate-lists.js --db FILE            another database
+//
+// Output: 6 formats x (all + 11 categories + 4 profiles), and manifest.json
+// with the sha256 of every file. Refuses to write anything when the database
+// has a problem (invalid or duplicate domain, protected platform ...).
+// Used by: .github/workflows/update-lists.yml, tests/
 
-const fs = require('fs');
+const fs   = require('fs');
 const path = require('path');
+const crypto = require('crypto');
+const dbm  = require('./lib/db');
+const { FORMATS } = require('./lib/formats');
 
-// Extract CATS array from index.html
-const html = fs.readFileSync(path.join(__dirname, 'index.html'), 'utf8');
-const match = html.match(/const CATS=(\[[\s\S]*?\]);/);
-if (!match) { console.error('Could not find CATS array in index.html'); process.exit(1); }
+const arg = (name, dflt) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : dflt; };
+const OUT  = path.resolve(arg('--out', path.join(__dirname, 'lists')));
+const BASE = path.resolve(arg('--base', OUT));
+const DB   = arg('--db', dbm.DB_PATH);
+const read = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'config', f), 'utf8'));
 
-// eslint-disable-next-line no-eval
-const CATS = eval(match[1]);
+const db = dbm.load(DB);
+const problems = dbm.validate(db);
+if (problems.length) {
+  console.error(`${problems.length} problem(s) in ${DB}, nothing written:`);
+  for (const p of problems.slice(0, 30)) console.error('  ' + p);
+  process.exit(1);
+}
 
-const allDomains = [...new Set(CATS.flatMap(c => c.domains))].sort();
-const date = new Date().toISOString().split('T')[0];
-
-// The categories the weekly update fills from third-party lists. Their terms are
-// in the README (## License); subscribers never see it, so each header says it.
-const AUTO = new Set(require('./fetch-domains.js').SOURCES.map(s => s.cat));
+const CATS = dbm.webCats(db);
+const kind = Object.fromEntries(db.categories.map(c => [c.id, c.kind]));
+const today = new Date().toISOString().split('T')[0];
 const LICENSE_URL = 'https://github.com/DanielEnki420/dns-blocklist-builder#license';
-const autoIds = CATS.filter(c => AUTO.has(c.id)).map(c => c.id);
-const autoNames = autoIds.length > 1 ? `${autoIds.slice(0, -1).join(', ')} and ${autoIds.at(-1)}` : autoIds.join('');
-const license = cat => !cat
-  ? `License: MIT for the hand-curated categories. The categories ${autoNames} come from third-party lists with their own terms: ${LICENSE_URL}`
-  : AUTO.has(cat.id)
-    ? `License: not MIT. These domains come from third-party lists with their own terms: ${LICENSE_URL}`
-    : `License: MIT, see ${LICENSE_URL}`;
+const SOURCE_URL  = 'https://github.com/DanielEnki420/dns-blocklist-builder';
+
+// The categories the automatic update fills from third-party lists have their
+// terms in the README (## License); subscribers never see it, so each header says it.
+const license = ids => {
+  const auto = ids.filter(id => kind[id] === 'auto');
+  const names = auto.length > 1 ? `${auto.slice(0, -1).join(', ')} and ${auto.at(-1)}` : auto.join('');
+  if (!auto.length) return `License: MIT, see ${LICENSE_URL}`;
+  if (auto.length === ids.length) return `License: not MIT. These domains come from third-party lists with their own terms: ${LICENSE_URL}`;
+  return `License: MIT for the hand-curated categories. The categories ${names} come from third-party lists with their own terms: ${LICENSE_URL}`;
+};
 
 // Zone files (RPZ) only know ";" comments; a "#" line there is a broken record.
 const comment = (c, lines) => lines.map(l => l === '' ? '' : `${c} ${l}`).join('\n');
 
-const header = (fmt, c) => comment(c, [
-  '============================================================',
-  `DNS Blocklist Builder – All Categories`,
-  `Format: ${fmt}`,
-  `Generated: ${date}`,
-  `Categories: ${CATS.length}`,
-  `Domains: ${allDomains.length}`,
-  license(null),
-  `Source: https://github.com/DanielEnki420/dns-blocklist-builder`,
-  `Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues`,
-  '============================================================',
-  ''
-]);
-
 // RPZ is a zone file. BIND and Unbound load it only with SOA and NS, and take its
 // name from the zone the user configures in named.conf: so the rules are relative
 // names (no trailing dot, no $ORIGIN), with "*." for the subdomains, as in the
-// BIND manual. Refresh is one day (the list changes weekly). The serial is the
-// Unix time of the last change of the rules; it stays when they stay.
+// BIND manual. Refresh is one day. The serial is the Unix time of the last change
+// of the rules; it stays when they stay.
 const RPZ_ZONE = serial => [
   '$TTL 3600',
   `@ IN SOA localhost. hostmaster.localhost. ${serial} 86400 900 2592000 7200`,
   '@ IN NS localhost.',
   ''
 ].join('\n');
-const rpzRules = text => text.split('\n').filter(l => l && !/^[;$@]/.test(l)).join('\n');
-function rpzSerial(file, rules) {
-  let old = '';
-  try { old = fs.readFileSync(file, 'utf8'); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+const rules = text => text.split('\n').filter(l => l && !/^[#;$@]/.test(l)).join('\n');
+const readOld = rel => { try { return fs.readFileSync(path.join(BASE, rel), 'utf8'); } catch (e) { if (e.code !== 'ENOENT') throw e; return ''; } };
+const oldDate = old => (old.match(/^[#;] Generated: (\d{4}-\d{2}-\d{2})$/m) || [])[1];
+function rpzSerial(old, body) {
   const prev = Number((old.match(/^@ IN SOA \S+ \S+ (\d+) /m) || [])[1] || 0);
-  if (prev && rpzRules(old) === rules) return prev;
+  if (prev && rules(old) === body) return prev;
   return Math.max(prev + 1, Math.floor(Date.now() / 1000));
 }
-const zoneFor = (file, zone, body) => zone ? RPZ_ZONE(rpzSerial(file, rpzRules(body))) : '';
 
-const listsDir = path.join(__dirname, 'lists');
-if (!fs.existsSync(listsDir)) fs.mkdirSync(listsDir);
-
-const files = {
-  'blocklist-all.hosts.txt':    { fmt: 'hosts (/etc/hosts)',  fn: d => `0.0.0.0 ${d}` },
-  'blocklist-all.pihole.txt':   { fmt: 'Pi-hole adlist',      fn: d => d },
-  'blocklist-all.dnsmasq.conf': { fmt: 'dnsmasq',             fn: d => `address=/${d}/0.0.0.0` },
-  'blocklist-all.adguard.txt':  { fmt: 'AdGuard Home',        fn: d => `||${d}^` },
-  'blocklist-all.unbound.conf': { fmt: 'Unbound',             fn: d => `local-zone: "${d}." static` },
-  'blocklist-all.rpz.txt':      { fmt: 'RPZ (BIND9)',         fn: d => `${d} CNAME .\n*.${d} CNAME .`, c: ';', zone: true },
-};
-
-for (const [filename, { fmt, fn, c = '#', zone }] of Object.entries(files)) {
-  const target = path.join(listsDir, filename);
-  const body = allDomains.map(fn).join('\n');
-  fs.writeFileSync(target, header(fmt, c) + zoneFor(target, zone, body) + body + '\n');
-  console.log(`✓ ${filename} (${allDomains.length} domains)`);
+const written = {}; // relative path -> { sha256, bytes, domains }
+function emit(rel, fmt, headerLines, domains) {
+  const c = fmt.comment;
+  const body = domains.map(fmt.fn).join('\n');
+  const old = readOld(rel);
+  const same = old && rules(old) === rules(body);
+  const date = (same && oldDate(old)) || today;
+  const header = comment(c, [
+    '============================================================',
+    ...headerLines.map(l => l.replace('@DATE@', date)),
+    '============================================================',
+    ''
+  ]);
+  const zone = fmt.zone ? RPZ_ZONE(rpzSerial(old, rules(body))) : '';
+  const text = header + zone + body + '\n';
+  const target = path.join(OUT, rel);
+  fs.mkdirSync(path.dirname(target), { recursive: true });
+  fs.writeFileSync(target, text);
+  written[rel] = { sha256: crypto.createHash('sha256').update(text).digest('hex'), bytes: Buffer.byteLength(text), domains: domains.length, date };
 }
 
-console.log(`\nDone: ${allDomains.length} domains, ${CATS.length} categories, ${Object.keys(files).length} formats`);
+const allDomains = [...new Set(CATS.flatMap(c => c.domains))].sort();
 
-// ── Per-category lists ────────────────────────────────────────────────────────
-const byCatDir = path.join(listsDir, 'by-category');
-if (!fs.existsSync(byCatDir)) fs.mkdirSync(byCatDir);
+// ── combined lists ────────────────────────────────────────────────────────────
+for (const fmt of FORMATS) {
+  emit(`blocklist-all.${fmt.ext}`, fmt, [
+    'DNS Blocklist Builder – All Categories',
+    `Format: ${fmt.name}`,
+    'Generated: @DATE@',
+    `Categories: ${CATS.length}`,
+    `Domains: ${allDomains.length}`,
+    license(CATS.map(c => c.id)),
+    `Source: ${SOURCE_URL}`,
+    `Issues: ${SOURCE_URL}/issues`,
+  ], allDomains);
+}
+console.log(`✓ blocklist-all.* (${allDomains.length} domains, ${FORMATS.length} formats)`);
 
-const catHeader = (cat, fmt, c) => comment(c, [
-  '============================================================',
-  `DNS Blocklist Builder – ${cat.name.en}`,
-  `Category: ${cat.id}`,
-  `Format: ${fmt}`,
-  `Generated: ${date}`,
-  `Domains: ${cat.domains.length}`,
-  license(cat),
-  `Source: https://github.com/DanielEnki420/dns-blocklist-builder`,
-  '============================================================',
-  ''
-]);
-
-let fileCount = 0;
+// ── per category ──────────────────────────────────────────────────────────────
 for (const cat of CATS) {
   const domains = [...new Set(cat.domains)].sort();
-  for (const [allFile, { fmt, fn, c = '#', zone }] of Object.entries(files)) {
-    // e.g. 'blocklist-all.pihole.txt' → 'tracking.pihole.txt'
-    const ext      = allFile.replace('blocklist-all.', '');
-    const filename = `${cat.id}.${ext}`;
-    const target = path.join(byCatDir, filename);
-    const body = domains.map(fn).join('\n');
-    fs.writeFileSync(target, catHeader(cat, fmt, c) + zoneFor(target, zone, body) + body + '\n');
-    fileCount++;
+  for (const fmt of FORMATS) {
+    emit(`by-category/${cat.id}.${fmt.ext}`, fmt, [
+      `DNS Blocklist Builder – ${cat.name.en}`,
+      `Category: ${cat.id}`,
+      `Format: ${fmt.name}`,
+      'Generated: @DATE@',
+      `Domains: ${domains.length}`,
+      license([cat.id]),
+      `Source: ${SOURCE_URL}`,
+    ], domains);
   }
 }
-console.log(`✓ by-category/ (${CATS.length} cats × 6 formats = ${fileCount} files)`);
+console.log(`✓ by-category/ (${CATS.length} cats x ${FORMATS.length} formats)`);
+
+// ── profiles ──────────────────────────────────────────────────────────────────
+const profiles = read('profiles.json').profiles;
+const known = new Set(CATS.map(c => c.id));
+const profileInfo = {};
+for (const p of profiles) {
+  const ids = p.categories === '*' ? CATS.map(c => c.id) : p.categories;
+  for (const id of ids) if (!known.has(id)) { console.error(`profile ${p.id}: unknown category ${id}`); process.exit(1); }
+  const domains = [...new Set(CATS.filter(c => ids.includes(c.id)).flatMap(c => c.domains))].sort();
+  profileInfo[p.id] = { categories: ids, domains: domains.length };
+  for (const fmt of FORMATS) {
+    emit(`profiles/${p.id}.${fmt.ext}`, fmt, [
+      `DNS Blocklist Builder – Profile: ${p.name.en}`,
+      `Profile: ${p.id}`,
+      `Categories: ${ids.join(', ')}`,
+      `Format: ${fmt.name}`,
+      'Generated: @DATE@',
+      `Domains: ${domains.length}`,
+      license(ids),
+      `Source: ${SOURCE_URL}`,
+    ], domains);
+  }
+}
+console.log(`✓ profiles/ (${profiles.length} profiles x ${FORMATS.length} formats)`);
+
+// ── manifest ──────────────────────────────────────────────────────────────────
+// What a subscriber (the Pi) checks before it trusts a download: schema, counts
+// and the sha256 of every file. No clock inside: it only changes with the lists.
+const files = Object.fromEntries(Object.entries(written).sort(([a], [b]) => (a < b ? -1 : 1))
+  .map(([k, v]) => [k, { sha256: v.sha256, bytes: v.bytes, domains: v.domains }]));
+const manifest = {
+  schema_version: dbm.SCHEMA_VERSION,
+  generated: Object.values(written).map(w => w.date).sort().at(-1),
+  domains: allDomains.length,
+  categories: Object.fromEntries(CATS.map(c => [c.id, c.domains.length])),
+  profiles: profileInfo,
+  files,
+};
+fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify(manifest, null, 1) + '\n');
+console.log(`\nDone: ${allDomains.length} domains, ${CATS.length} categories, ${FORMATS.length} formats, ${Object.keys(files).length} files`);

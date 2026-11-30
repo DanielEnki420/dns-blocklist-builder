@@ -1,0 +1,76 @@
+{
+ "schema_version": 1,
+ "status": "pass",
+ "generated": "2026-11-30",
+ "domains": 2275,
+ "categories": {
+  "rt": 49,
+  "epoch": 38,
+  "compact": 48,
+  "farright_intl": 48,
+  "conspiracy": 36,
+  "antivax": 31,
+  "chinese_state": 32,
+  "climate_denial": 26,
+  "tracking": 361,
+  "phishing": 1020,
+  "malware": 586
+ },
+ "profiles": {
+  "security-core": 1606,
+  "privacy-security": 1967,
+  "editorial": 308,
+  "complete": 2275
+ },
+ "formats": [
+  "hosts.txt",
+  "pihole.txt",
+  "dnsmasq.conf",
+  "adguard.txt",
+  "unbound.conf",
+  "rpz.txt"
+ ],
+ "files": 96,
+ "checks": [
+  {
+   "id": "manifest",
+   "status": "pass",
+   "message": "96 files, sha256 and schema fine"
+  },
+  {
+   "id": "syntax",
+   "status": "pass",
+   "message": "96 files parse in their own format"
+  },
+  {
+   "id": "duplicates",
+   "status": "pass",
+   "message": "no domain twice inside a file"
+  },
+  {
+   "id": "identical",
+   "status": "pass",
+   "message": "2275 domains in all 6 combined formats"
+  },
+  {
+   "id": "domains",
+   "status": "pass",
+   "message": "all domains are valid"
+  },
+  {
+   "id": "protected",
+   "status": "pass",
+   "message": "no public suffix, hosting platform or protected host is blocked"
+  },
+  {
+   "id": "categories",
+   "status": "pass",
+   "message": "11 categories x 6 formats and 4 profiles agree"
+  },
+  {
+   "id": "database",
+   "status": "pass",
+   "message": "data/domains.json valid (2275 domains) and equal to the lists"
+  }
+ ]
+}

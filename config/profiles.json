@@ -1,0 +1,29 @@
+{
+  "about": "Ready-made selections of categories. Every profile is published in the six formats as lists/profiles/<id>.<format>. 'complete' lists the same domains as lists/blocklist-all.*.",
+  "profiles": [
+    {
+      "id": "security-core",
+      "name": { "de": "Security Core", "en": "Security Core", "it": "Security Core", "es": "Security Core", "fr": "Security Core", "pt": "Security Core" },
+      "desc": { "en": "Malware and phishing only: the least controversial protection." },
+      "categories": ["malware", "phishing"]
+    },
+    {
+      "id": "privacy-security",
+      "name": { "de": "Privacy & Security", "en": "Privacy & Security", "it": "Privacy & Security", "es": "Privacy & Security", "fr": "Privacy & Security", "pt": "Privacy & Security" },
+      "desc": { "en": "Security Core plus ad tracking and data brokers." },
+      "categories": ["malware", "phishing", "tracking"]
+    },
+    {
+      "id": "editorial",
+      "name": { "de": "Editorial Filter", "en": "Editorial Filter", "it": "Editorial Filter", "es": "Editorial Filter", "fr": "Editorial Filter", "pt": "Editorial Filter" },
+      "desc": { "en": "Only the hand-curated disinformation and propaganda categories, no security feeds." },
+      "categories": ["rt", "epoch", "compact", "farright_intl", "conspiracy", "antivax", "chinese_state", "climate_denial"]
+    },
+    {
+      "id": "complete",
+      "name": { "de": "Complete Protection", "en": "Complete Protection", "it": "Complete Protection", "es": "Complete Protection", "fr": "Complete Protection", "pt": "Complete Protection" },
+      "desc": { "en": "Every category." },
+      "categories": "*"
+    }
+  ]
+}
