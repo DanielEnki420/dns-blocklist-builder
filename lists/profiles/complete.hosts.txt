@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-01
-# Domains: 2300
+# Domains: 2307
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -1212,6 +1212,8 @@
 0.0.0.0 dubapkg.cmcmcdn.com
 0.0.0.0 duelvalenza.it
 0.0.0.0 duranepoli.pro
+0.0.0.0 dx.fixlow.shop
+0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 e-news.su
 0.0.0.0 eabokbeobokok.web.app
@@ -1285,6 +1287,7 @@
 0.0.0.0 file.blackint3.com
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
+0.0.0.0 files.trade4rex.com
 0.0.0.0 findcommerce.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
@@ -1397,6 +1400,7 @@
 0.0.0.0 hk.epochtimes.com
 0.0.0.0 hkcd.com
 0.0.0.0 hnjgdl.geps.glodon.com
+0.0.0.0 hobobot.net
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 hollingsworthkelley.com
 0.0.0.0 homepageking.de
@@ -1405,6 +1409,7 @@
 0.0.0.0 host-95-230-215-65.business.telecomitalia.it
 0.0.0.0 host-95-255-114-11.business.telecomitalia.it
 0.0.0.0 hostingcloud.science
+0.0.0.0 hp.kiptip.icu
 0.0.0.0 hp.mergeps.icu
 0.0.0.0 hpp.duxlip.icu
 0.0.0.0 hseda.com
@@ -1496,6 +1501,7 @@
 0.0.0.0 kimberly.digital
 0.0.0.0 kimyen.net
 0.0.0.0 kits.frog.tw
+0.0.0.0 kittycraftplugins.net
 0.0.0.0 kkam.download
 0.0.0.0 kla.tv
 0.0.0.0 knorex.com
@@ -2104,6 +2110,7 @@
 0.0.0.0 tiacreation.club
 0.0.0.0 tichyseinblick.de
 0.0.0.0 tkp.at
+0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
 0.0.0.0 todenk.com.cn
 0.0.0.0 toolshare.com.tr

@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-01
-; Domains: 1631
+; Domains: 1638
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796141330 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796154996 86400 900 2592000 7200
 @ IN NS localhost.
 0-230-23.rest CNAME .
 *.0-230-23.rest CNAME .
@@ -1971,6 +1971,10 @@ duelvalenza.it CNAME .
 *.duelvalenza.it CNAME .
 duranepoli.pro CNAME .
 *.duranepoli.pro CNAME .
+dx.fixlow.shop CNAME .
+*.dx.fixlow.shop CNAME .
+dxx.fixlow.shop CNAME .
+*.dxx.fixlow.shop CNAME .
 dynamictrevion.digital CNAME .
 *.dynamictrevion.digital CNAME .
 eabokbeobokok.web.app CNAME .
@@ -2035,6 +2039,8 @@ file.uhsea.com CNAME .
 *.file.uhsea.com CNAME .
 filerit.com CNAME .
 *.filerit.com CNAME .
+files.trade4rex.com CNAME .
+*.files.trade4rex.com CNAME .
 finlab4-eligendi70.sbs CNAME .
 *.finlab4-eligendi70.sbs CNAME .
 finlab9-provident49.sbs CNAME .
@@ -2177,6 +2183,8 @@ hitstation.nl CNAME .
 *.hitstation.nl CNAME .
 hnjgdl.geps.glodon.com CNAME .
 *.hnjgdl.geps.glodon.com CNAME .
+hobobot.net CNAME .
+*.hobobot.net CNAME .
 hollingsworthkelley.com CNAME .
 *.hollingsworthkelley.com CNAME .
 horizonlauncher.net CNAME .
@@ -2189,6 +2197,8 @@ host-95-255-114-11.business.telecomitalia.it CNAME .
 *.host-95-255-114-11.business.telecomitalia.it CNAME .
 hostingcloud.science CNAME .
 *.hostingcloud.science CNAME .
+hp.kiptip.icu CNAME .
+*.hp.kiptip.icu CNAME .
 hp.mergeps.icu CNAME .
 *.hp.mergeps.icu CNAME .
 hpp.duxlip.icu CNAME .
@@ -2299,6 +2309,8 @@ kimyen.net CNAME .
 *.kimyen.net CNAME .
 kits.frog.tw CNAME .
 *.kits.frog.tw CNAME .
+kittycraftplugins.net CNAME .
+*.kittycraftplugins.net CNAME .
 kkam.download CNAME .
 *.kkam.download CNAME .
 kommunal-vergabe.de CNAME .
@@ -3019,6 +3031,8 @@ thrivecapitalbase.com CNAME .
 *.thrivecapitalbase.com CNAME .
 tiacreation.club CNAME .
 *.tiacreation.club CNAME .
+tm-women.ca CNAME .
+*.tm-women.ca CNAME .
 tmcksa.com CNAME .
 *.tmcksa.com CNAME .
 todenk.com.cn CNAME .

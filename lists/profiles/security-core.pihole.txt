@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-01
-# Domains: 1631
+# Domains: 1638
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -988,6 +988,8 @@ dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
 dubapkg.cmcmcdn.com
 duelvalenza.it
 duranepoli.pro
+dx.fixlow.shop
+dxx.fixlow.shop
 dynamictrevion.digital
 eabokbeobokok.web.app
 edgearbit-romania.com
@@ -1020,6 +1022,7 @@ feedweave14.com
 file.blackint3.com
 file.uhsea.com
 filerit.com
+files.trade4rex.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
 finmanage.live
@@ -1091,12 +1094,14 @@ higreens.co.in
 hitman-pro.ru
 hitstation.nl
 hnjgdl.geps.glodon.com
+hobobot.net
 hollingsworthkelley.com
 horizonlauncher.net
 host-195-103-203-106.business.telecomitalia.it
 host-95-230-215-65.business.telecomitalia.it
 host-95-255-114-11.business.telecomitalia.it
 hostingcloud.science
+hp.kiptip.icu
 hp.mergeps.icu
 hpp.duxlip.icu
 hseda.com
@@ -1152,6 +1157,7 @@ khavar.com
 kimberly.digital
 kimyen.net
 kits.frog.tw
+kittycraftplugins.net
 kkam.download
 kommunal-vergabe.de
 konsor.ru
@@ -1512,6 +1518,7 @@ thementordirectory.com
 thexfil.fit
 thrivecapitalbase.com
 tiacreation.club
+tm-women.ca
 tmcksa.com
 todenk.com.cn
 toolshare.com.tr

@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-01
 ; Categories: 11
-; Domains: 2300
+; Domains: 2307
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796141330 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796154996 86400 900 2592000 7200
 @ IN NS localhost.
 0-230-23.rest CNAME .
 *.0-230-23.rest CNAME .
@@ -2419,6 +2419,10 @@ duelvalenza.it CNAME .
 *.duelvalenza.it CNAME .
 duranepoli.pro CNAME .
 *.duranepoli.pro CNAME .
+dx.fixlow.shop CNAME .
+*.dx.fixlow.shop CNAME .
+dxx.fixlow.shop CNAME .
+*.dxx.fixlow.shop CNAME .
 dynamictrevion.digital CNAME .
 *.dynamictrevion.digital CNAME .
 e-news.su CNAME .
@@ -2565,6 +2569,8 @@ file.uhsea.com CNAME .
 *.file.uhsea.com CNAME .
 filerit.com CNAME .
 *.filerit.com CNAME .
+files.trade4rex.com CNAME .
+*.files.trade4rex.com CNAME .
 findcommerce.com CNAME .
 *.findcommerce.com CNAME .
 finlab4-eligendi70.sbs CNAME .
@@ -2789,6 +2795,8 @@ hkcd.com CNAME .
 *.hkcd.com CNAME .
 hnjgdl.geps.glodon.com CNAME .
 *.hnjgdl.geps.glodon.com CNAME .
+hobobot.net CNAME .
+*.hobobot.net CNAME .
 hockeyschtick.blogspot.com CNAME .
 *.hockeyschtick.blogspot.com CNAME .
 hollingsworthkelley.com CNAME .
@@ -2805,6 +2813,8 @@ host-95-255-114-11.business.telecomitalia.it CNAME .
 *.host-95-255-114-11.business.telecomitalia.it CNAME .
 hostingcloud.science CNAME .
 *.hostingcloud.science CNAME .
+hp.kiptip.icu CNAME .
+*.hp.kiptip.icu CNAME .
 hp.mergeps.icu CNAME .
 *.hp.mergeps.icu CNAME .
 hpp.duxlip.icu CNAME .
@@ -2987,6 +2997,8 @@ kimyen.net CNAME .
 *.kimyen.net CNAME .
 kits.frog.tw CNAME .
 *.kits.frog.tw CNAME .
+kittycraftplugins.net CNAME .
+*.kittycraftplugins.net CNAME .
 kkam.download CNAME .
 *.kkam.download CNAME .
 kla.tv CNAME .
@@ -4203,6 +4215,8 @@ tichyseinblick.de CNAME .
 *.tichyseinblick.de CNAME .
 tkp.at CNAME .
 *.tkp.at CNAME .
+tm-women.ca CNAME .
+*.tm-women.ca CNAME .
 tmcksa.com CNAME .
 *.tmcksa.com CNAME .
 todenk.com.cn CNAME .
