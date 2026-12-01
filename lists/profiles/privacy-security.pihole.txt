@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
-# Generated: 2026-11-30
-# Domains: 1967
+# Generated: 2026-12-01
+# Domains: 1992
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -716,6 +716,7 @@
 1f2d5rwf.garden
 1f2t2yty.rest
 1fc2rwq.work
+1h70pym3.s3.us-east-1.amazonaws.com
 1wvfp73huh.ufs.sh
 26usdm.oss-cn-beijing.aliyuncs.com
 2goelectricity.cloud
@@ -726,6 +727,7 @@
 50websads.com
 511374.eu.cc
 56748438793.cfd
+623466fa.top
 6ae7d77987027fb6113ab10c.imgix.net
 6sim.vip
 82tyesy.vercel.app
@@ -854,6 +856,7 @@ allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.lokalna-ofeta9120.sbs
 allegrolokalnie.pk-dosataw24inpost.rest
 allegrolokalnie.pl-oferta54343.cfd
+allegrolokalnie.pl-oferta99267993.top
 allendostmen.com
 alternativas.ru
 amazingcounters.com
@@ -866,6 +869,7 @@ annoyedairport.com
 antibotchecker.pro
 anubisclient.net
 anvil13.com
+anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev
 apartsbook.pl
 api.wipmania.net
 app-analytics-v2.snapchat.com
@@ -875,12 +879,14 @@ appnexus.com
 appsflyer.com
 apsalar.com
 aqianniao.com
+arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
 ardguisser.com
 areyouready.co.za
 argon-client.com
 ashikhtml-dpcnuydbt1cl.edgeone.dev
 assault-fire-free-weapons-giveaway.weebly.com
 astenterprises.com.pk
+astmata.info
 astral-studios.com
 aswpsdkus.com
 atasapka.com.tr
@@ -928,6 +934,7 @@ bidswitch.net
 bidtellect.com
 bigbangmedia.com
 bigclicks.com
+bisdank.cyou
 bitbrowse.oss-cn-hongkong.aliyuncs.com
 bitcoin-buyer.app
 bitcoin-evolution.com
@@ -1039,6 +1046,7 @@ conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev
 converge-digital.com
 convertingtraffic.com
 coolairesgroup.com
+coralinvertia.net
 coremetrics.com
 coreprotector.org
 correctedcode.com
@@ -1139,6 +1147,7 @@ eabokbeobokok.web.app
 eas.almamedia.fi
 ebayadvertising.com
 edgearbit-romania.com
+edgemshesmu.store
 ehrhfgbed.sbs
 electri.billregulator.com
 elisans.novayonetim.com
@@ -1399,6 +1408,7 @@ luckyorange.com
 luizmatoso.com.br
 lumacrea.com
 luminouspower.com.pk
+lumperaigto.xyz
 lvr-system.de
 lvz-system.de
 m.jkoa.co.kr
@@ -1489,6 +1499,7 @@ notbak.com
 nova-75.com
 novasms.com.mx
 nowaymail.com
+nowdiario.click
 ntvk1.ru
 oferta78926.cfd
 oferta792341.shop
@@ -1499,6 +1510,7 @@ okhan.net
 oknoplastik.sk
 old.bullydog.com
 old.umcl.us
+olx-82725800.gp47.com
 olx.o30304031.sbs
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
@@ -1520,6 +1532,7 @@ ossapp.suning.com
 ota.cartrawler.com
 outbrain.com
 outline-willow.com
+outlook4-de.weebly.com
 outpost.co.ke
 overture.com
 owebmoney.ru
@@ -1537,6 +1550,7 @@ pay.aqiu6.com
 paypalacc.shop
 pcspeedcat.com
 pcupd.com
+pduyor.shop
 peakvestholt.live
 pelamconte.store
 pelletgroup48.com
@@ -1558,6 +1572,7 @@ pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
 pl-oferta9182837428923712673281.lat
 plain-wnam-prod-public.komododecks.com
+plissumap.site
 pocketfaucet.com
 pocustrack.com
 podslyszanezparapetuobokpiekarninowej.pro
@@ -1588,6 +1603,7 @@ projetodegente.com
 proptwisters.org
 proximusai.live
 ptwkoitwba.shop
+pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 public.demo.securecloudsandbox.com
@@ -1624,6 +1640,7 @@ reimage.com
 reklama.mironet.cz
 render-96.com
 rentixai-updates.org
+reportnowdump.info
 reshow35.com
 responsiveads.com
 reutilizemais.co.mz
@@ -1654,6 +1671,7 @@ ruvnari.cc
 s.adroll.com
 s6k.hypstock.info
 saf-oil.ru
+safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 safeifm.com
 sail91.com
 sakabet671.com
@@ -1672,6 +1690,7 @@ scope68.com
 scorecardresearch.com
 screenconnect.pro
 scrroeder.com
+scuffers-uk.top
 sdk.51.la
 sear-baustoffe.de
 sear-recycling.de
@@ -1720,6 +1739,7 @@ softdl2.360tpcdn.com
 softdl4.360.cn
 soicos.com
 solidariteitwelvaart.net
+solucita-ya.lovable.app
 soniamart.com
 sonobi.com
 sooyun-yun.com.cn
@@ -1785,6 +1805,7 @@ tapjoy.com
 tapruno.shop
 targetingnow.com
 tartaklegnica.pl
+tatto-travel.com
 taunahi.st
 teads.tv
 tealeaf.com
@@ -1862,12 +1883,14 @@ uni.site.je
 uniblue.com
 unidentifiedanalytics.web.app
 union.macoms.la
+unionterriensemble.web.app
 unojoin.com
 unukcy.digital
 upaicdn.xinmei365.com
 upchemicals.co.in
 update.cg100iii.com
 updpkg.net
+uphold-en.zapier.app
 upu.samsungelectronics.com
 urbanpro.mycpanel.rs
 utparral.edu.mx
@@ -1875,6 +1898,7 @@ uu.v2raynapps.com.cn
 v120733.dpvps.com.au
 vaibhavtripathi.in
 valenzaalpha-aiv.org
+vasterendesse.com
 vastruilaardschap.net
 veille-referencement.com
 velalucratura.org
@@ -1913,6 +1937,7 @@ weco2.oss-me-east-1.aliyuncs.com
 wegrowcoaching.com
 wehrbedarf.de
 wehrvergabe.de
+wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev
 weps.org
 wickedreports.com
 wicreset.online

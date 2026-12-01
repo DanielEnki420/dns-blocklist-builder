@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-11-30
-# Domains: 1606
+# Generated: 2026-12-01
+# Domains: 1631
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -716,6 +716,7 @@
 ||1f2d5rwf.garden^
 ||1f2t2yty.rest^
 ||1fc2rwq.work^
+||1h70pym3.s3.us-east-1.amazonaws.com^
 ||1wvfp73huh.ufs.sh^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
 ||2goelectricity.cloud^
@@ -724,6 +725,7 @@
 ||4fonlinesalepl.shop^
 ||511374.eu.cc^
 ||56748438793.cfd^
+||623466fa.top^
 ||6ae7d77987027fb6113ab10c.imgix.net^
 ||6sim.vip^
 ||82tyesy.vercel.app^
@@ -775,6 +777,7 @@
 ||allegrolokalnie.lokalna-ofeta9120.sbs^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
+||allegrolokalnie.pl-oferta99267993.top^
 ||allendostmen.com^
 ||alternativas.ru^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
@@ -783,17 +786,20 @@
 ||antibotchecker.pro^
 ||anubisclient.net^
 ||anvil13.com^
+||anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev^
 ||apartsbook.pl^
 ||api.wipmania.net^
 ||app.appzcvb.com^
 ||app.phantom-wallet.to^
 ||aqianniao.com^
+||arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev^
 ||ardguisser.com^
 ||areyouready.co.za^
 ||argon-client.com^
 ||ashikhtml-dpcnuydbt1cl.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||astenterprises.com.pk^
+||astmata.info^
 ||astral-studios.com^
 ||atasapka.com.tr^
 ||atendimentosenioraqui.online^
@@ -826,6 +832,7 @@
 ||best.obs.cn-sz1.ctyun.cn^
 ||bestoffers.it.com^
 ||bgxai.app^
+||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitcoin-buyer.app^
 ||bitcoin-evolution.com^
@@ -902,6 +909,7 @@
 ||controliumbt.com^
 ||conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev^
 ||coolairesgroup.com^
+||coralinvertia.net^
 ||coreprotector.org^
 ||courierguyzarr.weebly.com^
 ||cpc188.day^
@@ -983,6 +991,7 @@
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
 ||edgearbit-romania.com^
+||edgemshesmu.store^
 ||ehrhfgbed.sbs^
 ||electri.billregulator.com^
 ||elisans.novayonetim.com^
@@ -1177,6 +1186,7 @@
 ||luizmatoso.com.br^
 ||lumacrea.com^
 ||luminouspower.com.pk^
+||lumperaigto.xyz^
 ||lvr-system.de^
 ||lvz-system.de^
 ||m.jkoa.co.kr^
@@ -1246,6 +1256,7 @@
 ||notbak.com^
 ||nova-75.com^
 ||novasms.com.mx^
+||nowdiario.click^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||ojang.pe.kr^
@@ -1253,6 +1264,7 @@
 ||oknoplastik.sk^
 ||old.bullydog.com^
 ||old.umcl.us^
+||olx-82725800.gp47.com^
 ||olx.o30304031.sbs^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
@@ -1268,6 +1280,7 @@
 ||orderfinalize.icu^
 ||ossapp.suning.com^
 ||outline-willow.com^
+||outlook4-de.weebly.com^
 ||outpost.co.ke^
 ||oxcssscomm.weebly.com^
 ||oyear.dragme.com^
@@ -1281,6 +1294,7 @@
 ||paypalacc.shop^
 ||pcspeedcat.com^
 ||pcupd.com^
+||pduyor.shop^
 ||peakvestholt.live^
 ||pelamconte.store^
 ||pelletgroup48.com^
@@ -1296,6 +1310,7 @@
 ||pl-glurvextopinai.net^
 ||pl-oferta9182837428923712673281.lat^
 ||plain-wnam-prod-public.komododecks.com^
+||plissumap.site^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||pointtohealth.com^
 ||poland-corepay4.eu.cc^
@@ -1316,6 +1331,7 @@
 ||proptwisters.org^
 ||proximusai.live^
 ||ptwkoitwba.shop^
+||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||public.demo.securecloudsandbox.com^
@@ -1345,6 +1361,7 @@
 ||reimage.com^
 ||render-96.com^
 ||rentixai-updates.org^
+||reportnowdump.info^
 ||reshow35.com^
 ||reutilizemais.co.mz^
 ||rheddh.com^
@@ -1368,6 +1385,7 @@
 ||ruvnari.cc^
 ||s6k.hypstock.info^
 ||saf-oil.ru^
+||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
 ||safeifm.com^
 ||sail91.com^
 ||sakabet671.com^
@@ -1383,6 +1401,7 @@
 ||scope68.com^
 ||screenconnect.pro^
 ||scrroeder.com^
+||scuffers-uk.top^
 ||sear-baustoffe.de^
 ||sear-recycling.de^
 ||sear-stahl.de^
@@ -1418,6 +1437,7 @@
 ||softdl2.360tpcdn.com^
 ||softdl4.360.cn^
 ||solidariteitwelvaart.net^
+||solucita-ya.lovable.app^
 ||soniamart.com^
 ||sooyun-yun.com.cn^
 ||sorvelutic-nl.live^
@@ -1466,6 +1486,7 @@
 ||tapestryoftruth.com^
 ||tapruno.shop^
 ||tartaklegnica.pl^
+||tatto-travel.com^
 ||taunahi.st^
 ||teambounder.com^
 ||tebyatirim.org^
@@ -1520,18 +1541,21 @@
 ||uni.site.je^
 ||uniblue.com^
 ||union.macoms.la^
+||unionterriensemble.web.app^
 ||unojoin.com^
 ||unukcy.digital^
 ||upaicdn.xinmei365.com^
 ||upchemicals.co.in^
 ||update.cg100iii.com^
 ||updpkg.net^
+||uphold-en.zapier.app^
 ||urbanpro.mycpanel.rs^
 ||utparral.edu.mx^
 ||uu.v2raynapps.com.cn^
 ||v120733.dpvps.com.au^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
+||vasterendesse.com^
 ||vastruilaardschap.net^
 ||velalucratura.org^
 ||veloa.z9f6q3n.pics^
@@ -1564,6 +1588,7 @@
 ||wegrowcoaching.com^
 ||wehrbedarf.de^
 ||wehrvergabe.de^
+||wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev^
 ||weps.org^
 ||wicreset.online^
 ||wicresetconnect.com^

@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-11-30
-# Domains: 1606
+# Generated: 2026-12-01
+# Domains: 1631
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -716,6 +716,7 @@
 0.0.0.0 1f2d5rwf.garden
 0.0.0.0 1f2t2yty.rest
 0.0.0.0 1fc2rwq.work
+0.0.0.0 1h70pym3.s3.us-east-1.amazonaws.com
 0.0.0.0 1wvfp73huh.ufs.sh
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
 0.0.0.0 2goelectricity.cloud
@@ -724,6 +725,7 @@
 0.0.0.0 4fonlinesalepl.shop
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
+0.0.0.0 623466fa.top
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
 0.0.0.0 6sim.vip
 0.0.0.0 82tyesy.vercel.app
@@ -775,6 +777,7 @@
 0.0.0.0 allegrolokalnie.lokalna-ofeta9120.sbs
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
+0.0.0.0 allegrolokalnie.pl-oferta99267993.top
 0.0.0.0 allendostmen.com
 0.0.0.0 alternativas.ru
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
@@ -783,17 +786,20 @@
 0.0.0.0 antibotchecker.pro
 0.0.0.0 anubisclient.net
 0.0.0.0 anvil13.com
+0.0.0.0 anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev
 0.0.0.0 apartsbook.pl
 0.0.0.0 api.wipmania.net
 0.0.0.0 app.appzcvb.com
 0.0.0.0 app.phantom-wallet.to
 0.0.0.0 aqianniao.com
+0.0.0.0 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
 0.0.0.0 ardguisser.com
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
 0.0.0.0 ashikhtml-dpcnuydbt1cl.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 astenterprises.com.pk
+0.0.0.0 astmata.info
 0.0.0.0 astral-studios.com
 0.0.0.0 atasapka.com.tr
 0.0.0.0 atendimentosenioraqui.online
@@ -826,6 +832,7 @@
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
 0.0.0.0 bestoffers.it.com
 0.0.0.0 bgxai.app
+0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 bitcoin-buyer.app
 0.0.0.0 bitcoin-evolution.com
@@ -902,6 +909,7 @@
 0.0.0.0 controliumbt.com
 0.0.0.0 conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev
 0.0.0.0 coolairesgroup.com
+0.0.0.0 coralinvertia.net
 0.0.0.0 coreprotector.org
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 cpc188.day
@@ -983,6 +991,7 @@
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 edgearbit-romania.com
+0.0.0.0 edgemshesmu.store
 0.0.0.0 ehrhfgbed.sbs
 0.0.0.0 electri.billregulator.com
 0.0.0.0 elisans.novayonetim.com
@@ -1177,6 +1186,7 @@
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
 0.0.0.0 luminouspower.com.pk
+0.0.0.0 lumperaigto.xyz
 0.0.0.0 lvr-system.de
 0.0.0.0 lvz-system.de
 0.0.0.0 m.jkoa.co.kr
@@ -1246,6 +1256,7 @@
 0.0.0.0 notbak.com
 0.0.0.0 nova-75.com
 0.0.0.0 novasms.com.mx
+0.0.0.0 nowdiario.click
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 ojang.pe.kr
@@ -1253,6 +1264,7 @@
 0.0.0.0 oknoplastik.sk
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
+0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.o30304031.sbs
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
@@ -1268,6 +1280,7 @@
 0.0.0.0 orderfinalize.icu
 0.0.0.0 ossapp.suning.com
 0.0.0.0 outline-willow.com
+0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 outpost.co.ke
 0.0.0.0 oxcssscomm.weebly.com
 0.0.0.0 oyear.dragme.com
@@ -1281,6 +1294,7 @@
 0.0.0.0 paypalacc.shop
 0.0.0.0 pcspeedcat.com
 0.0.0.0 pcupd.com
+0.0.0.0 pduyor.shop
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
 0.0.0.0 pelletgroup48.com
@@ -1296,6 +1310,7 @@
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 plain-wnam-prod-public.komododecks.com
+0.0.0.0 plissumap.site
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
 0.0.0.0 poland-corepay4.eu.cc
@@ -1316,6 +1331,7 @@
 0.0.0.0 proptwisters.org
 0.0.0.0 proximusai.live
 0.0.0.0 ptwkoitwba.shop
+0.0.0.0 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 0.0.0.0 public.demo.securecloudsandbox.com
@@ -1345,6 +1361,7 @@
 0.0.0.0 reimage.com
 0.0.0.0 render-96.com
 0.0.0.0 rentixai-updates.org
+0.0.0.0 reportnowdump.info
 0.0.0.0 reshow35.com
 0.0.0.0 reutilizemais.co.mz
 0.0.0.0 rheddh.com
@@ -1368,6 +1385,7 @@
 0.0.0.0 ruvnari.cc
 0.0.0.0 s6k.hypstock.info
 0.0.0.0 saf-oil.ru
+0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 0.0.0.0 safeifm.com
 0.0.0.0 sail91.com
 0.0.0.0 sakabet671.com
@@ -1383,6 +1401,7 @@
 0.0.0.0 scope68.com
 0.0.0.0 screenconnect.pro
 0.0.0.0 scrroeder.com
+0.0.0.0 scuffers-uk.top
 0.0.0.0 sear-baustoffe.de
 0.0.0.0 sear-recycling.de
 0.0.0.0 sear-stahl.de
@@ -1418,6 +1437,7 @@
 0.0.0.0 softdl2.360tpcdn.com
 0.0.0.0 softdl4.360.cn
 0.0.0.0 solidariteitwelvaart.net
+0.0.0.0 solucita-ya.lovable.app
 0.0.0.0 soniamart.com
 0.0.0.0 sooyun-yun.com.cn
 0.0.0.0 sorvelutic-nl.live
@@ -1466,6 +1486,7 @@
 0.0.0.0 tapestryoftruth.com
 0.0.0.0 tapruno.shop
 0.0.0.0 tartaklegnica.pl
+0.0.0.0 tatto-travel.com
 0.0.0.0 taunahi.st
 0.0.0.0 teambounder.com
 0.0.0.0 tebyatirim.org
@@ -1520,18 +1541,21 @@
 0.0.0.0 uni.site.je
 0.0.0.0 uniblue.com
 0.0.0.0 union.macoms.la
+0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unojoin.com
 0.0.0.0 unukcy.digital
 0.0.0.0 upaicdn.xinmei365.com
 0.0.0.0 upchemicals.co.in
 0.0.0.0 update.cg100iii.com
 0.0.0.0 updpkg.net
+0.0.0.0 uphold-en.zapier.app
 0.0.0.0 urbanpro.mycpanel.rs
 0.0.0.0 utparral.edu.mx
 0.0.0.0 uu.v2raynapps.com.cn
 0.0.0.0 v120733.dpvps.com.au
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net
 0.0.0.0 velalucratura.org
 0.0.0.0 veloa.z9f6q3n.pics
@@ -1564,6 +1588,7 @@
 0.0.0.0 wegrowcoaching.com
 0.0.0.0 wehrbedarf.de
 0.0.0.0 wehrvergabe.de
+0.0.0.0 wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev
 0.0.0.0 weps.org
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
