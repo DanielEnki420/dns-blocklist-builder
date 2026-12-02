@@ -64,6 +64,13 @@ jobs:
       - name: Tests
         run: node --test tests/*.js
 
+      # After a rollback (git revert on main, docs/ROLLBACK.md) config/hold.json
+      # keeps the scheduled runs from rebuilding what was taken back. Green with a
+      # warning while it lasts, red after its end date. Not for the allowlist push.
+      - name: Hold after a rollback
+        if: github.event_name != 'push'
+        run: node scripts/hold.js
+
       - name: Restore ETag cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
@@ -73,6 +80,7 @@ jobs:
             source-cache-${{ runner.os }}-
 
       - name: Fetch new domains from external sources
+        if: env.HELD != '1'
         # Failed sources are skipped and written to FAILED_SOURCES_FILE (empty: all fine).
         # Inputs reach the script as environment variables, never pasted into it.
         env:
@@ -96,6 +104,7 @@ jobs:
           node fetch-domains.js "${args[@]}"
 
       - name: Build, check and stage the lists (quality gate)
+        if: env.HELD != '1'
         env:
           ALLOW_DELTA: ${{ github.event.inputs.allow_delta }}
         run: |
@@ -104,6 +113,7 @@ jobs:
           node scripts/publish.js "${args[@]}"
 
       - name: Commit and push
+        if: env.HELD != '1'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -133,6 +143,7 @@ jobs:
       # unnoticed for months (Hagezi 404 from Aug 2026, URLhaus 410 from Oct 2026).
       # A missing status file means the fetch step did not report: also red.
       - name: Fail if a source is down
+        if: env.HELD != '1'
         env:
           FAILED_SOURCES_FILE: ${{ runner.temp }}/failed-sources.txt
         run: |
