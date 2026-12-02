@@ -19,7 +19,7 @@
 const fs   = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
-const { runGate, deterministic } = require('../lib/gate');
+const { runGate, deterministic, readPreviousSets } = require('../lib/gate');
 const dbm = require('../lib/db');
 
 const root = path.join(__dirname, '..');
@@ -32,18 +32,23 @@ function main() {
   const policy = JSON.parse(fs.readFileSync(path.join(root, 'config', 'policy.json'), 'utf8'));
   const db = flag('--no-db') ? null : dbm.load(path.resolve(arg('--db', dbm.DB_PATH)));
 
-  let previousManifest;
+  // the previous domains themselves, not only their counts: a directory or a git
+  // revision gives both; a bare manifest.json gives counts only (said in the report)
+  let previousManifest, previousSets;
   const prev = arg('--previous');
   const ref = arg('--previous-ref');
   if (prev) {
-    const f = fs.statSync(prev).isDirectory() ? path.join(prev, 'manifest.json') : prev;
+    const isDir = fs.statSync(prev).isDirectory();
+    const f = isDir ? path.join(prev, 'manifest.json') : prev;
     if (fs.existsSync(f)) previousManifest = JSON.parse(fs.readFileSync(f, 'utf8'));
+    if (previousManifest && isDir) previousSets = readPreviousSets(prev);
   } else if (ref) {
-    try { previousManifest = JSON.parse(execFileSync('git', ['-C', root, 'show', `${ref}:lists/manifest.json`], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); }
-    catch { /* no previous publication */ }
+    const show = rel => { try { return execFileSync('git', ['-C', root, 'show', `${ref}:lists/${rel}`], { encoding: 'utf8', maxBuffer: 1 << 28, stdio: ['ignore', 'pipe', 'ignore'] }); } catch { return null; } };
+    const m = show('manifest.json');
+    if (m !== null) { previousManifest = JSON.parse(m); previousSets = readPreviousSets(null, show); }
   }
 
-  const result = runGate({ listsDir, db, previousManifest, policy, allowDelta: arg('--allow-delta'),
+  const result = runGate({ listsDir, db, previousManifest, previousSets, policy, allowDelta: arg('--allow-delta'),
                            zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
 
   const icon = { pass: '✓', fail: '✗', warn: '!', skip: '-' };

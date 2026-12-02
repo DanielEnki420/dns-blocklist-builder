@@ -14,7 +14,7 @@
 
 const fs   = require('fs');
 const path = require('path');
-const { runGate, deterministic } = require('../lib/gate');
+const { runGate, deterministic, readPreviousSets } = require('../lib/gate');
 const lkg  = require('../lib/lkg');
 const dbm  = require('../lib/db');
 
@@ -31,9 +31,11 @@ function main() {
   const policy = JSON.parse(fs.readFileSync(path.join(root, 'config', 'policy.json'), 'utf8'));
   const db = flag('--no-db') ? null : dbm.load(path.resolve(arg('--db', dbm.DB_PATH)));
   let previousManifest;
+  let previousSets;
   try { previousManifest = JSON.parse(fs.readFileSync(path.join(to, 'manifest.json'), 'utf8')); } catch { /* first publication */ }
+  if (previousManifest) previousSets = readPreviousSets(to);
 
-  const result = runGate({ listsDir: from, db, previousManifest, policy, allowDelta: arg('--allow-delta'), zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
+  const result = runGate({ listsDir: from, db, previousManifest, previousSets, policy, allowDelta: arg('--allow-delta'), zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
   const icon = { pass: '✓', fail: '✗', warn: '!', skip: '-' };
   for (const c of result.checks) console.log(`${icon[c.status]} ${c.id.padEnd(11)} ${c.message}`);
   if (arg('--run-report')) fs.mkdirSync(path.dirname(path.resolve(arg('--run-report'))), { recursive: true }), fs.writeFileSync(arg('--run-report'), JSON.stringify({ ...result, checked_at: new Date().toISOString() }, null, 1) + '\n');

@@ -282,3 +282,107 @@ test('snapshots copy only plain files: a symlink in the lists is refused', () =>
     assert.throws(() => lkg.copyDir(path.join(d, 'src'), path.join(d, 'dst')), /neither a file nor a directory/);
   } finally { fs.rmSync(d, { recursive: true, force: true }); }
 });
+
+// ── H-01: the delta compares the domains themselves, not only their number ───
+// A source that swaps its content (hijacked feed, wrong file behind the same URL)
+// keeps the counts and passed the count-only check unseen.
+
+// replace `fraction` of the domains of `cat` by as many new names: the count stays
+let exchanges = 0;
+function exchange(d, cat, fraction) {
+  const tag = ++exchanges;
+  const f = path.join(d, 'data', 'domains.json');
+  const db = dbm.load(f);
+  const recs = db.domains.filter(r => r.category === cat && !r.domain.endsWith('.exchanged-feed.com'));
+  const n = Math.ceil(recs.length * fraction);
+  recs.slice(0, n).forEach((r, i) => { r.domain = `swap${tag}-${cat}-${i}.exchanged-feed.com`; });
+  db.domains.sort((a, b) => a.domain < b.domain ? -1 : a.domain > b.domain ? 1 : 0);
+  dbm.save(db, f);
+  return n;
+}
+
+test('delta: a mass exchange of domains with the same count is not published', () => {
+  const d = repo();
+  try {
+    const before = treeHash(path.join(d, 'lists'));
+    const countBefore = manifestOf(d).categories.phishing;
+    exchange(d, 'phishing', 1);
+    const r = nodeFail(d, 'scripts/publish.js', '--no-zone');
+    assert.equal(r.status, 1, 'publish must refuse: ' + r.stdout);
+    assert.match(r.stdout, /✗ delta .*phishing/);
+    assert.match(r.stdout, /phishing: \+\d+ -\d+/);
+    assert.deepEqual(treeHash(path.join(d, 'lists')), before, 'live lists untouched');
+    assert.equal(manifestOf(d).categories.phishing, countBefore);
+  } finally { rm(d); }
+});
+
+test('delta: the limits are configurable and the report lists added and removed per category', () => {
+  const d = repo();
+  try {
+    const n = exchange(d, 'tracking', 0.2);   // within max_new_per_run (100) and the removal limit
+    const ok = nodeFail(d, 'scripts/publish.js', '--no-zone', '--run-report', path.join(d, 'run.json'));
+    assert.equal(ok.status, 0, ok.stdout + ok.stderr);
+    const rep = JSON.parse(fs.readFileSync(path.join(d, 'run.json'), 'utf8'));
+    const delta = rep.checks.find(c => c.id === 'delta');
+    assert.equal(delta.details.categories.tracking.added, n);
+    assert.equal(delta.details.categories.tracking.removed, n);
+    // a stricter removal limit refuses the same kind of change
+    const pf = path.join(d, 'config', 'policy.json');
+    const p = JSON.parse(fs.readFileSync(pf, 'utf8')); p.gate.max_removed_fraction_per_category = 0.1;
+    fs.writeFileSync(pf, JSON.stringify(p));
+    exchange(d, 'tracking', 0.2);
+    const no = nodeFail(d, 'scripts/publish.js', '--no-zone');
+    assert.equal(no.status, 1, no.stdout);
+    assert.match(no.stdout, /✗ delta .*tracking/);
+  } finally { rm(d); }
+});
+
+test('delta: an automatic category may not gain more than max_new_per_run in one step', () => {
+  const prevSets = require('../lib/gate').readPreviousSets(path.join(dir, 'lists'));
+  const prev = manifestOf(dir);
+  // the previous phishing list lacks 30 of today's domains: +30 > 25
+  const cut = [...prevSets.phishing].slice(0, 30); for (const x of cut) prevSets.phishing.delete(x);
+  prev.categories.phishing -= 30;
+  const r = gate(dir, { previousManifest: prev, previousSets: prevSets });
+  assert.deepEqual(failedIds(r), ['delta']);
+  assert.match(r.checks.at(-1).message, /phishing: \+30 new, at most 25/);
+});
+
+test('delta: a category that vanished from the lists fails; a new category passes', () => {
+  const prevSets = require('../lib/gate').readPreviousSets(path.join(dir, 'lists'));
+  const prev = manifestOf(dir);
+  prev.categories.ghost = 40; prevSets.ghost = new Set(['a.example']);
+  const r = gate(dir, { previousManifest: prev, previousSets: prevSets });
+  assert.deepEqual(failedIds(r), ['delta']);
+  assert.match(r.checks.at(-1).message, /category ghost: missing/);
+  const prev2 = manifestOf(dir); const sets2 = require('../lib/gate').readPreviousSets(path.join(dir, 'lists'));
+  delete prev2.categories.rt; delete sets2.rt; prev2.domains -= manifestOf(dir).categories.rt;
+  assert.equal(gate(dir, { previousManifest: prev2, previousSets: sets2 }).status, 'pass');
+});
+
+test('delta: quality-gate.js --previous DIR compares the domain sets too', () => {
+  const d = repo();
+  try {
+    const prev = tmp('gate-prev-'); fs.cpSync(path.join(d, 'lists'), prev, { recursive: true });
+    exchange(d, 'malware', 1);
+    nodeFail(d, 'generate-lists.js', '--out', path.join(d, 'staged'), '--base', path.join(d, 'lists'));
+    const r = nodeFail(d, 'scripts/quality-gate.js', '--lists', path.join(d, 'staged'), '--previous', prev, '--no-zone');
+    rm(prev);
+    assert.equal(r.status, 1, r.stdout);
+    assert.match(r.stdout, /✗ delta .*malware/);
+  } finally { rm(d); }
+});
+
+test('delta: a category can have its own removal limit (policy.categories.<id>.max_removed_fraction)', () => {
+  const { readPreviousSets } = require('../lib/gate');
+  const prevSets = readPreviousSets(path.join(dir, 'lists'));
+  const prev = manifestOf(dir);
+  const k = Math.ceil(prevSets.tracking.size * 0.25);   // 20 % of the previous tracking domains are gone now
+  for (let i = 0; i < k; i++) prevSets.tracking.add(`gone-${i}.removed-feed.com`);
+  prev.categories.tracking += k; prev.domains += k;
+  assert.equal(gate(dir, { previousManifest: prev, previousSets: prevSets }).status, 'pass', 'default limit 50 %');
+  const strict = JSON.parse(JSON.stringify(policy)); strict.categories.tracking.max_removed_fraction = 0.1;
+  const r = gate(dir, { previousManifest: prev, previousSets: prevSets, policy: strict });
+  assert.deepEqual(failedIds(r), ['delta']);
+  assert.match(r.checks.at(-1).message, /category tracking: \d+ of \d+ removed, at most 10%/);
+});
