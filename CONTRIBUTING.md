@@ -47,6 +47,37 @@ it. Please:
   quality gate; it refuses invalid names, duplicates, public suffixes, hosting
   platforms and protected hosts) and `node --test tests/*.js`, and commit the result
 
+## Reviewing the editorial categories
+
+The eight hand-curated categories carry no recorded evidence yet: every one of their
+domains is `"confidence": "unreviewed"`, with no `reason` and no `sources`. They are not
+filled in from memory. A domain leaves `unreviewed` only when someone has checked it,
+and the record then says what was checked:
+
+- `reason`: one sentence on what the site does, in neutral words.
+- `sources`: at least one source you opened yourself, with `name`, `url` and the date
+  `seen`. Prefer fact-checkers that sign the IFCN code, press councils and regulators,
+  court rulings, official sanctions lists (for state media), and research institutes.
+  The site's own about page counts for ownership, not for disinformation.
+- `last_reviewed`: the date of the check.
+- `confidence`: `high` when two independent sources document the point, `medium` with
+  one, `low` when the evidence is thin; a domain at `low` is a candidate for removal.
+
+Keep apart what the category claims:
+
+- **Political orientation is not a reason.** Partisan, conservative or left-wing media
+  are not listed for their stance.
+- **State control** (rt, chinese_state): documented ownership or editorial control by a
+  state, for example in a sanctions decision or a regulator's ruling.
+- **Extremism** (compact, farright_intl): a classification by an authority (for example
+  a domestic intelligence report) or a court, not a label from opponents.
+- **Proven disinformation** (conspiracy, antivax, climate_denial, epoch): repeated
+  false claims documented by fact-checks, not a single error.
+
+A domain whose evidence does not hold is removed by a pull request that says why.
+Review one category per pull request; `node --test tests/*.js` checks that a reviewed
+record has `last_reviewed` and that every source has a name and a date.
+
 ## Code Contributions
 
 For UI/code changes (run `node --test tests/*.js` and `bash tests/test-setup-pi5.sh`;
