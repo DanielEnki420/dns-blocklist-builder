@@ -11,7 +11,10 @@ const vm     = require('node:vm');
 const dbm    = require('../lib/db');
 const { root, realDb } = require('./helpers');
 
-const today = '2026-12-01';
+// The real database is checked against the real date: the scheduled update
+// writes today's date into it, so a fixed date here turns the tests red the
+// day after the next update (it did on 2 Dec 2026, see docs/AUDIT-2026-12-02.md).
+const today = new Date().toISOString().slice(0, 10);
 const valid = () => realDb();
 const probs = (db, mutate) => { mutate(db); return dbm.validate(db, { now: today }); };
 
