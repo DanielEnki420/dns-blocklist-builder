@@ -126,6 +126,77 @@ test('samples come from the hand-curated editorial profile and are stable', () =
   assert.deepStrictEqual(dns.samples(path.join(root, 'lists'), 5), a);
 });
 
+// ── H-03: no false "blocked" from domains that no longer exist ───────────────
+// A Pi-hole that does NOT block a dead domain still answers NXDOMAIN (the
+// upstream does). Samples count only when a reference resolver resolves them.
+
+const lists = path.join(root, 'lists');
+async function withRef(refAnswer, piholeAnswer, extra = {}) {
+  const ref = await stub(refAnswer), ph = await stub(piholeAnswer);
+  try {
+    return await dns.run({ server: '127.0.0.1', port: ph.address().port, timeoutMs: 300, samples: 3, protectedNames: PROT,
+      reference: { server: '127.0.0.1', port: ref.address().port }, ...extra });
+  } finally { ref.close(); ph.close(); }
+}
+const upstreamReal = (name, type) => ({ addrs: real[type] });
+
+test('dead domains are not counted as blocked: NXDOMAIN at the reference too means "no evidence"', async () => {
+  // nothing is blocked; every listed name is dead upstream, so the Pi-hole says NXDOMAIN as well
+  const dead = (name, type) => listed.has(name) ? { rcode: 3 } : { addrs: real[type] };
+  const r = await withRef(dead, dead);
+  assert.strictEqual(r.status, 'fail', 'a resolver that blocks nothing must not pass');
+  assert.ok(r.checks.some(c => c.expect === 'blocked' && c.got === 'no-verifiable-sample'));
+});
+
+test('samples the reference cannot resolve are skipped, the next ones are used', async () => {
+  const pool = dns.samples(lists, 1000);
+  const deadOnes = new Set(pool.slice(0, 2));
+  const ref = (name, type) => deadOnes.has(name) ? { rcode: 3 } : { addrs: real[type] };
+  const r = await withRef(ref, pihole('null'));
+  assert.strictEqual(r.status, 'pass', JSON.stringify(r.checks.filter(c => !c.ok)));
+  const used = [...new Set(r.checks.filter(c => c.expect === 'blocked').map(c => c.name))];
+  assert.deepStrictEqual(used, pool.slice(2, 5));
+  assert.deepStrictEqual(r.skipped.map(x => x.name), pool.slice(0, 2));
+});
+
+test('a resolver that answers NXDOMAIN for live listed domains still passes (NXDOMAIN blocking mode)', async () => {
+  assert.strictEqual((await withRef(upstreamReal, pihole('nxdomain'))).status, 'pass');
+});
+
+test('samples come from the subscribed profile (--profile)', () => {
+  const sec = new Set(fs.readFileSync(path.join(lists, 'profiles', 'security-core.pihole.txt'), 'utf8').split('\n'));
+  const a = dns.samples(lists, 5, 'security-core');
+  assert.strictEqual(a.length, 5);
+  assert.ok(a.every(d => sec.has(d)), 'samples outside the profile');
+  assert.throws(() => dns.samples(lists, 5, 'no-such-profile'), /profile/);
+});
+
+test('with a profile, a domain listed only days ago is never a sample (Pi-hole may not have it yet)', () => {
+  const d = tmp('dns-prof-');
+  try {
+    fs.mkdirSync(path.join(d, 'lists', 'profiles'), { recursive: true }); fs.mkdirSync(path.join(d, 'data'));
+    const today = new Date().toISOString().slice(0, 10);
+    const recs = [];
+    for (let i = 0; i < 40; i++) recs.push({ domain: `new${i}.fresh-feed.com`, origin: 'auto', first_seen: today });
+    for (let i = 0; i < 3; i++) recs.push({ domain: `old${i}.fresh-feed.com`, origin: 'auto', first_seen: '2026-01-01' });
+    recs.push({ domain: 'hand.fresh-feed.com', origin: 'hand', first_seen: today });
+    fs.writeFileSync(path.join(d, 'lists', 'profiles', 'p.pihole.txt'), recs.map(r => r.domain).join('\n') + '\n');
+    fs.writeFileSync(path.join(d, 'data', 'domains.json'), JSON.stringify({ domains: recs }));
+    const got = dns.samples(path.join(d, 'lists'), 10, 'p');
+    assert.deepStrictEqual(got.slice().sort(), ['hand.fresh-feed.com', 'old0.fresh-feed.com', 'old1.fresh-feed.com', 'old2.fresh-feed.com']);
+  } finally { rm(d); }
+});
+
+test('the CLI checks with a reference resolver by default and takes --profile', () => {
+  assert.deepStrictEqual(dns.options([]).reference, { server: '1.1.1.1', port: 53 });
+  assert.deepStrictEqual(dns.options(['--reference', '9.9.9.9:5353']).reference, { server: '9.9.9.9', port: 5353 });
+  assert.strictEqual(dns.options(['--reference', 'none']).reference, null);
+  assert.strictEqual(dns.options(['--profile', 'security-core']).profile, 'security-core');
+  const sh = fs.readFileSync(path.join(root, 'scripts', 'dns-test.sh'), 'utf8');
+  assert.match(sh, /--profile "\$DNS_TEST_PROFILE"/);
+  assert.match(sh, /--reference "\$DNS_TEST_REFERENCE"/);
+});
+
 test('the query and the answer parser agree (compression pointer, :: )', () => {
   const q = dns.buildQuery(4660, 'a.example.com', 'AAAA');
   assert.strictEqual(q.readUInt16BE(0), 4660);

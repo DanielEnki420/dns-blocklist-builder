@@ -1,5 +1,14 @@
 # Prometheus alert rules for the dns-blocklist-builder metrics (scripts/metrics.js,
 # node_exporter textfile collector). Check with: promtool check rules <this file>
+# and promtool test rules dns-blocklist.rules.test.yml (unit tests of the rules).
+#
+# Two kinds of "old" are told apart:
+#   DnsBlocklistUpdateStale       this machine has not fetched successfully
+#   DnsBlocklistUpstreamStale     it fetches fine, but the published lists were
+#                                 not rebuilt (the GitHub workflow stopped or
+#                                 every run fails or is held)
+# and a metric that is not there at all is an alert too (absent_over_time):
+# a stale-check on a missing series is silent.
 groups:
   - name: dns-blocklist
     rules:
@@ -45,3 +54,34 @@ groups:
         labels: { severity: warning }
         annotations:
           summary: "Blocked domains fell below 70 % of the 7-day maximum"
+      - alert: DnsBlocklistUpstreamStale
+        # the lists change with almost every phishing run; GitHub runs scheduled
+        # workflows best-effort (measured Dec 2026: about one in three ran), so
+        # three days without a rebuild means the publishing side has stopped
+        expr: time() - dnsbl_lists_generated_timestamp_seconds > 3 * 86400
+        for: 1h
+        labels: { severity: warning }
+        annotations:
+          summary: "The published lists were not rebuilt for {{ $value | humanizeDuration }}"
+          description: "Local updates may still succeed. Check the Update Blocklists workflow on GitHub (red runs, a hold in config/hold.json)."
+      - alert: DnsBlocklistMetricsMissing
+        expr: absent_over_time(dnsbl_domains[2h])
+        for: 15m
+        labels: { severity: warning }
+        annotations:
+          summary: "No dns-blocklist metrics for 2 hours"
+          description: "The textfile (METRICS_FILE) is missing or not collected; every other dns-blocklist alert is blind without it."
+      - alert: DnsBlocklistUpdateStateMissing
+        expr: absent_over_time(dnsbl_update_last_success_timestamp_seconds[12h])
+        for: 15m
+        labels: { severity: warning }
+        annotations:
+          summary: "No data update state for 12 hours"
+          description: "update-data.sh has not written /var/lib/dns-blocklist/state.json, or the metrics do not include it."
+      - alert: DnsBlocklistDnsTestMissing
+        expr: absent_over_time(dnsbl_dns_test_timestamp_seconds[3h])
+        for: 15m
+        labels: { severity: warning }
+        annotations:
+          summary: "No DNS functional test result for 3 hours"
+          description: "scripts/dns-test.sh does not run (cron) or writes no result."

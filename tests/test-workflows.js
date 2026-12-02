@@ -84,3 +84,10 @@ test('dependabot keeps the pinned actions up to date', () => {
   const d = fs.readFileSync(path.join(root, '.github', 'dependabot.yml'), 'utf8');
   assert.match(d, /package-ecosystem: github-actions/);
 });
+
+test('container images in workflows are pinned by digest', () => {
+  let n = 0;
+  for (const f of files) for (const m of read(f).matchAll(/^\s*(?:docker run\b.*?\s)?([a-z0-9.\/-]+\/[a-z0-9.-]+)@(sha256:[0-9a-f]+)?/gm)) { n++; assert.match(m[2] || '', /^sha256:[0-9a-f]{64}$/, `${f}: ${m[1]}`); }
+  for (const f of files) assert.doesNotMatch(read(f), /^\s+(?:prom\/prometheus|persesdev\/perses)(?::[\w.-]+)?\s*\\?$/m, `${f}: image by tag`);
+  assert.ok(n >= 2, `only ${n} pinned images`);
+});

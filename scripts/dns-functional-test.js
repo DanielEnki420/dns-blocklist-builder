@@ -3,13 +3,19 @@
 // scripts/dns-functional-test.js - does the resolver really block what the lists say?
 //
 //   node scripts/dns-functional-test.js [--server 127.0.0.1] [--port 53]
-//        [--lists lists] [--samples 5] [--control example.com ...]
-//        [--out FILE.json] [--timeout-ms 2000]
+//        [--lists lists] [--profile ID] [--samples 5] [--control example.com ...]
+//        [--reference 1.1.1.1[:53] | none] [--out FILE.json] [--timeout-ms 2000]
 //
 // Asks the resolver (normally the Pi-hole) directly over UDP, for A and AAAA,
 // independent of the list files' syntax:
-//   blocked    N domains drawn from the editorial profile (hand-curated, so they
-//              stay on the list): 0.0.0.0 / ::, NXDOMAIN or an empty answer
+//   blocked    N domains drawn from the subscribed profile (--profile; default:
+//              the hand-curated editorial part of the complete list, it stays
+//              on the list): 0.0.0.0 / ::, NXDOMAIN or an empty answer.
+//              A sample counts only when the reference resolver (--reference,
+//              default 1.1.1.1) resolves it to a real address: a domain that no
+//              longer exists gets NXDOMAIN from any resolver, blocking or not,
+//              and would pass as "blocked". Such samples are skipped (listed in
+//              "skipped"); with no verifiable sample the test fails.
 //   controls   names that must resolve to a real address (example.com …)
 //   protected  hosts from config/protected-platforms.json "never" (GitHub raw,
 //              Debian mirrors, public resolvers): must NOT get a null answer
@@ -91,24 +97,60 @@ function classify(r) {
   return 'resolved';
 }
 
-// samples - N stable domains of the editorial profile (hash order, so the same lists give the same picks)
-function samples(listsDir, n) {
+// samples - N stable domains of a profile (hash order, so the same lists give
+// the same picks). No profile: the editorial part of the complete list.
+// With a profile, only domains the resolver has surely loaded: hand-curated, or
+// listed for at least STABLE_DAYS (data/domains.json). Pi-hole refreshes its
+// lists weekly by default; a domain added yesterday may not be there yet.
+const STABLE_DAYS = 14;
+function stableFilter(dbFile, today = Date.now()) {
+  let db; try { db = JSON.parse(fs.readFileSync(dbFile, 'utf8')); } catch { return null; }
+  const ok = new Set();
+  for (const r of db.domains || []) if (r.origin === 'hand' || (r.first_seen && today - Date.parse(r.first_seen) >= STABLE_DAYS * 86400000)) ok.add(r.domain);
+  return ok;
+}
+function samples(listsDir, n, profile, dbFile = path.join(listsDir, '..', 'data', 'domains.json')) {
   const pick = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(l => l && !/^[#!;]/.test(l)) : null;
-  const pool = pick(path.join(listsDir, 'profiles', 'editorial.pihole.txt')) || pick(path.join(listsDir, 'blocklist-all.pihole.txt')) || [];
+  let pool;
+  if (profile) {
+    if (!/^[a-z0-9-]+$/.test(profile)) throw new Error(`profile: not a profile id: ${profile}`);
+    pool = pick(path.join(listsDir, 'profiles', `${profile}.pihole.txt`));
+    if (!pool) throw new Error(`profile ${profile}: no lists/profiles/${profile}.pihole.txt`);
+    const stable = stableFilter(dbFile);
+    if (stable) pool = pool.filter(d => stable.has(d));
+  } else pool = pick(path.join(listsDir, 'profiles', 'editorial.pihole.txt')) || pick(path.join(listsDir, 'blocklist-all.pihole.txt')) || [];
   const h = d => crypto.createHash('sha256').update(d).digest('hex');
   return pool.sort((a, b) => h(a) < h(b) ? -1 : 1).slice(0, n);
+}
+
+// verifiedSamples - the first N samples the reference resolver resolves to a
+// real address (A record); the others are skipped with the reason
+async function verifiedSamples(o) {
+  const pool = samples(o.lists, Math.max(o.samples * 10, 50), o.profile);
+  if (!o.reference) return { names: pool.slice(0, o.samples), skipped: [] };
+  const names = [], skipped = [];
+  for (const name of pool) {
+    if (names.length >= o.samples) break;
+    const r = await query(name, 'A', { ...o, server: o.reference.server, port: o.reference.port });
+    if (r.rcode === 'NOERROR' && r.addresses.some(a => !NULL_ADDR.has(a))) names.push(name);
+    else skipped.push({ name, reference: r.rcode, addresses: r.addresses });
+  }
+  return { names, skipped };
 }
 
 async function run(opts) {
   const o = { server: '127.0.0.1', port: 53, timeoutMs: 2000, samples: 5, lists: path.join(root, 'lists'),
     controls: ['example.com', 'wikipedia.org'], protectedFile: path.join(root, 'config', 'protected-platforms.json'), ...opts };
   const prot = o.protectedNames || JSON.parse(fs.readFileSync(o.protectedFile, 'utf8')).never.slice(0, 4);
+  const { names, skipped } = await verifiedSamples(o);
   const plan = [
-    ...samples(o.lists, o.samples).map(name => ({ name, expect: 'blocked' })),
+    ...names.map(name => ({ name, expect: 'blocked' })),
     ...o.controls.map(name => ({ name, expect: 'resolved' })),
     ...prot.map(name => ({ name, expect: 'not-blocked' })),
   ];
   const checks = [];
+  // nothing on the list could be proven to exist: no evidence of blocking at all
+  if (!names.length) checks.push({ name: '(none)', type: 'A', expect: 'blocked', rcode: '-', addresses: [], got: 'no-verifiable-sample', ok: false });
   for (const p of plan) for (const type of ['A', 'AAAA']) {
     const r = await query(p.name, type, o);
     const got = classify(r);
@@ -122,17 +164,30 @@ async function run(opts) {
     else ok = got !== 'error' && !r.addresses.some(a => NULL_ADDR.has(a)) && r.rcode !== 'NXDOMAIN';
     checks.push({ name: p.name, type, expect: p.expect, rcode: r.rcode, addresses: r.addresses, got, ok });
   }
-  return { checked_at: new Date().toISOString(), server: `${o.server}:${o.port}`, status: checks.every(c => c.ok) ? 'pass' : 'fail', checks };
+  return { checked_at: new Date().toISOString(), server: `${o.server}:${o.port}`, profile: o.profile || null,
+    reference: o.reference ? `${o.reference.server}:${o.reference.port}` : null, status: checks.every(c => c.ok) ? 'pass' : 'fail', checks, skipped };
+}
+
+// options - the run() options of a command line
+function options(argv) {
+  const arg = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : d; };
+  const controls = argv.flatMap((a, i) => a === '--control' ? [argv[i + 1]] : []);
+  // the reference proves that a sample exists; "none" turns that off (then a dead
+  // sample can pass as blocked, the result says reference: null)
+  const refArg = arg('--reference', '1.1.1.1');
+  const reference = refArg === 'none' ? null : { server: refArg.replace(/:\d+$/, ''), port: Number((refArg.match(/:(\d+)$/) || [])[1] || 53) };
+  return {
+    reference, profile: arg('--profile') || undefined,
+    server: arg('--server', '127.0.0.1'), port: Number(arg('--port', 53)), timeoutMs: Number(arg('--timeout-ms', 2000)),
+    samples: Number(arg('--samples', 5)), lists: path.resolve(arg('--lists', path.join(root, 'lists'))),
+    ...(controls.length ? { controls } : {}),
+  };
 }
 
 async function main(argv = process.argv.slice(2)) {
   const arg = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : d; };
-  const controls = argv.flatMap((a, i) => a === '--control' ? [argv[i + 1]] : []);
-  const res = await run({
-    server: arg('--server', '127.0.0.1'), port: Number(arg('--port', 53)), timeoutMs: Number(arg('--timeout-ms', 2000)),
-    samples: Number(arg('--samples', 5)), lists: path.resolve(arg('--lists', path.join(root, 'lists'))),
-    ...(controls.length ? { controls } : {}),
-  });
+  const res = await run(options(argv));
+  for (const x of res.skipped) console.log(`- skipped   ${x.name}: reference ${x.reference} (does not exist upstream, proves nothing)`);
   for (const c of res.checks) console.log(`${c.ok ? '✓' : '✗'} ${c.expect.padEnd(11)} ${c.type.padEnd(4)} ${c.name} -> ${c.rcode} ${c.addresses.join(' ')}`);
   console.log(`DNS functional test: ${res.status.toUpperCase()} (${res.server})`);
   const out = arg('--out');
@@ -140,5 +195,5 @@ async function main(argv = process.argv.slice(2)) {
   return res.status === 'pass' ? 0 : 1;
 }
 
-module.exports = { buildQuery, parseResponse, classify, samples, run, main };
+module.exports = { buildQuery, parseResponse, classify, samples, verifiedSamples, options, run, main };
 if (require.main === module) main().then(c => process.exit(c), e => { console.error(e.message); process.exit(2); });
