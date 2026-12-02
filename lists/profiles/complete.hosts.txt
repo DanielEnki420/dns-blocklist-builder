@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-01
-# Domains: 2307
+# Generated: 2026-12-02
+# Domains: 2332
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -835,6 +835,7 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
+0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
@@ -843,6 +844,7 @@
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
+0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
@@ -937,6 +939,7 @@
 0.0.0.0 banners.thomsonlocal.com
 0.0.0.0 baolongwes.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 baritoneclient.net
+0.0.0.0 baxleri.shop
 0.0.0.0 bd1lnn.top
 0.0.0.0 bdv.bidvertiser.com
 0.0.0.0 be7bnq.cfd
@@ -1007,6 +1010,7 @@
 0.0.0.0 c.trkn.it
 0.0.0.0 c3headlines.com
 0.0.0.0 cambodiatouristservice.com
+0.0.0.0 cariegabbe.cyou
 0.0.0.0 carvecakes.com
 0.0.0.0 casalemedia.com
 0.0.0.0 casapepepuertosherry.es
@@ -1048,6 +1052,7 @@
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
 0.0.0.0 chiptune.com
+0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chuguadventures.co.tz
 0.0.0.0 churchinmanila.org
 0.0.0.0 churchmilitant.com
@@ -1201,6 +1206,7 @@
 0.0.0.0 download2.huduntech.com
 0.0.0.0 dpdlocali-njw.bond
 0.0.0.0 draft-loop.com
+0.0.0.0 dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
 0.0.0.0 driverupdate.net
@@ -1289,6 +1295,7 @@
 0.0.0.0 filerit.com
 0.0.0.0 files.trade4rex.com
 0.0.0.0 findcommerce.com
+0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
@@ -1514,10 +1521,12 @@
 0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kral.shaderzone.org
+0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
 0.0.0.0 krxd.net
 0.0.0.0 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 kuphela.com.mx
+0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kyramelindaphotography.com
 0.0.0.0 kzcixk.com
 0.0.0.0 lake-90.com
@@ -1555,6 +1564,7 @@
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 lotame.com
+0.0.0.0 loyalvestwardship.net
 0.0.0.0 luckyorange.com
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
@@ -1575,6 +1585,8 @@
 0.0.0.0 makemewin.club
 0.0.0.0 malceramika.mom
 0.0.0.0 malupieng.com.br
+0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
+0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 mandarin.net.au
 0.0.0.0 maple30.com
 0.0.0.0 marketingsolutions.yahoo.com
@@ -1623,6 +1635,7 @@
 0.0.0.0 monkeyapes.com
 0.0.0.0 motionspots.com
 0.0.0.0 mrkhalednasr.com
+0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 muledo.com
 0.0.0.0 multipolar-magazin.de
 0.0.0.0 muniebiz.com
@@ -1738,6 +1751,7 @@
 0.0.0.0 pelamconte.store
 0.0.0.0 pelletgroup48.com
 0.0.0.0 pemsrv.com
+0.0.0.0 penky.shop
 0.0.0.0 pennyweb.com
 0.0.0.0 pensiotrade.com
 0.0.0.0 people.cn
@@ -1764,6 +1778,7 @@
 0.0.0.0 plissumap.site
 0.0.0.0 pocketfaucet.com
 0.0.0.0 pocustrack.com
+0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
 0.0.0.0 poland-corepay4.eu.cc
@@ -1782,6 +1797,7 @@
 0.0.0.0 prepareforchange.net
 0.0.0.0 prepperwebsite.com
 0.0.0.0 prepstarcenter.com
+0.0.0.0 previo-app.com
 0.0.0.0 pricklydebt.com
 0.0.0.0 prim-clients.com
 0.0.0.0 primetime.net
@@ -1799,6 +1815,7 @@
 0.0.0.0 proximusai.live
 0.0.0.0 pt.minghui.org
 0.0.0.0 ptwkoitwba.shop
+0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -1909,6 +1926,7 @@
 0.0.0.0 saf-oil.ru
 0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 0.0.0.0 safeifm.com
+0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sail91.com
 0.0.0.0 sakabet671.com
 0.0.0.0 sale1.astuysep.shop
@@ -1961,6 +1979,7 @@
 0.0.0.0 sixthtone.com
 0.0.0.0 sizmek.com
 0.0.0.0 sk-comtel.com
+0.0.0.0 skellig-capithorn.net
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblockrpc.com
 0.0.0.0 slavyangrad.org
@@ -2010,6 +2029,7 @@
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 stakato.mom
 0.0.0.0 stalkerzone.org
+0.0.0.0 standardsformentoring.com
 0.0.0.0 star.zcnet.net
 0.0.0.0 starcountry.net
 0.0.0.0 stardexnexovumlydynamics.com
@@ -2035,6 +2055,7 @@
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
 0.0.0.0 suiloprke.site
+0.0.0.0 supenshophot.shop
 0.0.0.0 supertop100.com
 0.0.0.0 support.clz.kr
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
@@ -2083,6 +2104,7 @@
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
 0.0.0.0 texedlzxrs.help
+0.0.0.0 texedxqvnp.icu
 0.0.0.0 texefplnrh.help
 0.0.0.0 texemxxoxs.click
 0.0.0.0 the-news-spy.com
@@ -2113,6 +2135,7 @@
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
 0.0.0.0 todenk.com.cn
+0.0.0.0 toolseo-dpx238fmrult.edgeone.dev
 0.0.0.0 toolshare.com.tr
 0.0.0.0 top.mail.ru
 0.0.0.0 top8onlinegame.com
@@ -2159,6 +2182,7 @@
 0.0.0.0 uenti.cfd
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ugg-eur.com
+0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
 0.0.0.0 umutlukoop.com
@@ -2183,6 +2207,7 @@
 0.0.0.0 urbanpro.mycpanel.rs
 0.0.0.0 utparral.edu.mx
 0.0.0.0 uu.v2raynapps.com.cn
+0.0.0.0 uyotrasel.click
 0.0.0.0 v120733.dpvps.com.au
 0.0.0.0 vaccinationinformationnetwork.com
 0.0.0.0 vaccine-injury.info

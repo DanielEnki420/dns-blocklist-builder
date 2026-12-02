@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-01
-# Domains: 1045
+# Generated: 2026-12-02
+# Domains: 1070
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -725,6 +725,7 @@
 0.0.0.0 ai-bot-iplex.com
 0.0.0.0 aiutrassis.cyou
 0.0.0.0 alabamacu.dev
+0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
@@ -732,6 +733,7 @@
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
+0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
@@ -770,6 +772,7 @@
 0.0.0.0 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link
 0.0.0.0 ballmos-versions.firebaseapp.com
 0.0.0.0 banglatigers.ae
+0.0.0.0 baxleri.shop
 0.0.0.0 bd1lnn.top
 0.0.0.0 be7bnq.cfd
 0.0.0.0 becudgelledooecholalic.info
@@ -788,6 +791,8 @@
 0.0.0.0 booking.prearrival-guest-reg.com
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 btc-sincello.live
+0.0.0.0 cariegabbe.cyou
+0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 cmd-autenticar-govpt.online
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 conexionfuturo.com
@@ -804,6 +809,7 @@
 0.0.0.0 dlairevoi.net
 0.0.0.0 doriomavuel.info
 0.0.0.0 dpdlocali-njw.bond
+0.0.0.0 dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
@@ -818,6 +824,7 @@
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 faamwinstiek.net
 0.0.0.0 fd1c90.lovessparkle.com
+0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
@@ -867,6 +874,8 @@
 0.0.0.0 kalvexi.shop
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 kowalewskaph.mom
+0.0.0.0 krenvuzo.shop
+0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kyramelindaphotography.com
 0.0.0.0 kzcixk.com
 0.0.0.0 larg-profitarian.pro
@@ -877,16 +886,20 @@
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
 0.0.0.0 loginacstrasbourgfriprofil1cauthorize1executione1s10.weebly.com
 0.0.0.0 logromandatoro.com
+0.0.0.0 loyalvestwardship.net
 0.0.0.0 lumperaigto.xyz
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
 0.0.0.0 mahlazkikadyalo.blogspot.com
 0.0.0.0 malceramika.mom
+0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
+0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 meligimpel.cyou
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moja-paczka.fieoia.icu
+0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mx-flow.de
 0.0.0.0 netflix.gr.com
 0.0.0.0 neustrade.com
@@ -922,6 +935,7 @@
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
 0.0.0.0 pelletgroup48.com
+0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 phaslevel.site
@@ -931,14 +945,17 @@
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 plissumap.site
+0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 poland-corepay4.eu.cc
+0.0.0.0 previo-app.com
 0.0.0.0 prim-clients.com
 0.0.0.0 primewayfu.mobi
 0.0.0.0 profit-edge.com
 0.0.0.0 proptwisters.org
 0.0.0.0 proximusai.live
 0.0.0.0 ptwkoitwba.shop
+0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -956,6 +973,7 @@
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 ruvnari.cc
 0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
+0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sakabet671.com
 0.0.0.0 sale1.astuysep.shop
 0.0.0.0 sanitatesse.com
@@ -965,6 +983,7 @@
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 simoningag.store
+0.0.0.0 skellig-capithorn.net
 0.0.0.0 smilingdead.com
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 social-need-439234.framer.app
@@ -975,11 +994,13 @@
 0.0.0.0 speaknoevilsnl2.blogspot.com
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 stakato.mom
+0.0.0.0 standardsformentoring.com
 0.0.0.0 stardexnexovumlydynamics.com
 0.0.0.0 starkkapholm.com
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 studioswit.live
 0.0.0.0 suiloprke.site
+0.0.0.0 supenshophot.shop
 0.0.0.0 surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev
 0.0.0.0 swattlucre.cyou
 0.0.0.0 switchhubapp.click
@@ -997,10 +1018,12 @@
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
 0.0.0.0 texedlzxrs.help
+0.0.0.0 texedxqvnp.icu
 0.0.0.0 texefplnrh.help
 0.0.0.0 texemxxoxs.click
 0.0.0.0 the-news-spy.com
 0.0.0.0 thrivecapitalbase.com
+0.0.0.0 toolseo-dpx238fmrult.edgeone.dev
 0.0.0.0 topperformancetc.info
 0.0.0.0 totallybrazenmassage.com
 0.0.0.0 touesquestiondossier.web.app
@@ -1012,9 +1035,11 @@
 0.0.0.0 udarvenek.com
 0.0.0.0 uenti.cfd
 0.0.0.0 ugg-eur.com
+0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unukcy.digital
 0.0.0.0 uphold-en.zapier.app
+0.0.0.0 uyotrasel.click
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net

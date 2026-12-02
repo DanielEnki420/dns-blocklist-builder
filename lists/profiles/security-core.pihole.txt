@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-01
-# Domains: 1638
+# Generated: 2026-12-02
+# Domains: 1663
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -748,6 +748,7 @@ aiutrassis.cyou
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
+aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
@@ -756,6 +757,7 @@ alebilet.pl91zx726nu.cyou
 alineeleuterio.com.br
 allegro.01201290.beauty
 allegro.1200h8h.click
+allegro.123990h45-45.casa
 allegro.309238h75.shop
 allegro.85818521.click
 allegro.click-aukcja1832.lol
@@ -821,6 +823,7 @@ bamautzky.de
 banglatigers.ae
 baolongwes.oss-ap-southeast-1.aliyuncs.com
 baritoneclient.net
+baxleri.shop
 bd1lnn.top
 be7bnq.cfd
 beak.in
@@ -867,6 +870,7 @@ btc-sincello.live
 bundle.kpzip.com
 bvmatqnam.com.vn
 cambodiatouristservice.com
+cariegabbe.cyou
 casapepepuertosherry.es
 casasmediterraneas.com
 cat.dashabi.in
@@ -891,6 +895,7 @@ checkfivem.com
 checkinidadd.com
 chenwangqiao.com
 chiptune.com
+chocolate-ilove.sbs
 chuguadventures.co.tz
 churchinmanila.org
 cl.ssouy.com
@@ -980,6 +985,7 @@ download.tg1101.com
 download2.huduntech.com
 dpdlocali-njw.bond
 draft-loop.com
+dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 dreamwatchevent.com
 drgenov.com
 driverupdate.net
@@ -1023,6 +1029,7 @@ file.blackint3.com
 file.uhsea.com
 filerit.com
 files.trade4rex.com
+finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
 finmanage.live
@@ -1165,9 +1172,11 @@ kowalewskaph.mom
 kplks.hypstok.info
 kplkss.hypstok.info
 kral.shaderzone.org
+krenvuzo.shop
 kreuz-halbmeil.de
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 kuphela.com.mx
+kuvrothelx-ai.live
 kyramelindaphotography.com
 kzcixk.com
 lake-90.com
@@ -1189,6 +1198,7 @@ loginacstrasbourgfriprofil1cauthorize1executione1s10.weebly.com
 logromandatoro.com
 lomejordesalamanca.es
 londonairportstransfer.co.uk
+loyalvestwardship.net
 luizmatoso.com.br
 lumacrea.com
 luminouspower.com.pk
@@ -1205,6 +1215,8 @@ maidforyou1985.com
 makemewin.club
 malceramika.mom
 malupieng.com.br
+managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
+managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 mandarin.net.au
 maple30.com
 matlabworks.com
@@ -1232,6 +1244,7 @@ mogimall.com
 moja-paczka.fieoia.icu
 moniquejhingon.com
 mrkhalednasr.com
+msgvpop.wixsite.com
 muledo.com
 muniebiz.com
 munihuacho.gob.pe
@@ -1304,6 +1317,7 @@ pduyor.shop
 peakvestholt.live
 pelamconte.store
 pelletgroup48.com
+penky.shop
 pensiotrade.com
 perfumeria.vftewfsdfescdsanharen-nl.sbs
 pfatrivandrum.org
@@ -1317,6 +1331,7 @@ pl-glurvextopinai.net
 pl-oferta9182837428923712673281.lat
 plain-wnam-prod-public.komododecks.com
 plissumap.site
+podatki-htm.poldsr.com
 podslyszanezparapetuobokpiekarninowej.pro
 pointtohealth.com
 poland-corepay4.eu.cc
@@ -1327,6 +1342,7 @@ post-49.com
 postelnini.mk
 preciosasjoyitas.com.mx
 prepstarcenter.com
+previo-app.com
 prim-clients.com
 primewayfu.mobi
 procuratio.nu
@@ -1337,6 +1353,7 @@ projetodegente.com
 proptwisters.org
 proximusai.live
 ptwkoitwba.shop
+pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -1393,6 +1410,7 @@ s6k.hypstock.info
 saf-oil.ru
 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 safeifm.com
+safeworkplacewebsite.pages.dev
 sail91.com
 sakabet671.com
 sale1.astuysep.shop
@@ -1430,6 +1448,7 @@ simoningag.store
 site.hfgjjkrewjk.com
 site.jiancai008.com
 sk-comtel.com
+skellig-capithorn.net
 skyblockaddons.org
 skyblockrpc.com
 smartermail.host
@@ -1460,6 +1479,7 @@ srsorvete.com.br
 stacysublett.com
 staerkvaekstelse.net
 stakato.mom
+standardsformentoring.com
 star.zcnet.net
 starcountry.net
 stardexnexovumlydynamics.com
@@ -1476,6 +1496,7 @@ studioswit.live
 sugarfreedcup.co.za
 sugarfreedcupcake.co.za
 suiloprke.site
+supenshophot.shop
 support.clz.kr
 surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev
 sutterpoint.com
@@ -1509,6 +1530,7 @@ test.peperoncinochepassione.it
 tewznvqlka.shop
 texebzplav.shop
 texedlzxrs.help
+texedxqvnp.icu
 texefplnrh.help
 texemxxoxs.click
 the-news-spy.com
@@ -1521,6 +1543,7 @@ tiacreation.club
 tm-women.ca
 tmcksa.com
 todenk.com.cn
+toolseo-dpx238fmrult.edgeone.dev
 toolshare.com.tr
 top8onlinegame.com
 topperformancetc.info
@@ -1544,6 +1567,7 @@ txt.fixlow.shop
 udarvenek.com
 uenti.cfd
 ugg-eur.com
+uk-aldi.glimmerthicket.shop
 umutlukoop.com
 uni.site.je
 uniblue.com
@@ -1559,6 +1583,7 @@ uphold-en.zapier.app
 urbanpro.mycpanel.rs
 utparral.edu.mx
 uu.v2raynapps.com.cn
+uyotrasel.click
 v120733.dpvps.com.au
 vaibhavtripathi.in
 valenzaalpha-aiv.org

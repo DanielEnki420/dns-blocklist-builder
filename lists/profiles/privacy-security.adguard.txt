@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
-# Generated: 2026-12-01
-# Domains: 1999
+# Generated: 2026-12-02
+# Domains: 2024
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -827,6 +827,7 @@
 ||alabamacu.dev^
 ||alarmline.com.br^
 ||alaseeldates.com^
+||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
@@ -835,6 +836,7 @@
 ||alineeleuterio.com.br^
 ||allegro.01201290.beauty^
 ||allegro.1200h8h.click^
+||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
@@ -918,6 +920,7 @@
 ||banners.thomsonlocal.com^
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baritoneclient.net^
+||baxleri.shop^
 ||bd1lnn.top^
 ||bdv.bidvertiser.com^
 ||be7bnq.cfd^
@@ -983,6 +986,7 @@
 ||bvmatqnam.com.vn^
 ||c.trkn.it^
 ||cambodiatouristservice.com^
+||cariegabbe.cyou^
 ||carvecakes.com^
 ||casalemedia.com^
 ||casapepepuertosherry.es^
@@ -1014,6 +1018,7 @@
 ||checkinidadd.com^
 ||chenwangqiao.com^
 ||chiptune.com^
+||chocolate-ilove.sbs^
 ||chuguadventures.co.tz^
 ||churchinmanila.org^
 ||cjlog.com^
@@ -1133,6 +1138,7 @@
 ||download2.huduntech.com^
 ||dpdlocali-njw.bond^
 ||draft-loop.com^
+||dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev^
 ||dreamwatchevent.com^
 ||drgenov.com^
 ||driverupdate.net^
@@ -1192,6 +1198,7 @@
 ||filerit.com^
 ||files.trade4rex.com^
 ||findcommerce.com^
+||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
@@ -1374,10 +1381,12 @@
 ||kplks.hypstok.info^
 ||kplkss.hypstok.info^
 ||kral.shaderzone.org^
+||krenvuzo.shop^
 ||kreuz-halbmeil.de^
 ||krxd.net^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuphela.com.mx^
+||kuvrothelx-ai.live^
 ||kyramelindaphotography.com^
 ||kzcixk.com^
 ||lake-90.com^
@@ -1410,6 +1419,7 @@
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
 ||lotame.com^
+||loyalvestwardship.net^
 ||luckyorange.com^
 ||luizmatoso.com.br^
 ||lumacrea.com^
@@ -1429,6 +1439,8 @@
 ||makemewin.club^
 ||malceramika.mom^
 ||malupieng.com.br^
+||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
+||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
 ||mandarin.net.au^
 ||maple30.com^
 ||marketingsolutions.yahoo.com^
@@ -1472,6 +1484,7 @@
 ||monkeyapes.com^
 ||motionspots.com^
 ||mrkhalednasr.com^
+||msgvpop.wixsite.com^
 ||muledo.com^
 ||muniebiz.com^
 ||munihuacho.gob.pe^
@@ -1561,6 +1574,7 @@
 ||pelamconte.store^
 ||pelletgroup48.com^
 ||pemsrv.com^
+||penky.shop^
 ||pennyweb.com^
 ||pensiotrade.com^
 ||percentmobile.com^
@@ -1581,6 +1595,7 @@
 ||plissumap.site^
 ||pocketfaucet.com^
 ||pocustrack.com^
+||podatki-htm.poldsr.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||pointtohealth.com^
 ||poland-corepay4.eu.cc^
@@ -1594,6 +1609,7 @@
 ||prchecker.info^
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
+||previo-app.com^
 ||pricklydebt.com^
 ||prim-clients.com^
 ||primetime.net^
@@ -1609,6 +1625,7 @@
 ||proptwisters.org^
 ||proximusai.live^
 ||ptwkoitwba.shop^
+||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
@@ -1679,6 +1696,7 @@
 ||saf-oil.ru^
 ||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
 ||safeifm.com^
+||safeworkplacewebsite.pages.dev^
 ||sail91.com^
 ||sakabet671.com^
 ||sale1.astuysep.shop^
@@ -1727,6 +1745,7 @@
 ||site.jiancai008.com^
 ||sizmek.com^
 ||sk-comtel.com^
+||skellig-capithorn.net^
 ||skyblockaddons.org^
 ||skyblockrpc.com^
 ||smart-data-systems.com^
@@ -1767,6 +1786,7 @@
 ||stacysublett.com^
 ||staerkvaekstelse.net^
 ||stakato.mom^
+||standardsformentoring.com^
 ||star.zcnet.net^
 ||starcountry.net^
 ||stardexnexovumlydynamics.com^
@@ -1788,6 +1808,7 @@
 ||sugarfreedcup.co.za^
 ||sugarfreedcupcake.co.za^
 ||suiloprke.site^
+||supenshophot.shop^
 ||supertop100.com^
 ||support.clz.kr^
 ||surveygizmobeacon.s3.amazonaws.com^
@@ -1830,6 +1851,7 @@
 ||tewznvqlka.shop^
 ||texebzplav.shop^
 ||texedlzxrs.help^
+||texedxqvnp.icu^
 ||texefplnrh.help^
 ||texemxxoxs.click^
 ||the-news-spy.com^
@@ -1846,6 +1868,7 @@
 ||tm-women.ca^
 ||tmcksa.com^
 ||todenk.com.cn^
+||toolseo-dpx238fmrult.edgeone.dev^
 ||toolshare.com.tr^
 ||top.mail.ru^
 ||top8onlinegame.com^
@@ -1884,6 +1907,7 @@
 ||udarvenek.com^
 ||uenti.cfd^
 ||ugg-eur.com^
+||uk-aldi.glimmerthicket.shop^
 ||umutlukoop.com^
 ||undertone.com^
 ||uni.site.je^
@@ -1902,6 +1926,7 @@
 ||urbanpro.mycpanel.rs^
 ||utparral.edu.mx^
 ||uu.v2raynapps.com.cn^
+||uyotrasel.click^
 ||v120733.dpvps.com.au^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^

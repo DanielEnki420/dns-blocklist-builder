@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-01
-# Domains: 1045
+# Generated: 2026-12-02
+# Domains: 1070
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -725,6 +725,7 @@
 ||ai-bot-iplex.com^
 ||aiutrassis.cyou^
 ||alabamacu.dev^
+||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
@@ -732,6 +733,7 @@
 ||alebilet.pl91zx726nu.cyou^
 ||allegro.01201290.beauty^
 ||allegro.1200h8h.click^
+||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
@@ -770,6 +772,7 @@
 ||bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link^
 ||ballmos-versions.firebaseapp.com^
 ||banglatigers.ae^
+||baxleri.shop^
 ||bd1lnn.top^
 ||be7bnq.cfd^
 ||becudgelledooecholalic.info^
@@ -788,6 +791,8 @@
 ||booking.prearrival-guest-reg.com^
 ||bostonrelocationcenter.com^
 ||btc-sincello.live^
+||cariegabbe.cyou^
+||chocolate-ilove.sbs^
 ||cmd-autenticar-govpt.online^
 ||coassistingvaxxnadates.info^
 ||conexionfuturo.com^
@@ -804,6 +809,7 @@
 ||dlairevoi.net^
 ||doriomavuel.info^
 ||dpdlocali-njw.bond^
+||dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev^
 ||drpbxlgn92q.alert-notifications.app^
 ||duranepoli.pro^
 ||dynamictrevion.digital^
@@ -818,6 +824,7 @@
 ||extensionscoinbaisus.wixstudio.com^
 ||faamwinstiek.net^
 ||fd1c90.lovessparkle.com^
+||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
@@ -867,6 +874,8 @@
 ||kalvexi.shop^
 ||kelvaroqzindarel.com^
 ||kowalewskaph.mom^
+||krenvuzo.shop^
+||kuvrothelx-ai.live^
 ||kyramelindaphotography.com^
 ||kzcixk.com^
 ||larg-profitarian.pro^
@@ -877,16 +886,20 @@
 ||lnp05tpo15ka-yavi8.nc9pel.sbs^
 ||loginacstrasbourgfriprofil1cauthorize1executione1s10.weebly.com^
 ||logromandatoro.com^
+||loyalvestwardship.net^
 ||lumperaigto.xyz^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
 ||mahlazkikadyalo.blogspot.com^
 ||malceramika.mom^
+||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
+||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
 ||meligimpel.cyou^
 ||metafb-jhyeins.firebaseapp.com^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||mof-gov.web.app^
 ||moja-paczka.fieoia.icu^
+||msgvpop.wixsite.com^
 ||mx-flow.de^
 ||netflix.gr.com^
 ||neustrade.com^
@@ -922,6 +935,7 @@
 ||peakvestholt.live^
 ||pelamconte.store^
 ||pelletgroup48.com^
+||penky.shop^
 ||pensiotrade.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
 ||phaslevel.site^
@@ -931,14 +945,17 @@
 ||pl-glurvextopinai.net^
 ||pl-oferta9182837428923712673281.lat^
 ||plissumap.site^
+||podatki-htm.poldsr.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
+||previo-app.com^
 ||prim-clients.com^
 ||primewayfu.mobi^
 ||profit-edge.com^
 ||proptwisters.org^
 ||proximusai.live^
 ||ptwkoitwba.shop^
+||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
@@ -956,6 +973,7 @@
 ||rovemarketing-de.com^
 ||ruvnari.cc^
 ||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
+||safeworkplacewebsite.pages.dev^
 ||sakabet671.com^
 ||sale1.astuysep.shop^
 ||sanitatesse.com^
@@ -965,6 +983,7 @@
 ||sensacijapolsk.site^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||simoningag.store^
+||skellig-capithorn.net^
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||social-need-439234.framer.app^
@@ -975,11 +994,13 @@
 ||speaknoevilsnl2.blogspot.com^
 ||staerkvaekstelse.net^
 ||stakato.mom^
+||standardsformentoring.com^
 ||stardexnexovumlydynamics.com^
 ||starkkapholm.com^
 ||stellar-cannoli-26c75a.netlify.app^
 ||studioswit.live^
 ||suiloprke.site^
+||supenshophot.shop^
 ||surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev^
 ||swattlucre.cyou^
 ||switchhubapp.click^
@@ -997,10 +1018,12 @@
 ||tewznvqlka.shop^
 ||texebzplav.shop^
 ||texedlzxrs.help^
+||texedxqvnp.icu^
 ||texefplnrh.help^
 ||texemxxoxs.click^
 ||the-news-spy.com^
 ||thrivecapitalbase.com^
+||toolseo-dpx238fmrult.edgeone.dev^
 ||topperformancetc.info^
 ||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
@@ -1012,9 +1035,11 @@
 ||udarvenek.com^
 ||uenti.cfd^
 ||ugg-eur.com^
+||uk-aldi.glimmerthicket.shop^
 ||unionterriensemble.web.app^
 ||unukcy.digital^
 ||uphold-en.zapier.app^
+||uyotrasel.click^
 ||valenzaalpha-aiv.org^
 ||vasterendesse.com^
 ||vastruilaardschap.net^

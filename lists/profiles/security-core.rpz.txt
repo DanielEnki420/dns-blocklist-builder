@@ -3,13 +3,13 @@
 ; Profile: security-core
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-01
-; Domains: 1638
+; Generated: 2026-12-02
+; Domains: 1663
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796154996 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796224149 86400 900 2592000 7200
 @ IN NS localhost.
 0-230-23.rest CNAME .
 *.0-230-23.rest CNAME .
@@ -1491,6 +1491,8 @@ alarmline.com.br CNAME .
 *.alarmline.com.br CNAME .
 alaseeldates.com CNAME .
 *.alaseeldates.com CNAME .
+aldieu.celvionselect.shop CNAME .
+*.aldieu.celvionselect.shop CNAME .
 aldieu.primemoon.shop CNAME .
 *.aldieu.primemoon.shop CNAME .
 aldiuk.ultimateaphid.shop CNAME .
@@ -1507,6 +1509,8 @@ allegro.01201290.beauty CNAME .
 *.allegro.01201290.beauty CNAME .
 allegro.1200h8h.click CNAME .
 *.allegro.1200h8h.click CNAME .
+allegro.123990h45-45.casa CNAME .
+*.allegro.123990h45-45.casa CNAME .
 allegro.309238h75.shop CNAME .
 *.allegro.309238h75.shop CNAME .
 allegro.85818521.click CNAME .
@@ -1637,6 +1641,8 @@ baolongwes.oss-ap-southeast-1.aliyuncs.com CNAME .
 *.baolongwes.oss-ap-southeast-1.aliyuncs.com CNAME .
 baritoneclient.net CNAME .
 *.baritoneclient.net CNAME .
+baxleri.shop CNAME .
+*.baxleri.shop CNAME .
 bd1lnn.top CNAME .
 *.bd1lnn.top CNAME .
 be7bnq.cfd CNAME .
@@ -1729,6 +1735,8 @@ bvmatqnam.com.vn CNAME .
 *.bvmatqnam.com.vn CNAME .
 cambodiatouristservice.com CNAME .
 *.cambodiatouristservice.com CNAME .
+cariegabbe.cyou CNAME .
+*.cariegabbe.cyou CNAME .
 casapepepuertosherry.es CNAME .
 *.casapepepuertosherry.es CNAME .
 casasmediterraneas.com CNAME .
@@ -1777,6 +1785,8 @@ chenwangqiao.com CNAME .
 *.chenwangqiao.com CNAME .
 chiptune.com CNAME .
 *.chiptune.com CNAME .
+chocolate-ilove.sbs CNAME .
+*.chocolate-ilove.sbs CNAME .
 chuguadventures.co.tz CNAME .
 *.chuguadventures.co.tz CNAME .
 churchinmanila.org CNAME .
@@ -1955,6 +1965,8 @@ dpdlocali-njw.bond CNAME .
 *.dpdlocali-njw.bond CNAME .
 draft-loop.com CNAME .
 *.draft-loop.com CNAME .
+dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev CNAME .
+*.dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev CNAME .
 dreamwatchevent.com CNAME .
 *.dreamwatchevent.com CNAME .
 drgenov.com CNAME .
@@ -2041,6 +2053,8 @@ filerit.com CNAME .
 *.filerit.com CNAME .
 files.trade4rex.com CNAME .
 *.files.trade4rex.com CNAME .
+finlab3-voluptatem34.com CNAME .
+*.finlab3-voluptatem34.com CNAME .
 finlab4-eligendi70.sbs CNAME .
 *.finlab4-eligendi70.sbs CNAME .
 finlab9-provident49.sbs CNAME .
@@ -2325,12 +2339,16 @@ kplkss.hypstok.info CNAME .
 *.kplkss.hypstok.info CNAME .
 kral.shaderzone.org CNAME .
 *.kral.shaderzone.org CNAME .
+krenvuzo.shop CNAME .
+*.krenvuzo.shop CNAME .
 kreuz-halbmeil.de CNAME .
 *.kreuz-halbmeil.de CNAME .
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com CNAME .
 *.kuakuawenjian.oss-cn-hangzhou.aliyuncs.com CNAME .
 kuphela.com.mx CNAME .
 *.kuphela.com.mx CNAME .
+kuvrothelx-ai.live CNAME .
+*.kuvrothelx-ai.live CNAME .
 kyramelindaphotography.com CNAME .
 *.kyramelindaphotography.com CNAME .
 kzcixk.com CNAME .
@@ -2373,6 +2391,8 @@ lomejordesalamanca.es CNAME .
 *.lomejordesalamanca.es CNAME .
 londonairportstransfer.co.uk CNAME .
 *.londonairportstransfer.co.uk CNAME .
+loyalvestwardship.net CNAME .
+*.loyalvestwardship.net CNAME .
 luizmatoso.com.br CNAME .
 *.luizmatoso.com.br CNAME .
 lumacrea.com CNAME .
@@ -2405,6 +2425,10 @@ malceramika.mom CNAME .
 *.malceramika.mom CNAME .
 malupieng.com.br CNAME .
 *.malupieng.com.br CNAME .
+managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd CNAME .
+*.managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd CNAME .
+managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev CNAME .
+*.managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev CNAME .
 mandarin.net.au CNAME .
 *.mandarin.net.au CNAME .
 maple30.com CNAME .
@@ -2459,6 +2483,8 @@ moniquejhingon.com CNAME .
 *.moniquejhingon.com CNAME .
 mrkhalednasr.com CNAME .
 *.mrkhalednasr.com CNAME .
+msgvpop.wixsite.com CNAME .
+*.msgvpop.wixsite.com CNAME .
 muledo.com CNAME .
 *.muledo.com CNAME .
 muniebiz.com CNAME .
@@ -2603,6 +2629,8 @@ pelamconte.store CNAME .
 *.pelamconte.store CNAME .
 pelletgroup48.com CNAME .
 *.pelletgroup48.com CNAME .
+penky.shop CNAME .
+*.penky.shop CNAME .
 pensiotrade.com CNAME .
 *.pensiotrade.com CNAME .
 perfumeria.vftewfsdfescdsanharen-nl.sbs CNAME .
@@ -2629,6 +2657,8 @@ plain-wnam-prod-public.komododecks.com CNAME .
 *.plain-wnam-prod-public.komododecks.com CNAME .
 plissumap.site CNAME .
 *.plissumap.site CNAME .
+podatki-htm.poldsr.com CNAME .
+*.podatki-htm.poldsr.com CNAME .
 podslyszanezparapetuobokpiekarninowej.pro CNAME .
 *.podslyszanezparapetuobokpiekarninowej.pro CNAME .
 pointtohealth.com CNAME .
@@ -2649,6 +2679,8 @@ preciosasjoyitas.com.mx CNAME .
 *.preciosasjoyitas.com.mx CNAME .
 prepstarcenter.com CNAME .
 *.prepstarcenter.com CNAME .
+previo-app.com CNAME .
+*.previo-app.com CNAME .
 prim-clients.com CNAME .
 *.prim-clients.com CNAME .
 primewayfu.mobi CNAME .
@@ -2669,6 +2701,8 @@ proximusai.live CNAME .
 *.proximusai.live CNAME .
 ptwkoitwba.shop CNAME .
 *.ptwkoitwba.shop CNAME .
+pub-0a634125d0bc49c4b256782bbc553fae.r2.dev CNAME .
+*.pub-0a634125d0bc49c4b256782bbc553fae.r2.dev CNAME .
 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev CNAME .
 *.pub-149d4d9c6d584b858c08016d778c9c30.r2.dev CNAME .
 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev CNAME .
@@ -2781,6 +2815,8 @@ safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev CNAME .
 *.safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev CNAME .
 safeifm.com CNAME .
 *.safeifm.com CNAME .
+safeworkplacewebsite.pages.dev CNAME .
+*.safeworkplacewebsite.pages.dev CNAME .
 sail91.com CNAME .
 *.sail91.com CNAME .
 sakabet671.com CNAME .
@@ -2855,6 +2891,8 @@ site.jiancai008.com CNAME .
 *.site.jiancai008.com CNAME .
 sk-comtel.com CNAME .
 *.sk-comtel.com CNAME .
+skellig-capithorn.net CNAME .
+*.skellig-capithorn.net CNAME .
 skyblockaddons.org CNAME .
 *.skyblockaddons.org CNAME .
 skyblockrpc.com CNAME .
@@ -2915,6 +2953,8 @@ staerkvaekstelse.net CNAME .
 *.staerkvaekstelse.net CNAME .
 stakato.mom CNAME .
 *.stakato.mom CNAME .
+standardsformentoring.com CNAME .
+*.standardsformentoring.com CNAME .
 star.zcnet.net CNAME .
 *.star.zcnet.net CNAME .
 starcountry.net CNAME .
@@ -2947,6 +2987,8 @@ sugarfreedcupcake.co.za CNAME .
 *.sugarfreedcupcake.co.za CNAME .
 suiloprke.site CNAME .
 *.suiloprke.site CNAME .
+supenshophot.shop CNAME .
+*.supenshophot.shop CNAME .
 support.clz.kr CNAME .
 *.support.clz.kr CNAME .
 surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev CNAME .
@@ -3013,6 +3055,8 @@ texebzplav.shop CNAME .
 *.texebzplav.shop CNAME .
 texedlzxrs.help CNAME .
 *.texedlzxrs.help CNAME .
+texedxqvnp.icu CNAME .
+*.texedxqvnp.icu CNAME .
 texefplnrh.help CNAME .
 *.texefplnrh.help CNAME .
 texemxxoxs.click CNAME .
@@ -3037,6 +3081,8 @@ tmcksa.com CNAME .
 *.tmcksa.com CNAME .
 todenk.com.cn CNAME .
 *.todenk.com.cn CNAME .
+toolseo-dpx238fmrult.edgeone.dev CNAME .
+*.toolseo-dpx238fmrult.edgeone.dev CNAME .
 toolshare.com.tr CNAME .
 *.toolshare.com.tr CNAME .
 top8onlinegame.com CNAME .
@@ -3083,6 +3129,8 @@ uenti.cfd CNAME .
 *.uenti.cfd CNAME .
 ugg-eur.com CNAME .
 *.ugg-eur.com CNAME .
+uk-aldi.glimmerthicket.shop CNAME .
+*.uk-aldi.glimmerthicket.shop CNAME .
 umutlukoop.com CNAME .
 *.umutlukoop.com CNAME .
 uni.site.je CNAME .
@@ -3113,6 +3161,8 @@ utparral.edu.mx CNAME .
 *.utparral.edu.mx CNAME .
 uu.v2raynapps.com.cn CNAME .
 *.uu.v2raynapps.com.cn CNAME .
+uyotrasel.click CNAME .
+*.uyotrasel.click CNAME .
 v120733.dpvps.com.au CNAME .
 *.v120733.dpvps.com.au CNAME .
 vaibhavtripathi.in CNAME .
