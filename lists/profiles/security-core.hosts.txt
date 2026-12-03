@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-02
-# Domains: 1663
+# Generated: 2026-12-03
+# Domains: 1688
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -726,6 +726,7 @@
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
 0.0.0.0 623466fa.top
+0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
 0.0.0.0 6sim.vip
 0.0.0.0 82tyesy.vercel.app
@@ -769,6 +770,7 @@
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
+0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
@@ -781,6 +783,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
 0.0.0.0 allendostmen.com
+0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 0.0.0.0 alternativas.ru
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 0.0.0.0 amcchina.com
@@ -945,6 +948,7 @@
 0.0.0.0 delp-heizungsbau.de
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
+0.0.0.0 dentasave.biz
 0.0.0.0 dezcom.com
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhlcyoa.eu.cc
@@ -966,6 +970,7 @@
 0.0.0.0 donkeytourscroatia.com
 0.0.0.0 donutclient.de
 0.0.0.0 donutsmpclient.net
+0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
 0.0.0.0 down.fwqlt.com
 0.0.0.0 down.pcclear.com
@@ -1013,6 +1018,7 @@
 0.0.0.0 errsitastung83.site
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
+0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f24-zfcloud.zdn.vn
 0.0.0.0 faamwinstiek.net
@@ -1061,6 +1067,7 @@
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 fz.tiansys.cn
+0.0.0.0 gabinetlexis.pl
 0.0.0.0 gabyagozetim.com
 0.0.0.0 gaenterprises.in
 0.0.0.0 galeri3.arkitera.com
@@ -1124,14 +1131,18 @@
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediate-iplex.com
+0.0.0.0 immediate3000chantixsystem.com
 0.0.0.0 immediateprofit.org
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 importexportsgenius.com
 0.0.0.0 incocphene.cyou
 0.0.0.0 inowacjapl.site
+0.0.0.0 instantcapextech.com
 0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelligradeeducation.vicentecisnerospub.com
+0.0.0.0 internetmarketercenter.com
+0.0.0.0 intralitmu.cyou
 0.0.0.0 iolo.com
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
@@ -1157,8 +1168,11 @@
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 kalvexi.shop
 0.0.0.0 kanzleikotz.de
+0.0.0.0 kategoria56543334.pl
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
+0.0.0.0 keenledgeriment.net
+0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 khavar.com
 0.0.0.0 kimberly.digital
@@ -1205,6 +1219,7 @@
 0.0.0.0 lumperaigto.xyz
 0.0.0.0 lvr-system.de
 0.0.0.0 lvz-system.de
+0.0.0.0 lysfinthera-solution.com
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
 0.0.0.0 m5trce.mkaffiliateinc.com
@@ -1276,6 +1291,7 @@
 0.0.0.0 nova-75.com
 0.0.0.0 novasms.com.mx
 0.0.0.0 nowdiario.click
+0.0.0.0 obsidianmesa.com
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 ojang.pe.kr
@@ -1320,6 +1336,7 @@
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
+0.0.0.0 personelsecme.com
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 phaslevel.site
 0.0.0.0 photehtoguys.vu
@@ -1328,6 +1345,7 @@
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
+0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 plissumap.site
@@ -1390,6 +1408,7 @@
 0.0.0.0 rheddh.com
 0.0.0.0 riderspin.com
 0.0.0.0 ridgevaultex.space
+0.0.0.0 ritualsonline.shop
 0.0.0.0 robertrowe.com
 0.0.0.0 roblox-executr.com
 0.0.0.0 robodashtron.site
@@ -1415,6 +1434,7 @@
 0.0.0.0 sakabet671.com
 0.0.0.0 sale1.astuysep.shop
 0.0.0.0 sales.ifree.page
+0.0.0.0 salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 0.0.0.0 samiksha.com.sg
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sanitatesse.com
@@ -1451,6 +1471,7 @@
 0.0.0.0 skellig-capithorn.net
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblockrpc.com
+0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartermail.host
 0.0.0.0 smartpcfixer.com
 0.0.0.0 smilingdead.com
@@ -1566,6 +1587,7 @@
 0.0.0.0 txt.fixlow.shop
 0.0.0.0 udarvenek.com
 0.0.0.0 uenti.cfd
+0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 umutlukoop.com
@@ -1587,6 +1609,7 @@
 0.0.0.0 v120733.dpvps.com.au
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net
 0.0.0.0 velalucratura.org
@@ -1643,6 +1666,7 @@
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.ershoujian.com
 0.0.0.0 www.myproteinpolska.pl
+0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.tanasi.shop
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
@@ -1671,3 +1695,4 @@
 0.0.0.0 zhigao5191.com
 0.0.0.0 zhikey.com
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zvirugdoko-austria.sbs

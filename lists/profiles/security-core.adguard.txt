@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-02
-# Domains: 1663
+# Generated: 2026-12-03
+# Domains: 1688
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -726,6 +726,7 @@
 ||511374.eu.cc^
 ||56748438793.cfd^
 ||623466fa.top^
+||6881221536-firmy.storage.googleapis.com^
 ||6ae7d77987027fb6113ab10c.imgix.net^
 ||6sim.vip^
 ||82tyesy.vercel.app^
@@ -769,6 +770,7 @@
 ||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
+||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.1209488ho4.xyz^
@@ -781,6 +783,7 @@
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
 ||allendostmen.com^
+||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||alternativas.ru^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
@@ -945,6 +948,7 @@
 ||delp-heizungsbau.de^
 ||delta-canvas.com^
 ||deltaoutline8.com^
+||dentasave.biz^
 ||dezcom.com^
 ||dh.1121103.xyz^
 ||dhlcyoa.eu.cc^
@@ -966,6 +970,7 @@
 ||donkeytourscroatia.com^
 ||donutclient.de^
 ||donutsmpclient.net^
+||doralumind.shop^
 ||doriomavuel.info^
 ||down.fwqlt.com^
 ||down.pcclear.com^
@@ -1013,6 +1018,7 @@
 ||errsitastung83.site^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
+||ew-uniswap.vercel.app^
 ||extensionscoinbaisus.wixstudio.com^
 ||f24-zfcloud.zdn.vn^
 ||faamwinstiek.net^
@@ -1061,6 +1067,7 @@
 ||furniavelo.com^
 ||furniupliving.com^
 ||fz.tiansys.cn^
+||gabinetlexis.pl^
 ||gabyagozetim.com^
 ||gaenterprises.in^
 ||galeri3.arkitera.com^
@@ -1124,14 +1131,18 @@
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||immediate-edge.co^
 ||immediate-iplex.com^
+||immediate3000chantixsystem.com^
 ||immediateprofit.org^
 ||impectorinternational.com^
 ||imperia243.com^
 ||importexportsgenius.com^
 ||incocphene.cyou^
 ||inowacjapl.site^
+||instantcapextech.com^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
+||internetmarketercenter.com^
+||intralitmu.cyou^
 ||iolo.com^
 ||ircftp.net^
 ||ironcredmere.org^
@@ -1157,8 +1168,11 @@
 ||jysk.outlook-mediagalaxy.shop^
 ||kalvexi.shop^
 ||kanzleikotz.de^
+||kategoria56543334.pl^
 ||kavacanada.ca^
 ||kavyasourcing.com^
+||keenledgeriment.net^
+||keepuexternal.maxxecom.com^
 ||kelvaroqzindarel.com^
 ||khavar.com^
 ||kimberly.digital^
@@ -1205,6 +1219,7 @@
 ||lumperaigto.xyz^
 ||lvr-system.de^
 ||lvz-system.de^
+||lysfinthera-solution.com^
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
@@ -1276,6 +1291,7 @@
 ||nova-75.com^
 ||novasms.com.mx^
 ||nowdiario.click^
+||obsidianmesa.com^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||ojang.pe.kr^
@@ -1320,6 +1336,7 @@
 ||penky.shop^
 ||pensiotrade.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
+||personelsecme.com^
 ||pfatrivandrum.org^
 ||phaslevel.site^
 ||photehtoguys.vu^
@@ -1328,6 +1345,7 @@
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
+||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
 ||plain-wnam-prod-public.komododecks.com^
 ||plissumap.site^
@@ -1390,6 +1408,7 @@
 ||rheddh.com^
 ||riderspin.com^
 ||ridgevaultex.space^
+||ritualsonline.shop^
 ||robertrowe.com^
 ||roblox-executr.com^
 ||robodashtron.site^
@@ -1415,6 +1434,7 @@
 ||sakabet671.com^
 ||sale1.astuysep.shop^
 ||sales.ifree.page^
+||salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev^
 ||samiksha.com.sg^
 ||sanghyun.nfile.net^
 ||sanitatesse.com^
@@ -1451,6 +1471,7 @@
 ||skellig-capithorn.net^
 ||skyblockaddons.org^
 ||skyblockrpc.com^
+||smart-oferta.sbs^
 ||smartermail.host^
 ||smartpcfixer.com^
 ||smilingdead.com^
@@ -1566,6 +1587,7 @@
 ||txt.fixlow.shop^
 ||udarvenek.com^
 ||uenti.cfd^
+||ugby1uh.eu.cc^
 ||ugg-eur.com^
 ||uk-aldi.glimmerthicket.shop^
 ||umutlukoop.com^
@@ -1587,6 +1609,7 @@
 ||v120733.dpvps.com.au^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
+||valutorretrade.com^
 ||vasterendesse.com^
 ||vastruilaardschap.net^
 ||velalucratura.org^
@@ -1643,6 +1666,7 @@
 ||www.bosepolska.pl^
 ||www.ershoujian.com^
 ||www.myproteinpolska.pl^
+||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
@@ -1671,3 +1695,4 @@
 ||zhigao5191.com^
 ||zhikey.com^
 ||zuawjtuceszhrdvkgsrd.supabase.co^
+||zvirugdoko-austria.sbs^

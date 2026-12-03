@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-02
-# Domains: 1070
+# Generated: 2026-12-03
+# Domains: 1095
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -716,6 +716,7 @@
 ||511374.eu.cc^
 ||56748438793.cfd^
 ||623466fa.top^
+||6881221536-firmy.storage.googleapis.com^
 ||82tyesy.vercel.app^
 ||8862768766-miejsca.storage.googleapis.com^
 ||a6sa5k.renacermujerhoy.com^
@@ -745,6 +746,7 @@
 ||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
+||allegro.swsws.skin^
 ||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
@@ -755,6 +757,7 @@
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
+||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||anglesmachine.coldcodesoftware.com^
 ||anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev^
@@ -803,10 +806,12 @@
 ||crypto-bank.io^
 ||crypto-genius.app^
 ||daggiricre.cyou^
+||dentasave.biz^
 ||dhlcyoa.eu.cc^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
 ||dlairevoi.net^
+||doralumind.shop^
 ||doriomavuel.info^
 ||dpdlocali-njw.bond^
 ||dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev^
@@ -821,6 +826,7 @@
 ||errsitastung83.site^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
+||ew-uniswap.vercel.app^
 ||extensionscoinbaisus.wixstudio.com^
 ||faamwinstiek.net^
 ||fd1c90.lovessparkle.com^
@@ -842,6 +848,7 @@
 ||frvncou.web.app^
 ||furniavelo.com^
 ||furniupliving.com^
+||gabinetlexis.pl^
 ||gealpha.shop^
 ||gl3snh.top^
 ||glaum-totch.shop^
@@ -857,9 +864,13 @@
 ||id2199785904.sbs^
 ||immediate-edge.co^
 ||immediate-iplex.com^
+||immediate3000chantixsystem.com^
 ||immediateprofit.org^
 ||incocphene.cyou^
 ||inowacjapl.site^
+||instantcapextech.com^
+||internetmarketercenter.com^
+||intralitmu.cyou^
 ||ironcredmere.org^
 ||irresasnor.store^
 ||itap-academic.org^
@@ -872,6 +883,9 @@
 ||johnmatthewalden.com^
 ||jysk.outlook-mediagalaxy.shop^
 ||kalvexi.shop^
+||kategoria56543334.pl^
+||keenledgeriment.net^
+||keepuexternal.maxxecom.com^
 ||kelvaroqzindarel.com^
 ||kowalewskaph.mom^
 ||krenvuzo.shop^
@@ -888,6 +902,7 @@
 ||logromandatoro.com^
 ||loyalvestwardship.net^
 ||lumperaigto.xyz^
+||lysfinthera-solution.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
 ||mahlazkikadyalo.blogspot.com^
@@ -911,6 +926,7 @@
 ||nobrefortunivo.com^
 ||norvenvault.live^
 ||nowdiario.click^
+||obsidianmesa.com^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||olx-82725800.gp47.com^
@@ -938,11 +954,13 @@
 ||penky.shop^
 ||pensiotrade.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
+||personelsecme.com^
 ||phaslevel.site^
 ||photehtoguys.vu^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
+||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
 ||plissumap.site^
 ||podatki-htm.poldsr.com^
@@ -967,6 +985,7 @@
 ||rentixai-updates.org^
 ||reportnowdump.info^
 ||ridgevaultex.space^
+||ritualsonline.shop^
 ||robodashtron.site^
 ||rodo-mfile.info^
 ||rollhop.bessts-diplomas.com^
@@ -976,6 +995,7 @@
 ||safeworkplacewebsite.pages.dev^
 ||sakabet671.com^
 ||sale1.astuysep.shop^
+||salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev^
 ||sanitatesse.com^
 ||sbracrinna.cyou^
 ||scandalinen.live^
@@ -984,6 +1004,7 @@
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||simoningag.store^
 ||skellig-capithorn.net^
+||smart-oferta.sbs^
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||social-need-439234.framer.app^
@@ -1034,6 +1055,7 @@
 ||trust-wallet-support.com^
 ||udarvenek.com^
 ||uenti.cfd^
+||ugby1uh.eu.cc^
 ||ugg-eur.com^
 ||uk-aldi.glimmerthicket.shop^
 ||unionterriensemble.web.app^
@@ -1041,6 +1063,7 @@
 ||uphold-en.zapier.app^
 ||uyotrasel.click^
 ||valenzaalpha-aiv.org^
+||valutorretrade.com^
 ||vasterendesse.com^
 ||vastruilaardschap.net^
 ||velalucratura.org^
@@ -1066,6 +1089,7 @@
 ||www.bosepolska.pl^
 ||www.ershoujian.com^
 ||www.myproteinpolska.pl^
+||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
@@ -1077,3 +1101,4 @@
 ||ytxfbj.com^
 ||zenquri.pro^
 ||zhbmusical.com^
+||zvirugdoko-austria.sbs^

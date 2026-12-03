@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
-# Generated: 2026-12-02
-# Domains: 2332
+# Generated: 2026-12-03
+# Domains: 2357
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -729,6 +729,7 @@
 511374.eu.cc
 56748438793.cfd
 623466fa.top
+6881221536-firmy.storage.googleapis.com
 6ae7d77987027fb6113ab10c.imgix.net
 6sim.vip
 81.cn
@@ -856,6 +857,7 @@ allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
 allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
+allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
 allegrolokalnie.1209488ho4.xyz
@@ -869,6 +871,7 @@ allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta99267993.top
 allendostmen.com
 alles-schallundrauch.blogspot.com
+alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 alternativas.ru
 amazingcounters.com
 amazon-adsystem.com
@@ -1154,6 +1157,7 @@ delp-heizungsbau.de
 delta-canvas.com
 deltaoutline8.com
 demokratischer-widerstand.de
+dentasave.biz
 der-dritte-weg.de
 deswegen.net
 dev.visualwebsiteoptimizer.com
@@ -1185,6 +1189,7 @@ dongyu.us
 donkeytourscroatia.com
 donutclient.de
 donutsmpclient.net
+doralumind.shop
 doriomavuel.info
 doubleclick.net
 doubleverify.com
@@ -1270,6 +1275,7 @@ euros4click.de
 euywhq.mkaffiliateinc.com
 evencoating.com
 everesttech.net
+ew-uniswap.vercel.app
 exchange-it.com
 exelator.com
 exitfuel.com
@@ -1341,6 +1347,7 @@ functionalfeather.com
 furniavelo.com
 furniupliving.com
 fz.tiansys.cn
+gabinetlexis.pl
 gabyagozetim.com
 gaenterprises.in
 gaia.com
@@ -1439,6 +1446,7 @@ ilangademolition.co.za
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 immediate-edge.co
 immediate-iplex.com
+immediate3000chantixsystem.com
 immediateprofit.org
 impectorinternational.com
 imperia243.com
@@ -1456,11 +1464,14 @@ infowars.net
 inmobi.com
 inotv.rt.com
 inowacjapl.site
+instantcapextech.com
 inteldinarchronicles.blogspot.com
 intelli-sys.co.zw
 intelligradeeducation.vicentecisnerospub.com
 intergi.com
+internetmarketercenter.com
 interreklame.de
+intralitmu.cyou
 investmentwatchblog.com
 iolo.com
 ircftp.net
@@ -1498,9 +1509,12 @@ k.iinfo.cz
 kalvexi.shop
 kameleoon.eu
 kanzleikotz.de
+kategoria56543334.pl
 katehon.com
 kavacanada.ca
 kavyasourcing.com
+keenledgeriment.net
+keepuexternal.maxxecom.com
 kelvaroqzindarel.com
 kenfm.de
 khavar.com
@@ -1572,6 +1586,7 @@ luminouspower.com.pk
 lumperaigto.xyz
 lvr-system.de
 lvz-system.de
+lysfinthera-solution.com
 m-online.net
 m.jkoa.co.kr
 m.meta-dm.com
@@ -1692,6 +1707,7 @@ ntvk1.ru
 nvic.org
 nzcpr.com
 oann.com
+obsidianmesa.com
 occidentaldissent.com
 oferta78926.cfd
 oferta792341.shop
@@ -1759,6 +1775,7 @@ people.com.cn
 percentmobile.com
 perfectaudience.com
 perfumeria.vftewfsdfescdsanharen-nl.sbs
+personelsecme.com
 pfatrivandrum.org
 phaslevel.site
 philosophia-perennis.com
@@ -1772,6 +1789,7 @@ pjsn.hi2.ro
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
+pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pladaily.com.cn
 plain-wnam-prod-public.komododecks.com
@@ -1889,6 +1907,7 @@ riafan.ru
 riderspin.com
 ridgevaultex.space
 rightstats.com
+ritualsonline.shop
 rlcdn.com
 robertrowe.com
 roblox-executr.com
@@ -1931,6 +1950,7 @@ sail91.com
 sakabet671.com
 sale1.astuysep.shop
 sales.ifree.page
+salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 samiksha.com.sg
 sanghyun.nfile.net
 sanitatesse.com
@@ -1985,6 +2005,7 @@ skyblockrpc.com
 slavyangrad.org
 slaynews.com
 smart-data-systems.com
+smart-oferta.sbs
 smartadserver.com
 smartermail.host
 smartpcfixer.com
@@ -2181,6 +2202,7 @@ txt.fixlow.shop
 udarvenek.com
 uenti.cfd
 ufosightingsdaily.com
+ugby1uh.eu.cc
 ugg-eur.com
 uk-aldi.glimmerthicket.shop
 ukcolumn.org
@@ -2215,6 +2237,7 @@ vaccinedamage.news
 vaccineimpact.com
 vaibhavtripathi.in
 valenzaalpha-aiv.org
+valutorretrade.com
 vasterendesse.com
 vastruilaardschap.net
 vaxtruth.org
@@ -2298,6 +2321,7 @@ www-featherwallet.org
 www.bosepolska.pl
 www.ershoujian.com
 www.myproteinpolska.pl
+www.ope-143109.pro
 www.pasaz.shop
 www.tanasi.shop
 wwxhajudjgwjklckvzgs3.web.app
@@ -2340,3 +2364,4 @@ zhengjian.org
 zhigao5191.com
 zhikey.com
 zuawjtuceszhrdvkgsrd.supabase.co
+zvirugdoko-austria.sbs

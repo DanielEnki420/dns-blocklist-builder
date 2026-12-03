@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-02
-# Domains: 1070
+# Generated: 2026-12-03
+# Domains: 1095
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -716,6 +716,7 @@
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
 0.0.0.0 623466fa.top
+0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 82tyesy.vercel.app
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
@@ -745,6 +746,7 @@
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
+0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
@@ -755,6 +757,7 @@
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
+0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 0.0.0.0 anglesmachine.coldcodesoftware.com
 0.0.0.0 anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev
@@ -803,10 +806,12 @@
 0.0.0.0 crypto-bank.io
 0.0.0.0 crypto-genius.app
 0.0.0.0 daggiricre.cyou
+0.0.0.0 dentasave.biz
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 distrdisch.store
 0.0.0.0 dk790weq183txz.cyou
 0.0.0.0 dlairevoi.net
+0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
 0.0.0.0 dpdlocali-njw.bond
 0.0.0.0 dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
@@ -821,6 +826,7 @@
 0.0.0.0 errsitastung83.site
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
+0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 faamwinstiek.net
 0.0.0.0 fd1c90.lovessparkle.com
@@ -842,6 +848,7 @@
 0.0.0.0 frvncou.web.app
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
+0.0.0.0 gabinetlexis.pl
 0.0.0.0 gealpha.shop
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
@@ -857,9 +864,13 @@
 0.0.0.0 id2199785904.sbs
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediate-iplex.com
+0.0.0.0 immediate3000chantixsystem.com
 0.0.0.0 immediateprofit.org
 0.0.0.0 incocphene.cyou
 0.0.0.0 inowacjapl.site
+0.0.0.0 instantcapextech.com
+0.0.0.0 internetmarketercenter.com
+0.0.0.0 intralitmu.cyou
 0.0.0.0 ironcredmere.org
 0.0.0.0 irresasnor.store
 0.0.0.0 itap-academic.org
@@ -872,6 +883,9 @@
 0.0.0.0 johnmatthewalden.com
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 kalvexi.shop
+0.0.0.0 kategoria56543334.pl
+0.0.0.0 keenledgeriment.net
+0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 kowalewskaph.mom
 0.0.0.0 krenvuzo.shop
@@ -888,6 +902,7 @@
 0.0.0.0 logromandatoro.com
 0.0.0.0 loyalvestwardship.net
 0.0.0.0 lumperaigto.xyz
+0.0.0.0 lysfinthera-solution.com
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
 0.0.0.0 mahlazkikadyalo.blogspot.com
@@ -911,6 +926,7 @@
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 norvenvault.live
 0.0.0.0 nowdiario.click
+0.0.0.0 obsidianmesa.com
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 olx-82725800.gp47.com
@@ -938,11 +954,13 @@
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
+0.0.0.0 personelsecme.com
 0.0.0.0 phaslevel.site
 0.0.0.0 photehtoguys.vu
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
+0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 plissumap.site
 0.0.0.0 podatki-htm.poldsr.com
@@ -967,6 +985,7 @@
 0.0.0.0 rentixai-updates.org
 0.0.0.0 reportnowdump.info
 0.0.0.0 ridgevaultex.space
+0.0.0.0 ritualsonline.shop
 0.0.0.0 robodashtron.site
 0.0.0.0 rodo-mfile.info
 0.0.0.0 rollhop.bessts-diplomas.com
@@ -976,6 +995,7 @@
 0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sakabet671.com
 0.0.0.0 sale1.astuysep.shop
+0.0.0.0 salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 0.0.0.0 sanitatesse.com
 0.0.0.0 sbracrinna.cyou
 0.0.0.0 scandalinen.live
@@ -984,6 +1004,7 @@
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 simoningag.store
 0.0.0.0 skellig-capithorn.net
+0.0.0.0 smart-oferta.sbs
 0.0.0.0 smilingdead.com
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 social-need-439234.framer.app
@@ -1034,6 +1055,7 @@
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 udarvenek.com
 0.0.0.0 uenti.cfd
+0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 unionterriensemble.web.app
@@ -1041,6 +1063,7 @@
 0.0.0.0 uphold-en.zapier.app
 0.0.0.0 uyotrasel.click
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net
 0.0.0.0 velalucratura.org
@@ -1066,6 +1089,7 @@
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.ershoujian.com
 0.0.0.0 www.myproteinpolska.pl
+0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.tanasi.shop
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
@@ -1077,3 +1101,4 @@
 0.0.0.0 ytxfbj.com
 0.0.0.0 zenquri.pro
 0.0.0.0 zhbmusical.com
+0.0.0.0 zvirugdoko-austria.sbs
