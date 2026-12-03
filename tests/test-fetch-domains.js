@@ -71,6 +71,17 @@ async function serve(routes, hits = {}, port = 0) {
   return { base, close: () => new Promise(r => server.close(r)) };
 }
 
+// atTestClock DB - the tests run at the fixed TODAY, but the real database
+// carries the dates of the last scheduled update. A date after TODAY would
+// "lie in the future" and make every run refuse to write, so it is set back.
+function atTestClock(db) {
+  for (const r of db.domains) {
+    for (const k of ['first_seen', 'last_seen', 'last_reviewed']) if (r[k] && r[k] > TODAY) r[k] = TODAY;
+    for (const s of r.sources || []) if (s.seen > TODAY) s.seen = TODAY;
+  }
+  return db;
+}
+
 // run SOURCES ROUTES [{ argv, hits, allowlist, patch, now, dir }] - fetch-domains
 // on a copy of data/domains.json with ALLOWLIST as allowlist.txt, in its own
 // process (its output stays out of the test report). patch(db) may change the
@@ -82,7 +93,7 @@ async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits 
   dir ||= tmp('fetch-domains-');
   const dbPath = path.join(dir, 'domains.json');
   if (!fs.existsSync(dbPath)) {
-    const db = realDb();
+    const db = atTestClock(realDb());
     if (patch) patch(db);
     fs.writeFileSync(dbPath, require('../lib/db').serialize(db));
   }
@@ -247,7 +258,7 @@ test('with every source working the failed-sources file is empty', async () => {
 });
 
 test('a dry run reports failures but writes no domains', async () => {
-  const before = fs.readFileSync(path.join(root, 'data', 'domains.json'), 'utf8');
+  const before = require('../lib/db').serialize(atTestClock(realDb()));
   const r = await run([src('A', '/a'), src('B', '/b'), src('Gone', '/gone')],
                       { '/a': [200, 'both-ab.net\n'], '/b': [200, 'both-ab.net\n'], '/gone': [404, ''] },
                       { argv: ['node', 'fetch-domains.js', '--dry-run'] });

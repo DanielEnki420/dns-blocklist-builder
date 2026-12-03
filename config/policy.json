@@ -1,5 +1,5 @@
 {
-  "about": "Update schedule, caps and expiry per automatic category, and the limits of the quality gate. The schedule itself lives in .github/workflows/update-lists.yml; a test keeps the two in step.",
+  "about": "Update schedule, caps and expiry per automatic category, and the limits of the quality gate (delta: per category at most max_new_per_run new domains and at most max_removed_fraction of the previous domains removed, compared domain by domain; a category may set its own max_removed_fraction). The schedule itself lives in .github/workflows/update-lists.yml; a test keeps the two in step.",
   "categories": {
     "phishing": { "schedule": "every 6 hours", "max_new_per_run": 25,  "expire_after_days": 7,  "expire_min_missed_runs": 8 },
     "malware":  { "schedule": "daily",         "max_new_per_run": 100, "expire_after_days": 30, "expire_min_missed_runs": 5 },
@@ -9,7 +9,9 @@
     "min_total_domains": 1000,
     "min_fraction_of_previous": 0.7,
     "max_growth_fraction": 0.5,
-    "max_changed_fraction_per_category": 0.5
+    "max_changed_fraction_per_category": 0.5,
+    "max_removed_fraction_per_category": 0.5,
+    "delta_min_category_size": 20
   },
   "dns_cleanup": {
     "resolvers": ["1.1.1.1", "8.8.8.8"],

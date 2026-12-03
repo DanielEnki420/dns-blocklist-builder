@@ -1,0 +1,76 @@
+# promtool test rules dns-blocklist.rules.test.yml   (run in ops/prometheus)
+rule_files:
+  - dns-blocklist.rules.yml
+evaluation_interval: 1m
+tests:
+  # all metrics present and fresh: no alert
+  - interval: 5m
+    input_series:
+      - series: dnsbl_domains
+        values: 2300+0x40
+      - series: dnsbl_lists_generated_timestamp_seconds
+        values: 0+300x40
+      - series: dnsbl_update_last_success_timestamp_seconds
+        values: 0+300x40
+      - series: dnsbl_dns_test_timestamp_seconds
+        values: 0+300x40
+      - series: dnsbl_dns_test_pass
+        values: 1+0x40
+      - series: dnsbl_gate_pass
+        values: 1+0x40
+    alert_rule_test:
+      - eval_time: 3h
+        alertname: DnsBlocklistMetricsMissing
+        exp_alerts: []
+      - eval_time: 3h
+        alertname: DnsBlocklistUpstreamStale
+        exp_alerts: []
+      - eval_time: 3h
+        alertname: DnsBlocklistDnsTestMissing
+        exp_alerts: []
+  # no dns-blocklist metric at all: the stale rules are silent, the absent rules fire
+  - interval: 5m
+    input_series:
+      - series: up{job="node"}
+        values: 1+0x60
+    alert_rule_test:
+      - eval_time: 3h
+        alertname: DnsBlocklistMetricsMissing
+        exp_alerts:
+          - exp_labels: { severity: warning }
+            exp_annotations:
+              summary: "No dns-blocklist metrics for 2 hours"
+              description: "The textfile (METRICS_FILE) is missing or not collected; every other dns-blocklist alert is blind without it."
+      - eval_time: 3h
+        alertname: DnsBlocklistUpdateStale
+        exp_alerts: []
+      - eval_time: 4h
+        alertname: DnsBlocklistDnsTestMissing
+        exp_alerts:
+          - exp_labels: { severity: warning }
+            exp_annotations:
+              summary: "No DNS functional test result for 3 hours"
+              description: "scripts/dns-test.sh does not run (cron) or writes no result."
+  # the local update succeeds every 6 h, but the published lists are 4 days old
+  - interval: 5m
+    input_series:
+      - series: dnsbl_domains
+        values: 2300+0x1000
+      - series: dnsbl_update_last_success_timestamp_seconds
+        values: 345600+300x1000
+      - series: dnsbl_lists_generated_timestamp_seconds
+        values: 0+0x1000
+    alert_rule_test:
+      - eval_time: 72h30m
+        alertname: DnsBlocklistUpstreamStale
+        exp_alerts: []
+      - eval_time: 76h
+        alertname: DnsBlocklistUpstreamStale
+        exp_alerts:
+          - exp_labels: { severity: warning }
+            exp_annotations:
+              summary: "The published lists were not rebuilt for 3d 4h 0m 0s"
+              description: "Local updates may still succeed. Check the Update Blocklists workflow on GitHub (red runs, a hold in config/hold.json)."
+      - eval_time: 76h
+        alertname: DnsBlocklistUpdateStale
+        exp_alerts: []

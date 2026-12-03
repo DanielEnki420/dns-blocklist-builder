@@ -49,3 +49,20 @@ jobs:
 
       - name: index.html carries the data of data/domains.json
         run: node scripts/build-web.js --check
+
+      # The alert rules and the dashboard are checked with the tools that run
+      # them, from images pinned by digest (no packages installed).
+      - name: promtool checks and unit-tests the alert rules
+        run: |
+          docker run --rm -v "$PWD/ops/prometheus:/w:ro" -w /w --entrypoint promtool \
+            prom/prometheus@sha256:efd719c99d83b060d9daefdcf00360461adf279f45ef5391f8d111892118753e \
+            check rules dns-blocklist.rules.yml
+          docker run --rm -v "$PWD/ops/prometheus:/w:ro" -w /w --entrypoint promtool \
+            prom/prometheus@sha256:efd719c99d83b060d9daefdcf00360461adf279f45ef5391f8d111892118753e \
+            test rules dns-blocklist.rules.test.yml
+
+      - name: percli lints the Perses dashboard
+        run: |
+          docker run --rm -v "$PWD/ops/perses:/w:ro" -w /w --entrypoint /bin/percli \
+            persesdev/perses@sha256:292605f009770f07aa17217e70f877fabbc74858d0af9054d395064e1c411c06 \
+            lint -f dns-blocklist-dashboard.json

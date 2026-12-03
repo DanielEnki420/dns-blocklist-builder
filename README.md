@@ -66,7 +66,9 @@ sudo node /opt/dns-blocklist-builder/scripts/rollback.js --lkg /var/lib/dns-bloc
 ```
 Pi-hole in Docker subscribes to the list on GitHub by URL; for it, the quality gate in
 the GitHub workflow is the protection, and a rollback on the Pi does not change what
-gravity downloads.
+gravity downloads. A rollback of the published lists is a revert on `main` plus a
+`config/hold.json` that stops the scheduled updates until the cause is fixed: see
+[docs/ROLLBACK.md](docs/ROLLBACK.md).
 
 **Prerequisites:** Raspberry Pi OS (or any Debian/Ubuntu system), Pi-hole already installed
 (on the host or in Docker).
@@ -81,6 +83,8 @@ gravity downloads.
 | `STATE_DIR` | `/var/lib/dns-blocklist` | State, quality gate report, rollback snapshots |
 | `METRICS_FILE` | _(unset)_ | Prometheus textfile for node_exporter, e.g. `/var/lib/node_exporter/textfile/dns_blocklist.prom` |
 | `DNS_TEST_SERVER` | `127.0.0.1` | Resolver the hourly DNS functional test asks |
+| `DNS_TEST_PROFILE` | _(unset)_ | Profile your Pi-hole subscribes to (e.g. `security-core`); the DNS test then samples that profile. Set it in `/etc/default/dns-blocklist-builder` |
+| `DNS_TEST_REFERENCE` | `1.1.1.1` | Resolver that proves a sample still exists before it counts as blocked (`none` turns the check off). Set it in `/etc/default/dns-blocklist-builder` |
 | `SKIP_PIHOLE` | `0` | Set to `1` to skip Pi-hole integration |
 | `SKIP_CRON` | `0` | Set to `1` to skip cron job installation |
 | `PIHOLE_CONTAINER` | `pihole` | Name of your Pi-hole Docker container |
@@ -109,7 +113,13 @@ metrics ([`scripts/metrics.js`](scripts/metrics.js)). A Perses dashboard and ale
 are in [`ops/perses/`](ops/perses/) and [`ops/prometheus/`](ops/prometheus/). The DNS
 functional test ([`scripts/dns-functional-test.js`](scripts/dns-functional-test.js)) asks
 the resolver for A and AAAA: listed domains must be blocked, controls and protected hosts
-(GitHub, Debian mirrors, public resolvers) must resolve.
+(GitHub, Debian mirrors, public resolvers) must resolve. A sample counts only if a
+reference resolver still resolves it, so a domain that has disappeared is skipped instead
+of passing as "blocked". With a profile, only hand-curated domains and automatic ones
+older than 14 days are sampled (gravity may lag a week behind). Besides failures and
+stale data, the alert rules fire when the metrics are missing altogether and when the
+published lists are older than 3 days although the local update succeeds; CI checks them
+with `promtool` and lints the dashboard with `percli`.
 
 Example — with Telegram notifications:
 ```bash
@@ -198,7 +208,7 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 | 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |
 | 🌡️ Climate Denial | 26 | EIKE, Heartland, GWPF, Watts Up |
 | 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
-| 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army; every 6 hours, up to 25 new per run |
+| 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
 | 🦠 Malware & Adware Distributors | 314 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |
 
 The eight editorial categories are curated by hand. The last three are filled
@@ -213,6 +223,14 @@ category's sources failed does not count. Domains added by hand never expire. Th
 malware run also checks whether automatic domains still exist: only a domain that two
 public resolvers (1.1.1.1, 8.8.8.8) answered with NXDOMAIN on three runs at least 12
 hours apart is dropped, at most 5 % per run; a timeout or SERVFAIL never counts.
+
+**What the automatic categories do not do.** The phishing category takes at most 25
+new domains per run out of a source with well over 100,000 entries, chosen by a fixed
+hash (spread evenly, not by age or risk). GitHub runs the scheduled update when it has
+capacity, in practice about once a day, so it adds roughly 25 domains a day. It is a
+sample, not phishing protection; for that, subscribe to a dedicated feed (for example
+HaGeZi's Threat Intelligence Feeds) next to these lists. The category name describes
+the intent ("investment fraud & crypto scam"); the source is a general phishing list.
 
 ### Where the data lives and how a release is checked
 
@@ -230,8 +248,12 @@ of each format; no domain twice; the same domains in all six combined formats, i
 category and every profile; valid names only; no public suffix
 ([Public Suffix List](data/public_suffix_list.dat)), whole hosting platform (github.io,
 blogspot.com, …) or protected host ([`config/protected-platforms.json`](config/protected-platforms.json));
-the RPZ zone loads in BIND; and the size against the previous release (at least 70 %,
-at most +50 %, at most half of a category changed). The result is in
+the RPZ zone loads in BIND; and the change against the previous release: the size (at
+least 70 %, at most +50 %) and the domains themselves, per category: at most
+`max_new_per_run` new and at most half removed
+(`gate.max_removed_fraction_per_category`, a category may set its own
+`max_removed_fraction`). A feed that swaps its content while keeping its size is caught
+this way. The report lists added and removed domains per category. The result is in
 [`lists/quality-report.json`](lists/quality-report.json). A refused release is not
 published and the workflow turns red.
 
