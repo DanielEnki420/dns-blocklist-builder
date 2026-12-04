@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-04
 # Categories: 11
-# Domains: 2382
+# Domains: 2407
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -836,12 +836,14 @@ aiutrassis.cyou
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
+aldi.daminelite.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
+alebilet.pl92838282.shop
 alineeleuterio.com.br
 allegro.01201290.beauty
 allegro.1200h8h.click
@@ -855,6 +857,7 @@ allegro.oferta8597.click
 allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
+allegro.pl-oferta-lokalna54351364.live
 allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
 allegro.swsws.skin
@@ -864,6 +867,7 @@ allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
+allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.lokalna-ofeta9120.sbs
 allegrolokalnie.pk-dosataw24inpost.rest
@@ -873,6 +877,7 @@ allendostmen.com
 alles-schallundrauch.blogspot.com
 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 alternativas.ru
+am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
 amazingcounters.com
 amazon-adsystem.com
 amazonwebmailhosting.s3.us-east-1.amazonaws.com
@@ -1015,6 +1020,7 @@ c.trkn.it
 c3headlines.com
 cambodiatouristservice.com
 cariegabbe.cyou
+carpuswealth.com
 carvecakes.com
 casalemedia.com
 casapepepuertosherry.es
@@ -1163,6 +1169,7 @@ der-dritte-weg.de
 deswegen.net
 dev.visualwebsiteoptimizer.com
 dezcom.com
+dfynelifeus.shop
 dh.1121103.xyz
 dhl-paketstatus.de
 dhlcyoa.eu.cc
@@ -1305,6 +1312,7 @@ filerit.com
 files.kaiten.ru
 files.trade4rex.com
 findcommerce.com
+finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
@@ -1392,6 +1400,7 @@ gsports.info
 guaisolier.cyou
 guaitcimer.online
 guancha.cn
+gufouaccor.cyou
 gyp.hyperseqk.icu
 h1aa5m.dooropeneracademy.com
 haeum.nfile.net
@@ -1555,6 +1564,7 @@ kuphela.com.mx
 kuvrothelx-ai.live
 kyramelindaphotography.com
 kzcixk.com
+l8v2ke.lat
 lake-90.com
 lamperll.com
 landonirwin.com
@@ -1702,6 +1712,7 @@ nexiabitreich.digital
 nexorksystem.digital
 nft-profit.app
 niloy7t7.github.io
+nj-vanwardheater.com
 nkrnl.cfd
 nobrefortunivo.com
 noithaticon.vn
@@ -1725,6 +1736,7 @@ obsidianmesa.com
 occidentaldissent.com
 oferta78926.cfd
 oferta792341.shop
+oferta94281.cfd
 offshoregeology.com
 ogury.com
 ojang.pe.kr
@@ -1763,11 +1775,13 @@ owebmoney.ru
 oxcash.com
 oxcssscomm.weebly.com
 oyear.dragme.com
+oylumex.live
 oys0ro.static.otenet.gr
 oz-courses.com
 p3.zbjimg.com
 palharesinformatica.com.br
 pandaily.com
+panlivo.shop
 parchedsofa.com
 paretandassociates.screenconnect.com
 pasith-dp1ss9ka58ib.edgeone.dev
@@ -1807,6 +1821,7 @@ pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pladaily.com.cn
 plain-wnam-prod-public.komododecks.com
+playffarena.vercel.app
 plissumap.site
 pocketfaucet.com
 pocustrack.com
@@ -1845,6 +1860,7 @@ programattik.com
 projetodegente.com
 proptwisters.org
 proximusai.live
+psiodrip.site
 pt.minghui.org
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
@@ -1959,6 +1975,7 @@ s.adroll.com
 s6k.hypstock.info
 saf-oil.ru
 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
+safe-lkgdc.top
 safeifm.com
 safeworkplacewebsite.pages.dev
 sail71.com
@@ -1971,6 +1988,7 @@ samiksha.com.sg
 samrathalcabs.com
 sanghyun.nfile.net
 sanitatesse.com
+sashumohan.com
 satinmaple4.com
 sbird.xyz
 sbracrinna.cyou
@@ -2087,10 +2105,12 @@ stdown.dinju.com
 steelhouse.com
 stellar-cannoli-26c75a.netlify.app
 stellaspicy.org
+sterkebetalholm-nl.live
 stillnessinthestorm.com
 stopworldcontrol.com
 stormfront.org
 streammobs.com
+structuressplash.favornet.com
 studiogioeli.it
 studiologosstp.it
 studioswit.live
@@ -2139,11 +2159,14 @@ tecunonline.com
 tehnomag.rs
 telecisxsu.love
 telecorexo.help
+telefonlakazan.com
 telephoexs.help
 teleshadoi.help
 teletlnexs.beer
+televelpro.club
 tengfeidn.cn
 tenis-team-km.com
+tessboost.info
 test.peperoncinochepassione.it
 tewznvqlka.shop
 texebzplav.shop
@@ -2301,6 +2324,7 @@ vuelaviajero.com
 vungle.com
 walstenmarkets.com
 warfiles.ru
+warsawexpo.smarttechempower.de
 wattsupwiththat.com
 webcounter.cz
 webcounter.goweb.de
@@ -2379,6 +2403,7 @@ youreonlymassive.com
 yournewswire.com
 youtransfer.net
 ytxfbj.com
+zagran423.eu.cc
 zamilgroups.com
 zanox.com
 zemanta.com

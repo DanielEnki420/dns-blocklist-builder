@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-04
-# Domains: 1713
+# Domains: 1738
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -749,12 +749,14 @@
 ||alabamacu.dev^
 ||alarmline.com.br^
 ||alaseeldates.com^
+||aldi.daminelite.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
+||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
 ||allegro.01201290.beauty^
 ||allegro.1200h8h.click^
@@ -768,6 +770,7 @@
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-garminfenix9165361571.sbs^
+||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
 ||allegro.swsws.skin^
@@ -777,6 +780,7 @@
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
+||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.lokalna-ofeta9120.sbs^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
@@ -785,6 +789,7 @@
 ||allendostmen.com^
 ||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||alternativas.ru^
+||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
 ||anglesmachine.coldcodesoftware.com^
@@ -875,6 +880,7 @@
 ||bvmatqnam.com.vn^
 ||cambodiatouristservice.com^
 ||cariegabbe.cyou^
+||carpuswealth.com^
 ||casapepepuertosherry.es^
 ||casasmediterraneas.com^
 ||cat.dashabi.in^
@@ -951,6 +957,7 @@
 ||deltaoutline8.com^
 ||dentasave.biz^
 ||dezcom.com^
+||dfynelifeus.shop^
 ||dh.1121103.xyz^
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
@@ -1039,6 +1046,7 @@
 ||filerit.com^
 ||files.kaiten.ru^
 ||files.trade4rex.com^
+||finlab0-culpa69.sbs^
 ||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
@@ -1099,6 +1107,7 @@
 ||gsports.info^
 ||guaisolier.cyou^
 ||guaitcimer.online^
+||gufouaccor.cyou^
 ||gyp.hyperseqk.icu^
 ||h1aa5m.dooropeneracademy.com^
 ||haeum.nfile.net^
@@ -1205,6 +1214,7 @@
 ||kuvrothelx-ai.live^
 ||kyramelindaphotography.com^
 ||kzcixk.com^
+||l8v2ke.lat^
 ||lake-90.com^
 ||lamperll.com^
 ||landonirwin.com^
@@ -1296,6 +1306,7 @@
 ||nexorksystem.digital^
 ||nft-profit.app^
 ||niloy7t7.github.io^
+||nj-vanwardheater.com^
 ||nkrnl.cfd^
 ||nobrefortunivo.com^
 ||noithaticon.vn^
@@ -1308,6 +1319,7 @@
 ||obsidianmesa.com^
 ||oferta78926.cfd^
 ||oferta792341.shop^
+||oferta94281.cfd^
 ||ojang.pe.kr^
 ||okhan.net^
 ||oknoplastik.sk^
@@ -1333,10 +1345,12 @@
 ||outpost.co.ke^
 ||oxcssscomm.weebly.com^
 ||oyear.dragme.com^
+||oylumex.live^
 ||oys0ro.static.otenet.gr^
 ||oz-courses.com^
 ||p3.zbjimg.com^
 ||palharesinformatica.com.br^
+||panlivo.shop^
 ||paretandassociates.screenconnect.com^
 ||pasith-dp1ss9ka58ib.edgeone.dev^
 ||pay.aqiu6.com^
@@ -1362,6 +1376,7 @@
 ||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
 ||plain-wnam-prod-public.komododecks.com^
+||playffarena.vercel.app^
 ||plissumap.site^
 ||podatki-htm.poldsr.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
@@ -1384,6 +1399,7 @@
 ||projetodegente.com^
 ||proptwisters.org^
 ||proximusai.live^
+||psiodrip.site^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
@@ -1443,6 +1459,7 @@
 ||s6k.hypstock.info^
 ||saf-oil.ru^
 ||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
+||safe-lkgdc.top^
 ||safeifm.com^
 ||safeworkplacewebsite.pages.dev^
 ||sail71.com^
@@ -1455,6 +1472,7 @@
 ||samrathalcabs.com^
 ||sanghyun.nfile.net^
 ||sanitatesse.com^
+||sashumohan.com^
 ||satinmaple4.com^
 ||sbracrinna.cyou^
 ||scandalinen.live^
@@ -1531,7 +1549,9 @@
 ||stdown.dinju.com^
 ||stellar-cannoli-26c75a.netlify.app^
 ||stellaspicy.org^
+||sterkebetalholm-nl.live^
 ||streammobs.com^
+||structuressplash.favornet.com^
 ||studiogioeli.it^
 ||studiologosstp.it^
 ||studioswit.live^
@@ -1565,11 +1585,14 @@
 ||tehnomag.rs^
 ||telecisxsu.love^
 ||telecorexo.help^
+||telefonlakazan.com^
 ||telephoexs.help^
 ||teleshadoi.help^
 ||teletlnexs.beer^
+||televelpro.club^
 ||tengfeidn.cn^
 ||tenis-team-km.com^
+||tessboost.info^
 ||test.peperoncinochepassione.it^
 ||tewznvqlka.shop^
 ||texebzplav.shop^
@@ -1660,6 +1683,7 @@
 ||vruktazelin.net^
 ||vuelaviajero.com^
 ||walstenmarkets.com^
+||warsawexpo.smarttechempower.de^
 ||webmagnetmarketing.com^
 ||websenorllc.com^
 ||website.mypetapp.co.za^
@@ -1714,6 +1738,7 @@
 ||youreonlymassive.com^
 ||youtransfer.net^
 ||ytxfbj.com^
+||zagran423.eu.cc^
 ||zamilgroups.com^
 ||zenquri.pro^
 ||zhbmusical.com^

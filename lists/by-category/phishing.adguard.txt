@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-03
-# Domains: 1095
+# Generated: 2026-12-04
+# Domains: 1120
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -726,12 +726,14 @@
 ||ai-bot-iplex.com^
 ||aiutrassis.cyou^
 ||alabamacu.dev^
+||aldi.daminelite.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
+||alebilet.pl92838282.shop^
 ||allegro.01201290.beauty^
 ||allegro.1200h8h.click^
 ||allegro.123990h45-45.casa^
@@ -744,6 +746,7 @@
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-garminfenix9165361571.sbs^
+||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
 ||allegro.swsws.skin^
@@ -752,12 +755,14 @@
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
+||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.lokalna-ofeta9120.sbs^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
 ||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
+||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||anglesmachine.coldcodesoftware.com^
 ||anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev^
@@ -795,6 +800,7 @@
 ||bostonrelocationcenter.com^
 ||btc-sincello.live^
 ||cariegabbe.cyou^
+||carpuswealth.com^
 ||chocolate-ilove.sbs^
 ||cmd-autenticar-govpt.online^
 ||coassistingvaxxnadates.info^
@@ -807,6 +813,7 @@
 ||crypto-genius.app^
 ||daggiricre.cyou^
 ||dentasave.biz^
+||dfynelifeus.shop^
 ||dhlcyoa.eu.cc^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
@@ -830,6 +837,7 @@
 ||extensionscoinbaisus.wixstudio.com^
 ||faamwinstiek.net^
 ||fd1c90.lovessparkle.com^
+||finlab0-culpa69.sbs^
 ||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
@@ -856,6 +864,7 @@
 ||gsports.info^
 ||guaisolier.cyou^
 ||guaitcimer.online^
+||gufouaccor.cyou^
 ||h1aa5m.dooropeneracademy.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
@@ -892,6 +901,7 @@
 ||kuvrothelx-ai.live^
 ||kyramelindaphotography.com^
 ||kzcixk.com^
+||l8v2ke.lat^
 ||larg-profitarian.pro^
 ||lb1vso.sbs^
 ||ledgior-live.weebly.com^
@@ -923,12 +933,14 @@
 ||nexorksystem.digital^
 ||nft-profit.app^
 ||niloy7t7.github.io^
+||nj-vanwardheater.com^
 ||nobrefortunivo.com^
 ||norvenvault.live^
 ||nowdiario.click^
 ||obsidianmesa.com^
 ||oferta78926.cfd^
 ||oferta792341.shop^
+||oferta94281.cfd^
 ||olx-82725800.gp47.com^
 ||olx.o30304031.sbs^
 ||olx.pay-u495328.cc^
@@ -945,6 +957,8 @@
 ||outlook4-de.weebly.com^
 ||oxcssscomm.weebly.com^
 ||oyear.dragme.com^
+||oylumex.live^
+||panlivo.shop^
 ||pasith-dp1ss9ka58ib.edgeone.dev^
 ||paypalacc.shop^
 ||pduyor.shop^
@@ -962,6 +976,7 @@
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
+||playffarena.vercel.app^
 ||plissumap.site^
 ||podatki-htm.poldsr.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
@@ -972,6 +987,7 @@
 ||profit-edge.com^
 ||proptwisters.org^
 ||proximusai.live^
+||psiodrip.site^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
@@ -992,11 +1008,13 @@
 ||rovemarketing-de.com^
 ||ruvnari.cc^
 ||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
+||safe-lkgdc.top^
 ||safeworkplacewebsite.pages.dev^
 ||sakabet671.com^
 ||sale1.astuysep.shop^
 ||salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev^
 ||sanitatesse.com^
+||sashumohan.com^
 ||sbracrinna.cyou^
 ||scandalinen.live^
 ||scuffers-uk.top^
@@ -1019,6 +1037,8 @@
 ||stardexnexovumlydynamics.com^
 ||starkkapholm.com^
 ||stellar-cannoli-26c75a.netlify.app^
+||sterkebetalholm-nl.live^
+||structuressplash.favornet.com^
 ||studioswit.live^
 ||suiloprke.site^
 ||supenshophot.shop^
@@ -1033,9 +1053,12 @@
 ||tebyatirim.org^
 ||telecisxsu.love^
 ||telecorexo.help^
+||telefonlakazan.com^
 ||telephoexs.help^
 ||teleshadoi.help^
 ||teletlnexs.beer^
+||televelpro.club^
+||tessboost.info^
 ||tewznvqlka.shop^
 ||texebzplav.shop^
 ||texedlzxrs.help^
@@ -1080,6 +1103,7 @@
 ||vreloprinosin.net^
 ||vruktazelin.net^
 ||walstenmarkets.com^
+||warsawexpo.smarttechempower.de^
 ||webmagnetmarketing.com^
 ||wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev^
 ||weps.org^
@@ -1099,6 +1123,7 @@
 ||yarnawharf.digital^
 ||ykas.org^
 ||ytxfbj.com^
+||zagran423.eu.cc^
 ||zenquri.pro^
 ||zhbmusical.com^
 ||zvirugdoko-austria.sbs^

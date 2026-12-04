@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-04
-# Domains: 2382
+# Domains: 2407
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -836,12 +836,14 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
+0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
+0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
@@ -855,6 +857,7 @@
 0.0.0.0 allegro.pi-ofeta7934.sbs
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
+0.0.0.0 allegro.pl-oferta-lokalna54351364.live
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
 0.0.0.0 allegro.swsws.skin
@@ -864,6 +867,7 @@
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.72362.click
+0.0.0.0 allegrolokalnie.7494921.mom
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.lokalna-ofeta9120.sbs
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
@@ -873,6 +877,7 @@
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 0.0.0.0 alternativas.ru
+0.0.0.0 am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
 0.0.0.0 amazingcounters.com
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
@@ -1015,6 +1020,7 @@
 0.0.0.0 c3headlines.com
 0.0.0.0 cambodiatouristservice.com
 0.0.0.0 cariegabbe.cyou
+0.0.0.0 carpuswealth.com
 0.0.0.0 carvecakes.com
 0.0.0.0 casalemedia.com
 0.0.0.0 casapepepuertosherry.es
@@ -1163,6 +1169,7 @@
 0.0.0.0 deswegen.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
+0.0.0.0 dfynelifeus.shop
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
@@ -1305,6 +1312,7 @@
 0.0.0.0 files.kaiten.ru
 0.0.0.0 files.trade4rex.com
 0.0.0.0 findcommerce.com
+0.0.0.0 finlab0-culpa69.sbs
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
@@ -1392,6 +1400,7 @@
 0.0.0.0 guaisolier.cyou
 0.0.0.0 guaitcimer.online
 0.0.0.0 guancha.cn
+0.0.0.0 gufouaccor.cyou
 0.0.0.0 gyp.hyperseqk.icu
 0.0.0.0 h1aa5m.dooropeneracademy.com
 0.0.0.0 haeum.nfile.net
@@ -1555,6 +1564,7 @@
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kyramelindaphotography.com
 0.0.0.0 kzcixk.com
+0.0.0.0 l8v2ke.lat
 0.0.0.0 lake-90.com
 0.0.0.0 lamperll.com
 0.0.0.0 landonirwin.com
@@ -1702,6 +1712,7 @@
 0.0.0.0 nexorksystem.digital
 0.0.0.0 nft-profit.app
 0.0.0.0 niloy7t7.github.io
+0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nkrnl.cfd
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
@@ -1725,6 +1736,7 @@
 0.0.0.0 occidentaldissent.com
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
+0.0.0.0 oferta94281.cfd
 0.0.0.0 offshoregeology.com
 0.0.0.0 ogury.com
 0.0.0.0 ojang.pe.kr
@@ -1763,11 +1775,13 @@
 0.0.0.0 oxcash.com
 0.0.0.0 oxcssscomm.weebly.com
 0.0.0.0 oyear.dragme.com
+0.0.0.0 oylumex.live
 0.0.0.0 oys0ro.static.otenet.gr
 0.0.0.0 oz-courses.com
 0.0.0.0 p3.zbjimg.com
 0.0.0.0 palharesinformatica.com.br
 0.0.0.0 pandaily.com
+0.0.0.0 panlivo.shop
 0.0.0.0 parchedsofa.com
 0.0.0.0 paretandassociates.screenconnect.com
 0.0.0.0 pasith-dp1ss9ka58ib.edgeone.dev
@@ -1807,6 +1821,7 @@
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pladaily.com.cn
 0.0.0.0 plain-wnam-prod-public.komododecks.com
+0.0.0.0 playffarena.vercel.app
 0.0.0.0 plissumap.site
 0.0.0.0 pocketfaucet.com
 0.0.0.0 pocustrack.com
@@ -1845,6 +1860,7 @@
 0.0.0.0 projetodegente.com
 0.0.0.0 proptwisters.org
 0.0.0.0 proximusai.live
+0.0.0.0 psiodrip.site
 0.0.0.0 pt.minghui.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
@@ -1959,6 +1975,7 @@
 0.0.0.0 s6k.hypstock.info
 0.0.0.0 saf-oil.ru
 0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
+0.0.0.0 safe-lkgdc.top
 0.0.0.0 safeifm.com
 0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sail71.com
@@ -1971,6 +1988,7 @@
 0.0.0.0 samrathalcabs.com
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sanitatesse.com
+0.0.0.0 sashumohan.com
 0.0.0.0 satinmaple4.com
 0.0.0.0 sbird.xyz
 0.0.0.0 sbracrinna.cyou
@@ -2087,10 +2105,12 @@
 0.0.0.0 steelhouse.com
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 stellaspicy.org
+0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stillnessinthestorm.com
 0.0.0.0 stopworldcontrol.com
 0.0.0.0 stormfront.org
 0.0.0.0 streammobs.com
+0.0.0.0 structuressplash.favornet.com
 0.0.0.0 studiogioeli.it
 0.0.0.0 studiologosstp.it
 0.0.0.0 studioswit.live
@@ -2139,11 +2159,14 @@
 0.0.0.0 tehnomag.rs
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
+0.0.0.0 telefonlakazan.com
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
+0.0.0.0 televelpro.club
 0.0.0.0 tengfeidn.cn
 0.0.0.0 tenis-team-km.com
+0.0.0.0 tessboost.info
 0.0.0.0 test.peperoncinochepassione.it
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
@@ -2301,6 +2324,7 @@
 0.0.0.0 vungle.com
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warfiles.ru
+0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wattsupwiththat.com
 0.0.0.0 webcounter.cz
 0.0.0.0 webcounter.goweb.de
@@ -2379,6 +2403,7 @@
 0.0.0.0 yournewswire.com
 0.0.0.0 youtransfer.net
 0.0.0.0 ytxfbj.com
+0.0.0.0 zagran423.eu.cc
 0.0.0.0 zamilgroups.com
 0.0.0.0 zanox.com
 0.0.0.0 zemanta.com
