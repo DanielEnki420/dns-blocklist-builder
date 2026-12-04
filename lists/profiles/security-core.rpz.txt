@@ -3,13 +3,13 @@
 ; Profile: security-core
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-03
-; Domains: 1688
+; Generated: 2026-12-04
+; Domains: 1713
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796326390 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796355441 86400 900 2592000 7200
 @ IN NS localhost.
 0-230-23.rest CNAME .
 *.0-230-23.rest CNAME .
@@ -1637,6 +1637,8 @@ bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link 
 *.bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link CNAME .
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev CNAME .
 *.balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev CNAME .
+balladquartz.com CNAME .
+*.balladquartz.com CNAME .
 ballmos-versions.firebaseapp.com CNAME .
 *.ballmos-versions.firebaseapp.com CNAME .
 bamautzky.de CNAME .
@@ -1897,6 +1899,8 @@ dezcom.com CNAME .
 *.dezcom.com CNAME .
 dh.1121103.xyz CNAME .
 *.dh.1121103.xyz CNAME .
+dhl-paketstatus.de CNAME .
+*.dhl-paketstatus.de CNAME .
 dhlcyoa.eu.cc CNAME .
 *.dhlcyoa.eu.cc CNAME .
 dinamikakargo.com CNAME .
@@ -2057,12 +2061,16 @@ featherswallet.net CNAME .
 *.featherswallet.net CNAME .
 feedweave14.com CNAME .
 *.feedweave14.com CNAME .
+fern46.com CNAME .
+*.fern46.com CNAME .
 file.blackint3.com CNAME .
 *.file.blackint3.com CNAME .
 file.uhsea.com CNAME .
 *.file.uhsea.com CNAME .
 filerit.com CNAME .
 *.filerit.com CNAME .
+files.kaiten.ru CNAME .
+*.files.kaiten.ru CNAME .
 files.trade4rex.com CNAME .
 *.files.trade4rex.com CNAME .
 finlab3-voluptatem34.com CNAME .
@@ -2085,6 +2093,8 @@ firefox-update.org CNAME .
 *.firefox-update.org CNAME .
 first-security-verden.de CNAME .
 *.first-security-verden.de CNAME .
+fishydial.paibakskamir.com CNAME .
+*.fishydial.paibakskamir.com CNAME .
 fisio0-quis95.sbs CNAME .
 *.fisio0-quis95.sbs CNAME .
 fisio9-nam14.sbs CNAME .
@@ -2149,6 +2159,8 @@ gealpha.shop CNAME .
 *.gealpha.shop CNAME .
 geoxsecurity.ro CNAME .
 *.geoxsecurity.ro CNAME .
+gestordeconfort.com CNAME .
+*.gestordeconfort.com CNAME .
 gestroom.it CNAME .
 *.gestroom.it CNAME .
 get.activiated.win CNAME .
@@ -2167,6 +2179,8 @@ goodlandfp.com CNAME .
 *.goodlandfp.com CNAME .
 goto.stnts.com CNAME .
 *.goto.stnts.com CNAME .
+goxlr.live CNAME .
+*.goxlr.live CNAME .
 goxlr.store CNAME .
 *.goxlr.store CNAME .
 greenf.alexion.rs CNAME .
@@ -2185,6 +2199,8 @@ h1aa5m.dooropeneracademy.com CNAME .
 *.h1aa5m.dooropeneracademy.com CNAME .
 haeum.nfile.net CNAME .
 *.haeum.nfile.net CNAME .
+halkiaslaw.screenconnect.com CNAME .
+*.halkiaslaw.screenconnect.com CNAME .
 halkidiki-realestate.gr CNAME .
 *.halkidiki-realestate.gr CNAME .
 hallaremarkets.com CNAME .
@@ -2201,6 +2217,8 @@ haven-post.com CNAME .
 *.haven-post.com CNAME .
 havenleaf3.com CNAME .
 *.havenleaf3.com CNAME .
+hgftuhfugefrkypkpadj.supabase.co CNAME .
+*.hgftuhfugefrkypkpadj.supabase.co CNAME .
 hhautoinvestment.co.tz CNAME .
 *.hhautoinvestment.co.tz CNAME .
 higreens.co.in CNAME .
@@ -2261,6 +2279,8 @@ immediate3000chantixsystem.com CNAME .
 *.immediate3000chantixsystem.com CNAME .
 immediateprofit.org CNAME .
 *.immediateprofit.org CNAME .
+immortaldefense.biz CNAME .
+*.immortaldefense.biz CNAME .
 impectorinternational.com CNAME .
 *.impectorinternational.com CNAME .
 imperia243.com CNAME .
@@ -2283,6 +2303,8 @@ intralitmu.cyou CNAME .
 *.intralitmu.cyou CNAME .
 iolo.com CNAME .
 *.iolo.com CNAME .
+ios.qnios.cn CNAME .
+*.ios.qnios.cn CNAME .
 ircftp.net CNAME .
 *.ircftp.net CNAME .
 ironcredmere.org CNAME .
@@ -2353,6 +2375,8 @@ kits.frog.tw CNAME .
 *.kits.frog.tw CNAME .
 kittycraftplugins.net CNAME .
 *.kittycraftplugins.net CNAME .
+kizavum.shop CNAME .
+*.kizavum.shop CNAME .
 kkam.download CNAME .
 *.kkam.download CNAME .
 kommunal-vergabe.de CNAME .
@@ -2403,6 +2427,8 @@ librehub.click CNAME .
 *.librehub.click CNAME .
 lindnerelektroanlagen.de CNAME .
 *.lindnerelektroanlagen.de CNAME .
+linenquill.com CNAME .
+*.linenquill.com CNAME .
 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev CNAME .
 *.little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev CNAME .
 livinginpurpose.co.za CNAME .
@@ -2513,6 +2539,8 @@ moniquejhingon.com CNAME .
 *.moniquejhingon.com CNAME .
 mrkhalednasr.com CNAME .
 *.mrkhalednasr.com CNAME .
+mrsweaterltd.com CNAME .
+*.mrsweaterltd.com CNAME .
 msgvpop.wixsite.com CNAME .
 *.msgvpop.wixsite.com CNAME .
 muledo.com CNAME .
@@ -2783,6 +2811,8 @@ raster15.com CNAME .
 *.raster15.com CNAME .
 razao.pt CNAME .
 *.razao.pt CNAME .
+rbxaimbot.com CNAME .
+*.rbxaimbot.com CNAME .
 rbxhub.pro CNAME .
 *.rbxhub.pro CNAME .
 rcf.co.mz CNAME .
@@ -2855,6 +2885,8 @@ safeifm.com CNAME .
 *.safeifm.com CNAME .
 safeworkplacewebsite.pages.dev CNAME .
 *.safeworkplacewebsite.pages.dev CNAME .
+sail71.com CNAME .
+*.sail71.com CNAME .
 sail91.com CNAME .
 *.sail91.com CNAME .
 sakabet671.com CNAME .
@@ -2867,10 +2899,14 @@ salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev CNAME .
 *.salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev CNAME .
 samiksha.com.sg CNAME .
 *.samiksha.com.sg CNAME .
+samrathalcabs.com CNAME .
+*.samrathalcabs.com CNAME .
 sanghyun.nfile.net CNAME .
 *.sanghyun.nfile.net CNAME .
 sanitatesse.com CNAME .
 *.sanitatesse.com CNAME .
+satinmaple4.com CNAME .
+*.satinmaple4.com CNAME .
 sbracrinna.cyou CNAME .
 *.sbracrinna.cyou CNAME .
 scandalinen.live CNAME .
@@ -2951,6 +2987,8 @@ social-need-439234.framer.app CNAME .
 *.social-need-439234.framer.app CNAME .
 soft.110route.com CNAME .
 *.soft.110route.com CNAME .
+soft.wsyhn.com CNAME .
+*.soft.wsyhn.com CNAME .
 softbank126023203236.bbtec.net CNAME .
 *.softbank126023203236.bbtec.net CNAME .
 softdl.360tpcdn.com CNAME .
@@ -3005,6 +3043,8 @@ stardexnexovumlydynamics.com CNAME .
 *.stardexnexovumlydynamics.com CNAME .
 starkkapholm.com CNAME .
 *.starkkapholm.com CNAME .
+static.filecr.com CNAME .
+*.static.filecr.com CNAME .
 static.ilclock.com CNAME .
 *.static.ilclock.com CNAME .
 static.topxgun.com CNAME .
@@ -3021,6 +3061,8 @@ streammobs.com CNAME .
 *.streammobs.com CNAME .
 studiogioeli.it CNAME .
 *.studiogioeli.it CNAME .
+studiologosstp.it CNAME .
+*.studiologosstp.it CNAME .
 studioswit.live CNAME .
 *.studioswit.live CNAME .
 sugarfreedcup.co.za CNAME .
@@ -3039,6 +3081,8 @@ sutterpoint.com CNAME .
 *.sutterpoint.com CNAME .
 svirtual.sanviatorperu.edu.pe CNAME .
 *.svirtual.sanviatorperu.edu.pe CNAME .
+swapshome.com CNAME .
+*.swapshome.com CNAME .
 swattlucre.cyou CNAME .
 *.swattlucre.cyou CNAME .
 swiftfusion.tech CNAME .
@@ -3069,6 +3113,8 @@ taunahi.st CNAME .
 *.taunahi.st CNAME .
 teambounder.com CNAME .
 *.teambounder.com CNAME .
+teamfreightdk.com CNAME .
+*.teamfreightdk.com CNAME .
 tebyatirim.org CNAME .
 *.tebyatirim.org CNAME .
 tecunonline.com CNAME .
@@ -3139,6 +3185,8 @@ tpp.om-stock.com CNAME .
 *.tpp.om-stock.com CNAME .
 tradegpt-es.live CNAME .
 *.tradegpt-es.live CNAME .
+trail-99.com CNAME .
+*.trail-99.com CNAME .
 traleinds.com CNAME .
 *.traleinds.com CNAME .
 translones.cyou CNAME .
@@ -3361,6 +3409,8 @@ yarnawharf.digital CNAME .
 *.yarnawharf.digital CNAME .
 ybgctdtbzvgpdxjivafy.supabase.co CNAME .
 *.ybgctdtbzvgpdxjivafy.supabase.co CNAME .
+yektamehr.com CNAME .
+*.yektamehr.com CNAME .
 yifayiapp.oss-cn-hongkong.aliyuncs.com CNAME .
 *.yifayiapp.oss-cn-hongkong.aliyuncs.com CNAME .
 ykas.org CNAME .

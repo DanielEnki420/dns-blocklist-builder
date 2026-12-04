@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-03
-# Domains: 1688
+# Generated: 2026-12-04
+# Domains: 1713
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -821,6 +821,7 @@
 ||backupso.com^
 ||bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link^
 ||balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev^
+||balladquartz.com^
 ||ballmos-versions.firebaseapp.com^
 ||bamautzky.de^
 ||banglatigers.ae^
@@ -951,6 +952,7 @@
 ||dentasave.biz^
 ||dezcom.com^
 ||dh.1121103.xyz^
+||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
 ||dinamikakargo.com^
 ||disk.accord1key.cn^
@@ -1031,9 +1033,11 @@
 ||fdstat.vip^
 ||featherswallet.net^
 ||feedweave14.com^
+||fern46.com^
 ||file.blackint3.com^
 ||file.uhsea.com^
 ||filerit.com^
+||files.kaiten.ru^
 ||files.trade4rex.com^
 ||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
@@ -1045,6 +1049,7 @@
 ||finzy9-sunt93.sbs^
 ||firefox-update.org^
 ||first-security-verden.de^
+||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
 ||fixerrorsnow.com^
@@ -1077,6 +1082,7 @@
 ||gboutros.howto.rocks^
 ||gealpha.shop^
 ||geoxsecurity.ro^
+||gestordeconfort.com^
 ||gestroom.it^
 ||get.activiated.win^
 ||gl3snh.top^
@@ -1086,6 +1092,7 @@
 ||gokazar.shop^
 ||goodlandfp.com^
 ||goto.stnts.com^
+||goxlr.live^
 ||goxlr.store^
 ||greenf.alexion.rs^
 ||groverudder12.com^
@@ -1095,6 +1102,7 @@
 ||gyp.hyperseqk.icu^
 ||h1aa5m.dooropeneracademy.com^
 ||haeum.nfile.net^
+||halkiaslaw.screenconnect.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
 ||hamiltonuae.com^
@@ -1103,6 +1111,7 @@
 ||hasalltalent.com^
 ||haven-post.com^
 ||havenleaf3.com^
+||hgftuhfugefrkypkpadj.supabase.co^
 ||hhautoinvestment.co.tz^
 ||higreens.co.in^
 ||hitman-pro.ru^
@@ -1133,6 +1142,7 @@
 ||immediate-iplex.com^
 ||immediate3000chantixsystem.com^
 ||immediateprofit.org^
+||immortaldefense.biz^
 ||impectorinternational.com^
 ||imperia243.com^
 ||importexportsgenius.com^
@@ -1144,6 +1154,7 @@
 ||internetmarketercenter.com^
 ||intralitmu.cyou^
 ||iolo.com^
+||ios.qnios.cn^
 ||ircftp.net^
 ||ironcredmere.org^
 ||irresasnor.store^
@@ -1179,6 +1190,7 @@
 ||kimyen.net^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
+||kizavum.shop^
 ||kkam.download^
 ||kommunal-vergabe.de^
 ||konsor.ru^
@@ -1204,6 +1216,7 @@
 ||lesoirwarldyq.pro^
 ||librehub.click^
 ||lindnerelektroanlagen.de^
+||linenquill.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||livinginpurpose.co.za^
 ||lnp05tpo15ka-yavi8.nc9pel.sbs^
@@ -1259,6 +1272,7 @@
 ||moja-paczka.fieoia.icu^
 ||moniquejhingon.com^
 ||mrkhalednasr.com^
+||mrsweaterltd.com^
 ||msgvpop.wixsite.com^
 ||muledo.com^
 ||muniebiz.com^
@@ -1394,6 +1408,7 @@
 ||ramirex.ro^
 ||raster15.com^
 ||razao.pt^
+||rbxaimbot.com^
 ||rbxhub.pro^
 ||rcf.co.mz^
 ||rdm.91yunma.cn^
@@ -1430,14 +1445,17 @@
 ||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
 ||safeifm.com^
 ||safeworkplacewebsite.pages.dev^
+||sail71.com^
 ||sail91.com^
 ||sakabet671.com^
 ||sale1.astuysep.shop^
 ||sales.ifree.page^
 ||salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev^
 ||samiksha.com.sg^
+||samrathalcabs.com^
 ||sanghyun.nfile.net^
 ||sanitatesse.com^
+||satinmaple4.com^
 ||sbracrinna.cyou^
 ||scandalinen.live^
 ||schemaleap1.com^
@@ -1478,6 +1496,7 @@
 ||smoulknhyztra.web.app^
 ||social-need-439234.framer.app^
 ||soft.110route.com^
+||soft.wsyhn.com^
 ||softbank126023203236.bbtec.net^
 ||softdl.360tpcdn.com^
 ||softdl2.360tpcdn.com^
@@ -1505,6 +1524,7 @@
 ||starcountry.net^
 ||stardexnexovumlydynamics.com^
 ||starkkapholm.com^
+||static.filecr.com^
 ||static.ilclock.com^
 ||static.topxgun.com^
 ||static.youdm.cn^
@@ -1513,6 +1533,7 @@
 ||stellaspicy.org^
 ||streammobs.com^
 ||studiogioeli.it^
+||studiologosstp.it^
 ||studioswit.live^
 ||sugarfreedcup.co.za^
 ||sugarfreedcupcake.co.za^
@@ -1522,6 +1543,7 @@
 ||surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev^
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
+||swapshome.com^
 ||swattlucre.cyou^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
@@ -1537,6 +1559,7 @@
 ||tatto-travel.com^
 ||taunahi.st^
 ||teambounder.com^
+||teamfreightdk.com^
 ||tebyatirim.org^
 ||tecunonline.com^
 ||tehnomag.rs^
@@ -1572,6 +1595,7 @@
 ||touesquestiondossier.web.app^
 ||tpp.om-stock.com^
 ||tradegpt-es.live^
+||trail-99.com^
 ||traleinds.com^
 ||translones.cyou^
 ||transparenciacanaa.com.br^
@@ -1683,6 +1707,7 @@
 ||yakult-hk.com^
 ||yarnawharf.digital^
 ||ybgctdtbzvgpdxjivafy.supabase.co^
+||yektamehr.com^
 ||yifayiapp.oss-cn-hongkong.aliyuncs.com^
 ||ykas.org^
 ||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^

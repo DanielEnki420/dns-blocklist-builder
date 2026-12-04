@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
-# Generated: 2026-12-03
-# Domains: 2357
+# Generated: 2026-12-04
+# Domains: 2382
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -929,6 +929,7 @@ backupallfresh2030.com
 backupso.com
 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link
 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
+balladquartz.com
 ballmos-versions.firebaseapp.com
 baltnews.com
 bamautzky.de
@@ -1163,6 +1164,7 @@ deswegen.net
 dev.visualwebsiteoptimizer.com
 dezcom.com
 dh.1121103.xyz
+dhl-paketstatus.de
 dhlcyoa.eu.cc
 dicecandies.com
 dinamikakargo.com
@@ -1296,9 +1298,11 @@ fd1c90.lovessparkle.com
 fdstat.vip
 featherswallet.net
 feedweave14.com
+fern46.com
 file.blackint3.com
 file.uhsea.com
 filerit.com
+files.kaiten.ru
 files.trade4rex.com
 findcommerce.com
 finlab3-voluptatem34.com
@@ -1311,6 +1315,7 @@ finvardo.net
 finzy9-sunt93.sbs
 firefox-update.org
 first-security-verden.de
+fishydial.paibakskamir.com
 fisio0-quis95.sbs
 fisio9-nam14.sbs
 fixerrorsnow.com
@@ -1359,6 +1364,7 @@ gboutros.howto.rocks
 gealpha.shop
 geopolitika.news
 geoxsecurity.ro
+gestordeconfort.com
 gestroom.it
 get.activiated.win
 gl3snh.top
@@ -1375,6 +1381,7 @@ googleadservices.com
 googleanalytics.com
 googlesyndication.com
 goto.stnts.com
+goxlr.live
 goxlr.store
 gp.dejanews.com
 greenf.alexion.rs
@@ -1388,6 +1395,7 @@ guancha.cn
 gyp.hyperseqk.icu
 h1aa5m.dooropeneracademy.com
 haeum.nfile.net
+halkiaslaw.screenconnect.com
 halkidiki-realestate.gr
 hallaremarkets.com
 hamiltonuae.com
@@ -1403,6 +1411,7 @@ heartland.org
 heimatkurier.at
 hellobar.com
 henrymakow.com
+hgftuhfugefrkypkpadj.supabase.co
 hhautoinvestment.co.tz
 hightrafficads.com
 higreens.co.in
@@ -1448,6 +1457,7 @@ immediate-edge.co
 immediate-iplex.com
 immediate3000chantixsystem.com
 immediateprofit.org
+immortaldefense.biz
 impectorinternational.com
 imperia243.com
 imperiya.by
@@ -1474,6 +1484,7 @@ interreklame.de
 intralitmu.cyou
 investmentwatchblog.com
 iolo.com
+ios.qnios.cn
 ircftp.net
 ironcredmere.org
 irresasnor.store
@@ -1523,6 +1534,7 @@ kimberly.digital
 kimyen.net
 kits.frog.tw
 kittycraftplugins.net
+kizavum.shop
 kkam.download
 kla.tv
 knorex.com
@@ -1563,6 +1575,7 @@ lifezette.com
 ligatus.com
 lijit.com
 lindnerelektroanlagen.de
+linenquill.com
 linkbuddies.com
 linkexchange.com
 linkrain.com
@@ -1650,6 +1663,7 @@ moniquejhingon.com
 monkeyapes.com
 motionspots.com
 mrkhalednasr.com
+mrsweaterltd.com
 msgvpop.wixsite.com
 muledo.com
 multipolar-magazin.de
@@ -1872,6 +1886,7 @@ rankchamp.de
 ranking-hits.de
 raster15.com
 razao.pt
+rbxaimbot.com
 rbxhub.pro
 rcf.co.mz
 rclutz.com
@@ -1946,14 +1961,17 @@ saf-oil.ru
 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 safeifm.com
 safeworkplacewebsite.pages.dev
+sail71.com
 sail91.com
 sakabet671.com
 sale1.astuysep.shop
 sales.ifree.page
 salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 samiksha.com.sg
+samrathalcabs.com
 sanghyun.nfile.net
 sanitatesse.com
+satinmaple4.com
 sbird.xyz
 sbracrinna.cyou
 scandalinen.live
@@ -2015,6 +2033,7 @@ smrtb.com
 social-need-439234.framer.app
 socialspark.com
 soft.110route.com
+soft.wsyhn.com
 softbank126023203236.bbtec.net
 softdl.360tpcdn.com
 softdl2.360tpcdn.com
@@ -2056,6 +2075,7 @@ starcountry.net
 stardexnexovumlydynamics.com
 starffa.com
 starkkapholm.com
+static.filecr.com
 static.ilclock.com
 static.itrack.it
 static.topxgun.com
@@ -2072,6 +2092,7 @@ stopworldcontrol.com
 stormfront.org
 streammobs.com
 studiogioeli.it
+studiologosstp.it
 studioswit.live
 sugarfreedcup.co.za
 sugarfreedcupcake.co.za
@@ -2084,6 +2105,7 @@ surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev
 sutterpoint.com
 svirtual.sanviatorperu.edu.pe
 svpressa.ru
+swapshome.com
 swattlucre.cyou
 swiftfusion.tech
 swiftonyx16.com
@@ -2111,6 +2133,7 @@ taunahi.st
 teads.tv
 tealeaf.com
 teambounder.com
+teamfreightdk.com
 tebyatirim.org
 tecunonline.com
 tehnomag.rs
@@ -2174,6 +2197,7 @@ tradegpt-es.live
 trafficleader.com
 trafficshop.com
 trafficstrategies.com
+trail-99.com
 traleinds.com
 transition-news.org
 translones.cyou
@@ -2344,6 +2368,7 @@ yab-adimages.s3.amazonaws.com
 yakult-hk.com
 yarnawharf.digital
 ybgctdtbzvgpdxjivafy.supabase.co
+yektamehr.com
 yieldads.com
 yieldmo.com
 yifayiapp.oss-cn-hongkong.aliyuncs.com

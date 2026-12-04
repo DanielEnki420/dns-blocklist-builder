@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-03
-# Domains: 1688
+# Generated: 2026-12-04
+# Domains: 1713
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -821,6 +821,7 @@
 0.0.0.0 backupso.com
 0.0.0.0 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link
 0.0.0.0 balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev
+0.0.0.0 balladquartz.com
 0.0.0.0 ballmos-versions.firebaseapp.com
 0.0.0.0 bamautzky.de
 0.0.0.0 banglatigers.ae
@@ -951,6 +952,7 @@
 0.0.0.0 dentasave.biz
 0.0.0.0 dezcom.com
 0.0.0.0 dh.1121103.xyz
+0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dinamikakargo.com
 0.0.0.0 disk.accord1key.cn
@@ -1031,9 +1033,11 @@
 0.0.0.0 fdstat.vip
 0.0.0.0 featherswallet.net
 0.0.0.0 feedweave14.com
+0.0.0.0 fern46.com
 0.0.0.0 file.blackint3.com
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
+0.0.0.0 files.kaiten.ru
 0.0.0.0 files.trade4rex.com
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
@@ -1045,6 +1049,7 @@
 0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 firefox-update.org
 0.0.0.0 first-security-verden.de
+0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fixerrorsnow.com
@@ -1077,6 +1082,7 @@
 0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gealpha.shop
 0.0.0.0 geoxsecurity.ro
+0.0.0.0 gestordeconfort.com
 0.0.0.0 gestroom.it
 0.0.0.0 get.activiated.win
 0.0.0.0 gl3snh.top
@@ -1086,6 +1092,7 @@
 0.0.0.0 gokazar.shop
 0.0.0.0 goodlandfp.com
 0.0.0.0 goto.stnts.com
+0.0.0.0 goxlr.live
 0.0.0.0 goxlr.store
 0.0.0.0 greenf.alexion.rs
 0.0.0.0 groverudder12.com
@@ -1095,6 +1102,7 @@
 0.0.0.0 gyp.hyperseqk.icu
 0.0.0.0 h1aa5m.dooropeneracademy.com
 0.0.0.0 haeum.nfile.net
+0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
 0.0.0.0 hamiltonuae.com
@@ -1103,6 +1111,7 @@
 0.0.0.0 hasalltalent.com
 0.0.0.0 haven-post.com
 0.0.0.0 havenleaf3.com
+0.0.0.0 hgftuhfugefrkypkpadj.supabase.co
 0.0.0.0 hhautoinvestment.co.tz
 0.0.0.0 higreens.co.in
 0.0.0.0 hitman-pro.ru
@@ -1133,6 +1142,7 @@
 0.0.0.0 immediate-iplex.com
 0.0.0.0 immediate3000chantixsystem.com
 0.0.0.0 immediateprofit.org
+0.0.0.0 immortaldefense.biz
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 importexportsgenius.com
@@ -1144,6 +1154,7 @@
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 intralitmu.cyou
 0.0.0.0 iolo.com
+0.0.0.0 ios.qnios.cn
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
 0.0.0.0 irresasnor.store
@@ -1179,6 +1190,7 @@
 0.0.0.0 kimyen.net
 0.0.0.0 kits.frog.tw
 0.0.0.0 kittycraftplugins.net
+0.0.0.0 kizavum.shop
 0.0.0.0 kkam.download
 0.0.0.0 kommunal-vergabe.de
 0.0.0.0 konsor.ru
@@ -1204,6 +1216,7 @@
 0.0.0.0 lesoirwarldyq.pro
 0.0.0.0 librehub.click
 0.0.0.0 lindnerelektroanlagen.de
+0.0.0.0 linenquill.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 livinginpurpose.co.za
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
@@ -1259,6 +1272,7 @@
 0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 moniquejhingon.com
 0.0.0.0 mrkhalednasr.com
+0.0.0.0 mrsweaterltd.com
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 muledo.com
 0.0.0.0 muniebiz.com
@@ -1394,6 +1408,7 @@
 0.0.0.0 ramirex.ro
 0.0.0.0 raster15.com
 0.0.0.0 razao.pt
+0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxhub.pro
 0.0.0.0 rcf.co.mz
 0.0.0.0 rdm.91yunma.cn
@@ -1430,14 +1445,17 @@
 0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 0.0.0.0 safeifm.com
 0.0.0.0 safeworkplacewebsite.pages.dev
+0.0.0.0 sail71.com
 0.0.0.0 sail91.com
 0.0.0.0 sakabet671.com
 0.0.0.0 sale1.astuysep.shop
 0.0.0.0 sales.ifree.page
 0.0.0.0 salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 0.0.0.0 samiksha.com.sg
+0.0.0.0 samrathalcabs.com
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sanitatesse.com
+0.0.0.0 satinmaple4.com
 0.0.0.0 sbracrinna.cyou
 0.0.0.0 scandalinen.live
 0.0.0.0 schemaleap1.com
@@ -1478,6 +1496,7 @@
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 social-need-439234.framer.app
 0.0.0.0 soft.110route.com
+0.0.0.0 soft.wsyhn.com
 0.0.0.0 softbank126023203236.bbtec.net
 0.0.0.0 softdl.360tpcdn.com
 0.0.0.0 softdl2.360tpcdn.com
@@ -1505,6 +1524,7 @@
 0.0.0.0 starcountry.net
 0.0.0.0 stardexnexovumlydynamics.com
 0.0.0.0 starkkapholm.com
+0.0.0.0 static.filecr.com
 0.0.0.0 static.ilclock.com
 0.0.0.0 static.topxgun.com
 0.0.0.0 static.youdm.cn
@@ -1513,6 +1533,7 @@
 0.0.0.0 stellaspicy.org
 0.0.0.0 streammobs.com
 0.0.0.0 studiogioeli.it
+0.0.0.0 studiologosstp.it
 0.0.0.0 studioswit.live
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
@@ -1522,6 +1543,7 @@
 0.0.0.0 surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
+0.0.0.0 swapshome.com
 0.0.0.0 swattlucre.cyou
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
@@ -1537,6 +1559,7 @@
 0.0.0.0 tatto-travel.com
 0.0.0.0 taunahi.st
 0.0.0.0 teambounder.com
+0.0.0.0 teamfreightdk.com
 0.0.0.0 tebyatirim.org
 0.0.0.0 tecunonline.com
 0.0.0.0 tehnomag.rs
@@ -1572,6 +1595,7 @@
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tpp.om-stock.com
 0.0.0.0 tradegpt-es.live
+0.0.0.0 trail-99.com
 0.0.0.0 traleinds.com
 0.0.0.0 translones.cyou
 0.0.0.0 transparenciacanaa.com.br
@@ -1683,6 +1707,7 @@
 0.0.0.0 yakult-hk.com
 0.0.0.0 yarnawharf.digital
 0.0.0.0 ybgctdtbzvgpdxjivafy.supabase.co
+0.0.0.0 yektamehr.com
 0.0.0.0 yifayiapp.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 ykas.org
 0.0.0.0 ymbbbklz4w24ikhj.public.blob.vercel-storage.com
