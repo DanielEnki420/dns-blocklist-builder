@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-05
 ; Categories: 11
-; Domains: 2432
+; Domains: 2452
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796432386 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796469167 86400 900 2592000 7200
 @ IN NS localhost.
 0-230-23.rest CNAME .
 *.0-230-23.rest CNAME .
@@ -1433,6 +1433,8 @@ $TTL 3600
 *.1h70pym3.s3.us-east-1.amazonaws.com CNAME .
 1wvfp73huh.ufs.sh CNAME .
 *.1wvfp73huh.ufs.sh CNAME .
+22lp1.784bcct.life CNAME .
+*.22lp1.784bcct.life CNAME .
 26usdm.oss-cn-beijing.aliyuncs.com CNAME .
 *.26usdm.oss-cn-beijing.aliyuncs.com CNAME .
 2goelectricity.cloud CNAME .
@@ -1483,6 +1485,8 @@ achgut.com CNAME .
 *.achgut.com CNAME .
 acms.saleseos.com CNAME .
 *.acms.saleseos.com CNAME .
+activation-full.sbs CNAME .
+*.activation-full.sbs CNAME .
 activistpost.com CNAME .
 *.activistpost.com CNAME .
 activitydocfresh.firebaseapp.com CNAME .
@@ -1549,6 +1553,8 @@ admin.byte.in.ua CNAME .
 *.admin.byte.in.ua CNAME .
 admob.com CNAME .
 *.admob.com CNAME .
+adnanrahim.co CNAME .
+*.adnanrahim.co CNAME .
 adnet.biz CNAME .
 *.adnet.biz CNAME .
 adnxs.com CNAME .
@@ -1609,6 +1615,8 @@ ads5.virtual-nights.com CNAME .
 *.ads5.virtual-nights.com CNAME .
 adsafeprotected.com CNAME .
 *.adsafeprotected.com CNAME .
+adscheckvetoke.com CNAME .
+*.adscheckvetoke.com CNAME .
 adsend.de CNAME .
 *.adsend.de CNAME .
 adserver.71i.de CNAME .
@@ -2131,6 +2139,8 @@ chmiwgge.shop CNAME .
 *.chmiwgge.shop CNAME .
 chocolate-ilove.sbs CNAME .
 *.chocolate-ilove.sbs CNAME .
+chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
+*.chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 chuguadventures.co.tz CNAME .
 *.chuguadventures.co.tz CNAME .
 churchinmanila.org CNAME .
@@ -2173,6 +2183,8 @@ climatesciencenews.com CNAME .
 *.climatesciencenews.com CNAME .
 clkrev.com CNAME .
 *.clkrev.com CNAME .
+cloudfare.agency CNAME .
+*.cloudfare.agency CNAME .
 clubdetiroelpicarcho.com CNAME .
 *.clubdetiroelpicarcho.com CNAME .
 cmd-autenticar-govpt.online CNAME .
@@ -2473,6 +2485,8 @@ duranepoli.pro CNAME .
 *.duranepoli.pro CNAME .
 dx.fixlow.shop CNAME .
 *.dx.fixlow.shop CNAME .
+dx.kipifs.icu CNAME .
+*.dx.kipifs.icu CNAME .
 dxx.fixlow.shop CNAME .
 *.dxx.fixlow.shop CNAME .
 dynamictrevion.digital CNAME .
@@ -2811,6 +2825,10 @@ groovespacing.com CNAME .
 *.groovespacing.com CNAME .
 groverudder12.com CNAME .
 *.groverudder12.com CNAME .
+growthpoint.co.tz CNAME .
+*.growthpoint.co.tz CNAME .
+gskill.cfd CNAME .
+*.gskill.cfd CNAME .
 gsports.info CNAME .
 *.gsports.info CNAME .
 guaisolier.cyou CNAME .
@@ -2901,6 +2919,8 @@ host-95-255-114-11.business.telecomitalia.it CNAME .
 *.host-95-255-114-11.business.telecomitalia.it CNAME .
 hostingcloud.science CNAME .
 *.hostingcloud.science CNAME .
+hp.kipifs.icu CNAME .
+*.hp.kipifs.icu CNAME .
 hp.kiptip.icu CNAME .
 *.hp.kiptip.icu CNAME .
 hp.mergeps.icu CNAME .
@@ -3007,6 +3027,8 @@ iolo.com CNAME .
 *.iolo.com CNAME .
 ios.qnios.cn CNAME .
 *.ios.qnios.cn CNAME .
+ios88.my CNAME .
+*.ios88.my CNAME .
 ircftp.net CNAME .
 *.ircftp.net CNAME .
 ironcredmere.org CNAME .
@@ -3223,6 +3245,8 @@ lomejordesalamanca.es CNAME .
 *.lomejordesalamanca.es CNAME .
 londonairportstransfer.co.uk CNAME .
 *.londonairportstransfer.co.uk CNAME .
+longshotrecomp.com CNAME .
+*.longshotrecomp.com CNAME .
 lotame.com CNAME .
 *.lotame.com CNAME .
 loyalvestwardship.net CNAME .
@@ -3335,6 +3359,8 @@ miriamgualda.com.br CNAME .
 *.miriamgualda.com.br CNAME .
 misamasupply.com CNAME .
 *.misamasupply.com CNAME .
+missileperformance.hu CNAME .
+*.missileperformance.hu CNAME .
 mitreart.com CNAME .
 *.mitreart.com CNAME .
 mixpanel.com CNAME .
@@ -3447,6 +3473,8 @@ nexiabitreich.digital CNAME .
 *.nexiabitreich.digital CNAME .
 nexorksystem.digital CNAME .
 *.nexorksystem.digital CNAME .
+nextlevelagency.com CNAME .
+*.nextlevelagency.com CNAME .
 nft-profit.app CNAME .
 *.nft-profit.app CNAME .
 niloy7t7.github.io CNAME .
@@ -3559,6 +3587,10 @@ opposition24.com CNAME .
 *.opposition24.com CNAME .
 orderfinalize.icu CNAME .
 *.orderfinalize.icu CNAME .
+orgfeeds.co.zw CNAME .
+*.orgfeeds.co.zw CNAME .
+oss.sky678.cc CNAME .
+*.oss.sky678.cc CNAME .
 ossapp.suning.com CNAME .
 *.ossapp.suning.com CNAME .
 ota.cartrawler.com CNAME .
@@ -3917,6 +3949,8 @@ rlcdn.com CNAME .
 *.rlcdn.com CNAME .
 robertrowe.com CNAME .
 *.robertrowe.com CNAME .
+roblox-executor.net CNAME .
+*.roblox-executor.net CNAME .
 roblox-executr.com CNAME .
 *.roblox-executr.com CNAME .
 robodashtron.site CNAME .
@@ -3991,6 +4025,8 @@ safe-lkgdc.top CNAME .
 *.safe-lkgdc.top CNAME .
 safeifm.com CNAME .
 *.safeifm.com CNAME .
+safewatertech.com CNAME .
+*.safewatertech.com CNAME .
 safeworkplacewebsite.pages.dev CNAME .
 *.safeworkplacewebsite.pages.dev CNAME .
 sail71.com CNAME .
@@ -4521,6 +4557,8 @@ tsyndicate.com CNAME .
 *.tsyndicate.com CNAME .
 tunnel-activation.cc CNAME .
 *.tunnel-activation.cc CNAME .
+tunnel-gateway.sbs CNAME .
+*.tunnel-gateway.sbs CNAME .
 tunnel-latest.cc CNAME .
 *.tunnel-latest.cc CNAME .
 turn.com CNAME .
@@ -4597,6 +4635,8 @@ uyotrasel.click CNAME .
 *.uyotrasel.click CNAME .
 v120733.dpvps.com.au CNAME .
 *.v120733.dpvps.com.au CNAME .
+v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
+*.v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
 vaccinationinformationnetwork.com CNAME .
 *.vaccinationinformationnetwork.com CNAME .
 vaccine-injury.info CNAME .

@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-05
-# Domains: 2124
+# Domains: 2144
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -718,6 +718,7 @@
 1fc2rwq.work
 1h70pym3.s3.us-east-1.amazonaws.com
 1wvfp73huh.ufs.sh
+22lp1.784bcct.life
 26usdm.oss-cn-beijing.aliyuncs.com
 2goelectricity.cloud
 33across.com
@@ -739,6 +740,7 @@ ac.rnm.ca
 acc.jiangsujiaxue.com
 acd.munber.life
 acms.saleseos.com
+activation-full.sbs
 activitydocfresh.firebaseapp.com
 ad.allboxing.ru
 ad.dnoticias.pt
@@ -771,6 +773,7 @@ admanager.btopenworld.com
 admarketplace.net
 admin.byte.in.ua
 admob.com
+adnanrahim.co
 adnet.biz
 adnxs.com
 adotmob.com
@@ -801,6 +804,7 @@ ads180.com
 ads3-adnow.com
 ads5.virtual-nights.com
 adsafeprotected.com
+adscheckvetoke.com
 adsend.de
 adserver.71i.de
 adsiduous.com
@@ -1034,6 +1038,7 @@ chiptune.com
 chivukuvuku.com
 chmiwgge.shop
 chocolate-ilove.sbs
+chromesex64.oss-cn-hongkong.aliyuncs.com
 chuguadventures.co.tz
 churchinmanila.org
 cjlog.com
@@ -1046,6 +1051,7 @@ clickthruserver.com
 clicktrade.com
 cliffg.me
 clkrev.com
+cloudfare.agency
 clubdetiroelpicarcho.com
 cmd-autenticar-govpt.online
 cmir.mx
@@ -1169,6 +1175,7 @@ dubapkg.cmcmcdn.com
 duelvalenza.it
 duranepoli.pro
 dx.fixlow.shop
+dx.kipifs.icu
 dxx.fixlow.shop
 dynamictrevion.digital
 eabokbeobokok.web.app
@@ -1299,6 +1306,8 @@ gp.dejanews.com
 greenf.alexion.rs
 groovespacing.com
 groverudder12.com
+growthpoint.co.tz
+gskill.cfd
 gsports.info
 guaisolier.cyou
 guaitcimer.online
@@ -1334,6 +1343,7 @@ host-195-103-203-106.business.telecomitalia.it
 host-95-230-215-65.business.telecomitalia.it
 host-95-255-114-11.business.telecomitalia.it
 hostingcloud.science
+hp.kipifs.icu
 hp.kiptip.icu
 hp.mergeps.icu
 hpp.duxlip.icu
@@ -1374,6 +1384,7 @@ interreklame.de
 intralitmu.cyou
 iolo.com
 ios.qnios.cn
+ios88.my
 ircftp.net
 ironcredmere.org
 irresasnor.store
@@ -1469,6 +1480,7 @@ loginacstrasbourgfriprofil1cauthorize1executione1s10.weebly.com
 logromandatoro.com
 lomejordesalamanca.es
 londonairportstransfer.co.uk
+longshotrecomp.com
 lotame.com
 loyalvestwardship.net
 luckyorange.com
@@ -1521,6 +1533,7 @@ mikjv2zuc2ct-pages-dev.translate.goog
 mininews.kpzip.com
 miriamgualda.com.br
 misamasupply.com
+missileperformance.hu
 mitreart.com
 mixpanel.com
 mkconstructions.net
@@ -1562,6 +1575,7 @@ newkey.co.kr
 newly6-dolore89.cfd
 nexiabitreich.digital
 nexorksystem.digital
+nextlevelagency.com
 nft-profit.app
 niloy7t7.github.io
 nj-vanwardheater.com
@@ -1607,6 +1621,8 @@ open.oneplus.net
 openprojecto.store
 openx.net
 orderfinalize.icu
+orgfeeds.co.zw
+oss.sky678.cc
 ossapp.suning.com
 ota.cartrawler.com
 outbrain.com
@@ -1744,6 +1760,7 @@ rightstats.com
 ritualsonline.shop
 rlcdn.com
 robertrowe.com
+roblox-executor.net
 roblox-executr.com
 robodashtron.site
 rodo-mfile.info
@@ -1768,6 +1785,7 @@ saf-oil.ru
 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 safe-lkgdc.top
 safeifm.com
+safewatertech.com
 safeworkplacewebsite.pages.dev
 sail71.com
 sail91.com
@@ -1990,6 +2008,7 @@ truly3-quos16.cfd
 trust-wallet-support.com
 tsyndicate.com
 tunnel-activation.cc
+tunnel-gateway.sbs
 tunnel-latest.cc
 turn.com
 twitch.tj
@@ -2020,6 +2039,7 @@ utparral.edu.mx
 uu.v2raynapps.com.cn
 uyotrasel.click
 v120733.dpvps.com.au
+v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 vaibhavtripathi.in
 valenzaalpha-aiv.org
 valutorretrade.com

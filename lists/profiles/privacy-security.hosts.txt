@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-05
-# Domains: 2124
+# Domains: 2144
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -718,6 +718,7 @@
 0.0.0.0 1fc2rwq.work
 0.0.0.0 1h70pym3.s3.us-east-1.amazonaws.com
 0.0.0.0 1wvfp73huh.ufs.sh
+0.0.0.0 22lp1.784bcct.life
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 33across.com
@@ -739,6 +740,7 @@
 0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 acd.munber.life
 0.0.0.0 acms.saleseos.com
+0.0.0.0 activation-full.sbs
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 ad.allboxing.ru
 0.0.0.0 ad.dnoticias.pt
@@ -771,6 +773,7 @@
 0.0.0.0 admarketplace.net
 0.0.0.0 admin.byte.in.ua
 0.0.0.0 admob.com
+0.0.0.0 adnanrahim.co
 0.0.0.0 adnet.biz
 0.0.0.0 adnxs.com
 0.0.0.0 adotmob.com
@@ -801,6 +804,7 @@
 0.0.0.0 ads3-adnow.com
 0.0.0.0 ads5.virtual-nights.com
 0.0.0.0 adsafeprotected.com
+0.0.0.0 adscheckvetoke.com
 0.0.0.0 adsend.de
 0.0.0.0 adserver.71i.de
 0.0.0.0 adsiduous.com
@@ -1034,6 +1038,7 @@
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chmiwgge.shop
 0.0.0.0 chocolate-ilove.sbs
+0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 chuguadventures.co.tz
 0.0.0.0 churchinmanila.org
 0.0.0.0 cjlog.com
@@ -1046,6 +1051,7 @@
 0.0.0.0 clicktrade.com
 0.0.0.0 cliffg.me
 0.0.0.0 clkrev.com
+0.0.0.0 cloudfare.agency
 0.0.0.0 clubdetiroelpicarcho.com
 0.0.0.0 cmd-autenticar-govpt.online
 0.0.0.0 cmir.mx
@@ -1169,6 +1175,7 @@
 0.0.0.0 duelvalenza.it
 0.0.0.0 duranepoli.pro
 0.0.0.0 dx.fixlow.shop
+0.0.0.0 dx.kipifs.icu
 0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
@@ -1299,6 +1306,8 @@
 0.0.0.0 greenf.alexion.rs
 0.0.0.0 groovespacing.com
 0.0.0.0 groverudder12.com
+0.0.0.0 growthpoint.co.tz
+0.0.0.0 gskill.cfd
 0.0.0.0 gsports.info
 0.0.0.0 guaisolier.cyou
 0.0.0.0 guaitcimer.online
@@ -1334,6 +1343,7 @@
 0.0.0.0 host-95-230-215-65.business.telecomitalia.it
 0.0.0.0 host-95-255-114-11.business.telecomitalia.it
 0.0.0.0 hostingcloud.science
+0.0.0.0 hp.kipifs.icu
 0.0.0.0 hp.kiptip.icu
 0.0.0.0 hp.mergeps.icu
 0.0.0.0 hpp.duxlip.icu
@@ -1374,6 +1384,7 @@
 0.0.0.0 intralitmu.cyou
 0.0.0.0 iolo.com
 0.0.0.0 ios.qnios.cn
+0.0.0.0 ios88.my
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
 0.0.0.0 irresasnor.store
@@ -1469,6 +1480,7 @@
 0.0.0.0 logromandatoro.com
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
+0.0.0.0 longshotrecomp.com
 0.0.0.0 lotame.com
 0.0.0.0 loyalvestwardship.net
 0.0.0.0 luckyorange.com
@@ -1521,6 +1533,7 @@
 0.0.0.0 mininews.kpzip.com
 0.0.0.0 miriamgualda.com.br
 0.0.0.0 misamasupply.com
+0.0.0.0 missileperformance.hu
 0.0.0.0 mitreart.com
 0.0.0.0 mixpanel.com
 0.0.0.0 mkconstructions.net
@@ -1562,6 +1575,7 @@
 0.0.0.0 newly6-dolore89.cfd
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
+0.0.0.0 nextlevelagency.com
 0.0.0.0 nft-profit.app
 0.0.0.0 niloy7t7.github.io
 0.0.0.0 nj-vanwardheater.com
@@ -1607,6 +1621,8 @@
 0.0.0.0 openprojecto.store
 0.0.0.0 openx.net
 0.0.0.0 orderfinalize.icu
+0.0.0.0 orgfeeds.co.zw
+0.0.0.0 oss.sky678.cc
 0.0.0.0 ossapp.suning.com
 0.0.0.0 ota.cartrawler.com
 0.0.0.0 outbrain.com
@@ -1744,6 +1760,7 @@
 0.0.0.0 ritualsonline.shop
 0.0.0.0 rlcdn.com
 0.0.0.0 robertrowe.com
+0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-executr.com
 0.0.0.0 robodashtron.site
 0.0.0.0 rodo-mfile.info
@@ -1768,6 +1785,7 @@
 0.0.0.0 safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 0.0.0.0 safe-lkgdc.top
 0.0.0.0 safeifm.com
+0.0.0.0 safewatertech.com
 0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sail71.com
 0.0.0.0 sail91.com
@@ -1990,6 +2008,7 @@
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 tsyndicate.com
 0.0.0.0 tunnel-activation.cc
+0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
 0.0.0.0 turn.com
 0.0.0.0 twitch.tj
@@ -2020,6 +2039,7 @@
 0.0.0.0 uu.v2raynapps.com.cn
 0.0.0.0 uyotrasel.click
 0.0.0.0 v120733.dpvps.com.au
+0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valutorretrade.com

@@ -2,7 +2,7 @@
  "schema_version": 1,
  "status": "pass",
  "generated": "2026-12-05",
- "domains": 2432,
+ "domains": 2452,
  "categories": {
   "rt": 49,
   "epoch": 38,
@@ -14,13 +14,13 @@
   "climate_denial": 26,
   "tracking": 361,
   "phishing": 1145,
-  "malware": 618
+  "malware": 638
  },
  "profiles": {
-  "security-core": 1763,
-  "privacy-security": 2124,
+  "security-core": 1783,
+  "privacy-security": 2144,
   "editorial": 308,
-  "complete": 2432
+  "complete": 2452
  },
  "formats": [
   "hosts.txt",
@@ -50,7 +50,7 @@
   {
    "id": "identical",
    "status": "pass",
-   "message": "2432 domains in all 6 combined formats"
+   "message": "2452 domains in all 6 combined formats"
   },
   {
    "id": "domains",
@@ -70,7 +70,7 @@
   {
    "id": "database",
    "status": "pass",
-   "message": "data/domains.json valid (2432 domains) and equal to the lists"
+   "message": "data/domains.json valid (2452 domains) and equal to the lists"
   }
  ]
 }
