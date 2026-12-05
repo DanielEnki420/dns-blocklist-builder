@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-04
+# Generated: 2026-12-05
 # Categories: 11
-# Domains: 2407
+# Domains: 2432
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -841,6 +841,7 @@
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
+0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alebilet.pl92838282.shop
@@ -849,6 +850,7 @@
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.309238h75.shop
+0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
 0.0.0.0 allegro.irqkategoria32342341.sbs
@@ -870,6 +872,7 @@
 0.0.0.0 allegrolokalnie.7494921.mom
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.lokalna-ofeta9120.sbs
+0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
@@ -1062,6 +1065,8 @@
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
 0.0.0.0 chiptune.com
+0.0.0.0 chivukuvuku.com
+0.0.0.0 chmiwgge.shop
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chuguadventures.co.tz
 0.0.0.0 churchinmanila.org
@@ -1105,6 +1110,7 @@
 0.0.0.0 cont.ws
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
+0.0.0.0 control.assayrahq.com
 0.0.0.0 controliumbt.com
 0.0.0.0 conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev
 0.0.0.0 converge-digital.com
@@ -1240,6 +1246,7 @@
 0.0.0.0 eas.almamedia.fi
 0.0.0.0 ebayadvertising.com
 0.0.0.0 ecns.cn
+0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
 0.0.0.0 edgemshesmu.store
 0.0.0.0 ef-magazin.de
@@ -1282,8 +1289,10 @@
 0.0.0.0 eurasia.expert
 0.0.0.0 euros4click.de
 0.0.0.0 euywhq.mkaffiliateinc.com
+0.0.0.0 evadidispi.cyou
 0.0.0.0 evencoating.com
 0.0.0.0 everesttech.net
+0.0.0.0 everydayvista.com
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exchange-it.com
 0.0.0.0 exelator.com
@@ -1291,8 +1300,10 @@
 0.0.0.0 exponential.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 exxpress.at
+0.0.0.0 ezi-koapteka.pl
 0.0.0.0 ezula.com
 0.0.0.0 f24-zfcloud.zdn.vn
+0.0.0.0 f8.binance-web.com
 0.0.0.0 faamwinstiek.net
 0.0.0.0 fable-shine.com
 0.0.0.0 fabric.io
@@ -1326,6 +1337,7 @@
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio9-nam14.sbs
+0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fixerrorsnow.com
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
@@ -1502,6 +1514,7 @@
 0.0.0.0 itco.pe
 0.0.0.0 itop.cz
 0.0.0.0 itrackly.com
+0.0.0.0 itrjn.beauty
 0.0.0.0 itssprout.com
 0.0.0.0 ivanhoemines-engine.com
 0.0.0.0 izcle.com
@@ -1526,6 +1539,7 @@
 0.0.0.0 junge-freiheit.de
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
+0.0.0.0 k1cq8b.cfd
 0.0.0.0 kalvexi.shop
 0.0.0.0 kameleoon.eu
 0.0.0.0 kanzleikotz.de
@@ -1634,6 +1648,7 @@
 0.0.0.0 mccl.com.vn
 0.0.0.0 meadow-facet.com
 0.0.0.0 mebel-leningradka.ru
+0.0.0.0 mebledfgesign.shop
 0.0.0.0 media.funpic.de
 0.0.0.0 mediamath.com
 0.0.0.0 mediavine.com
@@ -1703,6 +1718,7 @@
 0.0.0.0 neue-debatte.com
 0.0.0.0 neulandrebellen.de
 0.0.0.0 neustrade.com
+0.0.0.0 neuvefondvrac.digital
 0.0.0.0 newkey.co.kr
 0.0.0.0 newly6-dolore89.cfd
 0.0.0.0 news.cn
@@ -1717,6 +1733,7 @@
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
 0.0.0.0 norvenvault.live
+0.0.0.0 nosohhighl.store
 0.0.0.0 nossl.segfault.net
 0.0.0.0 notalotofpeopleknowthat.wordpress.com
 0.0.0.0 notbak.com
@@ -1745,6 +1762,7 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx-82725800.gp47.com
+0.0.0.0 olx.53498893423.xyz
 0.0.0.0 olx.o30304031.sbs
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
@@ -1819,6 +1837,7 @@
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
+0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 pladaily.com.cn
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 playffarena.vercel.app
@@ -1838,6 +1857,7 @@
 0.0.0.0 popuptraffic.com
 0.0.0.0 porvootransitioncare.com
 0.0.0.0 post-49.com
+0.0.0.0 postap.qpon
 0.0.0.0 postelnini.mk
 0.0.0.0 prchecker.info
 0.0.0.0 preciosasjoyitas.com.mx
@@ -1946,6 +1966,7 @@
 0.0.0.0 rodo-mfile.info
 0.0.0.0 rollhop.bessts-diplomas.com
 0.0.0.0 romeopirlanta.com
+0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
 0.0.0.0 rt.com
@@ -2116,6 +2137,7 @@
 0.0.0.0 studioswit.live
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
+0.0.0.0 sugsynosuite.site
 0.0.0.0 suiloprke.site
 0.0.0.0 supenshophot.shop
 0.0.0.0 supertop100.com
@@ -2227,6 +2249,7 @@
 0.0.0.0 transparenciacanaa.com.br
 0.0.0.0 trek40.com
 0.0.0.0 trendcounter.com
+0.0.0.0 trevlico.cyou
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
 0.0.0.0 tribot.co.uk
@@ -2308,6 +2331,7 @@
 0.0.0.0 vinted.120029hdf.xyz
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.innofertanumer212432342.sbs
+0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
@@ -2383,6 +2407,7 @@
 0.0.0.0 xiaozzz.oss-me-east-1.aliyuncs.com
 0.0.0.0 xinhuanet.com
 0.0.0.0 xiti.com
+0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop
 0.0.0.0 xn--on3b15m2lco2u.com
 0.0.0.0 xn--yh4bx88a.com
 0.0.0.0 xpu.samsungelectronics.com

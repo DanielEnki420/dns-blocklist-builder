@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-04
-# Domains: 1738
+# Generated: 2026-12-05
+# Domains: 1763
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -754,6 +754,7 @@
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
+||alebilet.oferty.lol^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
@@ -762,6 +763,7 @@
 ||allegro.1200h8h.click^
 ||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
+||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
 ||allegro.irqkategoria32342341.sbs^
@@ -783,6 +785,7 @@
 ||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.lokalna-ofeta9120.sbs^
+||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
@@ -905,6 +908,8 @@
 ||checkinidadd.com^
 ||chenwangqiao.com^
 ||chiptune.com^
+||chivukuvuku.com^
+||chmiwgge.shop^
 ||chocolate-ilove.sbs^
 ||chuguadventures.co.tz^
 ||churchinmanila.org^
@@ -921,6 +926,7 @@
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
 ||continentalgroup.net.in^
+||control.assayrahq.com^
 ||controliumbt.com^
 ||conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev^
 ||coolairesgroup.com^
@@ -1012,6 +1018,7 @@
 ||dxx.fixlow.shop^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||edge-official.com^
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
 ||ehrhfgbed.sbs^
@@ -1027,9 +1034,13 @@
 ||errsitastung83.site^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
+||evadidispi.cyou^
+||everydayvista.com^
 ||ew-uniswap.vercel.app^
 ||extensionscoinbaisus.wixstudio.com^
+||ezi-koapteka.pl^
 ||f24-zfcloud.zdn.vn^
+||f8.binance-web.com^
 ||faamwinstiek.net^
 ||fable-shine.com^
 ||fakers.co.jp^
@@ -1060,6 +1071,7 @@
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
+||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
 ||flexsportpools.com^
 ||flyingmutts.com^
@@ -1170,6 +1182,7 @@
 ||isiore.com.co^
 ||itap-academic.org^
 ||itco.pe^
+||itrjn.beauty^
 ||itssprout.com^
 ||ivanhoemines-engine.com^
 ||jarmeli.shop^
@@ -1186,6 +1199,7 @@
 ||jozefinskiatelje.si^
 ||jumalputty.com^
 ||jysk.outlook-mediagalaxy.shop^
+||k1cq8b.cfd^
 ||kalvexi.shop^
 ||kanzleikotz.de^
 ||kategoria56543334.pl^
@@ -1261,6 +1275,7 @@
 ||mccl.com.vn^
 ||meadow-facet.com^
 ||mebel-leningradka.ru^
+||mebledfgesign.shop^
 ||medises.co.kr^
 ||meligimpel.cyou^
 ||mersped.mycpanel.rs^
@@ -1300,6 +1315,7 @@
 ||net-killer.cameraddns.net^
 ||netflix.gr.com^
 ||neustrade.com^
+||neuvefondvrac.digital^
 ||newkey.co.kr^
 ||newly6-dolore89.cfd^
 ||nexiabitreich.digital^
@@ -1311,6 +1327,7 @@
 ||nobrefortunivo.com^
 ||noithaticon.vn^
 ||norvenvault.live^
+||nosohhighl.store^
 ||nossl.segfault.net^
 ||notbak.com^
 ||nova-75.com^
@@ -1326,6 +1343,7 @@
 ||old.bullydog.com^
 ||old.umcl.us^
 ||olx-82725800.gp47.com^
+||olx.53498893423.xyz^
 ||olx.o30304031.sbs^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
@@ -1375,6 +1393,7 @@
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
+||pl-ogloszenia-firmowe-83445.click^
 ||plain-wnam-prod-public.komododecks.com^
 ||playffarena.vercel.app^
 ||plissumap.site^
@@ -1386,6 +1405,7 @@
 ||polyaris-beta.com^
 ||porvootransitioncare.com^
 ||post-49.com^
+||postap.qpon^
 ||postelnini.mk^
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
@@ -1446,6 +1466,7 @@
 ||rodo-mfile.info^
 ||rollhop.bessts-diplomas.com^
 ||romeopirlanta.com^
+||roriverwoodlane.com^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
 ||runelight.net^
@@ -1557,6 +1578,7 @@
 ||studioswit.live^
 ||sugarfreedcup.co.za^
 ||sugarfreedcupcake.co.za^
+||sugsynosuite.site^
 ||suiloprke.site^
 ||supenshophot.shop^
 ||support.clz.kr^
@@ -1623,6 +1645,7 @@
 ||translones.cyou^
 ||transparenciacanaa.com.br^
 ||trek40.com^
+||trevlico.cyou^
 ||tribot.co.uk^
 ||trtmyanmar.com^
 ||truly3-quos16.cfd^
@@ -1673,6 +1696,7 @@
 ||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.innofertanumer212432342.sbs^
+||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
 ||virgin-ai.click^
 ||visam.info^
@@ -1725,6 +1749,7 @@
 ||xenonclient.com^
 ||xfmobile-mail.weebly.com^
 ||xiaozzz.oss-me-east-1.aliyuncs.com^
+||xn--albilet-b9a.pl-oferta57423598.shop^
 ||xn--on3b15m2lco2u.com^
 ||xn--yh4bx88a.com^
 ||xshop.com.tr^

@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-04
-# Domains: 1120
+# Generated: 2026-12-05
+# Domains: 1145
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -731,6 +731,7 @@
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
+||alebilet.oferty.lol^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
@@ -738,6 +739,7 @@
 ||allegro.1200h8h.click^
 ||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
+||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
 ||allegro.irqkategoria32342341.sbs^
@@ -758,6 +760,7 @@
 ||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.lokalna-ofeta9120.sbs^
+||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
@@ -801,11 +804,14 @@
 ||btc-sincello.live^
 ||cariegabbe.cyou^
 ||carpuswealth.com^
+||chivukuvuku.com^
+||chmiwgge.shop^
 ||chocolate-ilove.sbs^
 ||cmd-autenticar-govpt.online^
 ||coassistingvaxxnadates.info^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
+||control.assayrahq.com^
 ||conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev^
 ||coralinvertia.net^
 ||courierguyzarr.weebly.com^
@@ -826,6 +832,7 @@
 ||duranepoli.pro^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||edge-official.com^
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
 ||ehrhfgbed.sbs^
@@ -833,8 +840,12 @@
 ||errsitastung83.site^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
+||evadidispi.cyou^
+||everydayvista.com^
 ||ew-uniswap.vercel.app^
 ||extensionscoinbaisus.wixstudio.com^
+||ezi-koapteka.pl^
+||f8.binance-web.com^
 ||faamwinstiek.net^
 ||fd1c90.lovessparkle.com^
 ||finlab0-culpa69.sbs^
@@ -848,6 +859,7 @@
 ||finzy9-sunt93.sbs^
 ||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
+||fisios4-molestiae29.sbs^
 ||fonq-nl.top^
 ||form.2341sm.com^
 ||forterichvere-fr.com^
@@ -883,6 +895,7 @@
 ||ironcredmere.org^
 ||irresasnor.store^
 ||itap-academic.org^
+||itrjn.beauty^
 ||ivanhoemines-engine.com^
 ||jarmeli.shop^
 ||jbentr.captionedapp.com^
@@ -891,6 +904,7 @@
 ||jmqctu.vn-88aa.net^
 ||johnmatthewalden.com^
 ||jysk.outlook-mediagalaxy.shop^
+||k1cq8b.cfd^
 ||kalvexi.shop^
 ||kategoria56543334.pl^
 ||keenledgeriment.net^
@@ -919,6 +933,7 @@
 ||malceramika.mom^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
+||mebledfgesign.shop^
 ||meligimpel.cyou^
 ||metafb-jhyeins.firebaseapp.com^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
@@ -928,6 +943,7 @@
 ||mx-flow.de^
 ||netflix.gr.com^
 ||neustrade.com^
+||neuvefondvrac.digital^
 ||newly6-dolore89.cfd^
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
@@ -936,12 +952,14 @@
 ||nj-vanwardheater.com^
 ||nobrefortunivo.com^
 ||norvenvault.live^
+||nosohhighl.store^
 ||nowdiario.click^
 ||obsidianmesa.com^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||oferta94281.cfd^
 ||olx-82725800.gp47.com^
+||olx.53498893423.xyz^
 ||olx.o30304031.sbs^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
@@ -976,11 +994,13 @@
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
+||pl-ogloszenia-firmowe-83445.click^
 ||playffarena.vercel.app^
 ||plissumap.site^
 ||podatki-htm.poldsr.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
+||postap.qpon^
 ||previo-app.com^
 ||prim-clients.com^
 ||primewayfu.mobi^
@@ -1005,6 +1025,7 @@
 ||robodashtron.site^
 ||rodo-mfile.info^
 ||rollhop.bessts-diplomas.com^
+||roriverwoodlane.com^
 ||rovemarketing-de.com^
 ||ruvnari.cc^
 ||safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev^
@@ -1040,6 +1061,7 @@
 ||sterkebetalholm-nl.live^
 ||structuressplash.favornet.com^
 ||studioswit.live^
+||sugsynosuite.site^
 ||suiloprke.site^
 ||supenshophot.shop^
 ||surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev^
@@ -1074,6 +1096,7 @@
 ||tradegpt-es.live^
 ||traleinds.com^
 ||translones.cyou^
+||trevlico.cyou^
 ||truly3-quos16.cfd^
 ||trust-wallet-support.com^
 ||udarvenek.com^
@@ -1098,6 +1121,7 @@
 ||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.innofertanumer212432342.sbs^
+||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
 ||virgin-ai.click^
 ||vreloprinosin.net^
@@ -1120,6 +1144,7 @@
 ||x-com.help^
 ||x4v9nb.lat^
 ||xfmobile-mail.weebly.com^
+||xn--albilet-b9a.pl-oferta57423598.shop^
 ||yarnawharf.digital^
 ||ykas.org^
 ||ytxfbj.com^
