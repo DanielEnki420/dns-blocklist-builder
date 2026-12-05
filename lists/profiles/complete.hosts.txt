@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-05
-# Domains: 2452
+# Domains: 2477
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -724,11 +724,13 @@
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 33across.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
+0.0.0.0 3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 0.0.0.0 4eclient.com
 0.0.0.0 4fonlinesalepl.shop
 0.0.0.0 50websads.com
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
+0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 623466fa.top
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
@@ -841,6 +843,7 @@
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
 0.0.0.0 aldi.daminelite.shop
+0.0.0.0 aldi.gemsetter.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
@@ -854,6 +857,7 @@
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.309238h75.shop
+0.0.0.0 allegro.34590340795834.lol
 0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
@@ -880,6 +884,7 @@
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
+0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allendostmen.com
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
@@ -893,6 +898,7 @@
 0.0.0.0 americanthinker.com
 0.0.0.0 amren.com
 0.0.0.0 analytics.algoepico.net
+0.0.0.0 andromacheverra.shop
 0.0.0.0 anglesmachine.coldcodesoftware.com
 0.0.0.0 anna-news.info
 0.0.0.0 annoyedairport.com
@@ -956,6 +962,7 @@
 0.0.0.0 baolongwes.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 baritoneclient.net
 0.0.0.0 baxleri.shop
+0.0.0.0 bd-digital.store
 0.0.0.0 bd1lnn.top
 0.0.0.0 bdv.bidvertiser.com
 0.0.0.0 be7bnq.cfd
@@ -1010,7 +1017,9 @@
 0.0.0.0 boramar.es
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bounceexchange.com
+0.0.0.0 bradesco.atualize-acesso.click
 0.0.0.0 bratusferramentas.grupomoltz.com.br
+0.0.0.0 braviqueno.net
 0.0.0.0 breitbart.com
 0.0.0.0 briannacorporation.com
 0.0.0.0 bridge73.com
@@ -1025,6 +1034,7 @@
 0.0.0.0 bvmatqnam.com.vn
 0.0.0.0 c.trkn.it
 0.0.0.0 c3headlines.com
+0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
 0.0.0.0 cariegabbe.cyou
 0.0.0.0 carpuswealth.com
@@ -1106,6 +1116,7 @@
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
+0.0.0.0 comizcepha.store
 0.0.0.0 compact-online.de
 0.0.0.0 compactbanner.com
 0.0.0.0 compuserviceonline.com.br
@@ -1195,6 +1206,7 @@
 0.0.0.0 distillery.wistia.com
 0.0.0.0 distrdisch.store
 0.0.0.0 dk790weq183txz.cyou
+0.0.0.0 dkupteraz.shop
 0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.2345.com
 0.0.0.0 dl.dzqzd.com
@@ -1204,6 +1216,7 @@
 0.0.0.0 dlied6.yz.tcdnos.com
 0.0.0.0 dmoneii.com
 0.0.0.0 docsloaded.site
+0.0.0.0 domachetendi3.web.app
 0.0.0.0 domainmob.com
 0.0.0.0 domdex.com
 0.0.0.0 dongyu.us
@@ -1262,6 +1275,7 @@
 0.0.0.0 eingeschenkt.tv
 0.0.0.0 electri.billregulator.com
 0.0.0.0 elisans.novayonetim.com
+0.0.0.0 eloreance.net
 0.0.0.0 embalageral.hospedagemdesites.ws
 0.0.0.0 embedone.com
 0.0.0.0 emxdigital.com
@@ -1505,6 +1519,7 @@
 0.0.0.0 inmobi.com
 0.0.0.0 inotv.rt.com
 0.0.0.0 inowacjapl.site
+0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
 0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 intelli-sys.co.zw
@@ -1548,6 +1563,7 @@
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
 0.0.0.0 junge-freiheit.de
+0.0.0.0 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd
@@ -1616,6 +1632,7 @@
 0.0.0.0 linkrain.com
 0.0.0.0 links-ranking.de
 0.0.0.0 linktarget.com
+0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 liveintent.com
 0.0.0.0 livinginpurpose.co.za
@@ -1741,6 +1758,7 @@
 0.0.0.0 nexorksystem.digital
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nft-profit.app
+0.0.0.0 nicarausan.store
 0.0.0.0 niloy7t7.github.io
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nkrnl.cfd
@@ -1796,6 +1814,7 @@
 0.0.0.0 operationdisclosureofficial.com
 0.0.0.0 opposition24.com
 0.0.0.0 orderfinalize.icu
+0.0.0.0 orenthiovector.digital
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oss.sky678.cc
 0.0.0.0 ossapp.suning.com
@@ -1916,6 +1935,7 @@
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub
+0.0.0.0 qarfina.online
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qmap.pub
 0.0.0.0 qpress.de
@@ -1933,6 +1953,7 @@
 0.0.0.0 quillchant14.com
 0.0.0.0 radii.co
 0.0.0.0 radixjournal.com
+0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
 0.0.0.0 rankchamp.de
 0.0.0.0 ranking-hits.de
@@ -2293,9 +2314,11 @@
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
+0.0.0.0 uidaidsjaioepsads.site
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
+0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
 0.0.0.0 uncensored.co.nz
 0.0.0.0 uncut-news.ch
@@ -2433,7 +2456,9 @@
 0.0.0.0 xpu.samsungelectronics.com
 0.0.0.0 xshop.com.tr
 0.0.0.0 xuexi.cn
+0.0.0.0 xuvrel.click
 0.0.0.0 yab-adimages.s3.amazonaws.com
+0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yakult-hk.com
 0.0.0.0 yarnawharf.digital
 0.0.0.0 ybgctdtbzvgpdxjivafy.supabase.co

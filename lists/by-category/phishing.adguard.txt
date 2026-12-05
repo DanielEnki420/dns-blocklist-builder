@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-05
-# Domains: 1145
+# Domains: 1170
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -712,9 +712,11 @@
 ||1f2t2yty.rest^
 ||1fc2rwq.work^
 ||1h70pym3.s3.us-east-1.amazonaws.com^
+||3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev^
 ||4fonlinesalepl.shop^
 ||511374.eu.cc^
 ||56748438793.cfd^
+||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||623466fa.top^
 ||6881221536-firmy.storage.googleapis.com^
 ||82tyesy.vercel.app^
@@ -727,6 +729,7 @@
 ||aiutrassis.cyou^
 ||alabamacu.dev^
 ||aldi.daminelite.shop^
+||aldi.gemsetter.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
@@ -739,6 +742,7 @@
 ||allegro.1200h8h.click^
 ||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
+||allegro.34590340795834.lol^
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
@@ -764,9 +768,11 @@
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
+||allegrolokalnie.shttp.sbs^
 ||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
+||andromacheverra.shop^
 ||anglesmachine.coldcodesoftware.com^
 ||anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev^
 ||apartsbook.pl^
@@ -784,6 +790,7 @@
 ||ballmos-versions.firebaseapp.com^
 ||banglatigers.ae^
 ||baxleri.shop^
+||bd-digital.store^
 ||bd1lnn.top^
 ||be7bnq.cfd^
 ||becudgelledooecholalic.info^
@@ -801,7 +808,10 @@
 ||blockhcair.github.io^
 ||booking.prearrival-guest-reg.com^
 ||bostonrelocationcenter.com^
+||bradesco.atualize-acesso.click^
+||braviqueno.net^
 ||btc-sincello.live^
+||calyptra.pro^
 ||cariegabbe.cyou^
 ||carpuswealth.com^
 ||chivukuvuku.com^
@@ -809,6 +819,7 @@
 ||chocolate-ilove.sbs^
 ||cmd-autenticar-govpt.online^
 ||coassistingvaxxnadates.info^
+||comizcepha.store^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
 ||control.assayrahq.com^
@@ -823,7 +834,9 @@
 ||dhlcyoa.eu.cc^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
+||dkupteraz.shop^
 ||dlairevoi.net^
+||domachetendi3.web.app^
 ||doralumind.shop^
 ||doriomavuel.info^
 ||dpdlocali-njw.bond^
@@ -836,6 +849,7 @@
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
 ||ehrhfgbed.sbs^
+||eloreance.net^
 ||endeaesemp.cyou^
 ||errsitastung83.site^
 ||ethamg26system-com.pages.dev^
@@ -889,6 +903,7 @@
 ||immediateprofit.org^
 ||incocphene.cyou^
 ||inowacjapl.site^
+||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
 ||internetmarketercenter.com^
 ||intralitmu.cyou^
@@ -903,6 +918,7 @@
 ||jlu.evgom.shop^
 ||jmqctu.vn-88aa.net^
 ||johnmatthewalden.com^
+||just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev^
 ||jysk.outlook-mediagalaxy.shop^
 ||k1cq8b.cfd^
 ||kalvexi.shop^
@@ -920,6 +936,7 @@
 ||lb1vso.sbs^
 ||ledgior-live.weebly.com^
 ||lesoirwarldyq.pro^
+||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||lnp05tpo15ka-yavi8.nc9pel.sbs^
 ||loginacstrasbourgfriprofil1cauthorize1executione1s10.weebly.com^
@@ -948,6 +965,7 @@
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
 ||nft-profit.app^
+||nicarausan.store^
 ||niloy7t7.github.io^
 ||nj-vanwardheater.com^
 ||nobrefortunivo.com^
@@ -972,6 +990,7 @@
 ||olx.smar3465.shop^
 ||openprojecto.store^
 ||orderfinalize.icu^
+||orenthiovector.digital^
 ||outlook4-de.weebly.com^
 ||oxcssscomm.weebly.com^
 ||oyear.dragme.com^
@@ -1015,9 +1034,11 @@
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||pulsarvexline.click^
 ||pyygis.ppma.pl^
+||qarfina.online^
 ||quantum-ai.app^
 ||quantum-capital.live^
 ||quiet-thorn.com^
+||ramiadison.cyou^
 ||rentixai-updates.org^
 ||reportnowdump.info^
 ||ridgevaultex.space^
@@ -1103,7 +1124,9 @@
 ||uenti.cfd^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^
+||uidaidsjaioepsads.site^
 ||uk-aldi.glimmerthicket.shop^
+||ultracloses.space^
 ||unionterriensemble.web.app^
 ||unukcy.digital^
 ||uphold-en.zapier.app^
@@ -1145,6 +1168,8 @@
 ||x4v9nb.lat^
 ||xfmobile-mail.weebly.com^
 ||xn--albilet-b9a.pl-oferta57423598.shop^
+||xuvrel.click^
+||yahoostorage.weebly.com^
 ||yarnawharf.digital^
 ||ykas.org^
 ||ytxfbj.com^

@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-05
-# Domains: 1783
+# Domains: 1808
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -722,10 +722,12 @@
 ||26usdm.oss-cn-beijing.aliyuncs.com^
 ||2goelectricity.cloud^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
+||3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev^
 ||4eclient.com^
 ||4fonlinesalepl.shop^
 ||511374.eu.cc^
 ||56748438793.cfd^
+||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||623466fa.top^
 ||6881221536-firmy.storage.googleapis.com^
 ||6ae7d77987027fb6113ab10c.imgix.net^
@@ -754,6 +756,7 @@
 ||alarmline.com.br^
 ||alaseeldates.com^
 ||aldi.daminelite.shop^
+||aldi.gemsetter.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
@@ -767,6 +770,7 @@
 ||allegro.1200h8h.click^
 ||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
+||allegro.34590340795834.lol^
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
@@ -793,12 +797,14 @@
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
+||allegrolokalnie.shttp.sbs^
 ||allendostmen.com^
 ||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||alternativas.ru^
 ||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
+||andromacheverra.shop^
 ||anglesmachine.coldcodesoftware.com^
 ||antibotchecker.pro^
 ||anubisclient.net^
@@ -840,6 +846,7 @@
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baritoneclient.net^
 ||baxleri.shop^
+||bd-digital.store^
 ||bd1lnn.top^
 ||be7bnq.cfd^
 ||beak.in^
@@ -876,7 +883,9 @@
 ||boowellness.screenconnect.com^
 ||boramar.es^
 ||bostonrelocationcenter.com^
+||bradesco.atualize-acesso.click^
 ||bratusferramentas.grupomoltz.com.br^
+||braviqueno.net^
 ||briannacorporation.com^
 ||bridge73.com^
 ||bridgeroad.maverickpreviews.com^
@@ -885,6 +894,7 @@
 ||btc-sincello.live^
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
+||calyptra.pro^
 ||cambodiatouristservice.com^
 ||cariegabbe.cyou^
 ||carpuswealth.com^
@@ -928,6 +938,7 @@
 ||cmir.mx^
 ||cn.unionlever.com^
 ||coassistingvaxxnadates.info^
+||comizcepha.store^
 ||compuserviceonline.com.br^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
@@ -977,6 +988,7 @@
 ||disk.accord1key.cn^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
+||dkupteraz.shop^
 ||dl.1003b.56a.com^
 ||dl.2345.com^
 ||dl.dzqzd.com^
@@ -986,6 +998,7 @@
 ||dlied6.yz.tcdnos.com^
 ||dmoneii.com^
 ||docsloaded.site^
+||domachetendi3.web.app^
 ||domainmob.com^
 ||dongyu.us^
 ||donkeytourscroatia.com^
@@ -1031,6 +1044,7 @@
 ||ehrhfgbed.sbs^
 ||electri.billregulator.com^
 ||elisans.novayonetim.com^
+||eloreance.net^
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
 ||en.taichuan.com^
@@ -1179,6 +1193,7 @@
 ||importexportsgenius.com^
 ||incocphene.cyou^
 ||inowacjapl.site^
+||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
@@ -1209,6 +1224,7 @@
 ||johnmatthewalden.com^
 ||jozefinskiatelje.si^
 ||jumalputty.com^
+||just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev^
 ||jysk.outlook-mediagalaxy.shop^
 ||k1cq8b.cfd^
 ||kalvexi.shop^
@@ -1252,6 +1268,7 @@
 ||librehub.click^
 ||lindnerelektroanlagen.de^
 ||linenquill.com^
+||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||livinginpurpose.co.za^
 ||lnp05tpo15ka-yavi8.nc9pel.sbs^
@@ -1335,6 +1352,7 @@
 ||nexorksystem.digital^
 ||nextlevelagency.com^
 ||nft-profit.app^
+||nicarausan.store^
 ||niloy7t7.github.io^
 ||nj-vanwardheater.com^
 ||nkrnl.cfd^
@@ -1371,6 +1389,7 @@
 ||onfiltre.com.tr^
 ||openprojecto.store^
 ||orderfinalize.icu^
+||orenthiovector.digital^
 ||orgfeeds.co.zw^
 ||oss.sky678.cc^
 ||ossapp.suning.com^
@@ -1448,6 +1467,7 @@
 ||purelypulse.media^
 ||pvsa.gxfugy.cn^
 ||pyygis.ppma.pl^
+||qarfina.online^
 ||qiniuyunxz.yxflzs.com^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
@@ -1457,6 +1477,7 @@
 ||quiet-thorn.com^
 ||quill-95.com^
 ||quillchant14.com^
+||ramiadison.cyou^
 ||ramirex.ro^
 ||raster15.com^
 ||razao.pt^
@@ -1678,7 +1699,9 @@
 ||uenti.cfd^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^
+||uidaidsjaioepsads.site^
 ||uk-aldi.glimmerthicket.shop^
+||ultracloses.space^
 ||umutlukoop.com^
 ||uni.site.je^
 ||uniblue.com^
@@ -1773,6 +1796,8 @@
 ||xn--on3b15m2lco2u.com^
 ||xn--yh4bx88a.com^
 ||xshop.com.tr^
+||xuvrel.click^
+||yahoostorage.weebly.com^
 ||yakult-hk.com^
 ||yarnawharf.digital^
 ||ybgctdtbzvgpdxjivafy.supabase.co^
