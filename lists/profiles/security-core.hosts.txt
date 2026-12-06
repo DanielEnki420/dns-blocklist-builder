@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-06
-# Domains: 1858
+# Domains: 1873
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -930,6 +930,7 @@
 0.0.0.0 chant66.com
 0.0.0.0 chant98.com
 0.0.0.0 chat-server.maverickpreviews.com
+0.0.0.0 cheatscan.club
 0.0.0.0 checkfivem.com
 0.0.0.0 checkinidadd.com
 0.0.0.0 chenwangqiao.com
@@ -1111,6 +1112,7 @@
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 firefox-update.org
+0.0.0.0 firmamentclient.com
 0.0.0.0 first-security-verden.de
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
@@ -1119,6 +1121,7 @@
 0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fixerrorsnow.com
 0.0.0.0 flexsportpools.com
+0.0.0.0 fluxtrion.info
 0.0.0.0 flyingmutts.com
 0.0.0.0 fmrio.com
 0.0.0.0 fonq-nl.top
@@ -1151,6 +1154,7 @@
 0.0.0.0 gestordeconfort.com
 0.0.0.0 gestroom.it
 0.0.0.0 get.activiated.win
+0.0.0.0 getsolara.site
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
 0.0.0.0 globalbank.us
@@ -1172,6 +1176,7 @@
 0.0.0.0 gyp.hyperseqk.icu
 0.0.0.0 h1aa5m.dooropeneracademy.com
 0.0.0.0 haeum.nfile.net
+0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
@@ -1398,6 +1403,8 @@
 0.0.0.0 novasms.com.mx
 0.0.0.0 nowdiario.click
 0.0.0.0 obsidianmesa.com
+0.0.0.0 odinclient.com
+0.0.0.0 odinclient.net
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 oferta94281.cfd
@@ -1451,6 +1458,7 @@
 0.0.0.0 pelletgroup48.com
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
+0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 personelsecme.com
 0.0.0.0 pfatrivandrum.org
@@ -1607,8 +1615,15 @@
 0.0.0.0 site.jiancai008.com
 0.0.0.0 sk-comtel.com
 0.0.0.0 skellig-capithorn.net
+0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblockaddons.org
+0.0.0.0 skyblocker.me
+0.0.0.0 skyblocker.st
+0.0.0.0 skyblockextras.org
+0.0.0.0 skyblockprofileviewer.com
 0.0.0.0 skyblockrpc.com
+0.0.0.0 skyhanni.me
+0.0.0.0 skyhanni.st
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartermail.host
 0.0.0.0 smartpcfixer.com

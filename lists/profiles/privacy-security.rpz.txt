@@ -4,12 +4,12 @@
 ; Categories: malware, phishing, tracking
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-06
-; Domains: 2219
+; Domains: 2234
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796542671 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796554526 86400 900 2592000 7200
 @ IN NS localhost.
 0-230-23.rest CNAME .
 *.0-230-23.rest CNAME .
@@ -2101,6 +2101,8 @@ chartboost.com CNAME .
 *.chartboost.com CNAME .
 chat-server.maverickpreviews.com CNAME .
 *.chat-server.maverickpreviews.com CNAME .
+cheatscan.club CNAME .
+*.cheatscan.club CNAME .
 checkfivem.com CNAME .
 *.checkfivem.com CNAME .
 checkinidadd.com CNAME .
@@ -2555,6 +2557,8 @@ finzy9-sunt93.sbs CNAME .
 *.finzy9-sunt93.sbs CNAME .
 firefox-update.org CNAME .
 *.firefox-update.org CNAME .
+firmamentclient.com CNAME .
+*.firmamentclient.com CNAME .
 first-security-verden.de CNAME .
 *.first-security-verden.de CNAME .
 fishydial.paibakskamir.com CNAME .
@@ -2575,6 +2579,8 @@ flexsportpools.com CNAME .
 *.flexsportpools.com CNAME .
 flurry.com CNAME .
 *.flurry.com CNAME .
+fluxtrion.info CNAME .
+*.fluxtrion.info CNAME .
 flyingmutts.com CNAME .
 *.flyingmutts.com CNAME .
 fmrio.com CNAME .
@@ -2649,6 +2655,8 @@ gestroom.it CNAME .
 *.gestroom.it CNAME .
 get.activiated.win CNAME .
 *.get.activiated.win CNAME .
+getsolara.site CNAME .
+*.getsolara.site CNAME .
 gl3snh.top CNAME .
 *.gl3snh.top CNAME .
 glaum-totch.shop CNAME .
@@ -2705,6 +2713,8 @@ h1aa5m.dooropeneracademy.com CNAME .
 *.h1aa5m.dooropeneracademy.com CNAME .
 haeum.nfile.net CNAME .
 *.haeum.nfile.net CNAME .
+haiwnagsapp.com CNAME .
+*.haiwnagsapp.com CNAME .
 halkiaslaw.screenconnect.com CNAME .
 *.halkiaslaw.screenconnect.com CNAME .
 halkidiki-realestate.gr CNAME .
@@ -3279,6 +3289,10 @@ ntvk1.ru CNAME .
 *.ntvk1.ru CNAME .
 obsidianmesa.com CNAME .
 *.obsidianmesa.com CNAME .
+odinclient.com CNAME .
+*.odinclient.com CNAME .
+odinclient.net CNAME .
+*.odinclient.net CNAME .
 oferta78926.cfd CNAME .
 *.oferta78926.cfd CNAME .
 oferta792341.shop CNAME .
@@ -3413,6 +3427,8 @@ pennyweb.com CNAME .
 *.pennyweb.com CNAME .
 pensiotrade.com CNAME .
 *.pensiotrade.com CNAME .
+pentest-pages.six-two.dev CNAME .
+*.pentest-pages.six-two.dev CNAME .
 percentmobile.com CNAME .
 *.percentmobile.com CNAME .
 perfectaudience.com CNAME .
@@ -3803,10 +3819,24 @@ sk-comtel.com CNAME .
 *.sk-comtel.com CNAME .
 skellig-capithorn.net CNAME .
 *.skellig-capithorn.net CNAME .
+skyblock-addons.org CNAME .
+*.skyblock-addons.org CNAME .
 skyblockaddons.org CNAME .
 *.skyblockaddons.org CNAME .
+skyblocker.me CNAME .
+*.skyblocker.me CNAME .
+skyblocker.st CNAME .
+*.skyblocker.st CNAME .
+skyblockextras.org CNAME .
+*.skyblockextras.org CNAME .
+skyblockprofileviewer.com CNAME .
+*.skyblockprofileviewer.com CNAME .
 skyblockrpc.com CNAME .
 *.skyblockrpc.com CNAME .
+skyhanni.me CNAME .
+*.skyhanni.me CNAME .
+skyhanni.st CNAME .
+*.skyhanni.st CNAME .
 smart-data-systems.com CNAME .
 *.smart-data-systems.com CNAME .
 smart-oferta.sbs CNAME .

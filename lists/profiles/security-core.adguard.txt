@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-06
-# Domains: 1858
+# Domains: 1873
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -930,6 +930,7 @@
 ||chant66.com^
 ||chant98.com^
 ||chat-server.maverickpreviews.com^
+||cheatscan.club^
 ||checkfivem.com^
 ||checkinidadd.com^
 ||chenwangqiao.com^
@@ -1111,6 +1112,7 @@
 ||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
 ||firefox-update.org^
+||firmamentclient.com^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
@@ -1119,6 +1121,7 @@
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
 ||flexsportpools.com^
+||fluxtrion.info^
 ||flyingmutts.com^
 ||fmrio.com^
 ||fonq-nl.top^
@@ -1151,6 +1154,7 @@
 ||gestordeconfort.com^
 ||gestroom.it^
 ||get.activiated.win^
+||getsolara.site^
 ||gl3snh.top^
 ||glaum-totch.shop^
 ||globalbank.us^
@@ -1172,6 +1176,7 @@
 ||gyp.hyperseqk.icu^
 ||h1aa5m.dooropeneracademy.com^
 ||haeum.nfile.net^
+||haiwnagsapp.com^
 ||halkiaslaw.screenconnect.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
@@ -1398,6 +1403,8 @@
 ||novasms.com.mx^
 ||nowdiario.click^
 ||obsidianmesa.com^
+||odinclient.com^
+||odinclient.net^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||oferta94281.cfd^
@@ -1451,6 +1458,7 @@
 ||pelletgroup48.com^
 ||penky.shop^
 ||pensiotrade.com^
+||pentest-pages.six-two.dev^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
 ||personelsecme.com^
 ||pfatrivandrum.org^
@@ -1607,8 +1615,15 @@
 ||site.jiancai008.com^
 ||sk-comtel.com^
 ||skellig-capithorn.net^
+||skyblock-addons.org^
 ||skyblockaddons.org^
+||skyblocker.me^
+||skyblocker.st^
+||skyblockextras.org^
+||skyblockprofileviewer.com^
 ||skyblockrpc.com^
+||skyhanni.me^
+||skyhanni.st^
 ||smart-oferta.sbs^
 ||smartermail.host^
 ||smartpcfixer.com^
