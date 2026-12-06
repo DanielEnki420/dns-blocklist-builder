@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-05
-# Domains: 1170
+# Generated: 2026-12-06
+# Domains: 1195
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -722,6 +722,7 @@
 0.0.0.0 82tyesy.vercel.app
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
+0.0.0.0 accettelem.store
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 addizbusca.store
 0.0.0.0 ahoystack.com
@@ -730,10 +731,12 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldi.gemsetter.shop
+0.0.0.0 aldideals.alderstonepantry.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
+0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
@@ -806,6 +809,7 @@
 0.0.0.0 bitcoin-revolution.com
 0.0.0.0 bitcoin-up.live
 0.0.0.0 blockhcair.github.io
+0.0.0.0 blockxtechnologies.online
 0.0.0.0 booking.prearrival-guest-reg.com
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bradesco.atualize-acesso.click
@@ -814,11 +818,13 @@
 0.0.0.0 calyptra.pro
 0.0.0.0 cariegabbe.cyou
 0.0.0.0 carpuswealth.com
+0.0.0.0 cethub.com
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chmiwgge.shop
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 cmd-autenticar-govpt.online
 0.0.0.0 coassistingvaxxnadates.info
+0.0.0.0 cokcekiciyiz.net
 0.0.0.0 comizcepha.store
 0.0.0.0 conexionfuturo.com
 0.0.0.0 conjecturerttozonization.info
@@ -830,12 +836,15 @@
 0.0.0.0 crypto-genius.app
 0.0.0.0 daggiricre.cyou
 0.0.0.0 dentasave.biz
+0.0.0.0 dfghfgd.sbs
 0.0.0.0 dfynelifeus.shop
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 distrdisch.store
 0.0.0.0 dk790weq183txz.cyou
 0.0.0.0 dkupteraz.shop
 0.0.0.0 dlairevoi.net
+0.0.0.0 dnlvilr.buzz
+0.0.0.0 dobrywyborxkplochwila.site
 0.0.0.0 domachetendi3.web.app
 0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
@@ -870,12 +879,14 @@
 0.0.0.0 finsy1-et20.cfd
 0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finvardo.net
+0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fonq-nl.top
 0.0.0.0 form.2341sm.com
+0.0.0.0 formularz-weryfikacji.top
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortstat.cc
 0.0.0.0 friumectam.lovable.app
@@ -922,6 +933,7 @@
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k1cq8b.cfd
 0.0.0.0 kalvexi.shop
+0.0.0.0 karadagtransfersitesi.com
 0.0.0.0 kategoria56543334.pl
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
@@ -958,6 +970,8 @@
 0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mx-flow.de
+0.0.0.0 n7j3kf.lat
+0.0.0.0 nest-trad.com
 0.0.0.0 netflix.gr.com
 0.0.0.0 neustrade.com
 0.0.0.0 neuvefondvrac.digital
@@ -987,6 +1001,7 @@
 0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl522we712.cyou
 0.0.0.0 olx.ps-transport603.top
+0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smar3465.shop
 0.0.0.0 openprojecto.store
 0.0.0.0 orderfinalize.icu
@@ -1023,6 +1038,7 @@
 0.0.0.0 previo-app.com
 0.0.0.0 prim-clients.com
 0.0.0.0 primewayfu.mobi
+0.0.0.0 print.syniexa.de
 0.0.0.0 profit-edge.com
 0.0.0.0 proptwisters.org
 0.0.0.0 proximusai.live
@@ -1038,7 +1054,10 @@
 0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
 0.0.0.0 quiet-thorn.com
+0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 ramiadison.cyou
+0.0.0.0 rconinatpon.lovable.app
+0.0.0.0 realgar-transom.shop
 0.0.0.0 rentixai-updates.org
 0.0.0.0 reportnowdump.info
 0.0.0.0 ridgevaultex.space
@@ -1120,6 +1139,7 @@
 0.0.0.0 trevlico.cyou
 0.0.0.0 truly3-quos16.cfd
 0.0.0.0 trust-wallet-support.com
+0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 udarvenek.com
 0.0.0.0 uenti.cfd
 0.0.0.0 ugby1uh.eu.cc
@@ -1136,6 +1156,7 @@
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net
 0.0.0.0 velalucratura.org
+0.0.0.0 veldluxaris.live
 0.0.0.0 veloa.z9f6q3n.pics
 0.0.0.0 verif.notiificationrep.com
 0.0.0.0 veritasorb.digital
@@ -1146,6 +1167,7 @@
 0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
+0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
 0.0.0.0 virgin-ai.click
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
@@ -1154,11 +1176,13 @@
 0.0.0.0 webmagnetmarketing.com
 0.0.0.0 wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev
 0.0.0.0 weps.org
+0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wittchensklep-pl.shop
 0.0.0.0 wolphone.net
 0.0.0.0 worldpulseiq.pro
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.ershoujian.com
+0.0.0.0 www.hekrondal.sbs
 0.0.0.0 www.myproteinpolska.pl
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
@@ -1172,6 +1196,7 @@
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yarnawharf.digital
 0.0.0.0 ykas.org
+0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zenquri.pro

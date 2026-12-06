@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
-# Generated: 2026-12-05
-# Domains: 2169
+# Generated: 2026-12-06
+# Domains: 2194
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -740,6 +740,7 @@
 ||abudhabiwinch.com^
 ||ac.rnm.ca^
 ||acc.jiangsujiaxue.com^
+||accettelem.store^
 ||acd.munber.life^
 ||acms.saleseos.com^
 ||activation-full.sbs^
@@ -836,10 +837,12 @@
 ||alaseeldates.com^
 ||aldi.daminelite.shop^
 ||aldi.gemsetter.shop^
+||aldideals.alderstonepantry.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
+||alebilet.dk-oferta98234912.cyou^
 ||alebilet.oferty.lol^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
@@ -976,6 +979,7 @@
 ||blingbucks.com^
 ||blis.com^
 ||blockhcair.github.io^
+||blockxtechnologies.online^
 ||blogcounter.de^
 ||blogherads.com^
 ||blogs.sokun.jp^
@@ -1032,6 +1036,7 @@
 ||cdn.xiaoduoai.com^
 ||celebratingseniors.net^
 ||ceramicasaosebastiao.com.br^
+||cethub.com^
 ||cfs10.blog.daum.net^
 ||cfs13.tistory.com^
 ||cfs7.blog.daum.net^
@@ -1068,6 +1073,7 @@
 ||cn.unionlever.com^
 ||coalmerchants.com^
 ||coassistingvaxxnadates.info^
+||cokcekiciyiz.net^
 ||collector.cdp.cnn.com^
 ||coloroptimizer.com^
 ||comizcepha.store^
@@ -1127,6 +1133,7 @@
 ||dentasave.biz^
 ||dev.visualwebsiteoptimizer.com^
 ||dezcom.com^
+||dfghfgd.sbs^
 ||dfynelifeus.shop^
 ||dh.1121103.xyz^
 ||dhl-paketstatus.de^
@@ -1147,6 +1154,8 @@
 ||dlied6.bytes.tcdnos.com^
 ||dlied6.yz.tcdnos.com^
 ||dmoneii.com^
+||dnlvilr.buzz^
+||dobrywyborxkplochwila.site^
 ||docsloaded.site^
 ||domachetendi3.web.app^
 ||domainmob.com^
@@ -1255,6 +1264,7 @@
 ||finsy1-et20.cfd^
 ||finsy6-quidem51.sbs^
 ||finvardo.net^
+||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
 ||firefox-update.org^
 ||first-security-verden.de^
@@ -1272,6 +1282,7 @@
 ||forex-affiliate.net^
 ||forge-copper.com^
 ||form.2341sm.com^
+||formularz-weryfikacji.top^
 ||forspeed.onlinedown.net^
 ||forterichvere-fr.com^
 ||fortstat.cc^
@@ -1435,6 +1446,7 @@
 ||kalvexi.shop^
 ||kameleoon.eu^
 ||kanzleikotz.de^
+||karadagtransfersitesi.com^
 ||kategoria56543334.pl^
 ||kavacanada.ca^
 ||kavyasourcing.com^
@@ -1578,10 +1590,12 @@
 ||mysura.it^
 ||myvcart.com^
 ||n.vs108.com^
+||n7j3kf.lat^
 ||namuvpn.com^
 ||nb1d5v.com^
 ||nerve.untergrund.net^
 ||nest-52.com^
+||nest-trad.com^
 ||net-killer.cameraddns.net^
 ||netflix.gr.com^
 ||netpool.netbookia.net^
@@ -1631,6 +1645,7 @@
 ||olx.pl-oferta295938.shop^
 ||olx.pl522we712.cyou^
 ||olx.ps-transport603.top^
+||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
 ||onegg.site^
 ||onestat.com^
@@ -1716,6 +1731,7 @@
 ||prim-clients.com^
 ||primetime.net^
 ||primewayfu.mobi^
+||print.syniexa.de^
 ||prmtracking.com^
 ||procuratio.nu^
 ||profero.com^
@@ -1752,6 +1768,7 @@
 ||quiet-thorn.com^
 ||quill-95.com^
 ||quillchant14.com^
+||qwyg9j.gans-law.com^
 ||ramiadison.cyou^
 ||ramirex.ro^
 ||rankchamp.de^
@@ -1761,7 +1778,9 @@
 ||rbxaimbot.com^
 ||rbxhub.pro^
 ||rcf.co.mz^
+||rconinatpon.lovable.app^
 ||rdm.91yunma.cn^
+||realgar-transom.shop^
 ||realtechnetwork.com^
 ||records.dennisign.se^
 ||reifenquick.de^
@@ -2027,6 +2046,7 @@
 ||truckstomatoes.com^
 ||truly3-quos16.cfd^
 ||trust-wallet-support.com^
+||truvantamarnoxispulse.com^
 ||tsyndicate.com^
 ||tunnel-activation.cc^
 ||tunnel-gateway.sbs^
@@ -2070,6 +2090,7 @@
 ||vastruilaardschap.net^
 ||veille-referencement.com^
 ||velalucratura.org^
+||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
 ||vergabe-zentral.de^
 ||verif.notiificationrep.com^
@@ -2086,6 +2107,7 @@
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
+||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
 ||visam.info^
 ||vivads.net^
@@ -2119,6 +2141,7 @@
 ||windomstatetheater.com^
 ||windowserrorfixer.com^
 ||windriversfiles.imeitools.com^
+||windthistle.glazepro.info^
 ||wintweakers.com^
 ||wittchensklep-pl.shop^
 ||wittenhorst.eu^
@@ -2132,6 +2155,7 @@
 ||www-featherwallet.org^
 ||www.bosepolska.pl^
 ||www.ershoujian.com^
+||www.hekrondal.sbs^
 ||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
@@ -2166,6 +2190,7 @@
 ||youradexchange.com^
 ||youreonlymassive.com^
 ||youtransfer.net^
+||ysemtntwu.top^
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zamilgroups.com^

@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-05
-# Domains: 1170
+# Generated: 2026-12-06
+# Domains: 1195
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -722,6 +722,7 @@
 ||82tyesy.vercel.app^
 ||8862768766-miejsca.storage.googleapis.com^
 ||a6sa5k.renacermujerhoy.com^
+||accettelem.store^
 ||activitydocfresh.firebaseapp.com^
 ||addizbusca.store^
 ||ahoystack.com^
@@ -730,10 +731,12 @@
 ||alabamacu.dev^
 ||aldi.daminelite.shop^
 ||aldi.gemsetter.shop^
+||aldideals.alderstonepantry.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
+||alebilet.dk-oferta98234912.cyou^
 ||alebilet.oferty.lol^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
@@ -806,6 +809,7 @@
 ||bitcoin-revolution.com^
 ||bitcoin-up.live^
 ||blockhcair.github.io^
+||blockxtechnologies.online^
 ||booking.prearrival-guest-reg.com^
 ||bostonrelocationcenter.com^
 ||bradesco.atualize-acesso.click^
@@ -814,11 +818,13 @@
 ||calyptra.pro^
 ||cariegabbe.cyou^
 ||carpuswealth.com^
+||cethub.com^
 ||chivukuvuku.com^
 ||chmiwgge.shop^
 ||chocolate-ilove.sbs^
 ||cmd-autenticar-govpt.online^
 ||coassistingvaxxnadates.info^
+||cokcekiciyiz.net^
 ||comizcepha.store^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
@@ -830,12 +836,15 @@
 ||crypto-genius.app^
 ||daggiricre.cyou^
 ||dentasave.biz^
+||dfghfgd.sbs^
 ||dfynelifeus.shop^
 ||dhlcyoa.eu.cc^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
 ||dkupteraz.shop^
 ||dlairevoi.net^
+||dnlvilr.buzz^
+||dobrywyborxkplochwila.site^
 ||domachetendi3.web.app^
 ||doralumind.shop^
 ||doriomavuel.info^
@@ -870,12 +879,14 @@
 ||finsy1-et20.cfd^
 ||finsy6-quidem51.sbs^
 ||finvardo.net^
+||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
 ||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
 ||fonq-nl.top^
 ||form.2341sm.com^
+||formularz-weryfikacji.top^
 ||forterichvere-fr.com^
 ||fortstat.cc^
 ||friumectam.lovable.app^
@@ -922,6 +933,7 @@
 ||jysk.outlook-mediagalaxy.shop^
 ||k1cq8b.cfd^
 ||kalvexi.shop^
+||karadagtransfersitesi.com^
 ||kategoria56543334.pl^
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
@@ -958,6 +970,8 @@
 ||moja-paczka.fieoia.icu^
 ||msgvpop.wixsite.com^
 ||mx-flow.de^
+||n7j3kf.lat^
+||nest-trad.com^
 ||netflix.gr.com^
 ||neustrade.com^
 ||neuvefondvrac.digital^
@@ -987,6 +1001,7 @@
 ||olx.pl-oferta295938.shop^
 ||olx.pl522we712.cyou^
 ||olx.ps-transport603.top^
+||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
 ||openprojecto.store^
 ||orderfinalize.icu^
@@ -1023,6 +1038,7 @@
 ||previo-app.com^
 ||prim-clients.com^
 ||primewayfu.mobi^
+||print.syniexa.de^
 ||profit-edge.com^
 ||proptwisters.org^
 ||proximusai.live^
@@ -1038,7 +1054,10 @@
 ||quantum-ai.app^
 ||quantum-capital.live^
 ||quiet-thorn.com^
+||qwyg9j.gans-law.com^
 ||ramiadison.cyou^
+||rconinatpon.lovable.app^
+||realgar-transom.shop^
 ||rentixai-updates.org^
 ||reportnowdump.info^
 ||ridgevaultex.space^
@@ -1120,6 +1139,7 @@
 ||trevlico.cyou^
 ||truly3-quos16.cfd^
 ||trust-wallet-support.com^
+||truvantamarnoxispulse.com^
 ||udarvenek.com^
 ||uenti.cfd^
 ||ugby1uh.eu.cc^
@@ -1136,6 +1156,7 @@
 ||vasterendesse.com^
 ||vastruilaardschap.net^
 ||velalucratura.org^
+||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
 ||verif.notiificationrep.com^
 ||veritasorb.digital^
@@ -1146,6 +1167,7 @@
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
+||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
 ||vreloprinosin.net^
 ||vruktazelin.net^
@@ -1154,11 +1176,13 @@
 ||webmagnetmarketing.com^
 ||wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev^
 ||weps.org^
+||windthistle.glazepro.info^
 ||wittchensklep-pl.shop^
 ||wolphone.net^
 ||worldpulseiq.pro^
 ||www.bosepolska.pl^
 ||www.ershoujian.com^
+||www.hekrondal.sbs^
 ||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
@@ -1172,6 +1196,7 @@
 ||yahoostorage.weebly.com^
 ||yarnawharf.digital^
 ||ykas.org^
+||ysemtntwu.top^
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zenquri.pro^

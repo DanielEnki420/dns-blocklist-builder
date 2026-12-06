@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-05
+# Generated: 2026-12-06
 # Categories: 11
-# Domains: 2477
+# Domains: 2502
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -744,6 +744,7 @@
 0.0.0.0 abundanthope.net
 0.0.0.0 ac.rnm.ca
 0.0.0.0 acc.jiangsujiaxue.com
+0.0.0.0 accettelem.store
 0.0.0.0 acd.munber.life
 0.0.0.0 achgut.com
 0.0.0.0 acms.saleseos.com
@@ -844,10 +845,12 @@
 0.0.0.0 alaseeldates.com
 0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldi.gemsetter.shop
+0.0.0.0 aldideals.alderstonepantry.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
+0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
@@ -997,6 +1000,7 @@
 0.0.0.0 blingbucks.com
 0.0.0.0 blis.com
 0.0.0.0 blockhcair.github.io
+0.0.0.0 blockxtechnologies.online
 0.0.0.0 blogcounter.de
 0.0.0.0 blogherads.com
 0.0.0.0 blogs.sokun.jp
@@ -1058,6 +1062,7 @@
 0.0.0.0 cdn.xiaoduoai.com
 0.0.0.0 celebratingseniors.net
 0.0.0.0 ceramicasaosebastiao.com.br
+0.0.0.0 cethub.com
 0.0.0.0 cfact.org
 0.0.0.0 cfs10.blog.daum.net
 0.0.0.0 cfs13.tistory.com
@@ -1114,6 +1119,7 @@
 0.0.0.0 co2science.org
 0.0.0.0 coalmerchants.com
 0.0.0.0 coassistingvaxxnadates.info
+0.0.0.0 cokcekiciyiz.net
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
 0.0.0.0 comizcepha.store
@@ -1192,6 +1198,7 @@
 0.0.0.0 deswegen.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
+0.0.0.0 dfghfgd.sbs
 0.0.0.0 dfynelifeus.shop
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
@@ -1215,6 +1222,8 @@
 0.0.0.0 dlied6.bytes.tcdnos.com
 0.0.0.0 dlied6.yz.tcdnos.com
 0.0.0.0 dmoneii.com
+0.0.0.0 dnlvilr.buzz
+0.0.0.0 dobrywyborxkplochwila.site
 0.0.0.0 docsloaded.site
 0.0.0.0 domachetendi3.web.app
 0.0.0.0 domainmob.com
@@ -1352,6 +1361,7 @@
 0.0.0.0 finsy1-et20.cfd
 0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finvardo.net
+0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 firefox-update.org
 0.0.0.0 first-security-verden.de
@@ -1371,6 +1381,7 @@
 0.0.0.0 forex-affiliate.net
 0.0.0.0 forge-copper.com
 0.0.0.0 form.2341sm.com
+0.0.0.0 formularz-weryfikacji.top
 0.0.0.0 forspeed.onlinedown.net
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortstat.cc
@@ -1570,6 +1581,7 @@
 0.0.0.0 kalvexi.shop
 0.0.0.0 kameleoon.eu
 0.0.0.0 kanzleikotz.de
+0.0.0.0 karadagtransfersitesi.com
 0.0.0.0 kategoria56543334.pl
 0.0.0.0 katehon.com
 0.0.0.0 kavacanada.ca
@@ -1731,6 +1743,7 @@
 0.0.0.0 mysura.it
 0.0.0.0 myvcart.com
 0.0.0.0 n.vs108.com
+0.0.0.0 n7j3kf.lat
 0.0.0.0 nachdenkseiten.de
 0.0.0.0 nahnews.org
 0.0.0.0 namuvpn.com
@@ -1741,6 +1754,7 @@
 0.0.0.0 neonnettle.com
 0.0.0.0 nerve.untergrund.net
 0.0.0.0 nest-52.com
+0.0.0.0 nest-trad.com
 0.0.0.0 net-killer.cameraddns.net
 0.0.0.0 netflix.gr.com
 0.0.0.0 netpool.netbookia.net
@@ -1804,6 +1818,7 @@
 0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl522we712.cyou
 0.0.0.0 olx.ps-transport603.top
+0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smar3465.shop
 0.0.0.0 onegg.site
 0.0.0.0 onestat.com
@@ -1905,6 +1920,7 @@
 0.0.0.0 primetime.net
 0.0.0.0 primewayfu.mobi
 0.0.0.0 principia-scientific.com
+0.0.0.0 print.syniexa.de
 0.0.0.0 prmtracking.com
 0.0.0.0 procuratio.nu
 0.0.0.0 profero.com
@@ -1951,6 +1967,7 @@
 0.0.0.0 quiet-thorn.com
 0.0.0.0 quill-95.com
 0.0.0.0 quillchant14.com
+0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 radii.co
 0.0.0.0 radixjournal.com
 0.0.0.0 ramiadison.cyou
@@ -1963,9 +1980,11 @@
 0.0.0.0 rbxhub.pro
 0.0.0.0 rcf.co.mz
 0.0.0.0 rclutz.com
+0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 rdm.91yunma.cn
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
+0.0.0.0 realgar-transom.shop
 0.0.0.0 realnews24.com
 0.0.0.0 realnewsrightnow.com
 0.0.0.0 realtechnetwork.com
@@ -2299,6 +2318,7 @@
 0.0.0.0 truly3-quos16.cfd
 0.0.0.0 trumpist.com
 0.0.0.0 trust-wallet-support.com
+0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 tsyndicate.com
 0.0.0.0 tunnel-activation.cc
@@ -2358,6 +2378,7 @@
 0.0.0.0 vdare.com
 0.0.0.0 veille-referencement.com
 0.0.0.0 velalucratura.org
+0.0.0.0 veldluxaris.live
 0.0.0.0 veloa.z9f6q3n.pics
 0.0.0.0 verdensalt.dk
 0.0.0.0 vergabe-zentral.de
@@ -2376,6 +2397,7 @@
 0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
+0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 visiontimes.com
@@ -2418,6 +2440,7 @@
 0.0.0.0 windomstatetheater.com
 0.0.0.0 windowserrorfixer.com
 0.0.0.0 windriversfiles.imeitools.com
+0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wintweakers.com
 0.0.0.0 wittchensklep-pl.shop
 0.0.0.0 wittenhorst.eu
@@ -2435,6 +2458,7 @@
 0.0.0.0 www-featherwallet.org
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.ershoujian.com
+0.0.0.0 www.hekrondal.sbs
 0.0.0.0 www.myproteinpolska.pl
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
@@ -2472,6 +2496,7 @@
 0.0.0.0 youreonlymassive.com
 0.0.0.0 yournewswire.com
 0.0.0.0 youtransfer.net
+0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zamilgroups.com
