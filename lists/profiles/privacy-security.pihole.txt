@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-06
-# Domains: 2234
+# Domains: 2259
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -741,6 +741,7 @@ abudhabiwinch.com
 ac.rnm.ca
 acc.jiangsujiaxue.com
 accettelem.store
+accogporti.store
 acd.munber.life
 acms.saleseos.com
 activation-full.sbs
@@ -871,6 +872,7 @@ allegro.prywatne8329.lol
 allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
+allegrolokalne.o45ih452.lol
 allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
@@ -885,6 +887,7 @@ allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta99267993.top
 allegrolokalnie.shttp.sbs
 allendostmen.com
+allropeaccess.com
 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 alternativas.ru
 am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
@@ -907,6 +910,7 @@ app.appzcvb.com
 app.phantom-wallet.to
 appnexus.com
 appsflyer.com
+apricotquaycorner.shop
 apsalar.com
 aqianniao.com
 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
@@ -978,6 +982,7 @@ bitcoin-loophole.io
 bitcoin-prime.app
 bitcoin-revolution.com
 bitcoin-up.live
+bitmaxair9solution.shop
 bitmedianetwork.com
 bkktech-thai.com
 bkrtx.com
@@ -1084,6 +1089,7 @@ coassistingvaxxnadates.info
 cokcekiciyiz.net
 collector.cdp.cnn.com
 coloroptimizer.com
+coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 comizcepha.store
 compactbanner.com
 compuserviceonline.com.br
@@ -1110,6 +1116,7 @@ cqintzfep6rw6jc9.public.blob.vercel-storage.com
 crashlytics.com
 crazywickedaddiction.com
 creativit.fr
+cristalpatrimao.store
 criteo.com
 criteo.net
 crm.lanhsin.eu
@@ -1134,6 +1141,7 @@ dcrun.co.uk
 dcwblida.dz
 dd.feelkls.icu
 deagroup-ks.com
+dekyrie-entry-gate.base44.app
 del.sou.pp.ua
 delivery-dhlswitzerland.web.app
 delp-heizungsbau.de
@@ -1228,6 +1236,7 @@ en.taichuan.com
 endeaesemp.cyou
 enovira.shop
 epanpano.com
+epeirenbai.online
 ern-register.de
 ern-system.de
 erne.co
@@ -1280,6 +1289,7 @@ finsy6-quidem51.sbs
 finvardo.net
 finzy9-nemo80.sbs
 finzy9-sunt93.sbs
+fipoxoo.com
 firefox-update.org
 firmamentclient.com
 first-security-verden.de
@@ -1482,6 +1492,7 @@ kits.frog.tw
 kittycraftplugins.net
 kizavum.shop
 kkam.download
+kneyinvrd.study
 knorex.com
 kommunal-vergabe.de
 komoona.com
@@ -1552,6 +1563,7 @@ maidforyou1985.com
 mail-ads.google.com
 makemewin.club
 malceramika.mom
+maltorexiovalux.shop
 malupieng.com.br
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
@@ -1593,6 +1605,7 @@ mmns.oss-me-east-1.aliyuncs.com
 mnurlogistics.az
 moatads.com
 mobileanalytics.us-east-1.amazonaws.com
+modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 mof-gov.web.app
 mogimall.com
 moja-paczka.fieoia.icu
@@ -1647,6 +1660,7 @@ nowaymail.com
 nowdiario.click
 ntvk1.ru
 obsidianmesa.com
+ockmarket.shop
 odinclient.com
 odinclient.net
 oferta78926.cfd
@@ -1673,12 +1687,15 @@ olx.pl522we712.cyou
 olx.ps-transport603.top
 olx.pt-zapakowane83641.cyou
 olx.smar3465.shop
+olx.zakupy-ioo24hc.top
 onegg.site
 onestat.com
 onfiltre.com.tr
 open.oneplus.net
 openprojecto.store
 openx.net
+orbistack.site
+orbyloop.site
 orderfinalize.icu
 orenthiovector.digital
 orgfeeds.co.zw
@@ -1698,6 +1715,7 @@ oylumex.live
 oys0ro.static.otenet.gr
 oz-courses.com
 p3.zbjimg.com
+p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 palharesinformatica.com.br
 panlivo.shop
@@ -1787,6 +1805,7 @@ pulsarvexline.click
 purelypulse.media
 pvsa.gxfugy.cn
 pyygis.ppma.pl
+q3qtyo.qpon
 qarfina.online
 qiniuyunxz.yxflzs.com
 qqqwww2222222.tos-cn-shanghai.volces.com
@@ -1892,6 +1911,7 @@ semencepourlavie.org
 sendmepixel.com
 sensacijapolsk.site
 seputartuban.com
+sermazade-app.shop
 server.toeicswt.co.kr
 servethis.com
 sesja-0y4s-pkobiznes-firma.lapaxe.com
@@ -2018,6 +2038,7 @@ tatto-travel.com
 taunahi.st
 teads.tv
 tealeaf.com
+tealovers.mom
 teambounder.com
 teamfreightdk.com
 tebyatirim.org
@@ -2032,6 +2053,7 @@ teletlnexs.beer
 televelpro.club
 tengfeidn.cn
 tenis-team-km.com
+tenutaaurelia.live
 tessboost.info
 test.peperoncinochepassione.it
 tewznvqlka.shop
@@ -2043,6 +2065,7 @@ texemxxoxs.click
 the-news-spy.com
 theadex.com
 thebicyclehut.com
+thegeldronaiupdates.org
 thegeneralipsscanner.co
 theholidayroads.com
 thementordirectory.com
@@ -2132,6 +2155,7 @@ veille-referencement.com
 velalucratura.org
 veldluxaris.live
 veloa.z9f6q3n.pics
+ventueremi.cyou
 vergabe-zentral.de
 verif.notiificationrep.com
 veritasorb.digital
@@ -2153,6 +2177,7 @@ visam.info
 vivads.net
 vizyonuniversitesi.com.tr
 vizyonuniversitesi.web.tr
+vlamwaardiek.net
 vrajras.com
 vreloprinosin.net
 vruktazelin.net

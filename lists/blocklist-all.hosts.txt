@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-06
 # Categories: 11
-# Domains: 2542
+# Domains: 2567
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -745,6 +745,7 @@
 0.0.0.0 ac.rnm.ca
 0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 accettelem.store
+0.0.0.0 accogporti.store
 0.0.0.0 acd.munber.life
 0.0.0.0 achgut.com
 0.0.0.0 acms.saleseos.com
@@ -879,6 +880,7 @@
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
+0.0.0.0 allegrolokalne.o45ih452.lol
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
@@ -894,6 +896,7 @@
 0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allendostmen.com
 0.0.0.0 alles-schallundrauch.blogspot.com
+0.0.0.0 allropeaccess.com
 0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 0.0.0.0 alternativas.ru
 0.0.0.0 am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
@@ -922,6 +925,7 @@
 0.0.0.0 app.phantom-wallet.to
 0.0.0.0 appnexus.com
 0.0.0.0 appsflyer.com
+0.0.0.0 apricotquaycorner.shop
 0.0.0.0 apsalar.com
 0.0.0.0 aqianniao.com
 0.0.0.0 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
@@ -999,6 +1003,7 @@
 0.0.0.0 bitcoin-prime.app
 0.0.0.0 bitcoin-revolution.com
 0.0.0.0 bitcoin-up.live
+0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
 0.0.0.0 bkktech-thai.com
 0.0.0.0 bkrtx.com
@@ -1130,6 +1135,7 @@
 0.0.0.0 cokcekiciyiz.net
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
+0.0.0.0 coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 0.0.0.0 comizcepha.store
 0.0.0.0 compact-online.de
 0.0.0.0 compactbanner.com
@@ -1166,6 +1172,7 @@
 0.0.0.0 crazywickedaddiction.com
 0.0.0.0 creativit.fr
 0.0.0.0 cri.cn
+0.0.0.0 cristalpatrimao.store
 0.0.0.0 criteo.com
 0.0.0.0 criteo.net
 0.0.0.0 crm.lanhsin.eu
@@ -1196,6 +1203,7 @@
 0.0.0.0 de.minghui.org
 0.0.0.0 de.rt.com
 0.0.0.0 deagroup-ks.com
+0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 del.sou.pp.ua
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 delp-heizungsbau.de
@@ -1305,6 +1313,7 @@
 0.0.0.0 endthevax.com
 0.0.0.0 enovira.shop
 0.0.0.0 epanpano.com
+0.0.0.0 epeirenbai.online
 0.0.0.0 epochtimes.ca
 0.0.0.0 epochtimes.co.il
 0.0.0.0 epochtimes.co.uk
@@ -1377,6 +1386,7 @@
 0.0.0.0 finvardo.net
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
+0.0.0.0 fipoxoo.com
 0.0.0.0 firefox-update.org
 0.0.0.0 firmamentclient.com
 0.0.0.0 first-security-verden.de
@@ -1620,6 +1630,7 @@
 0.0.0.0 kizavum.shop
 0.0.0.0 kkam.download
 0.0.0.0 kla.tv
+0.0.0.0 kneyinvrd.study
 0.0.0.0 knorex.com
 0.0.0.0 kommunal-vergabe.de
 0.0.0.0 komoona.com
@@ -1698,6 +1709,7 @@
 0.0.0.0 mail-ads.google.com
 0.0.0.0 makemewin.club
 0.0.0.0 malceramika.mom
+0.0.0.0 maltorexiovalux.shop
 0.0.0.0 malupieng.com.br
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
@@ -1744,6 +1756,7 @@
 0.0.0.0 moatads.com
 0.0.0.0 mobileanalytics.us-east-1.amazonaws.com
 0.0.0.0 mod.gov.cn
+0.0.0.0 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 0.0.0.0 mof-gov.web.app
 0.0.0.0 mogimall.com
 0.0.0.0 moja-paczka.fieoia.icu
@@ -1820,6 +1833,7 @@
 0.0.0.0 oann.com
 0.0.0.0 obsidianmesa.com
 0.0.0.0 occidentaldissent.com
+0.0.0.0 ockmarket.shop
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
 0.0.0.0 oferta78926.cfd
@@ -1846,6 +1860,7 @@
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smar3465.shop
+0.0.0.0 olx.zakupy-ioo24hc.top
 0.0.0.0 onegg.site
 0.0.0.0 onestat.com
 0.0.0.0 onfiltre.com.tr
@@ -1854,6 +1869,8 @@
 0.0.0.0 openx.net
 0.0.0.0 operationdisclosureofficial.com
 0.0.0.0 opposition24.com
+0.0.0.0 orbistack.site
+0.0.0.0 orbyloop.site
 0.0.0.0 orderfinalize.icu
 0.0.0.0 orenthiovector.digital
 0.0.0.0 orgfeeds.co.zw
@@ -1873,6 +1890,7 @@
 0.0.0.0 oys0ro.static.otenet.gr
 0.0.0.0 oz-courses.com
 0.0.0.0 p3.zbjimg.com
+0.0.0.0 p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 palharesinformatica.com.br
 0.0.0.0 pandaily.com
@@ -1978,6 +1996,7 @@
 0.0.0.0 purelypulse.media
 0.0.0.0 pvsa.gxfugy.cn
 0.0.0.0 pyygis.ppma.pl
+0.0.0.0 q3qtyo.qpon
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub
@@ -2123,6 +2142,7 @@
 0.0.0.0 sendmepixel.com
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 seputartuban.com
+0.0.0.0 sermazade-app.shop
 0.0.0.0 server.toeicswt.co.kr
 0.0.0.0 servethis.com
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
@@ -2271,6 +2291,7 @@
 0.0.0.0 taunahi.st
 0.0.0.0 teads.tv
 0.0.0.0 tealeaf.com
+0.0.0.0 tealovers.mom
 0.0.0.0 teambounder.com
 0.0.0.0 teamfreightdk.com
 0.0.0.0 tebyatirim.org
@@ -2285,6 +2306,7 @@
 0.0.0.0 televelpro.club
 0.0.0.0 tengfeidn.cn
 0.0.0.0 tenis-team-km.com
+0.0.0.0 tenutaaurelia.live
 0.0.0.0 tessboost.info
 0.0.0.0 test.peperoncinochepassione.it
 0.0.0.0 tewznvqlka.shop
@@ -2302,6 +2324,7 @@
 0.0.0.0 theepochtimes.com
 0.0.0.0 thefederalist.com
 0.0.0.0 thegatewaypundit.com
+0.0.0.0 thegeldronaiupdates.org
 0.0.0.0 thegeneralipsscanner.co
 0.0.0.0 thegwpf.com
 0.0.0.0 theholidayroads.com
@@ -2420,6 +2443,7 @@
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
 0.0.0.0 veloa.z9f6q3n.pics
+0.0.0.0 ventueremi.cyou
 0.0.0.0 verdensalt.dk
 0.0.0.0 vergabe-zentral.de
 0.0.0.0 verif.notiificationrep.com
@@ -2446,6 +2470,7 @@
 0.0.0.0 vivads.net
 0.0.0.0 vizyonuniversitesi.com.tr
 0.0.0.0 vizyonuniversitesi.web.tr
+0.0.0.0 vlamwaardiek.net
 0.0.0.0 vrajras.com
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net

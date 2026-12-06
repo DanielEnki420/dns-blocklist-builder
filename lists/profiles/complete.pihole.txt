@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2026-12-06
-# Domains: 2542
+# Domains: 2567
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -745,6 +745,7 @@ abundanthope.net
 ac.rnm.ca
 acc.jiangsujiaxue.com
 accettelem.store
+accogporti.store
 acd.munber.life
 achgut.com
 acms.saleseos.com
@@ -879,6 +880,7 @@ allegro.prywatne8329.lol
 allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
+allegrolokalne.o45ih452.lol
 allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
@@ -894,6 +896,7 @@ allegrolokalnie.pl-oferta99267993.top
 allegrolokalnie.shttp.sbs
 allendostmen.com
 alles-schallundrauch.blogspot.com
+allropeaccess.com
 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 alternativas.ru
 am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
@@ -922,6 +925,7 @@ app.appzcvb.com
 app.phantom-wallet.to
 appnexus.com
 appsflyer.com
+apricotquaycorner.shop
 apsalar.com
 aqianniao.com
 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
@@ -999,6 +1003,7 @@ bitcoin-loophole.io
 bitcoin-prime.app
 bitcoin-revolution.com
 bitcoin-up.live
+bitmaxair9solution.shop
 bitmedianetwork.com
 bkktech-thai.com
 bkrtx.com
@@ -1130,6 +1135,7 @@ coassistingvaxxnadates.info
 cokcekiciyiz.net
 collector.cdp.cnn.com
 coloroptimizer.com
+coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 comizcepha.store
 compact-online.de
 compactbanner.com
@@ -1166,6 +1172,7 @@ crashlytics.com
 crazywickedaddiction.com
 creativit.fr
 cri.cn
+cristalpatrimao.store
 criteo.com
 criteo.net
 crm.lanhsin.eu
@@ -1196,6 +1203,7 @@ dd.feelkls.icu
 de.minghui.org
 de.rt.com
 deagroup-ks.com
+dekyrie-entry-gate.base44.app
 del.sou.pp.ua
 delivery-dhlswitzerland.web.app
 delp-heizungsbau.de
@@ -1305,6 +1313,7 @@ endeaesemp.cyou
 endthevax.com
 enovira.shop
 epanpano.com
+epeirenbai.online
 epochtimes.ca
 epochtimes.co.il
 epochtimes.co.uk
@@ -1377,6 +1386,7 @@ finsy6-quidem51.sbs
 finvardo.net
 finzy9-nemo80.sbs
 finzy9-sunt93.sbs
+fipoxoo.com
 firefox-update.org
 firmamentclient.com
 first-security-verden.de
@@ -1620,6 +1630,7 @@ kittycraftplugins.net
 kizavum.shop
 kkam.download
 kla.tv
+kneyinvrd.study
 knorex.com
 kommunal-vergabe.de
 komoona.com
@@ -1698,6 +1709,7 @@ maidforyou1985.com
 mail-ads.google.com
 makemewin.club
 malceramika.mom
+maltorexiovalux.shop
 malupieng.com.br
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
@@ -1744,6 +1756,7 @@ mnurlogistics.az
 moatads.com
 mobileanalytics.us-east-1.amazonaws.com
 mod.gov.cn
+modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 mof-gov.web.app
 mogimall.com
 moja-paczka.fieoia.icu
@@ -1820,6 +1833,7 @@ nzcpr.com
 oann.com
 obsidianmesa.com
 occidentaldissent.com
+ockmarket.shop
 odinclient.com
 odinclient.net
 oferta78926.cfd
@@ -1846,6 +1860,7 @@ olx.pl522we712.cyou
 olx.ps-transport603.top
 olx.pt-zapakowane83641.cyou
 olx.smar3465.shop
+olx.zakupy-ioo24hc.top
 onegg.site
 onestat.com
 onfiltre.com.tr
@@ -1854,6 +1869,8 @@ openprojecto.store
 openx.net
 operationdisclosureofficial.com
 opposition24.com
+orbistack.site
+orbyloop.site
 orderfinalize.icu
 orenthiovector.digital
 orgfeeds.co.zw
@@ -1873,6 +1890,7 @@ oylumex.live
 oys0ro.static.otenet.gr
 oz-courses.com
 p3.zbjimg.com
+p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 palharesinformatica.com.br
 pandaily.com
@@ -1978,6 +1996,7 @@ pureinsight.org
 purelypulse.media
 pvsa.gxfugy.cn
 pyygis.ppma.pl
+q3qtyo.qpon
 qagg.news
 qalerts.app
 qanon.pub
@@ -2123,6 +2142,7 @@ semencepourlavie.org
 sendmepixel.com
 sensacijapolsk.site
 seputartuban.com
+sermazade-app.shop
 server.toeicswt.co.kr
 servethis.com
 sesja-0y4s-pkobiznes-firma.lapaxe.com
@@ -2271,6 +2291,7 @@ tatto-travel.com
 taunahi.st
 teads.tv
 tealeaf.com
+tealovers.mom
 teambounder.com
 teamfreightdk.com
 tebyatirim.org
@@ -2285,6 +2306,7 @@ teletlnexs.beer
 televelpro.club
 tengfeidn.cn
 tenis-team-km.com
+tenutaaurelia.live
 tessboost.info
 test.peperoncinochepassione.it
 tewznvqlka.shop
@@ -2302,6 +2324,7 @@ theblaze.com
 theepochtimes.com
 thefederalist.com
 thegatewaypundit.com
+thegeldronaiupdates.org
 thegeneralipsscanner.co
 thegwpf.com
 theholidayroads.com
@@ -2420,6 +2443,7 @@ veille-referencement.com
 velalucratura.org
 veldluxaris.live
 veloa.z9f6q3n.pics
+ventueremi.cyou
 verdensalt.dk
 vergabe-zentral.de
 verif.notiificationrep.com
@@ -2446,6 +2470,7 @@ visiontimes.fr
 vivads.net
 vizyonuniversitesi.com.tr
 vizyonuniversitesi.web.tr
+vlamwaardiek.net
 vrajras.com
 vreloprinosin.net
 vruktazelin.net

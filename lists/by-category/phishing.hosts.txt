@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-06
-# Domains: 1220
+# Domains: 1245
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -723,6 +723,7 @@
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 accettelem.store
+0.0.0.0 accogporti.store
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 addizbusca.store
 0.0.0.0 ahoystack.com
@@ -763,6 +764,7 @@
 0.0.0.0 allegro.prywatne8329.lol
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
+0.0.0.0 allegrolokalne.o45ih452.lol
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
@@ -776,6 +778,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
 0.0.0.0 allegrolokalnie.shttp.sbs
+0.0.0.0 allropeaccess.com
 0.0.0.0 alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev
 0.0.0.0 am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
@@ -784,6 +787,7 @@
 0.0.0.0 anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev
 0.0.0.0 apartsbook.pl
 0.0.0.0 app.phantom-wallet.to
+0.0.0.0 apricotquaycorner.shop
 0.0.0.0 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
 0.0.0.0 ashikhtml-dpcnuydbt1cl.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
@@ -815,6 +819,7 @@
 0.0.0.0 bitcoin-prime.app
 0.0.0.0 bitcoin-revolution.com
 0.0.0.0 bitcoin-up.live
+0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 blockhcair.github.io
 0.0.0.0 blockxtechnologies.online
 0.0.0.0 booking.prearrival-guest-reg.com
@@ -832,6 +837,7 @@
 0.0.0.0 cmd-autenticar-govpt.online
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 cokcekiciyiz.net
+0.0.0.0 coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 0.0.0.0 comizcepha.store
 0.0.0.0 conexionfuturo.com
 0.0.0.0 conjecturerttozonization.info
@@ -839,9 +845,11 @@
 0.0.0.0 conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev
 0.0.0.0 coralinvertia.net
 0.0.0.0 courierguyzarr.weebly.com
+0.0.0.0 cristalpatrimao.store
 0.0.0.0 crypto-bank.io
 0.0.0.0 crypto-genius.app
 0.0.0.0 daggiricre.cyou
+0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 dentasave.biz
 0.0.0.0 dfghfgd.sbs
@@ -871,6 +879,7 @@
 0.0.0.0 eloreance.net
 0.0.0.0 endeaesemp.cyou
 0.0.0.0 enovira.shop
+0.0.0.0 epeirenbai.online
 0.0.0.0 errsitastung83.site
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
@@ -894,6 +903,7 @@
 0.0.0.0 finvardo.net
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
+0.0.0.0 fipoxoo.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio9-nam14.sbs
@@ -954,6 +964,7 @@
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
+0.0.0.0 kneyinvrd.study
 0.0.0.0 kowalewskaph.mom
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kuvrothelx-ai.live
@@ -976,6 +987,7 @@
 0.0.0.0 m6qx5pt.skin
 0.0.0.0 mahlazkikadyalo.blogspot.com
 0.0.0.0 malceramika.mom
+0.0.0.0 maltorexiovalux.shop
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 mebledfgesign.shop
@@ -983,6 +995,7 @@
 0.0.0.0 meligimpel.cyou
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
+0.0.0.0 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 msgvpop.wixsite.com
@@ -1005,6 +1018,7 @@
 0.0.0.0 notoires-fr.com
 0.0.0.0 nowdiario.click
 0.0.0.0 obsidianmesa.com
+0.0.0.0 ockmarket.shop
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 oferta94281.cfd
@@ -1022,13 +1036,17 @@
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smar3465.shop
+0.0.0.0 olx.zakupy-ioo24hc.top
 0.0.0.0 openprojecto.store
+0.0.0.0 orbistack.site
+0.0.0.0 orbyloop.site
 0.0.0.0 orderfinalize.icu
 0.0.0.0 orenthiovector.digital
 0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 oxcssscomm.weebly.com
 0.0.0.0 oyear.dragme.com
 0.0.0.0 oylumex.live
+0.0.0.0 p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 panlivo.shop
 0.0.0.0 pasith-dp1ss9ka58ib.edgeone.dev
@@ -1072,6 +1090,7 @@
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 0.0.0.0 pulsarvexline.click
 0.0.0.0 pyygis.ppma.pl
+0.0.0.0 q3qtyo.qpon
 0.0.0.0 qarfina.online
 0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
@@ -1102,6 +1121,7 @@
 0.0.0.0 scandalinen.live
 0.0.0.0 scuffers-uk.top
 0.0.0.0 sensacijapolsk.site
+0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 sikkerthjem.batteribevis.no
 0.0.0.0 simoningag.store
@@ -1136,6 +1156,7 @@
 0.0.0.0 tailormadetekapoaccommodation.hostel.town
 0.0.0.0 tapruno.shop
 0.0.0.0 tatto-travel.com
+0.0.0.0 tealovers.mom
 0.0.0.0 tebyatirim.org
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
@@ -1144,6 +1165,7 @@
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
 0.0.0.0 televelpro.club
+0.0.0.0 tenutaaurelia.live
 0.0.0.0 tessboost.info
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
@@ -1152,6 +1174,7 @@
 0.0.0.0 texefplnrh.help
 0.0.0.0 texemxxoxs.click
 0.0.0.0 the-news-spy.com
+0.0.0.0 thegeldronaiupdates.org
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 toolseo-dpx238fmrult.edgeone.dev
 0.0.0.0 topperformancetc.info
@@ -1183,6 +1206,7 @@
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
 0.0.0.0 veloa.z9f6q3n.pics
+0.0.0.0 ventueremi.cyou
 0.0.0.0 verif.notiificationrep.com
 0.0.0.0 veritasorb.digital
 0.0.0.0 vgtwlrlx.shop
@@ -1194,6 +1218,7 @@
 0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
 0.0.0.0 virgin-ai.click
+0.0.0.0 vlamwaardiek.net
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
 0.0.0.0 walstenmarkets.com

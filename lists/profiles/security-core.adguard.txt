@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-06
-# Domains: 1873
+# Domains: 1898
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -738,6 +738,7 @@
 ||abudhabiwinch.com^
 ||acc.jiangsujiaxue.com^
 ||accettelem.store^
+||accogporti.store^
 ||acd.munber.life^
 ||acms.saleseos.com^
 ||activation-full.sbs^
@@ -792,6 +793,7 @@
 ||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
+||allegrolokalne.o45ih452.lol^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
@@ -806,6 +808,7 @@
 ||allegrolokalnie.pl-oferta99267993.top^
 ||allegrolokalnie.shttp.sbs^
 ||allendostmen.com^
+||allropeaccess.com^
 ||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||alternativas.ru^
 ||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
@@ -821,6 +824,7 @@
 ||api.wipmania.net^
 ||app.appzcvb.com^
 ||app.phantom-wallet.to^
+||apricotquaycorner.shop^
 ||aqianniao.com^
 ||arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev^
 ||ardguisser.com^
@@ -876,6 +880,7 @@
 ||bitcoin-prime.app^
 ||bitcoin-revolution.com^
 ||bitcoin-up.live^
+||bitmaxair9solution.shop^
 ||bkktech-thai.com^
 ||blankeyeo.com^
 ||blessdayservices.org^
@@ -952,6 +957,7 @@
 ||cn.unionlever.com^
 ||coassistingvaxxnadates.info^
 ||cokcekiciyiz.net^
+||coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev^
 ||comizcepha.store^
 ||compuserviceonline.com.br^
 ||conexionfuturo.com^
@@ -969,6 +975,7 @@
 ||cqintzfep6rw6jc9.public.blob.vercel-storage.com^
 ||crazywickedaddiction.com^
 ||creativit.fr^
+||cristalpatrimao.store^
 ||crm.lanhsin.eu^
 ||crypto-bank.io^
 ||crypto-genius.app^
@@ -988,6 +995,7 @@
 ||dcwblida.dz^
 ||dd.feelkls.icu^
 ||deagroup-ks.com^
+||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
 ||delivery-dhlswitzerland.web.app^
 ||delp-heizungsbau.de^
@@ -1071,6 +1079,7 @@
 ||endeaesemp.cyou^
 ||enovira.shop^
 ||epanpano.com^
+||epeirenbai.online^
 ||ern-register.de^
 ||ern-system.de^
 ||errsitastung83.site^
@@ -1111,6 +1120,7 @@
 ||finvardo.net^
 ||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
+||fipoxoo.com^
 ||firefox-update.org^
 ||firmamentclient.com^
 ||first-security-verden.de^
@@ -1275,6 +1285,7 @@
 ||kittycraftplugins.net^
 ||kizavum.shop^
 ||kkam.download^
+||kneyinvrd.study^
 ||kommunal-vergabe.de^
 ||konsor.ru^
 ||kowalewskaph.mom^
@@ -1328,6 +1339,7 @@
 ||maidforyou1985.com^
 ||makemewin.club^
 ||malceramika.mom^
+||maltorexiovalux.shop^
 ||malupieng.com.br^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
@@ -1356,6 +1368,7 @@
 ||mm2027.oss-cn-hangzhou.aliyuncs.com^
 ||mmns.oss-me-east-1.aliyuncs.com^
 ||mnurlogistics.az^
+||modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev^
 ||mof-gov.web.app^
 ||mogimall.com^
 ||moja-paczka.fieoia.icu^
@@ -1403,6 +1416,7 @@
 ||novasms.com.mx^
 ||nowdiario.click^
 ||obsidianmesa.com^
+||ockmarket.shop^
 ||odinclient.com^
 ||odinclient.net^
 ||oferta78926.cfd^
@@ -1427,8 +1441,11 @@
 ||olx.ps-transport603.top^
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
+||olx.zakupy-ioo24hc.top^
 ||onfiltre.com.tr^
 ||openprojecto.store^
+||orbistack.site^
+||orbyloop.site^
 ||orderfinalize.icu^
 ||orenthiovector.digital^
 ||orgfeeds.co.zw^
@@ -1443,6 +1460,7 @@
 ||oys0ro.static.otenet.gr^
 ||oz-courses.com^
 ||p3.zbjimg.com^
+||p452v-08b-la8m-j6kbo-02122026-aa.pages.dev^
 ||pakaz-id32849.eu.cc^
 ||palharesinformatica.com.br^
 ||panlivo.shop^
@@ -1513,6 +1531,7 @@
 ||purelypulse.media^
 ||pvsa.gxfugy.cn^
 ||pyygis.ppma.pl^
+||q3qtyo.qpon^
 ||qarfina.online^
 ||qiniuyunxz.yxflzs.com^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
@@ -1600,6 +1619,7 @@
 ||semencepourlavie.org^
 ||sensacijapolsk.site^
 ||seputartuban.com^
+||sermazade-app.shop^
 ||server.toeicswt.co.kr^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||sg123.net^
@@ -1697,6 +1717,7 @@
 ||tartaklegnica.pl^
 ||tatto-travel.com^
 ||taunahi.st^
+||tealovers.mom^
 ||teambounder.com^
 ||teamfreightdk.com^
 ||tebyatirim.org^
@@ -1711,6 +1732,7 @@
 ||televelpro.club^
 ||tengfeidn.cn^
 ||tenis-team-km.com^
+||tenutaaurelia.live^
 ||tessboost.info^
 ||test.peperoncinochepassione.it^
 ||tewznvqlka.shop^
@@ -1720,6 +1742,7 @@
 ||texefplnrh.help^
 ||texemxxoxs.click^
 ||the-news-spy.com^
+||thegeldronaiupdates.org^
 ||thegeneralipsscanner.co^
 ||theholidayroads.com^
 ||thementordirectory.com^
@@ -1788,6 +1811,7 @@
 ||velalucratura.org^
 ||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
+||ventueremi.cyou^
 ||vergabe-zentral.de^
 ||verif.notiificationrep.com^
 ||veritasorb.digital^
@@ -1807,6 +1831,7 @@
 ||visam.info^
 ||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^
+||vlamwaardiek.net^
 ||vrajras.com^
 ||vreloprinosin.net^
 ||vruktazelin.net^

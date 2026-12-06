@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-06
-# Domains: 1220
+# Domains: 1245
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -723,6 +723,7 @@
 ||8862768766-miejsca.storage.googleapis.com^
 ||a6sa5k.renacermujerhoy.com^
 ||accettelem.store^
+||accogporti.store^
 ||activitydocfresh.firebaseapp.com^
 ||addizbusca.store^
 ||ahoystack.com^
@@ -763,6 +764,7 @@
 ||allegro.prywatne8329.lol^
 ||allegro.swsws.skin^
 ||allegrolokalne.bih4837h4h93.shop^
+||allegrolokalne.o45ih452.lol^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
@@ -776,6 +778,7 @@
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta99267993.top^
 ||allegrolokalnie.shttp.sbs^
+||allropeaccess.com^
 ||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
@@ -784,6 +787,7 @@
 ||anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev^
 ||apartsbook.pl^
 ||app.phantom-wallet.to^
+||apricotquaycorner.shop^
 ||arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev^
 ||ashikhtml-dpcnuydbt1cl.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -815,6 +819,7 @@
 ||bitcoin-prime.app^
 ||bitcoin-revolution.com^
 ||bitcoin-up.live^
+||bitmaxair9solution.shop^
 ||blockhcair.github.io^
 ||blockxtechnologies.online^
 ||booking.prearrival-guest-reg.com^
@@ -832,6 +837,7 @@
 ||cmd-autenticar-govpt.online^
 ||coassistingvaxxnadates.info^
 ||cokcekiciyiz.net^
+||coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev^
 ||comizcepha.store^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
@@ -839,9 +845,11 @@
 ||conventional-purple-mgeduxxv-dpnalxt0avt8.edgeone.dev^
 ||coralinvertia.net^
 ||courierguyzarr.weebly.com^
+||cristalpatrimao.store^
 ||crypto-bank.io^
 ||crypto-genius.app^
 ||daggiricre.cyou^
+||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||dentasave.biz^
 ||dfghfgd.sbs^
@@ -871,6 +879,7 @@
 ||eloreance.net^
 ||endeaesemp.cyou^
 ||enovira.shop^
+||epeirenbai.online^
 ||errsitastung83.site^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
@@ -894,6 +903,7 @@
 ||finvardo.net^
 ||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
+||fipoxoo.com^
 ||fisio0-quis95.sbs^
 ||fisio1-velit24.sbs^
 ||fisio9-nam14.sbs^
@@ -954,6 +964,7 @@
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
 ||kelvaroqzindarel.com^
+||kneyinvrd.study^
 ||kowalewskaph.mom^
 ||krenvuzo.shop^
 ||kuvrothelx-ai.live^
@@ -976,6 +987,7 @@
 ||m6qx5pt.skin^
 ||mahlazkikadyalo.blogspot.com^
 ||malceramika.mom^
+||maltorexiovalux.shop^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
 ||mebledfgesign.shop^
@@ -983,6 +995,7 @@
 ||meligimpel.cyou^
 ||metafb-jhyeins.firebaseapp.com^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
+||modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev^
 ||mof-gov.web.app^
 ||moja-paczka.fieoia.icu^
 ||msgvpop.wixsite.com^
@@ -1005,6 +1018,7 @@
 ||notoires-fr.com^
 ||nowdiario.click^
 ||obsidianmesa.com^
+||ockmarket.shop^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||oferta94281.cfd^
@@ -1022,13 +1036,17 @@
 ||olx.ps-transport603.top^
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
+||olx.zakupy-ioo24hc.top^
 ||openprojecto.store^
+||orbistack.site^
+||orbyloop.site^
 ||orderfinalize.icu^
 ||orenthiovector.digital^
 ||outlook4-de.weebly.com^
 ||oxcssscomm.weebly.com^
 ||oyear.dragme.com^
 ||oylumex.live^
+||p452v-08b-la8m-j6kbo-02122026-aa.pages.dev^
 ||pakaz-id32849.eu.cc^
 ||panlivo.shop^
 ||pasith-dp1ss9ka58ib.edgeone.dev^
@@ -1072,6 +1090,7 @@
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||pulsarvexline.click^
 ||pyygis.ppma.pl^
+||q3qtyo.qpon^
 ||qarfina.online^
 ||quantum-ai.app^
 ||quantum-capital.live^
@@ -1102,6 +1121,7 @@
 ||scandalinen.live^
 ||scuffers-uk.top^
 ||sensacijapolsk.site^
+||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||sikkerthjem.batteribevis.no^
 ||simoningag.store^
@@ -1136,6 +1156,7 @@
 ||tailormadetekapoaccommodation.hostel.town^
 ||tapruno.shop^
 ||tatto-travel.com^
+||tealovers.mom^
 ||tebyatirim.org^
 ||telecisxsu.love^
 ||telecorexo.help^
@@ -1144,6 +1165,7 @@
 ||teleshadoi.help^
 ||teletlnexs.beer^
 ||televelpro.club^
+||tenutaaurelia.live^
 ||tessboost.info^
 ||tewznvqlka.shop^
 ||texebzplav.shop^
@@ -1152,6 +1174,7 @@
 ||texefplnrh.help^
 ||texemxxoxs.click^
 ||the-news-spy.com^
+||thegeldronaiupdates.org^
 ||thrivecapitalbase.com^
 ||toolseo-dpx238fmrult.edgeone.dev^
 ||topperformancetc.info^
@@ -1183,6 +1206,7 @@
 ||velalucratura.org^
 ||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
+||ventueremi.cyou^
 ||verif.notiificationrep.com^
 ||veritasorb.digital^
 ||vgtwlrlx.shop^
@@ -1194,6 +1218,7 @@
 ||vinted.pl-ofeta321291.sbs^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
+||vlamwaardiek.net^
 ||vreloprinosin.net^
 ||vruktazelin.net^
 ||walstenmarkets.com^
