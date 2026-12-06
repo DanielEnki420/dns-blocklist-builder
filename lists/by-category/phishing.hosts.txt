@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-06
-# Domains: 1195
+# Domains: 1220
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -731,6 +731,8 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldi.gemsetter.shop
+0.0.0.0 aldi.nailheadstud.shop
+0.0.0.0 aldi.snowspark.shop
 0.0.0.0 aldideals.alderstonepantry.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
@@ -743,6 +745,7 @@
 0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
+0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.34590340795834.lol
@@ -766,6 +769,7 @@
 0.0.0.0 allegrolokalnie.72362.click
 0.0.0.0 allegrolokalnie.7494921.mom
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
+0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
 0.0.0.0 allegrolokalnie.lokalna-ofeta9120.sbs
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
@@ -783,11 +787,14 @@
 0.0.0.0 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
 0.0.0.0 ashikhtml-dpcnuydbt1cl.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
+0.0.0.0 assaygradepeptides.shop
+0.0.0.0 assentfund.click
 0.0.0.0 astmata.info
 0.0.0.0 astral-studios.com
 0.0.0.0 atendimentosenioraqui.online
 0.0.0.0 auctisfin.com
 0.0.0.0 aurilinebtc82trade.com
+0.0.0.0 auroralinkplatform.com
 0.0.0.0 ayfxw.com
 0.0.0.0 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link
 0.0.0.0 ballmos-versions.firebaseapp.com
@@ -835,10 +842,12 @@
 0.0.0.0 crypto-bank.io
 0.0.0.0 crypto-genius.app
 0.0.0.0 daggiricre.cyou
+0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 dentasave.biz
 0.0.0.0 dfghfgd.sbs
 0.0.0.0 dfynelifeus.shop
 0.0.0.0 dhlcyoa.eu.cc
+0.0.0.0 disasoraco.cyou
 0.0.0.0 distrdisch.store
 0.0.0.0 dk790weq183txz.cyou
 0.0.0.0 dkupteraz.shop
@@ -854,23 +863,27 @@
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
+0.0.0.0 ecuanimefundanza.com
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
 0.0.0.0 edgemshesmu.store
 0.0.0.0 ehrhfgbed.sbs
 0.0.0.0 eloreance.net
 0.0.0.0 endeaesemp.cyou
+0.0.0.0 enovira.shop
 0.0.0.0 errsitastung83.site
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 evadidispi.cyou
 0.0.0.0 everydayvista.com
+0.0.0.0 evittghign.cyou
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 ezi-koapteka.pl
 0.0.0.0 f8.binance-web.com
 0.0.0.0 faamwinstiek.net
 0.0.0.0 fd1c90.lovessparkle.com
+0.0.0.0 ferveurplacoire.net
 0.0.0.0 finlab0-culpa69.sbs
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
@@ -882,6 +895,7 @@
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 fisio0-quis95.sbs
+0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fonq-nl.top
@@ -898,6 +912,7 @@
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
 0.0.0.0 gokazar.shop
+0.0.0.0 grandepargence.com
 0.0.0.0 gsports.info
 0.0.0.0 guaisolier.cyou
 0.0.0.0 guaitcimer.online
@@ -929,6 +944,7 @@
 0.0.0.0 jlu.evgom.shop
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
+0.0.0.0 jufrali.shop
 0.0.0.0 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k1cq8b.cfd
@@ -963,6 +979,7 @@
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 mebledfgesign.shop
+0.0.0.0 medicine-archive.pl
 0.0.0.0 meligimpel.cyou
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
@@ -985,6 +1002,7 @@
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 norvenvault.live
 0.0.0.0 nosohhighl.store
+0.0.0.0 notoires-fr.com
 0.0.0.0 nowdiario.click
 0.0.0.0 obsidianmesa.com
 0.0.0.0 oferta78926.cfd
@@ -992,6 +1010,7 @@
 0.0.0.0 oferta94281.cfd
 0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.53498893423.xyz
+0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.o30304031.sbs
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
@@ -1010,6 +1029,7 @@
 0.0.0.0 oxcssscomm.weebly.com
 0.0.0.0 oyear.dragme.com
 0.0.0.0 oylumex.live
+0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 panlivo.shop
 0.0.0.0 pasith-dp1ss9ka58ib.edgeone.dev
 0.0.0.0 paypalacc.shop
@@ -1023,6 +1043,7 @@
 0.0.0.0 personelsecme.com
 0.0.0.0 phaslevel.site
 0.0.0.0 photehtoguys.vu
+0.0.0.0 pl-0i4w-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
@@ -1046,6 +1067,7 @@
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
+0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 0.0.0.0 pulsarvexline.click
@@ -1081,6 +1103,7 @@
 0.0.0.0 scuffers-uk.top
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
+0.0.0.0 sikkerthjem.batteribevis.no
 0.0.0.0 simoningag.store
 0.0.0.0 skellig-capithorn.net
 0.0.0.0 smart-oferta.sbs
@@ -1105,6 +1128,7 @@
 0.0.0.0 suiloprke.site
 0.0.0.0 supenshophot.shop
 0.0.0.0 surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev
+0.0.0.0 swapavoirance-fr.live
 0.0.0.0 swattlucre.cyou
 0.0.0.0 switchhubapp.click
 0.0.0.0 t8hair2.hair
@@ -1136,6 +1160,7 @@
 0.0.0.0 tradegpt-es.live
 0.0.0.0 traleinds.com
 0.0.0.0 translones.cyou
+0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
 0.0.0.0 truly3-quos16.cfd
 0.0.0.0 trust-wallet-support.com

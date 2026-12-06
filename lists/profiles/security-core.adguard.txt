@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-06
-# Domains: 1833
+# Domains: 1858
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -758,6 +758,8 @@
 ||alaseeldates.com^
 ||aldi.daminelite.shop^
 ||aldi.gemsetter.shop^
+||aldi.nailheadstud.shop^
+||aldi.snowspark.shop^
 ||aldideals.alderstonepantry.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
@@ -771,6 +773,7 @@
 ||alineeleuterio.com.br^
 ||allegro.01201290.beauty^
 ||allegro.1200h8h.click^
+||allegro.120102g4o.beer^
 ||allegro.123990h45-45.casa^
 ||allegro.309238h75.shop^
 ||allegro.34590340795834.lol^
@@ -795,6 +798,7 @@
 ||allegrolokalnie.72362.click^
 ||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
+||allegrolokalnie.letnie-okazje97432761.cyou^
 ||allegrolokalnie.lokalna-ofeta9120.sbs^
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
@@ -824,6 +828,8 @@
 ||argon-client.com^
 ||ashikhtml-dpcnuydbt1cl.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
+||assaygradepeptides.shop^
+||assentfund.click^
 ||astenterprises.com.pk^
 ||astmata.info^
 ||astral-studios.com^
@@ -835,6 +841,7 @@
 ||audicontadores.com^
 ||auntieschaikhana.co.uk^
 ||aurilinebtc82trade.com^
+||auroralinkplatform.com^
 ||automobile-bk.de^
 ||ayfxw.com^
 ||ayumiya.co.jp^
@@ -981,6 +988,7 @@
 ||dd.feelkls.icu^
 ||deagroup-ks.com^
 ||del.sou.pp.ua^
+||delivery-dhlswitzerland.web.app^
 ||delp-heizungsbau.de^
 ||delta-canvas.com^
 ||deltaoutline8.com^
@@ -992,6 +1000,7 @@
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
 ||dinamikakargo.com^
+||disasoraco.cyou^
 ||disk.accord1key.cn^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
@@ -1047,6 +1056,7 @@
 ||dxx.fixlow.shop^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||ecuanimefundanza.com^
 ||edge-official.com^
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
@@ -1058,6 +1068,7 @@
 ||embedone.com^
 ||en.taichuan.com^
 ||endeaesemp.cyou^
+||enovira.shop^
 ||epanpano.com^
 ||ern-register.de^
 ||ern-system.de^
@@ -1066,6 +1077,7 @@
 ||euywhq.mkaffiliateinc.com^
 ||evadidispi.cyou^
 ||everydayvista.com^
+||evittghign.cyou^
 ||ew-uniswap.vercel.app^
 ||extensionscoinbaisus.wixstudio.com^
 ||ezi-koapteka.pl^
@@ -1082,6 +1094,7 @@
 ||featherswallet.net^
 ||feedweave14.com^
 ||fern46.com^
+||ferveurplacoire.net^
 ||file.blackint3.com^
 ||file.uhsea.com^
 ||filerit.com^
@@ -1101,6 +1114,7 @@
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
+||fisio1-velit24.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
@@ -1146,6 +1160,7 @@
 ||goto.stnts.com^
 ||goxlr.live^
 ||goxlr.store^
+||grandepargence.com^
 ||greenf.alexion.rs^
 ||groverudder12.com^
 ||growthpoint.co.tz^
@@ -1234,6 +1249,7 @@
 ||jmqctu.vn-88aa.net^
 ||johnmatthewalden.com^
 ||jozefinskiatelje.si^
+||jufrali.shop^
 ||jumalputty.com^
 ||just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev^
 ||jysk.outlook-mediagalaxy.shop^
@@ -1317,6 +1333,7 @@
 ||meadow-facet.com^
 ||mebel-leningradka.ru^
 ||mebledfgesign.shop^
+||medicine-archive.pl^
 ||medises.co.kr^
 ||meligimpel.cyou^
 ||mersped.mycpanel.rs^
@@ -1376,6 +1393,7 @@
 ||nosohhighl.store^
 ||nossl.segfault.net^
 ||notbak.com^
+||notoires-fr.com^
 ||nova-75.com^
 ||novasms.com.mx^
 ||nowdiario.click^
@@ -1390,6 +1408,7 @@
 ||old.umcl.us^
 ||olx-82725800.gp47.com^
 ||olx.53498893423.xyz^
+||olx.dk-fk8128gc.sbs^
 ||olx.o30304031.sbs^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
@@ -1417,6 +1436,7 @@
 ||oys0ro.static.otenet.gr^
 ||oz-courses.com^
 ||p3.zbjimg.com^
+||pakaz-id32849.eu.cc^
 ||palharesinformatica.com.br^
 ||panlivo.shop^
 ||paretandassociates.screenconnect.com^
@@ -1438,6 +1458,7 @@
 ||photehtoguys.vu^
 ||pictureurl.com^
 ||pjsn.hi2.ro^
+||pl-0i4w-pkobiznes-firma.mozesz.net^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
@@ -1474,6 +1495,7 @@
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
+||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||public.demo.securecloudsandbox.com^
@@ -1578,6 +1600,7 @@
 ||shipminttracking.net^
 ||shqdown.ggzuhao.com^
 ||siedle-balkan.com^
+||sikkerthjem.batteribevis.no^
 ||silver-hubdachwohnwagen.de^
 ||simoningag.store^
 ||site.hfgjjkrewjk.com^
@@ -1643,6 +1666,7 @@
 ||surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev^
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
+||swapavoirance-fr.live^
 ||swapshome.com^
 ||swattlucre.cyou^
 ||swiftfusion.tech^
@@ -1703,6 +1727,7 @@
 ||translones.cyou^
 ||transparenciacanaa.com.br^
 ||trek40.com^
+||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||tribot.co.uk^
 ||trtmyanmar.com^

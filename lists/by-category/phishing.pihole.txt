@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-06
-# Domains: 1195
+# Domains: 1220
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -731,6 +731,8 @@ aiutrassis.cyou
 alabamacu.dev
 aldi.daminelite.shop
 aldi.gemsetter.shop
+aldi.nailheadstud.shop
+aldi.snowspark.shop
 aldideals.alderstonepantry.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
@@ -743,6 +745,7 @@ alebilet.pl91zx726nu.cyou
 alebilet.pl92838282.shop
 allegro.01201290.beauty
 allegro.1200h8h.click
+allegro.120102g4o.beer
 allegro.123990h45-45.casa
 allegro.309238h75.shop
 allegro.34590340795834.lol
@@ -766,6 +769,7 @@ allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
 allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
+allegrolokalnie.letnie-okazje97432761.cyou
 allegrolokalnie.lokalna-ofeta9120.sbs
 allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.pk-dosataw24inpost.rest
@@ -783,11 +787,14 @@ app.phantom-wallet.to
 arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
 ashikhtml-dpcnuydbt1cl.edgeone.dev
 assault-fire-free-weapons-giveaway.weebly.com
+assaygradepeptides.shop
+assentfund.click
 astmata.info
 astral-studios.com
 atendimentosenioraqui.online
 auctisfin.com
 aurilinebtc82trade.com
+auroralinkplatform.com
 ayfxw.com
 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link
 ballmos-versions.firebaseapp.com
@@ -835,10 +842,12 @@ courierguyzarr.weebly.com
 crypto-bank.io
 crypto-genius.app
 daggiricre.cyou
+delivery-dhlswitzerland.web.app
 dentasave.biz
 dfghfgd.sbs
 dfynelifeus.shop
 dhlcyoa.eu.cc
+disasoraco.cyou
 distrdisch.store
 dk790weq183txz.cyou
 dkupteraz.shop
@@ -854,23 +863,27 @@ drpbxlgn92q.alert-notifications.app
 duranepoli.pro
 dynamictrevion.digital
 eabokbeobokok.web.app
+ecuanimefundanza.com
 edge-official.com
 edgearbit-romania.com
 edgemshesmu.store
 ehrhfgbed.sbs
 eloreance.net
 endeaesemp.cyou
+enovira.shop
 errsitastung83.site
 ethamg26system-com.pages.dev
 euywhq.mkaffiliateinc.com
 evadidispi.cyou
 everydayvista.com
+evittghign.cyou
 ew-uniswap.vercel.app
 extensionscoinbaisus.wixstudio.com
 ezi-koapteka.pl
 f8.binance-web.com
 faamwinstiek.net
 fd1c90.lovessparkle.com
+ferveurplacoire.net
 finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
@@ -882,6 +895,7 @@ finvardo.net
 finzy9-nemo80.sbs
 finzy9-sunt93.sbs
 fisio0-quis95.sbs
+fisio1-velit24.sbs
 fisio9-nam14.sbs
 fisios4-molestiae29.sbs
 fonq-nl.top
@@ -898,6 +912,7 @@ gealpha.shop
 gl3snh.top
 glaum-totch.shop
 gokazar.shop
+grandepargence.com
 gsports.info
 guaisolier.cyou
 guaitcimer.online
@@ -929,6 +944,7 @@ jevuwim.ddnss.org
 jlu.evgom.shop
 jmqctu.vn-88aa.net
 johnmatthewalden.com
+jufrali.shop
 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 jysk.outlook-mediagalaxy.shop
 k1cq8b.cfd
@@ -963,6 +979,7 @@ malceramika.mom
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 mebledfgesign.shop
+medicine-archive.pl
 meligimpel.cyou
 metafb-jhyeins.firebaseapp.com
 mikjv2zuc2ct-pages-dev.translate.goog
@@ -985,6 +1002,7 @@ nj-vanwardheater.com
 nobrefortunivo.com
 norvenvault.live
 nosohhighl.store
+notoires-fr.com
 nowdiario.click
 obsidianmesa.com
 oferta78926.cfd
@@ -992,6 +1010,7 @@ oferta792341.shop
 oferta94281.cfd
 olx-82725800.gp47.com
 olx.53498893423.xyz
+olx.dk-fk8128gc.sbs
 olx.o30304031.sbs
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
@@ -1010,6 +1029,7 @@ outlook4-de.weebly.com
 oxcssscomm.weebly.com
 oyear.dragme.com
 oylumex.live
+pakaz-id32849.eu.cc
 panlivo.shop
 pasith-dp1ss9ka58ib.edgeone.dev
 paypalacc.shop
@@ -1023,6 +1043,7 @@ perfumeria.vftewfsdfescdsanharen-nl.sbs
 personelsecme.com
 phaslevel.site
 photehtoguys.vu
+pl-0i4w-pkobiznes-firma.mozesz.net
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
@@ -1046,6 +1067,7 @@ psiodrip.site
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
+pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 pulsarvexline.click
@@ -1081,6 +1103,7 @@ scandalinen.live
 scuffers-uk.top
 sensacijapolsk.site
 sesja-0y4s-pkobiznes-firma.lapaxe.com
+sikkerthjem.batteribevis.no
 simoningag.store
 skellig-capithorn.net
 smart-oferta.sbs
@@ -1105,6 +1128,7 @@ sugsynosuite.site
 suiloprke.site
 supenshophot.shop
 surviving-purple-fuhopm6b-dptpqbkss0mw.edgeone.dev
+swapavoirance-fr.live
 swattlucre.cyou
 switchhubapp.click
 t8hair2.hair
@@ -1136,6 +1160,7 @@ touesquestiondossier.web.app
 tradegpt-es.live
 traleinds.com
 translones.cyou
+treuzinsorplatform.com
 trevlico.cyou
 truly3-quos16.cfd
 trust-wallet-support.com
