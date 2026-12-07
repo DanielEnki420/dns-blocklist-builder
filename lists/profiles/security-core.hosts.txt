@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-07
-# Domains: 1645
+# Domains: 1670
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -485,9 +485,11 @@
 0.0.0.0 aldideals.alderstonepantry.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
+0.0.0.0 aldimart.northmeadowgrocer.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
+0.0.0.0 alebilet.dk1213zazs3224.cyou
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
@@ -596,6 +598,7 @@
 0.0.0.0 beoauto.alexion.rs
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
 0.0.0.0 bestoffers.it.com
+0.0.0.0 better-crimson-cgozhcyh-dpux0k9qqk1o.edgeone.dev
 0.0.0.0 bgxai.app
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bisdank.cyou
@@ -818,6 +821,7 @@
 0.0.0.0 epeirenbai.online
 0.0.0.0 ern-register.de
 0.0.0.0 ern-system.de
+0.0.0.0 estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 eurosystem.tech
 0.0.0.0 euywhq.mkaffiliateinc.com
@@ -952,11 +956,13 @@
 0.0.0.0 hp.kiptip.icu
 0.0.0.0 hp.mergeps.icu
 0.0.0.0 hpp.duxlip.icu
+0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hseda.com
 0.0.0.0 hskstrading.com
 0.0.0.0 htdentshop.com
 0.0.0.0 humaneanimalpartner.screenconnect.com
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
+0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 icoffeecloud.com
 0.0.0.0 id2199785904.sbs
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
@@ -971,12 +977,16 @@
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 importexportsgenius.com
+0.0.0.0 impunatten.cyou
 0.0.0.0 incocphene.cyou
 0.0.0.0 inowacjapl.site
+0.0.0.0 inpolst.val26vu6.cfd
+0.0.0.0 inpost.paypay-pl6.my.id
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
 0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelligradeeducation.vicentecisnerospub.com
+0.0.0.0 intercyborg.net
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 intralitmu.cyou
 0.0.0.0 io-simplswep-apps.wixstudio.com
@@ -1009,6 +1019,7 @@
 0.0.0.0 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k1cq8b.cfd
+0.0.0.0 k2r9x4b.lat
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kalvexi.shop
 0.0.0.0 kanzleikotz.de
@@ -1016,6 +1027,7 @@
 0.0.0.0 kategoria56543334.pl
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
+0.0.0.0 kayaktrip.info
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
@@ -1029,6 +1041,7 @@
 0.0.0.0 kneyinvrd.study
 0.0.0.0 kommunal-vergabe.de
 0.0.0.0 konsor.ru
+0.0.0.0 konyakutuharf.net
 0.0.0.0 kowalewskaph.mom
 0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
@@ -1065,6 +1078,7 @@
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 longshotrecomp.com
+0.0.0.0 low-peach-npinggkm-dpe34dau9gyw.edgeone.dev
 0.0.0.0 loyalvestwardship.net
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
@@ -1099,6 +1113,7 @@
 0.0.0.0 medises.co.kr
 0.0.0.0 meligimpel.cyou
 0.0.0.0 melissajoymanning.mom
+0.0.0.0 mercadolibre-capital.live
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 meteorclients.com
@@ -1153,6 +1168,7 @@
 0.0.0.0 nkrnl.cfd
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
+0.0.0.0 nomos-finorix.net
 0.0.0.0 norvenvault.live
 0.0.0.0 nosohhighl.store
 0.0.0.0 nossl.segfault.net
@@ -1240,7 +1256,9 @@
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 playffarena.vercel.app
+0.0.0.0 plendrik.com
 0.0.0.0 plissumap.site
+0.0.0.0 plurisaipl.com
 0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
@@ -1287,10 +1305,12 @@
 0.0.0.0 quickrun31.cc
 0.0.0.0 quill-95.com
 0.0.0.0 quillchant14.com
+0.0.0.0 qvantaro-digital.pages.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
 0.0.0.0 raster15.com
+0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 0.0.0.0 razao.pt
 0.0.0.0 rbxaimbot.com
@@ -1369,6 +1389,7 @@
 0.0.0.0 sg123.net
 0.0.0.0 sgeseducation.com
 0.0.0.0 sgivertise.xyz
+0.0.0.0 sharpinsightd.top
 0.0.0.0 shipminttracking.net
 0.0.0.0 shqdown.ggzuhao.com
 0.0.0.0 siedle-balkan.com
@@ -1504,6 +1525,7 @@
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tpp.om-stock.com
 0.0.0.0 tradegpt-es.live
+0.0.0.0 tradova.live
 0.0.0.0 trail-99.com
 0.0.0.0 traleinds.com
 0.0.0.0 translones.cyou
@@ -1520,6 +1542,7 @@
 0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
 0.0.0.0 twitch.tj
+0.0.0.0 tworzymy.site
 0.0.0.0 twu-hwt.org
 0.0.0.0 txt.fixlow.shop
 0.0.0.0 udarvenek.com
@@ -1532,6 +1555,7 @@
 0.0.0.0 uni.site.je
 0.0.0.0 uniblue.com
 0.0.0.0 union.macoms.la
+0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unojoin.com
 0.0.0.0 unukcy.digital
@@ -1572,6 +1596,7 @@
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
+0.0.0.0 vinted.pl-p45cr.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 vizyonuniversitesi.com.tr

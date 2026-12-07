@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-07
-# Domains: 970
+# Domains: 995
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -458,9 +458,11 @@
 0.0.0.0 aldideals.alderstonepantry.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
+0.0.0.0 aldimart.northmeadowgrocer.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
+0.0.0.0 alebilet.dk1213zazs3224.cyou
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
@@ -536,6 +538,7 @@
 0.0.0.0 beinverontrade.com
 0.0.0.0 benmeammin.store
 0.0.0.0 bestoffers.it.com
+0.0.0.0 better-crimson-cgozhcyh-dpux0k9qqk1o.edgeone.dev
 0.0.0.0 bgxai.app
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitcoin-buyer.app
@@ -609,6 +612,7 @@
 0.0.0.0 endeaesemp.cyou
 0.0.0.0 enovira.shop
 0.0.0.0 epeirenbai.online
+0.0.0.0 estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 eurosystem.tech
 0.0.0.0 euywhq.mkaffiliateinc.com
@@ -661,16 +665,22 @@
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
 0.0.0.0 hamiltonuae.com
+0.0.0.0 hregafitep.lovable.app
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
+0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 id2199785904.sbs
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediate-iplex.com
 0.0.0.0 immediate3000chantixsystem.com
 0.0.0.0 immediateprofit.org
+0.0.0.0 impunatten.cyou
 0.0.0.0 incocphene.cyou
 0.0.0.0 inowacjapl.site
+0.0.0.0 inpolst.val26vu6.cfd
+0.0.0.0 inpost.paypay-pl6.my.id
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
+0.0.0.0 intercyborg.net
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 intralitmu.cyou
 0.0.0.0 io-simplswep-apps.wixstudio.com
@@ -688,14 +698,17 @@
 0.0.0.0 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k1cq8b.cfd
+0.0.0.0 k2r9x4b.lat
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kalvexi.shop
 0.0.0.0 karadagtransfersitesi.com
 0.0.0.0 kategoria56543334.pl
+0.0.0.0 kayaktrip.info
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 kneyinvrd.study
+0.0.0.0 konyakutuharf.net
 0.0.0.0 kowalewskaph.mom
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kuvrothelx-ai.live
@@ -711,6 +724,7 @@
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
 0.0.0.0 logromandatoro.com
+0.0.0.0 low-peach-npinggkm-dpe34dau9gyw.edgeone.dev
 0.0.0.0 loyalvestwardship.net
 0.0.0.0 lumperaigto.xyz
 0.0.0.0 lysfinthera-solution.com
@@ -725,6 +739,7 @@
 0.0.0.0 medicine-archive.pl
 0.0.0.0 meligimpel.cyou
 0.0.0.0 melissajoymanning.mom
+0.0.0.0 mercadolibre-capital.live
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
@@ -744,6 +759,7 @@
 0.0.0.0 nicarausan.store
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nobrefortunivo.com
+0.0.0.0 nomos-finorix.net
 0.0.0.0 norvenvault.live
 0.0.0.0 nosohhighl.store
 0.0.0.0 notoires-fr.com
@@ -800,7 +816,9 @@
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 playffarena.vercel.app
+0.0.0.0 plendrik.com
 0.0.0.0 plissumap.site
+0.0.0.0 plurisaipl.com
 0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 poland-corepay4.eu.cc
@@ -824,8 +842,10 @@
 0.0.0.0 qarfina.online
 0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
+0.0.0.0 qvantaro-digital.pages.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 ramiadison.cyou
+0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 realgar-transom.shop
@@ -851,6 +871,7 @@
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
+0.0.0.0 sharpinsightd.top
 0.0.0.0 sikkerthjem.batteribevis.no
 0.0.0.0 simoningag.store
 0.0.0.0 skellig-capithorn.net
@@ -906,6 +927,7 @@
 0.0.0.0 totallybrazenmassage.com
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tradegpt-es.live
+0.0.0.0 tradova.live
 0.0.0.0 traleinds.com
 0.0.0.0 translones.cyou
 0.0.0.0 treuzinsorplatform.com
@@ -913,12 +935,14 @@
 0.0.0.0 truly3-quos16.cfd
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 truvantamarnoxispulse.com
+0.0.0.0 tworzymy.site
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
 0.0.0.0 uidaidsjaioepsads.site
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ultracloses.space
+0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unukcy.digital
 0.0.0.0 uphold-en.zapier.app
@@ -942,6 +966,7 @@
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
+0.0.0.0 vinted.pl-p45cr.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 vlamwaardiek.net
 0.0.0.0 vreloprinosin.net

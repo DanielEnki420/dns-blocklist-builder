@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-07
-# Domains: 1645
+# Domains: 1670
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -485,9 +485,11 @@ aldi.snowspark.shop
 aldideals.alderstonepantry.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
+aldimart.northmeadowgrocer.shop
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.dk-oferta98234912.cyou
+alebilet.dk1213zazs3224.cyou
 alebilet.oferty.lol
 alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
@@ -596,6 +598,7 @@ benshamcentre.co.uk
 beoauto.alexion.rs
 best.obs.cn-sz1.ctyun.cn
 bestoffers.it.com
+better-crimson-cgozhcyh-dpux0k9qqk1o.edgeone.dev
 bgxai.app
 bigs.bikershop.biz
 bisdank.cyou
@@ -818,6 +821,7 @@ epanpano.com
 epeirenbai.online
 ern-register.de
 ern-system.de
+estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev
 ethamg26system-com.pages.dev
 eurosystem.tech
 euywhq.mkaffiliateinc.com
@@ -952,11 +956,13 @@ hp.kipifs.icu
 hp.kiptip.icu
 hp.mergeps.icu
 hpp.duxlip.icu
+hregafitep.lovable.app
 hseda.com
 hskstrading.com
 htdentshop.com
 humaneanimalpartner.screenconnect.com
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
+icloudvsmapalocaliza.click
 icoffeecloud.com
 id2199785904.sbs
 ihmmkvkaiwnilneauhfn.supabase.co
@@ -971,12 +977,16 @@ immortaldefense.biz
 impectorinternational.com
 imperia243.com
 importexportsgenius.com
+impunatten.cyou
 incocphene.cyou
 inowacjapl.site
+inpolst.val26vu6.cfd
+inpost.paypay-pl6.my.id
 instagram-five-gamma.vercel.app
 instantcapextech.com
 intelli-sys.co.zw
 intelligradeeducation.vicentecisnerospub.com
+intercyborg.net
 internetmarketercenter.com
 intralitmu.cyou
 io-simplswep-apps.wixstudio.com
@@ -1009,6 +1019,7 @@ jumalputty.com
 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 jysk.outlook-mediagalaxy.shop
 k1cq8b.cfd
+k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
 kanzleikotz.de
@@ -1016,6 +1027,7 @@ karadagtransfersitesi.com
 kategoria56543334.pl
 kavacanada.ca
 kavyasourcing.com
+kayaktrip.info
 keenledgeriment.net
 keepuexternal.maxxecom.com
 kelvaroqzindarel.com
@@ -1029,6 +1041,7 @@ kkam.download
 kneyinvrd.study
 kommunal-vergabe.de
 konsor.ru
+konyakutuharf.net
 kowalewskaph.mom
 kplks.hypstok.info
 kplkss.hypstok.info
@@ -1065,6 +1078,7 @@ logromandatoro.com
 lomejordesalamanca.es
 londonairportstransfer.co.uk
 longshotrecomp.com
+low-peach-npinggkm-dpe34dau9gyw.edgeone.dev
 loyalvestwardship.net
 luizmatoso.com.br
 lumacrea.com
@@ -1099,6 +1113,7 @@ medicine-archive.pl
 medises.co.kr
 meligimpel.cyou
 melissajoymanning.mom
+mercadolibre-capital.live
 mersped.mycpanel.rs
 metafb-jhyeins.firebaseapp.com
 meteorclients.com
@@ -1153,6 +1168,7 @@ nj-vanwardheater.com
 nkrnl.cfd
 nobrefortunivo.com
 noithaticon.vn
+nomos-finorix.net
 norvenvault.live
 nosohhighl.store
 nossl.segfault.net
@@ -1240,7 +1256,9 @@ pl-oferta9182837428923712673281.lat
 pl-ogloszenia-firmowe-83445.click
 plain-wnam-prod-public.komododecks.com
 playffarena.vercel.app
+plendrik.com
 plissumap.site
+plurisaipl.com
 podatki-htm.poldsr.com
 podslyszanezparapetuobokpiekarninowej.pro
 pointtohealth.com
@@ -1287,10 +1305,12 @@ quantum-capital.live
 quickrun31.cc
 quill-95.com
 quillchant14.com
+qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
 ramiadison.cyou
 ramirex.ro
 raster15.com
+ravennaguadagivonai-it.live
 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 razao.pt
 rbxaimbot.com
@@ -1369,6 +1389,7 @@ sesja-0y4s-pkobiznes-firma.lapaxe.com
 sg123.net
 sgeseducation.com
 sgivertise.xyz
+sharpinsightd.top
 shipminttracking.net
 shqdown.ggzuhao.com
 siedle-balkan.com
@@ -1504,6 +1525,7 @@ totallybrazenmassage.com
 touesquestiondossier.web.app
 tpp.om-stock.com
 tradegpt-es.live
+tradova.live
 trail-99.com
 traleinds.com
 translones.cyou
@@ -1520,6 +1542,7 @@ tunnel-activation.cc
 tunnel-gateway.sbs
 tunnel-latest.cc
 twitch.tj
+tworzymy.site
 twu-hwt.org
 txt.fixlow.shop
 udarvenek.com
@@ -1532,6 +1555,7 @@ umutlukoop.com
 uni.site.je
 uniblue.com
 union.macoms.la
+unionapprenticeship.com
 unionterriensemble.web.app
 unojoin.com
 unukcy.digital
@@ -1572,6 +1596,7 @@ vinted.innofertanumer212432342.sbs
 vinted.pi-4615125.lat
 vinted.pl-ofeta321291.sbs
 vinted.pl-ogloszenie-prywatne75634534.click
+vinted.pl-p45cr.sbs
 virgin-ai.click
 visam.info
 vizyonuniversitesi.com.tr

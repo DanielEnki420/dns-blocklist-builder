@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-07
-# Domains: 970
+# Domains: 995
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -458,9 +458,11 @@ aldi.snowspark.shop
 aldideals.alderstonepantry.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
+aldimart.northmeadowgrocer.shop
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.dk-oferta98234912.cyou
+alebilet.dk1213zazs3224.cyou
 alebilet.oferty.lol
 alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
@@ -536,6 +538,7 @@ becudgelledooecholalic.info
 beinverontrade.com
 benmeammin.store
 bestoffers.it.com
+better-crimson-cgozhcyh-dpux0k9qqk1o.edgeone.dev
 bgxai.app
 bisdank.cyou
 bitcoin-buyer.app
@@ -609,6 +612,7 @@ enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 endeaesemp.cyou
 enovira.shop
 epeirenbai.online
+estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev
 ethamg26system-com.pages.dev
 eurosystem.tech
 euywhq.mkaffiliateinc.com
@@ -661,16 +665,22 @@ h1aa5m.dooropeneracademy.com
 halkidiki-realestate.gr
 hallaremarkets.com
 hamiltonuae.com
+hregafitep.lovable.app
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
+icloudvsmapalocaliza.click
 id2199785904.sbs
 immediate-edge.co
 immediate-iplex.com
 immediate3000chantixsystem.com
 immediateprofit.org
+impunatten.cyou
 incocphene.cyou
 inowacjapl.site
+inpolst.val26vu6.cfd
+inpost.paypay-pl6.my.id
 instagram-five-gamma.vercel.app
 instantcapextech.com
+intercyborg.net
 internetmarketercenter.com
 intralitmu.cyou
 io-simplswep-apps.wixstudio.com
@@ -688,14 +698,17 @@ jufrali.shop
 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 jysk.outlook-mediagalaxy.shop
 k1cq8b.cfd
+k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
 karadagtransfersitesi.com
 kategoria56543334.pl
+kayaktrip.info
 keenledgeriment.net
 keepuexternal.maxxecom.com
 kelvaroqzindarel.com
 kneyinvrd.study
+konyakutuharf.net
 kowalewskaph.mom
 krenvuzo.shop
 kuvrothelx-ai.live
@@ -711,6 +724,7 @@ lit-software-services.firebaseapp.com
 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 lnp05tpo15ka-yavi8.nc9pel.sbs
 logromandatoro.com
+low-peach-npinggkm-dpe34dau9gyw.edgeone.dev
 loyalvestwardship.net
 lumperaigto.xyz
 lysfinthera-solution.com
@@ -725,6 +739,7 @@ mebledfgesign.shop
 medicine-archive.pl
 meligimpel.cyou
 melissajoymanning.mom
+mercadolibre-capital.live
 metafb-jhyeins.firebaseapp.com
 mikjv2zuc2ct-pages-dev.translate.goog
 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
@@ -744,6 +759,7 @@ nft-profit.app
 nicarausan.store
 nj-vanwardheater.com
 nobrefortunivo.com
+nomos-finorix.net
 norvenvault.live
 nosohhighl.store
 notoires-fr.com
@@ -800,7 +816,9 @@ pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pl-ogloszenia-firmowe-83445.click
 playffarena.vercel.app
+plendrik.com
 plissumap.site
+plurisaipl.com
 podatki-htm.poldsr.com
 podslyszanezparapetuobokpiekarninowej.pro
 poland-corepay4.eu.cc
@@ -824,8 +842,10 @@ q3qtyo.qpon
 qarfina.online
 quantum-ai.app
 quantum-capital.live
+qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
 ramiadison.cyou
+ravennaguadagivonai-it.live
 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 rconinatpon.lovable.app
 realgar-transom.shop
@@ -851,6 +871,7 @@ scuffers-uk.top
 sensacijapolsk.site
 sermazade-app.shop
 sesja-0y4s-pkobiznes-firma.lapaxe.com
+sharpinsightd.top
 sikkerthjem.batteribevis.no
 simoningag.store
 skellig-capithorn.net
@@ -906,6 +927,7 @@ topperformancetc.info
 totallybrazenmassage.com
 touesquestiondossier.web.app
 tradegpt-es.live
+tradova.live
 traleinds.com
 translones.cyou
 treuzinsorplatform.com
@@ -913,12 +935,14 @@ trevlico.cyou
 truly3-quos16.cfd
 trust-wallet-support.com
 truvantamarnoxispulse.com
+tworzymy.site
 udarvenek.com
 ugby1uh.eu.cc
 ugg-eur.com
 uidaidsjaioepsads.site
 uk-aldi.glimmerthicket.shop
 ultracloses.space
+unionapprenticeship.com
 unionterriensemble.web.app
 unukcy.digital
 uphold-en.zapier.app
@@ -942,6 +966,7 @@ vinted.innofertanumer212432342.sbs
 vinted.pi-4615125.lat
 vinted.pl-ofeta321291.sbs
 vinted.pl-ogloszenie-prywatne75634534.click
+vinted.pl-p45cr.sbs
 virgin-ai.click
 vlamwaardiek.net
 vreloprinosin.net
