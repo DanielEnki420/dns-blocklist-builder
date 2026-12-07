@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-07
-# Domains: 1623
+# Domains: 1645
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -597,6 +597,7 @@
 ||best.obs.cn-sz1.ctyun.cn^
 ||bestoffers.it.com^
 ||bgxai.app^
+||bigs.bikershop.biz^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitcoin-buyer.app^
@@ -635,6 +636,8 @@
 ||btc-sincello.live^
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
+||c2.hostcon.st^
+||c2.reg3ork.bond^
 ||calyptra.pro^
 ||cambodiatouristservice.com^
 ||cariegabbe.cyou^
@@ -650,6 +653,7 @@
 ||cdn.file6.goodid.com^
 ||cdn.gomlab.com^
 ||cdn.xiaoduoai.com^
+||cedih.com^
 ||celebratingseniors.net^
 ||cendorvale.net^
 ||ceramicasaosebastiao.com.br^
@@ -765,6 +769,7 @@
 ||down.ruanmei.com^
 ||down10d.zol.com.cn^
 ||downali.game.uc.cn^
+||download-files.wixmp.com^
 ||download.bt.cn^
 ||download.caihong.com^
 ||download.doumaibiji.cn^
@@ -793,11 +798,13 @@
 ||dxx.fixlow.shop^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||easyrentbyowner.com^
 ||ecuanimefundanza.com^
 ||edge-official.com^
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
 ||ehrhfgbed.sbs^
+||eidoss.mx^
 ||electri.billregulator.com^
 ||elisans.novayonetim.com^
 ||eloreance.net^
@@ -861,6 +868,7 @@
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
 ||flexsportpools.com^
+||fluidfilm.bg^
 ||fluxtrion.info^
 ||flyingmutts.com^
 ||fmrio.com^
@@ -926,6 +934,7 @@
 ||hasalltalent.com^
 ||haven-post.com^
 ||havenleaf3.com^
+||hewadexchange.com^
 ||hgftuhfugefrkypkpadj.supabase.co^
 ||hhautoinvestment.co.tz^
 ||higreens.co.in^
@@ -988,6 +997,7 @@
 ||jawaratekno.com^
 ||jbentr.captionedapp.com^
 ||jd-forever.com^
+||jenavps.site^
 ||jenniferloeffler.com^
 ||jessespridecharters.com^
 ||jevuwim.ddnss.org^
@@ -1031,12 +1041,14 @@
 ||kyramelindaphotography.com^
 ||kzcixk.com^
 ||l8v2ke.lat^
+||lahoreshoes.com^
 ||lake-90.com^
 ||lamperll.com^
 ||landonirwin.com^
 ||larg-profitarian.pro^
 ||lawfirm.paperbirdtech.com^
 ||lb1vso.sbs^
+||ld-me.sbs^
 ||ledgior-live.weebly.com^
 ||leisureconnecting.com^
 ||lesoirwarldyq.pro^
@@ -1068,10 +1080,12 @@
 ||mackeeper.com^
 ||mahlazkikadyalo.blogspot.com^
 ||maidforyou1985.com^
+||mail1.mycollege.com.my^
 ||makemewin.club^
 ||malceramika.mom^
 ||maltorexiovalux.shop^
 ||malupieng.com.br^
+||mamabearcoffee.com^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
 ||mandarin.net.au^
@@ -1134,6 +1148,7 @@
 ||nextlevelagency.com^
 ||nft-profit.app^
 ||nicarausan.store^
+||nimbus-loft.com^
 ||nj-vanwardheater.com^
 ||nkrnl.cfd^
 ||nobrefortunivo.com^
@@ -1180,6 +1195,7 @@
 ||orderfinalize.icu^
 ||orenthiovector.digital^
 ||orgfeeds.co.zw^
+||oringo-client.com^
 ||oss.sky678.cc^
 ||ossapp.suning.com^
 ||outline-willow.com^
@@ -1419,9 +1435,11 @@
 ||studiogioeli.it^
 ||studiologosstp.it^
 ||studioswit.live^
+||sudariocontabilidade.com.br^
 ||sugarfreedcup.co.za^
 ||sugarfreedcupcake.co.za^
 ||sugsynosuite.site^
+||sultanaexecutive.com^
 ||supenshophot.shop^
 ||support.clz.kr^
 ||sutterpoint.com^
@@ -1435,6 +1453,7 @@
 ||switchhubapp.net^
 ||synergyconsulting.us^
 ||t8hair2.hair^
+||tabak.hr^
 ||tacticalabsx.shop^
 ||tanscarattorneys.co.tz^
 ||tapestryoftruth.com^
@@ -1533,6 +1552,7 @@
 ||valutorretrade.com^
 ||vasterendesse.com^
 ||vastruilaardschap.net^
+||vektorex.com^
 ||velalucratura.org^
 ||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
@@ -1557,6 +1577,7 @@
 ||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^
 ||vlamwaardiek.net^
+||vpn-online-free.click^
 ||vrajras.com^
 ||vreloprinosin.net^
 ||vruktazelin.net^
@@ -1575,6 +1596,7 @@
 ||wicreset.online^
 ||wicresetconnect.com^
 ||widexenmexico.com.mx^
+||win-download.org^
 ||win.down.55kantu.com^
 ||winbitbrowser.com^
 ||windo.oss-cn-hongkong.aliyuncs.com^

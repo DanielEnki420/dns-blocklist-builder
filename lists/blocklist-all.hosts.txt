@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-07
 # Categories: 11
-# Domains: 2292
+# Domains: 2314
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -720,6 +720,7 @@
 0.0.0.0 bigbangmedia.com
 0.0.0.0 bigclicks.com
 0.0.0.0 bigleaguepolitics.com
+0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 bitcoin-buyer.app
@@ -774,6 +775,8 @@
 0.0.0.0 buzzonclick.com
 0.0.0.0 bvmatqnam.com.vn
 0.0.0.0 c.trkn.it
+0.0.0.0 c2.hostcon.st
+0.0.0.0 c2.reg3ork.bond
 0.0.0.0 c3headlines.com
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
@@ -797,6 +800,7 @@
 0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.gomlab.com
 0.0.0.0 cdn.xiaoduoai.com
+0.0.0.0 cedih.com
 0.0.0.0 celebratingseniors.net
 0.0.0.0 cendorvale.net
 0.0.0.0 ceramicasaosebastiao.com.br
@@ -986,6 +990,7 @@
 0.0.0.0 down.ruanmei.com
 0.0.0.0 down10d.zol.com.cn
 0.0.0.0 downali.game.uc.cn
+0.0.0.0 download-files.wixmp.com
 0.0.0.0 download.bt.cn
 0.0.0.0 download.caihong.com
 0.0.0.0 download.doumaibiji.cn
@@ -1019,6 +1024,7 @@
 0.0.0.0 e-news.su
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 eas.almamedia.fi
+0.0.0.0 easyrentbyowner.com
 0.0.0.0 ebayadvertising.com
 0.0.0.0 ecns.cn
 0.0.0.0 ecuanimefundanza.com
@@ -1027,6 +1033,7 @@
 0.0.0.0 edgemshesmu.store
 0.0.0.0 ef-magazin.de
 0.0.0.0 ehrhfgbed.sbs
+0.0.0.0 eidoss.mx
 0.0.0.0 eike-klima-energie.eu
 0.0.0.0 eingeschenkt.tv
 0.0.0.0 electri.billregulator.com
@@ -1128,6 +1135,7 @@
 0.0.0.0 fixerrorsnow.com
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
+0.0.0.0 fluidfilm.bg
 0.0.0.0 flurry.com
 0.0.0.0 fluxtrion.info
 0.0.0.0 flyingmutts.com
@@ -1226,6 +1234,7 @@
 0.0.0.0 heimatkurier.at
 0.0.0.0 hellobar.com
 0.0.0.0 henrymakow.com
+0.0.0.0 hewadexchange.com
 0.0.0.0 hgftuhfugefrkypkpadj.supabase.co
 0.0.0.0 hhautoinvestment.co.tz
 0.0.0.0 hightrafficads.com
@@ -1321,6 +1330,7 @@
 0.0.0.0 jawaratekno.com
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jd-forever.com
+0.0.0.0 jenavps.site
 0.0.0.0 jenniferloeffler.com
 0.0.0.0 jessespridecharters.com
 0.0.0.0 jevuwim.ddnss.org
@@ -1381,12 +1391,14 @@
 0.0.0.0 kyramelindaphotography.com
 0.0.0.0 kzcixk.com
 0.0.0.0 l8v2ke.lat
+0.0.0.0 lahoreshoes.com
 0.0.0.0 lake-90.com
 0.0.0.0 lamperll.com
 0.0.0.0 landonirwin.com
 0.0.0.0 larg-profitarian.pro
 0.0.0.0 lawfirm.paperbirdtech.com
 0.0.0.0 lb1vso.sbs
+0.0.0.0 ld-me.sbs
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 legaldaily.com.cn
 0.0.0.0 legitim.ch
@@ -1438,10 +1450,12 @@
 0.0.0.0 mahlazkikadyalo.blogspot.com
 0.0.0.0 maidforyou1985.com
 0.0.0.0 mail-ads.google.com
+0.0.0.0 mail1.mycollege.com.my
 0.0.0.0 makemewin.club
 0.0.0.0 malceramika.mom
 0.0.0.0 maltorexiovalux.shop
 0.0.0.0 malupieng.com.br
+0.0.0.0 mamabearcoffee.com
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 mandarin.net.au
@@ -1540,6 +1554,7 @@
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nft-profit.app
 0.0.0.0 nicarausan.store
+0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nkrnl.cfd
 0.0.0.0 nobrefortunivo.com
@@ -1605,6 +1620,7 @@
 0.0.0.0 orderfinalize.icu
 0.0.0.0 orenthiovector.digital
 0.0.0.0 orgfeeds.co.zw
+0.0.0.0 oringo-client.com
 0.0.0.0 oss.sky678.cc
 0.0.0.0 ossapp.suning.com
 0.0.0.0 ota.cartrawler.com
@@ -1978,9 +1994,11 @@
 0.0.0.0 studiogioeli.it
 0.0.0.0 studiologosstp.it
 0.0.0.0 studioswit.live
+0.0.0.0 sudariocontabilidade.com.br
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
 0.0.0.0 sugsynosuite.site
+0.0.0.0 sultanaexecutive.com
 0.0.0.0 supenshophot.shop
 0.0.0.0 supertop100.com
 0.0.0.0 support.clz.kr
@@ -1999,6 +2017,7 @@
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.pubmatic.com
 0.0.0.0 t8hair2.hair
+0.0.0.0 tabak.hr
 0.0.0.0 taboola.com
 0.0.0.0 tacticalabsx.shop
 0.0.0.0 tagesstimme.com
@@ -2165,6 +2184,7 @@
 0.0.0.0 vaxxed.com
 0.0.0.0 vdare.com
 0.0.0.0 veille-referencement.com
+0.0.0.0 vektorex.com
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
 0.0.0.0 veloa.z9f6q3n.pics
@@ -2196,6 +2216,7 @@
 0.0.0.0 vizyonuniversitesi.com.tr
 0.0.0.0 vizyonuniversitesi.web.tr
 0.0.0.0 vlamwaardiek.net
+0.0.0.0 vpn-online-free.click
 0.0.0.0 vrajras.com
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
@@ -2224,6 +2245,7 @@
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
+0.0.0.0 win-download.org
 0.0.0.0 win.down.55kantu.com
 0.0.0.0 winbitbrowser.com
 0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com

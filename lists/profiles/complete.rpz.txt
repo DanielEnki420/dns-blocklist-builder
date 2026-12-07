@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-07
-; Domains: 2292
+; Domains: 2314
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796631402 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796645274 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -1435,6 +1435,8 @@ bigclicks.com CNAME .
 *.bigclicks.com CNAME .
 bigleaguepolitics.com CNAME .
 *.bigleaguepolitics.com CNAME .
+bigs.bikershop.biz CNAME .
+*.bigs.bikershop.biz CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
 bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
@@ -1543,6 +1545,10 @@ bvmatqnam.com.vn CNAME .
 *.bvmatqnam.com.vn CNAME .
 c.trkn.it CNAME .
 *.c.trkn.it CNAME .
+c2.hostcon.st CNAME .
+*.c2.hostcon.st CNAME .
+c2.reg3ork.bond CNAME .
+*.c2.reg3ork.bond CNAME .
 c3headlines.com CNAME .
 *.c3headlines.com CNAME .
 calyptra.pro CNAME .
@@ -1589,6 +1595,8 @@ cdn.gomlab.com CNAME .
 *.cdn.gomlab.com CNAME .
 cdn.xiaoduoai.com CNAME .
 *.cdn.xiaoduoai.com CNAME .
+cedih.com CNAME .
+*.cedih.com CNAME .
 celebratingseniors.net CNAME .
 *.celebratingseniors.net CNAME .
 cendorvale.net CNAME .
@@ -1967,6 +1975,8 @@ down10d.zol.com.cn CNAME .
 *.down10d.zol.com.cn CNAME .
 downali.game.uc.cn CNAME .
 *.downali.game.uc.cn CNAME .
+download-files.wixmp.com CNAME .
+*.download-files.wixmp.com CNAME .
 download.bt.cn CNAME .
 *.download.bt.cn CNAME .
 download.caihong.com CNAME .
@@ -2033,6 +2043,8 @@ eabokbeobokok.web.app CNAME .
 *.eabokbeobokok.web.app CNAME .
 eas.almamedia.fi CNAME .
 *.eas.almamedia.fi CNAME .
+easyrentbyowner.com CNAME .
+*.easyrentbyowner.com CNAME .
 ebayadvertising.com CNAME .
 *.ebayadvertising.com CNAME .
 ecns.cn CNAME .
@@ -2049,6 +2061,8 @@ ef-magazin.de CNAME .
 *.ef-magazin.de CNAME .
 ehrhfgbed.sbs CNAME .
 *.ehrhfgbed.sbs CNAME .
+eidoss.mx CNAME .
+*.eidoss.mx CNAME .
 eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
 eingeschenkt.tv CNAME .
@@ -2251,6 +2265,8 @@ fleshlightcash.com CNAME .
 *.fleshlightcash.com CNAME .
 flexsportpools.com CNAME .
 *.flexsportpools.com CNAME .
+fluidfilm.bg CNAME .
+*.fluidfilm.bg CNAME .
 flurry.com CNAME .
 *.flurry.com CNAME .
 fluxtrion.info CNAME .
@@ -2447,6 +2463,8 @@ hellobar.com CNAME .
 *.hellobar.com CNAME .
 henrymakow.com CNAME .
 *.henrymakow.com CNAME .
+hewadexchange.com CNAME .
+*.hewadexchange.com CNAME .
 hgftuhfugefrkypkpadj.supabase.co CNAME .
 *.hgftuhfugefrkypkpadj.supabase.co CNAME .
 hhautoinvestment.co.tz CNAME .
@@ -2637,6 +2655,8 @@ jbentr.captionedapp.com CNAME .
 *.jbentr.captionedapp.com CNAME .
 jd-forever.com CNAME .
 *.jd-forever.com CNAME .
+jenavps.site CNAME .
+*.jenavps.site CNAME .
 jenniferloeffler.com CNAME .
 *.jenniferloeffler.com CNAME .
 jessespridecharters.com CNAME .
@@ -2757,6 +2777,8 @@ kzcixk.com CNAME .
 *.kzcixk.com CNAME .
 l8v2ke.lat CNAME .
 *.l8v2ke.lat CNAME .
+lahoreshoes.com CNAME .
+*.lahoreshoes.com CNAME .
 lake-90.com CNAME .
 *.lake-90.com CNAME .
 lamperll.com CNAME .
@@ -2769,6 +2791,8 @@ lawfirm.paperbirdtech.com CNAME .
 *.lawfirm.paperbirdtech.com CNAME .
 lb1vso.sbs CNAME .
 *.lb1vso.sbs CNAME .
+ld-me.sbs CNAME .
+*.ld-me.sbs CNAME .
 ledgior-live.weebly.com CNAME .
 *.ledgior-live.weebly.com CNAME .
 legaldaily.com.cn CNAME .
@@ -2871,6 +2895,8 @@ maidforyou1985.com CNAME .
 *.maidforyou1985.com CNAME .
 mail-ads.google.com CNAME .
 *.mail-ads.google.com CNAME .
+mail1.mycollege.com.my CNAME .
+*.mail1.mycollege.com.my CNAME .
 makemewin.club CNAME .
 *.makemewin.club CNAME .
 malceramika.mom CNAME .
@@ -2879,6 +2905,8 @@ maltorexiovalux.shop CNAME .
 *.maltorexiovalux.shop CNAME .
 malupieng.com.br CNAME .
 *.malupieng.com.br CNAME .
+mamabearcoffee.com CNAME .
+*.mamabearcoffee.com CNAME .
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd CNAME .
 *.managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd CNAME .
 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev CNAME .
@@ -3075,6 +3103,8 @@ nft-profit.app CNAME .
 *.nft-profit.app CNAME .
 nicarausan.store CNAME .
 *.nicarausan.store CNAME .
+nimbus-loft.com CNAME .
+*.nimbus-loft.com CNAME .
 nj-vanwardheater.com CNAME .
 *.nj-vanwardheater.com CNAME .
 nkrnl.cfd CNAME .
@@ -3205,6 +3235,8 @@ orenthiovector.digital CNAME .
 *.orenthiovector.digital CNAME .
 orgfeeds.co.zw CNAME .
 *.orgfeeds.co.zw CNAME .
+oringo-client.com CNAME .
+*.oringo-client.com CNAME .
 oss.sky678.cc CNAME .
 *.oss.sky678.cc CNAME .
 ossapp.suning.com CNAME .
@@ -3951,12 +3983,16 @@ studiologosstp.it CNAME .
 *.studiologosstp.it CNAME .
 studioswit.live CNAME .
 *.studioswit.live CNAME .
+sudariocontabilidade.com.br CNAME .
+*.sudariocontabilidade.com.br CNAME .
 sugarfreedcup.co.za CNAME .
 *.sugarfreedcup.co.za CNAME .
 sugarfreedcupcake.co.za CNAME .
 *.sugarfreedcupcake.co.za CNAME .
 sugsynosuite.site CNAME .
 *.sugsynosuite.site CNAME .
+sultanaexecutive.com CNAME .
+*.sultanaexecutive.com CNAME .
 supenshophot.shop CNAME .
 *.supenshophot.shop CNAME .
 supertop100.com CNAME .
@@ -3993,6 +4029,8 @@ t.pubmatic.com CNAME .
 *.t.pubmatic.com CNAME .
 t8hair2.hair CNAME .
 *.t8hair2.hair CNAME .
+tabak.hr CNAME .
+*.tabak.hr CNAME .
 taboola.com CNAME .
 *.taboola.com CNAME .
 tacticalabsx.shop CNAME .
@@ -4325,6 +4363,8 @@ vdare.com CNAME .
 *.vdare.com CNAME .
 veille-referencement.com CNAME .
 *.veille-referencement.com CNAME .
+vektorex.com CNAME .
+*.vektorex.com CNAME .
 velalucratura.org CNAME .
 *.velalucratura.org CNAME .
 veldluxaris.live CNAME .
@@ -4387,6 +4427,8 @@ vizyonuniversitesi.web.tr CNAME .
 *.vizyonuniversitesi.web.tr CNAME .
 vlamwaardiek.net CNAME .
 *.vlamwaardiek.net CNAME .
+vpn-online-free.click CNAME .
+*.vpn-online-free.click CNAME .
 vrajras.com CNAME .
 *.vrajras.com CNAME .
 vreloprinosin.net CNAME .
@@ -4443,6 +4485,8 @@ wicresetconnect.com CNAME .
 *.wicresetconnect.com CNAME .
 widexenmexico.com.mx CNAME .
 *.widexenmexico.com.mx CNAME .
+win-download.org CNAME .
+*.win-download.org CNAME .
 win.down.55kantu.com CNAME .
 *.win.down.55kantu.com CNAME .
 winbitbrowser.com CNAME .
