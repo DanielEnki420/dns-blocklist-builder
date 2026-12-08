@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-07
-# Domains: 995
+# Generated: 2026-12-08
+# Domains: 1010
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -190,7 +190,6 @@
 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com
 0ps8tslaiu.memphisbopclub.com
 0q36wp-624423-waq6ul-btq5.pages.dev
-0q4kax.cfd
 0qs656.lampyswiatlo.pl
 0quhuw.lat
 0qwk5f.lat
@@ -203,7 +202,6 @@
 0uflbn.dobrewyniki.pl
 0urjj4j.sbs
 0vsnbv.info
-0w6.com
 0whw23nd-dpb9te1dacqs.edgeone.dev
 0wj3u.lol
 0wo6yhe3.skin
@@ -240,7 +238,6 @@
 104-237-141-143.cprapid.com
 104tyesy.vercel.app
 105419.cc
-108-174-1-78.fwd.paypal-com-aspi-dll.us
 109644coinbase.com
 109tyesy.vercel.app
 10killawm-awm.digital
@@ -323,7 +320,6 @@
 129tyesy.vercel.app
 12cd2.hair
 12gft23.skin
-12gyt3.ink
 12o-open-mx.weebly.com
 12uheudh8.buzz
 13.accessbenefitscenter.com
@@ -431,7 +427,6 @@
 1f2d5rwf.garden
 1f2t2yty.rest
 1fc2rwq.work
-1h70pym3.s3.us-east-1.amazonaws.com
 3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 4fonlinesalepl.shop
 511374.eu.cc
@@ -500,9 +495,12 @@ allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.letnie-okazje97432761.cyou
 allegrolokalnie.lokalna-ofeta56438769712.shop
 allegrolokalnie.lokalna-ofeta9120.sbs
+allegrolokalnie.oferta-21147874.cfd
 allegrolokalnie.oferta0409394245332.cfd
 allegrolokalnie.oferta109238129038.cfd
+allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
+allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta908212346.shop
 allegrolokalnie.pl-oferta99267993.top
@@ -513,10 +511,9 @@ am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 andromacheverra.shop
 anglesmachine.coldcodesoftware.com
-anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev
 apartsbook.pl
 apricotquaycorner.shop
-arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
+aregicide.com
 assault-fire-free-weapons-giveaway.weebly.com
 assaygradepeptides.shop
 assentfund.click
@@ -563,6 +560,8 @@ cethub.com
 chivukuvuku.com
 chmiwgge.shop
 chocolate-ilove.sbs
+clarfondavia.pro
+cleartrackautoglass.net
 clouddlumen.top
 cmd-autenticar-govpt.online
 coassistingvaxxnadates.info
@@ -627,6 +626,7 @@ faamwinstiek.net
 fd1c90.lovessparkle.com
 ferveurplacoire.net
 finance95-dolores22.sbs
+finanzadigitale.pro
 finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
@@ -642,6 +642,7 @@ fisio0-quis95.sbs
 fisio1-velit24.sbs
 fisio9-nam14.sbs
 fisios4-molestiae29.sbs
+flowfoundex.net
 fonq-nl.top
 form.2341sm.com
 formularz-weryfikacji.top
@@ -675,6 +676,7 @@ immediate3000chantixsystem.com
 immediateprofit.org
 impunatten.cyou
 incocphene.cyou
+indehover.site
 inowacjapl.site
 inpolst.val26vu6.cfd
 inpost.paypay-pl6.my.id
@@ -744,6 +746,7 @@ metafb-jhyeins.firebaseapp.com
 mikjv2zuc2ct-pages-dev.translate.goog
 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 mof-gov.web.app
+moganstvo-rastic.live
 moja-paczka.fieoia.icu
 msgvpop.wixsite.com
 mx-flow.de
@@ -780,6 +783,7 @@ olx.pl-numerbiletu92930.sbs
 olx.pl-oferta-3283-8415-3821.sbs
 olx.pl-oferta295938.shop
 olx.pl522we712.cyou
+olx.ploferta827472.lat
 olx.ps-transport603.top
 olx.pt-zapakowane83641.cyou
 olx.smar3465.shop
@@ -796,6 +800,7 @@ oylumex.live
 p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 panlivo.shop
+payemoda.com
 paypalacc.shop
 pduyor.shop
 peakvestholt.live
@@ -808,6 +813,7 @@ personelsecme.com
 phaslevel.site
 photehtoguys.vu
 pl-0i4w-pkobiznes-firma.mozesz.net
+pl-124897a45.sbs
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6728618.shop
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
@@ -822,6 +828,7 @@ plurisaipl.com
 podatki-htm.poldsr.com
 podslyszanezparapetuobokpiekarninowej.pro
 poland-corepay4.eu.cc
+portbitsolution.com
 postap.qpon
 previo-app.com
 prim-clients.com
@@ -844,7 +851,9 @@ quantum-ai.app
 quantum-capital.live
 qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
+ralimo.shop
 ramiadison.cyou
+randamira-ro.com
 ravennaguadagivonai-it.live
 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 rconinatpon.lovable.app
@@ -854,18 +863,17 @@ reportnowdump.info
 ridgevaultex.space
 ritualsonline.shop
 robodashtron.site
-rodo-mfile.info
 rollhop.bessts-diplomas.com
 roriverwoodlane.com
 rovemarketing-de.com
 ruvnari.cc
-safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 safe-lkgdc.top
 safeworkplacewebsite.pages.dev
 sale1.astuysep.shop
 salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev
 sanitatesse.com
 sashumohan.com
+sawmumkis.firebaseapp.com
 scandalinen.live
 scuffers-uk.top
 sensacijapolsk.site
@@ -873,6 +881,7 @@ sermazade-app.shop
 sesja-0y4s-pkobiznes-firma.lapaxe.com
 sharpinsightd.top
 sikkerthjem.batteribevis.no
+silvermapleunion.digital
 simoningag.store
 skellig-capithorn.net
 smart-oferta.sbs
@@ -880,6 +889,7 @@ smilingdead.com
 smoulknhyztra.web.app
 solidariteitwelvaart.net
 solucita-ya.lovable.app
+solvavermburg.shop
 sorvelutic-nl.live
 sp5108.craftum.io
 speaknoevilsnl2.blogspot.com
@@ -906,6 +916,7 @@ tealovers.mom
 tebyatirim.org
 telecisxsu.love
 telecorexo.help
+teleevatex.club
 telefonlakazan.com
 telephoexs.help
 teleshadoi.help
@@ -930,6 +941,7 @@ tradegpt-es.live
 tradova.live
 traleinds.com
 translones.cyou
+trendyolinc.com
 treuzinsorplatform.com
 trevlico.cyou
 truly3-quos16.cfd
@@ -971,16 +983,17 @@ virgin-ai.click
 vlamwaardiek.net
 vreloprinosin.net
 vruktazelin.net
+vurigmonerix.click
 walstenmarkets.com
 warsawexpo.smarttechempower.de
 webmagnetmarketing.com
-wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev
 weps.org
 windthistle.glazepro.info
 wittchensklep-pl.shop
 wolphone.net
 worldpulseiq.pro
 www.bosepolska.pl
+www.brt-nau.eu.cc
 www.ershoujian.com
 www.hekrondal.sbs
 www.myproteinpolska.pl
@@ -999,6 +1012,8 @@ ykas.org
 ysemtntwu.top
 ytxfbj.com
 zagran423.eu.cc
+zenitkapitheim.net
 zenquri.pro
 zhbmusical.com
+zlatnariznavana.net
 zvirugdoko-austria.sbs

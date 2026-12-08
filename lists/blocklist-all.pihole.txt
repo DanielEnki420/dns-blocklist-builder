@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: Pi-hole adlist
-# Generated: 2026-12-07
+# Generated: 2026-12-08
 # Categories: 11
-# Domains: 2439
+# Domains: 2454
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -191,7 +191,6 @@
 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com
 0ps8tslaiu.memphisbopclub.com
 0q36wp-624423-waq6ul-btq5.pages.dev
-0q4kax.cfd
 0qs656.lampyswiatlo.pl
 0quhuw.lat
 0qwk5f.lat
@@ -204,7 +203,6 @@
 0uflbn.dobrewyniki.pl
 0urjj4j.sbs
 0vsnbv.info
-0w6.com
 0whw23nd-dpb9te1dacqs.edgeone.dev
 0wj3u.lol
 0wo6yhe3.skin
@@ -242,7 +240,6 @@
 104-237-141-143.cprapid.com
 104tyesy.vercel.app
 105419.cc
-108-174-1-78.fwd.paypal-com-aspi-dll.us
 109644coinbase.com
 109tyesy.vercel.app
 10killawm-awm.digital
@@ -326,7 +323,6 @@
 129tyesy.vercel.app
 12cd2.hair
 12gft23.skin
-12gyt3.ink
 12o-open-mx.weebly.com
 12uheudh8.buzz
 13.accessbenefitscenter.com
@@ -437,7 +433,6 @@
 1f2d5rwf.garden
 1f2t2yty.rest
 1fc2rwq.work
-1h70pym3.s3.us-east-1.amazonaws.com
 1wvfp73huh.ufs.sh
 22lp1.784bcct.life
 26usdm.oss-cn-beijing.aliyuncs.com
@@ -630,9 +625,12 @@ allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.letnie-okazje97432761.cyou
 allegrolokalnie.lokalna-ofeta56438769712.shop
 allegrolokalnie.lokalna-ofeta9120.sbs
+allegrolokalnie.oferta-21147874.cfd
 allegrolokalnie.oferta0409394245332.cfd
 allegrolokalnie.oferta109238129038.cfd
+allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
+allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta908212346.shop
 allegrolokalnie.pl-oferta99267993.top
@@ -660,7 +658,6 @@ ansage.org
 antibotchecker.pro
 anubisclient.net
 anvil13.com
-anxious-emerald-35tldueb-dp2t67lgw5y9.edgeone.dev
 apartsbook.pl
 api.affiliations.site
 api.wipmania.net
@@ -674,8 +671,8 @@ apricotquaycorner.shop
 apsalar.com
 aptabase.com
 aqianniao.com
-arafat-vip-hack-009-dpkd9jksun7z.edgeone.dev
 ardguisser.com
+aregicide.com
 areyouready.co.za
 argon-client.com
 ascensionwithearth.com
@@ -862,8 +859,10 @@ churchinmanila.org
 churchmilitant.com
 cjlog.com
 cl.ssouy.com
+clarfondavia.pro
 class1004.dothome.co.kr
 cleanmypc.com
+cleartrackautoglass.net
 clearwisdom.net
 clickedyclick.com
 clickfuse.com
@@ -1154,6 +1153,7 @@ filerit.com
 files.kaiten.ru
 files.trade4rex.com
 finance95-dolores22.sbs
+finanzadigitale.pro
 findcommerce.com
 finlab0-culpa69.sbs
 finlab3-voluptatem34.com
@@ -1177,6 +1177,7 @@ fisios4-molestiae29.sbs
 fixerrorsnow.com
 fleshlightcash.com
 flexsportpools.com
+flowfoundex.net
 fluidfilm.bg
 flurry.com
 fluxtrion.info
@@ -1350,6 +1351,7 @@ impfkritik.de
 importexportsgenius.com
 impunatten.cyou
 incocphene.cyou
+indehover.site
 indexexchange.com
 infokrieg.tv
 infolinks.com
@@ -1584,6 +1586,7 @@ mobileanalytics.us-east-1.amazonaws.com
 mod.gov.cn
 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 mof-gov.web.app
+moganstvo-rastic.live
 mogimall.com
 moja-paczka.fieoia.icu
 monetizer101.com
@@ -1688,6 +1691,7 @@ olx.pl-numerbiletu92930.sbs
 olx.pl-oferta-3283-8415-3821.sbs
 olx.pl-oferta295938.shop
 olx.pl522we712.cyou
+olx.ploferta827472.lat
 olx.ps-transport603.top
 olx.pt-zapakowane83641.cyou
 olx.smar3465.shop
@@ -1732,6 +1736,7 @@ parchedsofa.com
 paretandassociates.screenconnect.com
 patriotpulse.net
 pay.aqiu6.com
+payemoda.com
 paypalacc.shop
 pbterra.com
 pcspeedcat.com
@@ -1763,6 +1768,7 @@ pippio.com
 pjmedia.com
 pjsn.hi2.ro
 pl-0i4w-pkobiznes-firma.mozesz.net
+pl-124897a45.sbs
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6728618.shop
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
@@ -1789,6 +1795,7 @@ politros.com
 polyaris-beta.com
 popupnation.com
 popuptraffic.com
+portbitsolution.com
 porvootransitioncare.com
 post-49.com
 postap.qpon
@@ -1856,8 +1863,10 @@ qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
 radii.co
 radixjournal.com
+ralimo.shop
 ramiadison.cyou
 ramirex.ro
+randamira-ro.com
 rankchamp.de
 ranking-hits.de
 rapidcounter.com
@@ -1913,7 +1922,6 @@ roblox-executr.com
 robodashtron.site
 robotrefinery.com
 rockstarwriter.com
-rodo-mfile.info
 rollhop.bessts-diplomas.com
 romeopirlanta.com
 roriverwoodlane.com
@@ -1946,7 +1954,6 @@ s.adroll.com
 s.onlinharshmadia.com
 s6k.hypstock.info
 saf-oil.ru
-safe-amber-egdb2edu-dpjuun60kl8h.edgeone.dev
 safe-lkgdc.top
 safeifm.com
 safewatertech.com
@@ -1963,6 +1970,7 @@ sanghyun.nfile.net
 sanitatesse.com
 sashumohan.com
 satinmaple4.com
+sawmumkis.firebaseapp.com
 sbird.xyz
 scandalinen.live
 scanscout.com
@@ -2006,6 +2014,7 @@ shrillspoon.com
 siedle-balkan.com
 sikkerthjem.batteribevis.no
 silver-hubdachwohnwagen.de
+silvermapleunion.digital
 simoningag.store
 site.hfgjjkrewjk.com
 site.jiancai008.com
@@ -2042,6 +2051,7 @@ softdl4.360.cn
 soicos.com
 solidariteitwelvaart.net
 solucita-ya.lovable.app
+solvavermburg.shop
 soniamart.com
 sonobi.com
 sooyun-yun.com.cn
@@ -2154,6 +2164,7 @@ tecunonline.com
 tehnomag.rs
 telecisxsu.love
 telecorexo.help
+teleevatex.club
 telefonlakazan.com
 telephoexs.help
 teleshadoi.help
@@ -2229,6 +2240,7 @@ translones.cyou
 transparenciacanaa.com.br
 trek40.com
 trendcounter.com
+trendyolinc.com
 treuzinsorplatform.com
 trevlico.cyou
 trialfire.com
@@ -2343,6 +2355,7 @@ vreloprinosin.net
 vruktazelin.net
 vuelaviajero.com
 vungle.com
+vurigmonerix.click
 walstenmarkets.com
 warfiles.ru
 warsawexpo.smarttechempower.de
@@ -2357,7 +2370,6 @@ weco2.oss-me-east-1.aliyuncs.com
 wegrowcoaching.com
 wehrbedarf.de
 wehrvergabe.de
-wellnessquest-learn-play-challenge-dpgkc7kh77ov.edgeone.dev
 wenweipo.com
 weps.org
 westernjournal.com
@@ -2391,6 +2403,7 @@ www-banner.chat.ru
 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 www-featherwallet.org
 www.bosepolska.pl
+www.brt-nau.eu.cc
 www.ershoujian.com
 www.hekrondal.sbs
 www.myproteinpolska.pl
@@ -2439,11 +2452,13 @@ zamilgroups.com
 zangocash.com
 zanox.com
 zemanta.com
+zenitkapitheim.net
 zenquri.pro
 zerohedge.com
 zhbmusical.com
 zhengjian.org
 zhigao5191.com
 zhikey.com
+zlatnariznavana.net
 zuawjtuceszhrdvkgsrd.supabase.co
 zvirugdoko-austria.sbs
