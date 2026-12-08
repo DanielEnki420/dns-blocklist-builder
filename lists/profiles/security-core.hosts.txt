@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-08
-# Domains: 1685
+# Domains: 1701
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -658,6 +658,7 @@
 0.0.0.0 cendorvale.net
 0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 cethub.com
+0.0.0.0 cf-webapi.cfd
 0.0.0.0 cfs10.blog.daum.net
 0.0.0.0 cfs13.tistory.com
 0.0.0.0 cfs7.blog.daum.net
@@ -694,6 +695,8 @@
 0.0.0.0 comizcepha.store
 0.0.0.0 compuserviceonline.com.br
 0.0.0.0 conexionfuturo.com
+0.0.0.0 config-set.online
+0.0.0.0 config-test.online
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 continentalgroup.net.in
 0.0.0.0 control.assayrahq.com
@@ -714,6 +717,7 @@
 0.0.0.0 crystalpvp.ru
 0.0.0.0 cs.go.kg
 0.0.0.0 cube-60.com
+0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 cutting-edge.in
 0.0.0.0 d.14yaa.com
 0.0.0.0 d.kpzip.com
@@ -772,6 +776,7 @@
 0.0.0.0 down10d.zol.com.cn
 0.0.0.0 downali.game.uc.cn
 0.0.0.0 download-files.wixmp.com
+0.0.0.0 download-online.top
 0.0.0.0 download.bt.cn
 0.0.0.0 download.caihong.com
 0.0.0.0 download.doumaibiji.cn
@@ -809,6 +814,7 @@
 0.0.0.0 eidoss.mx
 0.0.0.0 electri.billregulator.com
 0.0.0.0 elisans.novayonetim.com
+0.0.0.0 elixirfoundry.xyz
 0.0.0.0 eloreance.net
 0.0.0.0 embalageral.hospedagemdesites.ws
 0.0.0.0 embedone.com
@@ -844,6 +850,7 @@
 0.0.0.0 feedweave14.com
 0.0.0.0 fern46.com
 0.0.0.0 ferveurplacoire.net
+0.0.0.0 file-loader.sbs
 0.0.0.0 file.blackint3.com
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
@@ -864,6 +871,7 @@
 0.0.0.0 fipoxoo.com
 0.0.0.0 firefox-update.org
 0.0.0.0 firmamentclient.com
+0.0.0.0 firo.to
 0.0.0.0 first-security-verden.de
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
@@ -928,6 +936,7 @@
 0.0.0.0 gufouaccor.cyou
 0.0.0.0 gyp.hyperseqk.icu
 0.0.0.0 h1aa5m.dooropeneracademy.com
+0.0.0.0 hadescheats.cc
 0.0.0.0 haeum.nfile.net
 0.0.0.0 haiwnagsapp.com
 0.0.0.0 halkiaslaw.screenconnect.com
@@ -1084,6 +1093,7 @@
 0.0.0.0 loyalvestwardship.net
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
+0.0.0.0 lumen-ivory.com
 0.0.0.0 luminouspower.com.pk
 0.0.0.0 lumperaigto.xyz
 0.0.0.0 lvr-system.de
@@ -1124,6 +1134,7 @@
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 mininews.kpzip.com
 0.0.0.0 miriamgualda.com.br
+0.0.0.0 mirror.phantomstealer.st
 0.0.0.0 misamasupply.com
 0.0.0.0 missileperformance.hu
 0.0.0.0 mitreart.com
@@ -1331,9 +1342,11 @@
 0.0.0.0 records.dennisign.se
 0.0.0.0 reifenquick.de
 0.0.0.0 reimage.com
+0.0.0.0 release-activation.sbs
 0.0.0.0 render-96.com
 0.0.0.0 rentixai-updates.org
 0.0.0.0 reportnowdump.info
+0.0.0.0 res.stackra.io
 0.0.0.0 reshow35.com
 0.0.0.0 reutilizemais.co.mz
 0.0.0.0 rheddh.com
@@ -1410,6 +1423,7 @@
 0.0.0.0 sk-comtel.com
 0.0.0.0 skellig-capithorn.net
 0.0.0.0 skyblock-addons.org
+0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblocker.me
 0.0.0.0 skyblocker.st
@@ -1443,6 +1457,7 @@
 0.0.0.0 speaknoevilsnl2.blogspot.com
 0.0.0.0 speedupmypc.com
 0.0.0.0 spgint.com
+0.0.0.0 spook.cat
 0.0.0.0 src1.minibai.com
 0.0.0.0 srsorvete.com.br
 0.0.0.0 stacysublett.com
@@ -1618,6 +1633,7 @@
 0.0.0.0 vrajras.com
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
+0.0.0.0 vscode-service119.lol
 0.0.0.0 vuelaviajero.com
 0.0.0.0 vurigmonerix.click
 0.0.0.0 walstenmarkets.com

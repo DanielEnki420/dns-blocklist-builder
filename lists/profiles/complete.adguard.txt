@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-08
-# Domains: 2454
+# Domains: 2470
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -827,6 +827,7 @@
 ||cendorvale.net^
 ||ceramicasaosebastiao.com.br^
 ||cethub.com^
+||cf-webapi.cfd^
 ||cfact.org^
 ||cfs10.blog.daum.net^
 ||cfs13.tistory.com^
@@ -903,6 +904,8 @@
 ||compuserviceonline.com.br^
 ||conexionfuturo.com^
 ||confiant-integrations.net^
+||config-set.online^
+||config-test.online^
 ||conjecturerttozonization.info^
 ||conservativetreehouse.com^
 ||cont.ws^
@@ -947,6 +950,7 @@
 ||cs.go.kg^
 ||cube-60.com^
 ||curiousmetal.com^
+||curiumreborn.phantomstealer.st^
 ||customad.cnn.com^
 ||cutting-edge.in^
 ||d.14yaa.com^
@@ -1027,6 +1031,7 @@
 ||down10d.zol.com.cn^
 ||downali.game.uc.cn^
 ||download-files.wixmp.com^
+||download-online.top^
 ||download.bt.cn^
 ||download.caihong.com^
 ||download.doumaibiji.cn^
@@ -1074,6 +1079,7 @@
 ||eingeschenkt.tv^
 ||electri.billregulator.com^
 ||elisans.novayonetim.com^
+||elixirfoundry.xyz^
 ||eloreance.net^
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
@@ -1147,6 +1153,7 @@
 ||feedweave14.com^
 ||fern46.com^
 ||ferveurplacoire.net^
+||file-loader.sbs^
 ||file.blackint3.com^
 ||file.uhsea.com^
 ||filerit.com^
@@ -1168,6 +1175,7 @@
 ||fipoxoo.com^
 ||firefox-update.org^
 ||firmamentclient.com^
+||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
@@ -1267,6 +1275,7 @@
 ||gufouaccor.cyou^
 ||gyp.hyperseqk.icu^
 ||h1aa5m.dooropeneracademy.com^
+||hadescheats.cc^
 ||haeum.nfile.net^
 ||haiwnagsapp.com^
 ||halkiaslaw.screenconnect.com^
@@ -1511,6 +1520,7 @@
 ||luckyorange.com^
 ||luizmatoso.com.br^
 ||lumacrea.com^
+||lumen-ivory.com^
 ||luminouspower.com.pk^
 ||lumperaigto.xyz^
 ||lvr-system.de^
@@ -1572,6 +1582,7 @@
 ||minghui.org^
 ||mininews.kpzip.com^
 ||miriamgualda.com.br^
+||mirror.phantomstealer.st^
 ||misamasupply.com^
 ||missileperformance.hu^
 ||mitreart.com^
@@ -1895,12 +1906,14 @@
 ||reimage.com^
 ||reitschuster.de^
 ||reklama.mironet.cz^
+||release-activation.sbs^
 ||ren.tv^
 ||render-96.com^
 ||rense.com^
 ||rentixai-updates.org^
 ||report24.news^
 ||reportnowdump.info^
+||res.stackra.io^
 ||reshow35.com^
 ||resistthemainstream.com^
 ||responsiveads.com^
@@ -2023,6 +2036,7 @@
 ||sk-comtel.com^
 ||skellig-capithorn.net^
 ||skyblock-addons.org^
+||skyblock-extras.org^
 ||skyblockaddons.org^
 ||skyblocker.me^
 ||skyblocker.st^
@@ -2071,6 +2085,7 @@
 ||spezialreporte.de^
 ||spgint.com^
 ||spinnaker-js.com^
+||spook.cat^
 ||spotx.tv^
 ||sputnik-news.de^
 ||sputnik.by^
@@ -2353,6 +2368,7 @@
 ||vrajras.com^
 ||vreloprinosin.net^
 ||vruktazelin.net^
+||vscode-service119.lol^
 ||vuelaviajero.com^
 ||vungle.com^
 ||vurigmonerix.click^

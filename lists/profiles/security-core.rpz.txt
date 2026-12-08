@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-08
-; Domains: 1685
+; Domains: 1701
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796695377 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796737376 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -1311,6 +1311,8 @@ ceramicasaosebastiao.com.br CNAME .
 *.ceramicasaosebastiao.com.br CNAME .
 cethub.com CNAME .
 *.cethub.com CNAME .
+cf-webapi.cfd CNAME .
+*.cf-webapi.cfd CNAME .
 cfs10.blog.daum.net CNAME .
 *.cfs10.blog.daum.net CNAME .
 cfs13.tistory.com CNAME .
@@ -1383,6 +1385,10 @@ compuserviceonline.com.br CNAME .
 *.compuserviceonline.com.br CNAME .
 conexionfuturo.com CNAME .
 *.conexionfuturo.com CNAME .
+config-set.online CNAME .
+*.config-set.online CNAME .
+config-test.online CNAME .
+*.config-test.online CNAME .
 conjecturerttozonization.info CNAME .
 *.conjecturerttozonization.info CNAME .
 continentalgroup.net.in CNAME .
@@ -1423,6 +1429,8 @@ cs.go.kg CNAME .
 *.cs.go.kg CNAME .
 cube-60.com CNAME .
 *.cube-60.com CNAME .
+curiumreborn.phantomstealer.st CNAME .
+*.curiumreborn.phantomstealer.st CNAME .
 cutting-edge.in CNAME .
 *.cutting-edge.in CNAME .
 d.14yaa.com CNAME .
@@ -1539,6 +1547,8 @@ downali.game.uc.cn CNAME .
 *.downali.game.uc.cn CNAME .
 download-files.wixmp.com CNAME .
 *.download-files.wixmp.com CNAME .
+download-online.top CNAME .
+*.download-online.top CNAME .
 download.bt.cn CNAME .
 *.download.bt.cn CNAME .
 download.caihong.com CNAME .
@@ -1613,6 +1623,8 @@ electri.billregulator.com CNAME .
 *.electri.billregulator.com CNAME .
 elisans.novayonetim.com CNAME .
 *.elisans.novayonetim.com CNAME .
+elixirfoundry.xyz CNAME .
+*.elixirfoundry.xyz CNAME .
 eloreance.net CNAME .
 *.eloreance.net CNAME .
 embalageral.hospedagemdesites.ws CNAME .
@@ -1683,6 +1695,8 @@ fern46.com CNAME .
 *.fern46.com CNAME .
 ferveurplacoire.net CNAME .
 *.ferveurplacoire.net CNAME .
+file-loader.sbs CNAME .
+*.file-loader.sbs CNAME .
 file.blackint3.com CNAME .
 *.file.blackint3.com CNAME .
 file.uhsea.com CNAME .
@@ -1723,6 +1737,8 @@ firefox-update.org CNAME .
 *.firefox-update.org CNAME .
 firmamentclient.com CNAME .
 *.firmamentclient.com CNAME .
+firo.to CNAME .
+*.firo.to CNAME .
 first-security-verden.de CNAME .
 *.first-security-verden.de CNAME .
 fishydial.paibakskamir.com CNAME .
@@ -1851,6 +1867,8 @@ gyp.hyperseqk.icu CNAME .
 *.gyp.hyperseqk.icu CNAME .
 h1aa5m.dooropeneracademy.com CNAME .
 *.h1aa5m.dooropeneracademy.com CNAME .
+hadescheats.cc CNAME .
+*.hadescheats.cc CNAME .
 haeum.nfile.net CNAME .
 *.haeum.nfile.net CNAME .
 haiwnagsapp.com CNAME .
@@ -2163,6 +2181,8 @@ luizmatoso.com.br CNAME .
 *.luizmatoso.com.br CNAME .
 lumacrea.com CNAME .
 *.lumacrea.com CNAME .
+lumen-ivory.com CNAME .
+*.lumen-ivory.com CNAME .
 luminouspower.com.pk CNAME .
 *.luminouspower.com.pk CNAME .
 lumperaigto.xyz CNAME .
@@ -2243,6 +2263,8 @@ mininews.kpzip.com CNAME .
 *.mininews.kpzip.com CNAME .
 miriamgualda.com.br CNAME .
 *.miriamgualda.com.br CNAME .
+mirror.phantomstealer.st CNAME .
+*.mirror.phantomstealer.st CNAME .
 misamasupply.com CNAME .
 *.misamasupply.com CNAME .
 missileperformance.hu CNAME .
@@ -2657,12 +2679,16 @@ reifenquick.de CNAME .
 *.reifenquick.de CNAME .
 reimage.com CNAME .
 *.reimage.com CNAME .
+release-activation.sbs CNAME .
+*.release-activation.sbs CNAME .
 render-96.com CNAME .
 *.render-96.com CNAME .
 rentixai-updates.org CNAME .
 *.rentixai-updates.org CNAME .
 reportnowdump.info CNAME .
 *.reportnowdump.info CNAME .
+res.stackra.io CNAME .
+*.res.stackra.io CNAME .
 reshow35.com CNAME .
 *.reshow35.com CNAME .
 reutilizemais.co.mz CNAME .
@@ -2815,6 +2841,8 @@ skellig-capithorn.net CNAME .
 *.skellig-capithorn.net CNAME .
 skyblock-addons.org CNAME .
 *.skyblock-addons.org CNAME .
+skyblock-extras.org CNAME .
+*.skyblock-extras.org CNAME .
 skyblockaddons.org CNAME .
 *.skyblockaddons.org CNAME .
 skyblocker.me CNAME .
@@ -2881,6 +2909,8 @@ speedupmypc.com CNAME .
 *.speedupmypc.com CNAME .
 spgint.com CNAME .
 *.spgint.com CNAME .
+spook.cat CNAME .
+*.spook.cat CNAME .
 src1.minibai.com CNAME .
 *.src1.minibai.com CNAME .
 srsorvete.com.br CNAME .
@@ -3231,6 +3261,8 @@ vreloprinosin.net CNAME .
 *.vreloprinosin.net CNAME .
 vruktazelin.net CNAME .
 *.vruktazelin.net CNAME .
+vscode-service119.lol CNAME .
+*.vscode-service119.lol CNAME .
 vuelaviajero.com CNAME .
 *.vuelaviajero.com CNAME .
 vurigmonerix.click CNAME .

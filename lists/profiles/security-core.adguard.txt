@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-08
-# Domains: 1685
+# Domains: 1701
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -658,6 +658,7 @@
 ||cendorvale.net^
 ||ceramicasaosebastiao.com.br^
 ||cethub.com^
+||cf-webapi.cfd^
 ||cfs10.blog.daum.net^
 ||cfs13.tistory.com^
 ||cfs7.blog.daum.net^
@@ -694,6 +695,8 @@
 ||comizcepha.store^
 ||compuserviceonline.com.br^
 ||conexionfuturo.com^
+||config-set.online^
+||config-test.online^
 ||conjecturerttozonization.info^
 ||continentalgroup.net.in^
 ||control.assayrahq.com^
@@ -714,6 +717,7 @@
 ||crystalpvp.ru^
 ||cs.go.kg^
 ||cube-60.com^
+||curiumreborn.phantomstealer.st^
 ||cutting-edge.in^
 ||d.14yaa.com^
 ||d.kpzip.com^
@@ -772,6 +776,7 @@
 ||down10d.zol.com.cn^
 ||downali.game.uc.cn^
 ||download-files.wixmp.com^
+||download-online.top^
 ||download.bt.cn^
 ||download.caihong.com^
 ||download.doumaibiji.cn^
@@ -809,6 +814,7 @@
 ||eidoss.mx^
 ||electri.billregulator.com^
 ||elisans.novayonetim.com^
+||elixirfoundry.xyz^
 ||eloreance.net^
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
@@ -844,6 +850,7 @@
 ||feedweave14.com^
 ||fern46.com^
 ||ferveurplacoire.net^
+||file-loader.sbs^
 ||file.blackint3.com^
 ||file.uhsea.com^
 ||filerit.com^
@@ -864,6 +871,7 @@
 ||fipoxoo.com^
 ||firefox-update.org^
 ||firmamentclient.com^
+||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
@@ -928,6 +936,7 @@
 ||gufouaccor.cyou^
 ||gyp.hyperseqk.icu^
 ||h1aa5m.dooropeneracademy.com^
+||hadescheats.cc^
 ||haeum.nfile.net^
 ||haiwnagsapp.com^
 ||halkiaslaw.screenconnect.com^
@@ -1084,6 +1093,7 @@
 ||loyalvestwardship.net^
 ||luizmatoso.com.br^
 ||lumacrea.com^
+||lumen-ivory.com^
 ||luminouspower.com.pk^
 ||lumperaigto.xyz^
 ||lvr-system.de^
@@ -1124,6 +1134,7 @@
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||mininews.kpzip.com^
 ||miriamgualda.com.br^
+||mirror.phantomstealer.st^
 ||misamasupply.com^
 ||missileperformance.hu^
 ||mitreart.com^
@@ -1331,9 +1342,11 @@
 ||records.dennisign.se^
 ||reifenquick.de^
 ||reimage.com^
+||release-activation.sbs^
 ||render-96.com^
 ||rentixai-updates.org^
 ||reportnowdump.info^
+||res.stackra.io^
 ||reshow35.com^
 ||reutilizemais.co.mz^
 ||rheddh.com^
@@ -1410,6 +1423,7 @@
 ||sk-comtel.com^
 ||skellig-capithorn.net^
 ||skyblock-addons.org^
+||skyblock-extras.org^
 ||skyblockaddons.org^
 ||skyblocker.me^
 ||skyblocker.st^
@@ -1443,6 +1457,7 @@
 ||speaknoevilsnl2.blogspot.com^
 ||speedupmypc.com^
 ||spgint.com^
+||spook.cat^
 ||src1.minibai.com^
 ||srsorvete.com.br^
 ||stacysublett.com^
@@ -1618,6 +1633,7 @@
 ||vrajras.com^
 ||vreloprinosin.net^
 ||vruktazelin.net^
+||vscode-service119.lol^
 ||vuelaviajero.com^
 ||vurigmonerix.click^
 ||walstenmarkets.com^
