@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-08
-# Domains: 1010
+# Domains: 1035
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -438,6 +438,7 @@
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 accettelem.store
 0.0.0.0 accogporti.store
+0.0.0.0 accorranni.cyou
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 adadadashsedhydheuishurdd-dp5a5qus5udk.edgeone.dev
 0.0.0.0 addizbusca.store
@@ -454,15 +455,18 @@
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldimart.northmeadowgrocer.shop
+0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.dk1213zazs3224.cyou
 0.0.0.0 alebilet.oferty.lol
+0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 allegro.01201290.beauty
+0.0.0.0 allegro.0989lh6534f1.shop
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.123990h45-45.casa
@@ -514,6 +518,7 @@
 0.0.0.0 apartsbook.pl
 0.0.0.0 apricotquaycorner.shop
 0.0.0.0 aregicide.com
+0.0.0.0 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assaygradepeptides.shop
 0.0.0.0 assentfund.click
@@ -551,6 +556,8 @@
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bradesco.atualize-acesso.click
 0.0.0.0 braviqueno.net
+0.0.0.0 brelzunki.net
+0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-sincello.live
 0.0.0.0 calyptra.pro
 0.0.0.0 cariegabbe.cyou
@@ -588,6 +595,7 @@
 0.0.0.0 dk790weq183txz.cyou
 0.0.0.0 dkupteraz.shop
 0.0.0.0 dlairevoi.net
+0.0.0.0 dnlstic.eu.cc
 0.0.0.0 dnlvilr.buzz
 0.0.0.0 dobrywyborxkplochwila.site
 0.0.0.0 domachetendi3.web.app
@@ -597,6 +605,7 @@
 0.0.0.0 dpdlocali-njw.bond
 0.0.0.0 dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 0.0.0.0 drpbxlgn92q.alert-notifications.app
+0.0.0.0 drshare.online
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
@@ -606,9 +615,11 @@
 0.0.0.0 edgearbit-romania.com
 0.0.0.0 edgemshesmu.store
 0.0.0.0 ehrhfgbed.sbs
+0.0.0.0 elegant-frock.shop
 0.0.0.0 eloreance.net
 0.0.0.0 enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 0.0.0.0 endeaesemp.cyou
+0.0.0.0 enhancementsalmond.diplom-web.com
 0.0.0.0 enovira.shop
 0.0.0.0 epeirenbai.online
 0.0.0.0 estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev
@@ -619,6 +630,7 @@
 0.0.0.0 everydayvista.com
 0.0.0.0 evittghign.cyou
 0.0.0.0 ew-uniswap.vercel.app
+0.0.0.0 exelonplatformaia.net
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 ezi-koapteka.pl
 0.0.0.0 f8.binance-web.com
@@ -653,6 +665,7 @@
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 gabinetlexis.pl
+0.0.0.0 galaxplaza.com
 0.0.0.0 gealpha.shop
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
@@ -670,6 +683,7 @@
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 id2199785904.sbs
+0.0.0.0 ikujg.3hgw2w.cyou
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediate-iplex.com
 0.0.0.0 immediate3000chantixsystem.com
@@ -680,6 +694,7 @@
 0.0.0.0 inowacjapl.site
 0.0.0.0 inpolst.val26vu6.cfd
 0.0.0.0 inpost.paypay-pl6.my.id
+0.0.0.0 insightbreakinghub.pro
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
 0.0.0.0 intercyborg.net
@@ -742,6 +757,7 @@
 0.0.0.0 meligimpel.cyou
 0.0.0.0 melissajoymanning.mom
 0.0.0.0 mercadolibre-capital.live
+0.0.0.0 mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
@@ -779,6 +795,7 @@
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-off858158512.lat
+0.0.0.0 olx.pl-438392.sbs
 0.0.0.0 olx.pl-numerbiletu92930.sbs
 0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 olx.pl-oferta295938.shop
@@ -810,8 +827,10 @@
 0.0.0.0 pensiotrade.com
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 personelsecme.com
+0.0.0.0 phasicasei.autos
 0.0.0.0 phaslevel.site
 0.0.0.0 photehtoguys.vu
+0.0.0.0 pi-ofeta874231.sbs
 0.0.0.0 pl-0i4w-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-124897a45.sbs
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
@@ -829,6 +848,7 @@
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 poland-corepay4.eu.cc
 0.0.0.0 portbitsolution.com
+0.0.0.0 possecircu.store
 0.0.0.0 postap.qpon
 0.0.0.0 previo-app.com
 0.0.0.0 prim-clients.com
@@ -860,6 +880,7 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 rentixai-updates.org
 0.0.0.0 reportnowdump.info
+0.0.0.0 riadarfin-dpv9rk3ezc36.edgeone.dev
 0.0.0.0 ridgevaultex.space
 0.0.0.0 ritualsonline.shop
 0.0.0.0 robodashtron.site
@@ -904,6 +925,7 @@
 0.0.0.0 studioswit.live
 0.0.0.0 sugsynosuite.site
 0.0.0.0 supenshophot.shop
+0.0.0.0 supocemu.blog
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 swattlucre.cyou
 0.0.0.0 switchhubapp.click
@@ -923,6 +945,7 @@
 0.0.0.0 teletlnexs.beer
 0.0.0.0 televelpro.club
 0.0.0.0 tenutaaurelia.live
+0.0.0.0 tesler-gpt.com
 0.0.0.0 tessboost.info
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
@@ -947,6 +970,7 @@
 0.0.0.0 truly3-quos16.cfd
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 truvantamarnoxispulse.com
+0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tworzymy.site
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
@@ -961,6 +985,7 @@
 0.0.0.0 urbancityoutlet.shop
 0.0.0.0 uyotrasel.click
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valimoreza-ai.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net

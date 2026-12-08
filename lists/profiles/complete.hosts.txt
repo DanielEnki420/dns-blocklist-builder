@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-08
-# Domains: 2470
+# Domains: 2495
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -460,6 +460,7 @@
 0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 accettelem.store
 0.0.0.0 accogporti.store
+0.0.0.0 accorranni.cyou
 0.0.0.0 acd.munber.life
 0.0.0.0 achgut.com
 0.0.0.0 acms.saleseos.com
@@ -582,16 +583,19 @@
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldimart.northmeadowgrocer.shop
+0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.dk1213zazs3224.cyou
 0.0.0.0 alebilet.oferty.lol
+0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro.01201290.beauty
+0.0.0.0 allegro.0989lh6534f1.shop
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.123990h45-45.casa
@@ -675,6 +679,7 @@
 0.0.0.0 aregicide.com
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
+0.0.0.0 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
 0.0.0.0 ascensionwithearth.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assaygradepeptides.shop
@@ -785,11 +790,13 @@
 0.0.0.0 bratusferramentas.grupomoltz.com.br
 0.0.0.0 braviqueno.net
 0.0.0.0 breitbart.com
+0.0.0.0 brelzunki.net
 0.0.0.0 briannacorporation.com
 0.0.0.0 bridge73.com
 0.0.0.0 bridgeroad.maverickpreviews.com
 0.0.0.0 browser-update.org
 0.0.0.0 bserail.com
+0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-sincello.live
 0.0.0.0 btrll.com
 0.0.0.0 bundle.kpzip.com
@@ -1010,6 +1017,7 @@
 0.0.0.0 dlied6.bytes.tcdnos.com
 0.0.0.0 dlied6.yz.tcdnos.com
 0.0.0.0 dmoneii.com
+0.0.0.0 dnlstic.eu.cc
 0.0.0.0 dnlvilr.buzz
 0.0.0.0 dobrywyborxkplochwila.site
 0.0.0.0 docsloaded.site
@@ -1052,6 +1060,7 @@
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 drrobertyoung.com
 0.0.0.0 drroyspencer.com
+0.0.0.0 drshare.online
 0.0.0.0 dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
 0.0.0.0 dsp.io
 0.0.0.0 du-pa-co-online.weebly.com
@@ -1078,6 +1087,7 @@
 0.0.0.0 eike-klima-energie.eu
 0.0.0.0 eingeschenkt.tv
 0.0.0.0 electri.billregulator.com
+0.0.0.0 elegant-frock.shop
 0.0.0.0 elisans.novayonetim.com
 0.0.0.0 elixirfoundry.xyz
 0.0.0.0 eloreance.net
@@ -1090,6 +1100,7 @@
 0.0.0.0 enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 0.0.0.0 endeaesemp.cyou
 0.0.0.0 endthevax.com
+0.0.0.0 enhancementsalmond.diplom-web.com
 0.0.0.0 enovira.shop
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
@@ -1130,6 +1141,7 @@
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exchange-it.com
 0.0.0.0 exelator.com
+0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
 0.0.0.0 exponential.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
@@ -1226,6 +1238,7 @@
 0.0.0.0 gabyagozetim.com
 0.0.0.0 gaenterprises.in
 0.0.0.0 gaia.com
+0.0.0.0 galaxplaza.com
 0.0.0.0 galeri3.arkitera.com
 0.0.0.0 galerisenimutiara.com
 0.0.0.0 game-advertising-online.com
@@ -1345,6 +1358,7 @@
 0.0.0.0 idevaffiliate.com
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
 0.0.0.0 ikovrsps.com
+0.0.0.0 ikujg.3hgw2w.cyou
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
@@ -1372,6 +1386,7 @@
 0.0.0.0 inowacjapl.site
 0.0.0.0 inpolst.val26vu6.cfd
 0.0.0.0 inpost.paypay-pl6.my.id
+0.0.0.0 insightbreakinghub.pro
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
 0.0.0.0 inteldinarchronicles.blogspot.com
@@ -1566,6 +1581,7 @@
 0.0.0.0 melissajoymanning.mom
 0.0.0.0 mercadolibre-capital.live
 0.0.0.0 mercola.com
+0.0.0.0 mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev
 0.0.0.0 merequartz.com
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 metafb-jhyeins.firebaseapp.com
@@ -1698,6 +1714,7 @@
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-off858158512.lat
+0.0.0.0 olx.pl-438392.sbs
 0.0.0.0 olx.pl-numerbiletu92930.sbs
 0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 olx.pl-oferta295938.shop
@@ -1769,10 +1786,12 @@
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 personelsecme.com
 0.0.0.0 pfatrivandrum.org
+0.0.0.0 phasicasei.autos
 0.0.0.0 phaslevel.site
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 photehtoguys.vu
 0.0.0.0 pi-news.net
+0.0.0.0 pi-ofeta874231.sbs
 0.0.0.0 pictureurl.com
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pippio.com
@@ -1808,6 +1827,7 @@
 0.0.0.0 popuptraffic.com
 0.0.0.0 portbitsolution.com
 0.0.0.0 porvootransitioncare.com
+0.0.0.0 possecircu.store
 0.0.0.0 post-49.com
 0.0.0.0 postap.qpon
 0.0.0.0 postelnini.mk
@@ -1923,6 +1943,7 @@
 0.0.0.0 rheddh.com
 0.0.0.0 rhythmone.com
 0.0.0.0 ria.ru
+0.0.0.0 riadarfin-dpv9rk3ezc36.edgeone.dev
 0.0.0.0 riafan.ru
 0.0.0.0 riderspin.com
 0.0.0.0 ridgevaultex.space
@@ -2137,6 +2158,7 @@
 0.0.0.0 supenshophot.shop
 0.0.0.0 superclix.de
 0.0.0.0 supertop100.com
+0.0.0.0 supocemu.blog
 0.0.0.0 support.clz.kr
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
 0.0.0.0 sutterpoint.com
@@ -2188,6 +2210,7 @@
 0.0.0.0 tengfeidn.cn
 0.0.0.0 tenis-team-km.com
 0.0.0.0 tenutaaurelia.live
+0.0.0.0 tesler-gpt.com
 0.0.0.0 tessboost.info
 0.0.0.0 test.peperoncinochepassione.it
 0.0.0.0 tewznvqlka.shop
@@ -2275,6 +2298,7 @@
 0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
 0.0.0.0 turn.com
+0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tw.epochtimes.com
 0.0.0.0 twitch.tj
 0.0.0.0 tworzymy.site
@@ -2322,6 +2346,7 @@
 0.0.0.0 vaccineimpact.com
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valimoreza-ai.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net

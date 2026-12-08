@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-08
 # Categories: 11
-# Domains: 2470
+# Domains: 2495
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -460,6 +460,7 @@
 ||acc.jiangsujiaxue.com^
 ||accettelem.store^
 ||accogporti.store^
+||accorranni.cyou^
 ||acd.munber.life^
 ||achgut.com^
 ||acms.saleseos.com^
@@ -582,16 +583,19 @@
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldimart.northmeadowgrocer.shop^
+||aldiuk-market.cylentris.com^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.dk-oferta98234912.cyou^
 ||alebilet.dk1213zazs3224.cyou^
 ||alebilet.oferty.lol^
+||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
 ||allegro.01201290.beauty^
+||allegro.0989lh6534f1.shop^
 ||allegro.1200h8h.click^
 ||allegro.120102g4o.beer^
 ||allegro.123990h45-45.casa^
@@ -675,6 +679,7 @@
 ||aregicide.com^
 ||areyouready.co.za^
 ||argon-client.com^
+||as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev^
 ||ascensionwithearth.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assaygradepeptides.shop^
@@ -785,11 +790,13 @@
 ||bratusferramentas.grupomoltz.com.br^
 ||braviqueno.net^
 ||breitbart.com^
+||brelzunki.net^
 ||briannacorporation.com^
 ||bridge73.com^
 ||bridgeroad.maverickpreviews.com^
 ||browser-update.org^
 ||bserail.com^
+||bt-cmp.link.cam^
 ||btc-sincello.live^
 ||btrll.com^
 ||bundle.kpzip.com^
@@ -1010,6 +1017,7 @@
 ||dlied6.bytes.tcdnos.com^
 ||dlied6.yz.tcdnos.com^
 ||dmoneii.com^
+||dnlstic.eu.cc^
 ||dnlvilr.buzz^
 ||dobrywyborxkplochwila.site^
 ||docsloaded.site^
@@ -1052,6 +1060,7 @@
 ||drpbxlgn92q.alert-notifications.app^
 ||drrobertyoung.com^
 ||drroyspencer.com^
+||drshare.online^
 ||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^
 ||dsp.io^
 ||du-pa-co-online.weebly.com^
@@ -1078,6 +1087,7 @@
 ||eike-klima-energie.eu^
 ||eingeschenkt.tv^
 ||electri.billregulator.com^
+||elegant-frock.shop^
 ||elisans.novayonetim.com^
 ||elixirfoundry.xyz^
 ||eloreance.net^
@@ -1090,6 +1100,7 @@
 ||enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev^
 ||endeaesemp.cyou^
 ||endthevax.com^
+||enhancementsalmond.diplom-web.com^
 ||enovira.shop^
 ||epanpano.com^
 ||epeirenbai.online^
@@ -1130,6 +1141,7 @@
 ||ew-uniswap.vercel.app^
 ||exchange-it.com^
 ||exelator.com^
+||exelonplatformaia.net^
 ||exitfuel.com^
 ||exponential.com^
 ||extensionscoinbaisus.wixstudio.com^
@@ -1226,6 +1238,7 @@
 ||gabyagozetim.com^
 ||gaenterprises.in^
 ||gaia.com^
+||galaxplaza.com^
 ||galeri3.arkitera.com^
 ||galerisenimutiara.com^
 ||game-advertising-online.com^
@@ -1345,6 +1358,7 @@
 ||idevaffiliate.com^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
 ||ikovrsps.com^
+||ikujg.3hgw2w.cyou^
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||immediate-edge.co^
@@ -1372,6 +1386,7 @@
 ||inowacjapl.site^
 ||inpolst.val26vu6.cfd^
 ||inpost.paypay-pl6.my.id^
+||insightbreakinghub.pro^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
 ||inteldinarchronicles.blogspot.com^
@@ -1566,6 +1581,7 @@
 ||melissajoymanning.mom^
 ||mercadolibre-capital.live^
 ||mercola.com^
+||mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev^
 ||merequartz.com^
 ||mersped.mycpanel.rs^
 ||metafb-jhyeins.firebaseapp.com^
@@ -1698,6 +1714,7 @@
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
 ||olx.pi-off858158512.lat^
+||olx.pl-438392.sbs^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
@@ -1769,10 +1786,12 @@
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
 ||personelsecme.com^
 ||pfatrivandrum.org^
+||phasicasei.autos^
 ||phaslevel.site^
 ||philosophia-perennis.com^
 ||photehtoguys.vu^
 ||pi-news.net^
+||pi-ofeta874231.sbs^
 ||pictureurl.com^
 ||pipedream.wistia.com^
 ||pippio.com^
@@ -1808,6 +1827,7 @@
 ||popuptraffic.com^
 ||portbitsolution.com^
 ||porvootransitioncare.com^
+||possecircu.store^
 ||post-49.com^
 ||postap.qpon^
 ||postelnini.mk^
@@ -1923,6 +1943,7 @@
 ||rheddh.com^
 ||rhythmone.com^
 ||ria.ru^
+||riadarfin-dpv9rk3ezc36.edgeone.dev^
 ||riafan.ru^
 ||riderspin.com^
 ||ridgevaultex.space^
@@ -2137,6 +2158,7 @@
 ||supenshophot.shop^
 ||superclix.de^
 ||supertop100.com^
+||supocemu.blog^
 ||support.clz.kr^
 ||surveygizmobeacon.s3.amazonaws.com^
 ||sutterpoint.com^
@@ -2188,6 +2210,7 @@
 ||tengfeidn.cn^
 ||tenis-team-km.com^
 ||tenutaaurelia.live^
+||tesler-gpt.com^
 ||tessboost.info^
 ||test.peperoncinochepassione.it^
 ||tewznvqlka.shop^
@@ -2275,6 +2298,7 @@
 ||tunnel-gateway.sbs^
 ||tunnel-latest.cc^
 ||turn.com^
+||tuzkohozamvar.net^
 ||tw.epochtimes.com^
 ||twitch.tj^
 ||tworzymy.site^
@@ -2322,6 +2346,7 @@
 ||vaccineimpact.com^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
+||valimoreza-ai.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
 ||vastruilaardschap.net^

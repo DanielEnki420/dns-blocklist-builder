@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-08
-# Domains: 1010
+# Domains: 1035
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -438,6 +438,7 @@
 ||a6sa5k.renacermujerhoy.com^
 ||accettelem.store^
 ||accogporti.store^
+||accorranni.cyou^
 ||activitydocfresh.firebaseapp.com^
 ||adadadashsedhydheuishurdd-dp5a5qus5udk.edgeone.dev^
 ||addizbusca.store^
@@ -454,15 +455,18 @@
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldimart.northmeadowgrocer.shop^
+||aldiuk-market.cylentris.com^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.dk-oferta98234912.cyou^
 ||alebilet.dk1213zazs3224.cyou^
 ||alebilet.oferty.lol^
+||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||allegro.01201290.beauty^
+||allegro.0989lh6534f1.shop^
 ||allegro.1200h8h.click^
 ||allegro.120102g4o.beer^
 ||allegro.123990h45-45.casa^
@@ -514,6 +518,7 @@
 ||apartsbook.pl^
 ||apricotquaycorner.shop^
 ||aregicide.com^
+||as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assaygradepeptides.shop^
 ||assentfund.click^
@@ -551,6 +556,8 @@
 ||bostonrelocationcenter.com^
 ||bradesco.atualize-acesso.click^
 ||braviqueno.net^
+||brelzunki.net^
+||bt-cmp.link.cam^
 ||btc-sincello.live^
 ||calyptra.pro^
 ||cariegabbe.cyou^
@@ -588,6 +595,7 @@
 ||dk790weq183txz.cyou^
 ||dkupteraz.shop^
 ||dlairevoi.net^
+||dnlstic.eu.cc^
 ||dnlvilr.buzz^
 ||dobrywyborxkplochwila.site^
 ||domachetendi3.web.app^
@@ -597,6 +605,7 @@
 ||dpdlocali-njw.bond^
 ||dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev^
 ||drpbxlgn92q.alert-notifications.app^
+||drshare.online^
 ||du-pa-co-online.weebly.com^
 ||duranepoli.pro^
 ||dynamictrevion.digital^
@@ -606,9 +615,11 @@
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
 ||ehrhfgbed.sbs^
+||elegant-frock.shop^
 ||eloreance.net^
 ||enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev^
 ||endeaesemp.cyou^
+||enhancementsalmond.diplom-web.com^
 ||enovira.shop^
 ||epeirenbai.online^
 ||estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev^
@@ -619,6 +630,7 @@
 ||everydayvista.com^
 ||evittghign.cyou^
 ||ew-uniswap.vercel.app^
+||exelonplatformaia.net^
 ||extensionscoinbaisus.wixstudio.com^
 ||ezi-koapteka.pl^
 ||f8.binance-web.com^
@@ -653,6 +665,7 @@
 ||furniavelo.com^
 ||furniupliving.com^
 ||gabinetlexis.pl^
+||galaxplaza.com^
 ||gealpha.shop^
 ||gl3snh.top^
 ||glaum-totch.shop^
@@ -670,6 +683,7 @@
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||icloudvsmapalocaliza.click^
 ||id2199785904.sbs^
+||ikujg.3hgw2w.cyou^
 ||immediate-edge.co^
 ||immediate-iplex.com^
 ||immediate3000chantixsystem.com^
@@ -680,6 +694,7 @@
 ||inowacjapl.site^
 ||inpolst.val26vu6.cfd^
 ||inpost.paypay-pl6.my.id^
+||insightbreakinghub.pro^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
 ||intercyborg.net^
@@ -742,6 +757,7 @@
 ||meligimpel.cyou^
 ||melissajoymanning.mom^
 ||mercadolibre-capital.live^
+||mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev^
 ||metafb-jhyeins.firebaseapp.com^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev^
@@ -779,6 +795,7 @@
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
 ||olx.pi-off858158512.lat^
+||olx.pl-438392.sbs^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
@@ -810,8 +827,10 @@
 ||pensiotrade.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
 ||personelsecme.com^
+||phasicasei.autos^
 ||phaslevel.site^
 ||photehtoguys.vu^
+||pi-ofeta874231.sbs^
 ||pl-0i4w-pkobiznes-firma.mozesz.net^
 ||pl-124897a45.sbs^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
@@ -829,6 +848,7 @@
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
 ||portbitsolution.com^
+||possecircu.store^
 ||postap.qpon^
 ||previo-app.com^
 ||prim-clients.com^
@@ -860,6 +880,7 @@
 ||realgar-transom.shop^
 ||rentixai-updates.org^
 ||reportnowdump.info^
+||riadarfin-dpv9rk3ezc36.edgeone.dev^
 ||ridgevaultex.space^
 ||ritualsonline.shop^
 ||robodashtron.site^
@@ -904,6 +925,7 @@
 ||studioswit.live^
 ||sugsynosuite.site^
 ||supenshophot.shop^
+||supocemu.blog^
 ||swapavoirance-fr.live^
 ||swattlucre.cyou^
 ||switchhubapp.click^
@@ -923,6 +945,7 @@
 ||teletlnexs.beer^
 ||televelpro.club^
 ||tenutaaurelia.live^
+||tesler-gpt.com^
 ||tessboost.info^
 ||tewznvqlka.shop^
 ||texebzplav.shop^
@@ -947,6 +970,7 @@
 ||truly3-quos16.cfd^
 ||trust-wallet-support.com^
 ||truvantamarnoxispulse.com^
+||tuzkohozamvar.net^
 ||tworzymy.site^
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
@@ -961,6 +985,7 @@
 ||urbancityoutlet.shop^
 ||uyotrasel.click^
 ||valenzaalpha-aiv.org^
+||valimoreza-ai.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
 ||vastruilaardschap.net^
