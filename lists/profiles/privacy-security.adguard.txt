@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-09
-# Domains: 2201
+# Domains: 2211
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -432,6 +432,7 @@
 ||1wvfp73huh.ufs.sh^
 ||22lp1.784bcct.life^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
+||2glossy.com^
 ||2goelectricity.cloud^
 ||33across.com^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
@@ -647,6 +648,7 @@
 ||anubisclient.net^
 ||anvil13.com^
 ||apartsbook.pl^
+||apexfilehosting.xyz^
 ||api.affiliations.site^
 ||api.wipmania.net^
 ||app-analytics-v2.snapchat.com^
@@ -780,6 +782,7 @@
 ||buzzonclick.com^
 ||bvmatqnam.com.vn^
 ||c.trkn.it^
+||c.tvbox2.org^
 ||c2.hostcon.st^
 ||c2.reg3ork.bond^
 ||calyptra.pro^
@@ -917,6 +920,7 @@
 ||dcwblida.dz^
 ||dd.feelkls.icu^
 ||deagroup-ks.com^
+||dek.rzdio.icu^
 ||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
 ||delivery-dhlswitzerland.web.app^
@@ -944,6 +948,7 @@
 ||dl.2345.com^
 ||dl.dzqzd.com^
 ||dl.natgo.cn^
+||dl.systemflowtech.net^
 ||dlairevoi.net^
 ||dlied6.bytes.tcdnos.com^
 ||dlied6.yz.tcdnos.com^
@@ -1057,6 +1062,7 @@
 ||fable-shine.com^
 ||fabric.io^
 ||fakers.co.jp^
+||falsetry.com^
 ||family-doehrer-racing-dp8eptutukkm.edgeone.dev^
 ||farmutils.com^
 ||fcitantibot.pro^
@@ -1209,6 +1215,7 @@
 ||hobobot.net^
 ||hollingsworthkelley.com^
 ||homepageking.de^
+||hop.rzdio.icu^
 ||horizonlauncher.net^
 ||host-195-103-203-106.business.telecomitalia.it^
 ||host-95-230-215-65.business.telecomitalia.it^
@@ -1713,6 +1720,7 @@
 ||razao.pt^
 ||rbxaimbot.com^
 ||rbxhub.pro^
+||rbxmulti.pro^
 ||rcf.co.mz^
 ||rconinatpon.lovable.app^
 ||rdm.91yunma.cn^
@@ -1846,6 +1854,7 @@
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||smrtb.com^
+||smthemebazar.com^
 ||socialspark.com^
 ||soft.110route.com^
 ||soft.wsyhn.com^
@@ -2029,6 +2038,7 @@
 ||truvantamarnoxispulse.com^
 ||tsyndicate.com^
 ||tunnel-activation.cc^
+||tunnel-gateway.cfd^
 ||tunnel-gateway.sbs^
 ||tunnel-latest.cc^
 ||turn.com^

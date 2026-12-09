@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-09
-# Domains: 1740
+# Domains: 1750
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -432,6 +432,7 @@
 0.0.0.0 1wvfp73huh.ufs.sh
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
+0.0.0.0 2glossy.com
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
 0.0.0.0 3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
@@ -549,6 +550,7 @@
 0.0.0.0 anubisclient.net
 0.0.0.0 anvil13.com
 0.0.0.0 apartsbook.pl
+0.0.0.0 apexfilehosting.xyz
 0.0.0.0 api.wipmania.net
 0.0.0.0 app.appzcvb.com
 0.0.0.0 apricotquaycorner.shop
@@ -642,6 +644,7 @@
 0.0.0.0 btc-sincello.live
 0.0.0.0 bundle.kpzip.com
 0.0.0.0 bvmatqnam.com.vn
+0.0.0.0 c.tvbox2.org
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c2.reg3ork.bond
 0.0.0.0 calyptra.pro
@@ -737,6 +740,7 @@
 0.0.0.0 dcwblida.dz
 0.0.0.0 dd.feelkls.icu
 0.0.0.0 deagroup-ks.com
+0.0.0.0 dek.rzdio.icu
 0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 del.sou.pp.ua
 0.0.0.0 delivery-dhlswitzerland.web.app
@@ -760,6 +764,7 @@
 0.0.0.0 dl.2345.com
 0.0.0.0 dl.dzqzd.com
 0.0.0.0 dl.natgo.cn
+0.0.0.0 dl.systemflowtech.net
 0.0.0.0 dlairevoi.net
 0.0.0.0 dlied6.bytes.tcdnos.com
 0.0.0.0 dlied6.yz.tcdnos.com
@@ -852,6 +857,7 @@
 0.0.0.0 faamwinstiek.net
 0.0.0.0 fable-shine.com
 0.0.0.0 fakers.co.jp
+0.0.0.0 falsetry.com
 0.0.0.0 family-doehrer-racing-dp8eptutukkm.edgeone.dev
 0.0.0.0 farmutils.com
 0.0.0.0 fcitantibot.pro
@@ -972,6 +978,7 @@
 0.0.0.0 hnjgdl.geps.glodon.com
 0.0.0.0 hobobot.net
 0.0.0.0 hollingsworthkelley.com
+0.0.0.0 hop.rzdio.icu
 0.0.0.0 horizonlauncher.net
 0.0.0.0 host-195-103-203-106.business.telecomitalia.it
 0.0.0.0 host-95-230-215-65.business.telecomitalia.it
@@ -1361,6 +1368,7 @@
 0.0.0.0 razao.pt
 0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxhub.pro
+0.0.0.0 rbxmulti.pro
 0.0.0.0 rcf.co.mz
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 rdm.91yunma.cn
@@ -1464,6 +1472,7 @@
 0.0.0.0 smartpcfixer.com
 0.0.0.0 smilingdead.com
 0.0.0.0 smoulknhyztra.web.app
+0.0.0.0 smthemebazar.com
 0.0.0.0 soft.110route.com
 0.0.0.0 soft.wsyhn.com
 0.0.0.0 softbank126023203236.bbtec.net
@@ -1596,6 +1605,7 @@
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 tunnel-activation.cc
+0.0.0.0 tunnel-gateway.cfd
 0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
 0.0.0.0 tuzkohozamvar.net

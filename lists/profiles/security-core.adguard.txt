@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-09
-# Domains: 1740
+# Domains: 1750
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -432,6 +432,7 @@
 ||1wvfp73huh.ufs.sh^
 ||22lp1.784bcct.life^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
+||2glossy.com^
 ||2goelectricity.cloud^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
 ||3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev^
@@ -549,6 +550,7 @@
 ||anubisclient.net^
 ||anvil13.com^
 ||apartsbook.pl^
+||apexfilehosting.xyz^
 ||api.wipmania.net^
 ||app.appzcvb.com^
 ||apricotquaycorner.shop^
@@ -642,6 +644,7 @@
 ||btc-sincello.live^
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
+||c.tvbox2.org^
 ||c2.hostcon.st^
 ||c2.reg3ork.bond^
 ||calyptra.pro^
@@ -737,6 +740,7 @@
 ||dcwblida.dz^
 ||dd.feelkls.icu^
 ||deagroup-ks.com^
+||dek.rzdio.icu^
 ||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
 ||delivery-dhlswitzerland.web.app^
@@ -760,6 +764,7 @@
 ||dl.2345.com^
 ||dl.dzqzd.com^
 ||dl.natgo.cn^
+||dl.systemflowtech.net^
 ||dlairevoi.net^
 ||dlied6.bytes.tcdnos.com^
 ||dlied6.yz.tcdnos.com^
@@ -852,6 +857,7 @@
 ||faamwinstiek.net^
 ||fable-shine.com^
 ||fakers.co.jp^
+||falsetry.com^
 ||family-doehrer-racing-dp8eptutukkm.edgeone.dev^
 ||farmutils.com^
 ||fcitantibot.pro^
@@ -972,6 +978,7 @@
 ||hnjgdl.geps.glodon.com^
 ||hobobot.net^
 ||hollingsworthkelley.com^
+||hop.rzdio.icu^
 ||horizonlauncher.net^
 ||host-195-103-203-106.business.telecomitalia.it^
 ||host-95-230-215-65.business.telecomitalia.it^
@@ -1361,6 +1368,7 @@
 ||razao.pt^
 ||rbxaimbot.com^
 ||rbxhub.pro^
+||rbxmulti.pro^
 ||rcf.co.mz^
 ||rconinatpon.lovable.app^
 ||rdm.91yunma.cn^
@@ -1464,6 +1472,7 @@
 ||smartpcfixer.com^
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
+||smthemebazar.com^
 ||soft.110route.com^
 ||soft.wsyhn.com^
 ||softbank126023203236.bbtec.net^
@@ -1596,6 +1605,7 @@
 ||trust-wallet-support.com^
 ||truvantamarnoxispulse.com^
 ||tunnel-activation.cc^
+||tunnel-gateway.cfd^
 ||tunnel-gateway.sbs^
 ||tunnel-latest.cc^
 ||tuzkohozamvar.net^

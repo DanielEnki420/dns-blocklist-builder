@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-09
 # Categories: 11
-# Domains: 2509
+# Domains: 2519
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -433,6 +433,7 @@
 1wvfp73huh.ufs.sh
 22lp1.784bcct.life
 26usdm.oss-cn-beijing.aliyuncs.com
+2glossy.com
 2goelectricity.cloud
 33across.com
 3byy0j.oss-cn-beijing.aliyuncs.com
@@ -661,6 +662,7 @@ antibotchecker.pro
 anubisclient.net
 anvil13.com
 apartsbook.pl
+apexfilehosting.xyz
 api.affiliations.site
 api.wipmania.net
 apolut.net
@@ -803,6 +805,7 @@ buysellads.com
 buzzonclick.com
 bvmatqnam.com.vn
 c.trkn.it
+c.tvbox2.org
 c2.hostcon.st
 c2.reg3ork.bond
 c3headlines.com
@@ -979,6 +982,7 @@ dd.feelkls.icu
 de.minghui.org
 de.rt.com
 deagroup-ks.com
+dek.rzdio.icu
 dekyrie-entry-gate.base44.app
 del.sou.pp.ua
 delivery-dhlswitzerland.web.app
@@ -1012,6 +1016,7 @@ dl.1003b.56a.com
 dl.2345.com
 dl.dzqzd.com
 dl.natgo.cn
+dl.systemflowtech.net
 dlairevoi.net
 dlied6.bytes.tcdnos.com
 dlied6.yz.tcdnos.com
@@ -1153,6 +1158,7 @@ faamwinstiek.net
 fable-shine.com
 fabric.io
 fakers.co.jp
+falsetry.com
 falundafa.org
 family-doehrer-racing-dp8eptutukkm.edgeone.dev
 farmutils.com
@@ -1328,6 +1334,7 @@ hobobot.net
 hockeyschtick.blogspot.com
 hollingsworthkelley.com
 homepageking.de
+hop.rzdio.icu
 horizonlauncher.net
 host-195-103-203-106.business.telecomitalia.it
 host-95-230-215-65.business.telecomitalia.it
@@ -1914,6 +1921,7 @@ rayjump.com
 razao.pt
 rbxaimbot.com
 rbxhub.pro
+rbxmulti.pro
 rcf.co.mz
 rclutz.com
 rconinatpon.lovable.app
@@ -2082,6 +2090,7 @@ smartpcfixer.com
 smilingdead.com
 smoulknhyztra.web.app
 smrtb.com
+smthemebazar.com
 socialspark.com
 soft.110route.com
 soft.wsyhn.com
@@ -2302,6 +2311,7 @@ truvantamarnoxispulse.com
 tsargrad.tv
 tsyndicate.com
 tunnel-activation.cc
+tunnel-gateway.cfd
 tunnel-gateway.sbs
 tunnel-latest.cc
 turn.com

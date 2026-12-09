@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-09
 ; Categories: 11
-; Domains: 2509
+; Domains: 2519
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796815636 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796830332 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -861,6 +861,8 @@ $TTL 3600
 *.22lp1.784bcct.life CNAME .
 26usdm.oss-cn-beijing.aliyuncs.com CNAME .
 *.26usdm.oss-cn-beijing.aliyuncs.com CNAME .
+2glossy.com CNAME .
+*.2glossy.com CNAME .
 2goelectricity.cloud CNAME .
 *.2goelectricity.cloud CNAME .
 33across.com CNAME .
@@ -1317,6 +1319,8 @@ anvil13.com CNAME .
 *.anvil13.com CNAME .
 apartsbook.pl CNAME .
 *.apartsbook.pl CNAME .
+apexfilehosting.xyz CNAME .
+*.apexfilehosting.xyz CNAME .
 api.affiliations.site CNAME .
 *.api.affiliations.site CNAME .
 api.wipmania.net CNAME .
@@ -1601,6 +1605,8 @@ bvmatqnam.com.vn CNAME .
 *.bvmatqnam.com.vn CNAME .
 c.trkn.it CNAME .
 *.c.trkn.it CNAME .
+c.tvbox2.org CNAME .
+*.c.tvbox2.org CNAME .
 c2.hostcon.st CNAME .
 *.c2.hostcon.st CNAME .
 c2.reg3ork.bond CNAME .
@@ -1953,6 +1959,8 @@ de.rt.com CNAME .
 *.de.rt.com CNAME .
 deagroup-ks.com CNAME .
 *.deagroup-ks.com CNAME .
+dek.rzdio.icu CNAME .
+*.dek.rzdio.icu CNAME .
 dekyrie-entry-gate.base44.app CNAME .
 *.dekyrie-entry-gate.base44.app CNAME .
 del.sou.pp.ua CNAME .
@@ -2019,6 +2027,8 @@ dl.dzqzd.com CNAME .
 *.dl.dzqzd.com CNAME .
 dl.natgo.cn CNAME .
 *.dl.natgo.cn CNAME .
+dl.systemflowtech.net CNAME .
+*.dl.systemflowtech.net CNAME .
 dlairevoi.net CNAME .
 *.dlairevoi.net CNAME .
 dlied6.bytes.tcdnos.com CNAME .
@@ -2301,6 +2311,8 @@ fabric.io CNAME .
 *.fabric.io CNAME .
 fakers.co.jp CNAME .
 *.fakers.co.jp CNAME .
+falsetry.com CNAME .
+*.falsetry.com CNAME .
 falundafa.org CNAME .
 *.falundafa.org CNAME .
 family-doehrer-racing-dp8eptutukkm.edgeone.dev CNAME .
@@ -2651,6 +2663,8 @@ hollingsworthkelley.com CNAME .
 *.hollingsworthkelley.com CNAME .
 homepageking.de CNAME .
 *.homepageking.de CNAME .
+hop.rzdio.icu CNAME .
+*.hop.rzdio.icu CNAME .
 horizonlauncher.net CNAME .
 *.horizonlauncher.net CNAME .
 host-195-103-203-106.business.telecomitalia.it CNAME .
@@ -3823,6 +3837,8 @@ rbxaimbot.com CNAME .
 *.rbxaimbot.com CNAME .
 rbxhub.pro CNAME .
 *.rbxhub.pro CNAME .
+rbxmulti.pro CNAME .
+*.rbxmulti.pro CNAME .
 rcf.co.mz CNAME .
 *.rcf.co.mz CNAME .
 rclutz.com CNAME .
@@ -4159,6 +4175,8 @@ smoulknhyztra.web.app CNAME .
 *.smoulknhyztra.web.app CNAME .
 smrtb.com CNAME .
 *.smrtb.com CNAME .
+smthemebazar.com CNAME .
+*.smthemebazar.com CNAME .
 socialspark.com CNAME .
 *.socialspark.com CNAME .
 soft.110route.com CNAME .
@@ -4599,6 +4617,8 @@ tsyndicate.com CNAME .
 *.tsyndicate.com CNAME .
 tunnel-activation.cc CNAME .
 *.tunnel-activation.cc CNAME .
+tunnel-gateway.cfd CNAME .
+*.tunnel-gateway.cfd CNAME .
 tunnel-gateway.sbs CNAME .
 *.tunnel-gateway.sbs CNAME .
 tunnel-latest.cc CNAME .
