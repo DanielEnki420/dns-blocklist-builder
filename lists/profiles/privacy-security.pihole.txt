@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-08
-# Domains: 2187
+# Generated: 2026-12-09
+# Domains: 2201
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -21,7 +21,6 @@
 00216165.id-000165489149.com
 003265981894265.com
 003280451008150.com
-004-psd2.my-granitnyrt.com
 0047cd6732994817bd3fe4e681358802.s3.eu-north-1.amazonaws.com
 00581.eu.cc
 008963466.weebly.com
@@ -67,7 +66,6 @@
 0348104801249801.lol
 035720.eu.cc
 037yfw.lookgoodathletics.com
-038-psd2.my-granitnyrt.com
 039456934.shop
 03avtd.weebly.com
 03fwbvcx.shop
@@ -222,7 +220,6 @@
 1002h9h.xyz
 100723.cfd
 100responsible.com
-100tyesy.vercel.app
 101.immrtl-hlpr.shop
 101.press2lo.shop
 101film.live
@@ -237,7 +234,6 @@
 104-200-25-98.cprapid.com
 104-237-130-180.cprapid.com
 104-237-141-143.cprapid.com
-104tyesy.vercel.app
 105419.cc
 109644coinbase.com
 109tyesy.vercel.app
@@ -248,6 +244,7 @@
 10slotthailand.com
 10thys5jkoo3.swjaxonfivs.xyz
 10vor10.net
+111-dpglumwno1bn.edgeone.dev
 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
 112932932398721112.lol
 1130867761-doradztwo.storage.googleapis.com
@@ -605,6 +602,8 @@ allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
 allegro.pl-oferta-lokalna54351364.live
+allegro.pl-oferta729122.sbs
+allegro.pl-oferta90230982390.cfd
 allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
 allegro.rezerwacja281049.pl
@@ -620,7 +619,6 @@ allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.letnie-okazje97432761.cyou
 allegrolokalnie.lokalna-ofeta56438769712.shop
-allegrolokalnie.lokalna-ofeta9120.sbs
 allegrolokalnie.oferta-21147874.cfd
 allegrolokalnie.oferta0409394245332.cfd
 allegrolokalnie.oferta109238129038.cfd
@@ -660,6 +658,7 @@ apricotquaycorner.shop
 apsalar.com
 aptabase.com
 aqianniao.com
+arabedisfo.store
 ardguisser.com
 aregicide.com
 areyouready.co.za
@@ -985,7 +984,6 @@ download2.huduntech.com
 dpd.jstctcl.com
 dpdlocali-njw.bond
 draft-loop.com
-dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 dreamwatchevent.com
 drgenov.com
 driverupdate.net
@@ -1027,6 +1025,7 @@ enhancementsalmond.diplom-web.com
 enovira.shop
 epanpano.com
 epeirenbai.online
+epigaenlis.store
 ern-register.de
 ern-system.de
 erne.co
@@ -1058,6 +1057,7 @@ faamwinstiek.net
 fable-shine.com
 fabric.io
 fakers.co.jp
+family-doehrer-racing-dp8eptutukkm.edgeone.dev
 farmutils.com
 fcitantibot.pro
 fd.v2downf.shop
@@ -1114,6 +1114,7 @@ formularz-weryfikacji.top
 forspeed.onlinedown.net
 forterichvere-fr.com
 fortezcapitoriaai.digital
+fortirendovanz.pro
 frame-kite.com
 frame97.com
 freepay.com
@@ -1125,6 +1126,7 @@ fudgegenie.com
 fukt.link
 fullstacknir.com
 functionalfeather.com
+fundpilotaianalisis.pro
 furniavelo.com
 furniupliving.com
 fusionquest.com
@@ -1276,6 +1278,8 @@ ircftp.net
 ironcredmere.org
 irresasnor.store
 isiore.com.co
+isostradio.store
+issuamusco.store
 itap-academic.org
 itco.pe
 itop.cz
@@ -1413,7 +1417,6 @@ maltorexiovalux.shop
 malupieng.com.br
 mamabearcoffee.com
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
-managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 mandarin.net.au
 maple30.com
 marketingsolutions.yahoo.com
@@ -1510,6 +1513,7 @@ nkrnl.cfd
 nobrefortunivo.com
 noithaticon.vn
 nomos-finorix.net
+nonexspenz.store
 norvenvault.live
 nosohhighl.store
 nossl.segfault.net
@@ -1534,10 +1538,12 @@ okhan.net
 oknoplastik.sk
 old.bullydog.com
 old.umcl.us
+oldgatetattoo.mom
 olx-82725800.gp47.com
 olx.53498893423.xyz
 olx.dk-fk8128gc.sbs
 olx.o30304031.sbs
+olx.ogloszenie24-89683926268.cfd
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
 olx.pi-off858158512.lat
@@ -1761,7 +1767,6 @@ saf-oil.ru
 safe-lkgdc.top
 safeifm.com
 safewatertech.com
-safeworkplacewebsite.pages.dev
 sail71.com
 sail91.com
 sale1.astuysep.shop
@@ -1807,6 +1812,7 @@ sextracker.com
 sg123.net
 sgeseducation.com
 sgivertise.xyz
+sgraturedi.casa
 sharethrough.com
 sharpinsightd.top
 shipminttracking.net
@@ -1926,7 +1932,6 @@ switchhubapp.net
 synergyconsulting.us
 t.appsflyer.com
 t.pubmatic.com
-t8hair2.hair
 tabak.hr
 taboola.com
 tacticalabsx.shop
@@ -1981,7 +1986,6 @@ tiacreation.club
 tm-women.ca
 tmcksa.com
 todenk.com.cn
-toolseo-dpx238fmrult.edgeone.dev
 toolshare.com.tr
 top.mail.ru
 top8onlinegame.com
@@ -1989,6 +1993,7 @@ toplistcity.com
 topperformancetc.info
 totallybrazenmassage.com
 touesquestiondossier.web.app
+tourvaloria.store
 tpp.om-stock.com
 track.mailerlite.com
 tracking.markethero.io
@@ -2003,11 +2008,13 @@ trafficstrategies.com
 trafficz.com
 trail-99.com
 traleinds.com
+transakcja-eu-101358.sbs
 translones.cyou
 transparenciacanaa.com.br
 trek40.com
 trendcounter.com
 trendyolinc.com
+trenqorforge.shop
 treuzinsorplatform.com
 trevlico.cyou
 trialfire.com
@@ -2077,6 +2084,7 @@ verif.notiificationrep.com
 veritasorb.digital
 verticalmass.com
 veryboys.com
+verzuverge.cyou
 vexonmods.shop
 vgtwlrlx.shop
 vidoomy.com
@@ -2117,6 +2125,8 @@ wegrowcoaching.com
 wehrbedarf.de
 wehrvergabe.de
 weps.org
+wert-vision-gpt.click
+weryf-x629n.eu.cc
 wickedreports.com
 wicreset.online
 wicresetconnect.com
@@ -2133,6 +2143,7 @@ wintweakers.com
 wittchensklep-pl.shop
 wittenhorst.eu
 wolphone.net
+wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev
 worldpulseiq.pro
 worldrealize.com
 wqrn59d.com
@@ -2140,6 +2151,7 @@ wurstclient.org
 www-banner.chat.ru
 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 www-featherwallet.org
+www.885399.cc
 www.bosepolska.pl
 www.brt-nau.eu.cc
 www.ershoujian.com
@@ -2147,6 +2159,7 @@ www.hekrondal.sbs
 www.myproteinpolska.pl
 www.ope-143109.pro
 www.pasaz.shop
+www.stussy-polska.pl
 www.tanasi.shop
 wwxhajudjgwjklckvzgs3.web.app
 x-com.help
@@ -2162,6 +2175,7 @@ xiti.com
 xn--albilet-b9a.pl-oferta57423598.shop
 xn--on3b15m2lco2u.com
 xn--yh4bx88a.com
+xoveniq.org
 xpu.samsungelectronics.com
 xshop.com.tr
 xtendmedia.com
@@ -2175,7 +2189,6 @@ yektamehr.com
 yieldads.com
 yieldmo.com
 yifayiapp.oss-cn-hongkong.aliyuncs.com
-ykas.org
 ymbbbklz4w24ikhj.public.blob.vercel-storage.com
 youradexchange.com
 youreonlymassive.com
@@ -2192,6 +2205,7 @@ zenquri.pro
 zhbmusical.com
 zhigao5191.com
 zhikey.com
+zinnianame.com
 zlatnariznavana.net
 zuawjtuceszhrdvkgsrd.supabase.co
 zvirugdoko-austria.sbs

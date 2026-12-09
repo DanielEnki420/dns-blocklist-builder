@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-08
-# Domains: 2187
+# Generated: 2026-12-09
+# Domains: 2201
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -21,7 +21,6 @@
 0.0.0.0 00216165.id-000165489149.com
 0.0.0.0 003265981894265.com
 0.0.0.0 003280451008150.com
-0.0.0.0 004-psd2.my-granitnyrt.com
 0.0.0.0 0047cd6732994817bd3fe4e681358802.s3.eu-north-1.amazonaws.com
 0.0.0.0 00581.eu.cc
 0.0.0.0 008963466.weebly.com
@@ -67,7 +66,6 @@
 0.0.0.0 0348104801249801.lol
 0.0.0.0 035720.eu.cc
 0.0.0.0 037yfw.lookgoodathletics.com
-0.0.0.0 038-psd2.my-granitnyrt.com
 0.0.0.0 039456934.shop
 0.0.0.0 03avtd.weebly.com
 0.0.0.0 03fwbvcx.shop
@@ -222,7 +220,6 @@
 0.0.0.0 1002h9h.xyz
 0.0.0.0 100723.cfd
 0.0.0.0 100responsible.com
-0.0.0.0 100tyesy.vercel.app
 0.0.0.0 101.immrtl-hlpr.shop
 0.0.0.0 101.press2lo.shop
 0.0.0.0 101film.live
@@ -237,7 +234,6 @@
 0.0.0.0 104-200-25-98.cprapid.com
 0.0.0.0 104-237-130-180.cprapid.com
 0.0.0.0 104-237-141-143.cprapid.com
-0.0.0.0 104tyesy.vercel.app
 0.0.0.0 105419.cc
 0.0.0.0 109644coinbase.com
 0.0.0.0 109tyesy.vercel.app
@@ -248,6 +244,7 @@
 0.0.0.0 10slotthailand.com
 0.0.0.0 10thys5jkoo3.swjaxonfivs.xyz
 0.0.0.0 10vor10.net
+0.0.0.0 111-dpglumwno1bn.edgeone.dev
 0.0.0.0 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
 0.0.0.0 112932932398721112.lol
 0.0.0.0 1130867761-doradztwo.storage.googleapis.com
@@ -605,6 +602,8 @@
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
+0.0.0.0 allegro.pl-oferta729122.sbs
+0.0.0.0 allegro.pl-oferta90230982390.cfd
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
 0.0.0.0 allegro.rezerwacja281049.pl
@@ -620,7 +619,6 @@
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
 0.0.0.0 allegrolokalnie.lokalna-ofeta56438769712.shop
-0.0.0.0 allegrolokalnie.lokalna-ofeta9120.sbs
 0.0.0.0 allegrolokalnie.oferta-21147874.cfd
 0.0.0.0 allegrolokalnie.oferta0409394245332.cfd
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
@@ -660,6 +658,7 @@
 0.0.0.0 apsalar.com
 0.0.0.0 aptabase.com
 0.0.0.0 aqianniao.com
+0.0.0.0 arabedisfo.store
 0.0.0.0 ardguisser.com
 0.0.0.0 aregicide.com
 0.0.0.0 areyouready.co.za
@@ -985,7 +984,6 @@
 0.0.0.0 dpd.jstctcl.com
 0.0.0.0 dpdlocali-njw.bond
 0.0.0.0 draft-loop.com
-0.0.0.0 dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
 0.0.0.0 driverupdate.net
@@ -1027,6 +1025,7 @@
 0.0.0.0 enovira.shop
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
+0.0.0.0 epigaenlis.store
 0.0.0.0 ern-register.de
 0.0.0.0 ern-system.de
 0.0.0.0 erne.co
@@ -1058,6 +1057,7 @@
 0.0.0.0 fable-shine.com
 0.0.0.0 fabric.io
 0.0.0.0 fakers.co.jp
+0.0.0.0 family-doehrer-racing-dp8eptutukkm.edgeone.dev
 0.0.0.0 farmutils.com
 0.0.0.0 fcitantibot.pro
 0.0.0.0 fd.v2downf.shop
@@ -1114,6 +1114,7 @@
 0.0.0.0 forspeed.onlinedown.net
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
+0.0.0.0 fortirendovanz.pro
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 freepay.com
@@ -1125,6 +1126,7 @@
 0.0.0.0 fukt.link
 0.0.0.0 fullstacknir.com
 0.0.0.0 functionalfeather.com
+0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 fusionquest.com
@@ -1276,6 +1278,8 @@
 0.0.0.0 ironcredmere.org
 0.0.0.0 irresasnor.store
 0.0.0.0 isiore.com.co
+0.0.0.0 isostradio.store
+0.0.0.0 issuamusco.store
 0.0.0.0 itap-academic.org
 0.0.0.0 itco.pe
 0.0.0.0 itop.cz
@@ -1413,7 +1417,6 @@
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
-0.0.0.0 managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev
 0.0.0.0 mandarin.net.au
 0.0.0.0 maple30.com
 0.0.0.0 marketingsolutions.yahoo.com
@@ -1510,6 +1513,7 @@
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
 0.0.0.0 nomos-finorix.net
+0.0.0.0 nonexspenz.store
 0.0.0.0 norvenvault.live
 0.0.0.0 nosohhighl.store
 0.0.0.0 nossl.segfault.net
@@ -1534,10 +1538,12 @@
 0.0.0.0 oknoplastik.sk
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
+0.0.0.0 oldgatetattoo.mom
 0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.53498893423.xyz
 0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.o30304031.sbs
+0.0.0.0 olx.ogloszenie24-89683926268.cfd
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-off858158512.lat
@@ -1761,7 +1767,6 @@
 0.0.0.0 safe-lkgdc.top
 0.0.0.0 safeifm.com
 0.0.0.0 safewatertech.com
-0.0.0.0 safeworkplacewebsite.pages.dev
 0.0.0.0 sail71.com
 0.0.0.0 sail91.com
 0.0.0.0 sale1.astuysep.shop
@@ -1807,6 +1812,7 @@
 0.0.0.0 sg123.net
 0.0.0.0 sgeseducation.com
 0.0.0.0 sgivertise.xyz
+0.0.0.0 sgraturedi.casa
 0.0.0.0 sharethrough.com
 0.0.0.0 sharpinsightd.top
 0.0.0.0 shipminttracking.net
@@ -1926,7 +1932,6 @@
 0.0.0.0 synergyconsulting.us
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.pubmatic.com
-0.0.0.0 t8hair2.hair
 0.0.0.0 tabak.hr
 0.0.0.0 taboola.com
 0.0.0.0 tacticalabsx.shop
@@ -1981,7 +1986,6 @@
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
 0.0.0.0 todenk.com.cn
-0.0.0.0 toolseo-dpx238fmrult.edgeone.dev
 0.0.0.0 toolshare.com.tr
 0.0.0.0 top.mail.ru
 0.0.0.0 top8onlinegame.com
@@ -1989,6 +1993,7 @@
 0.0.0.0 topperformancetc.info
 0.0.0.0 totallybrazenmassage.com
 0.0.0.0 touesquestiondossier.web.app
+0.0.0.0 tourvaloria.store
 0.0.0.0 tpp.om-stock.com
 0.0.0.0 track.mailerlite.com
 0.0.0.0 tracking.markethero.io
@@ -2003,11 +2008,13 @@
 0.0.0.0 trafficz.com
 0.0.0.0 trail-99.com
 0.0.0.0 traleinds.com
+0.0.0.0 transakcja-eu-101358.sbs
 0.0.0.0 translones.cyou
 0.0.0.0 transparenciacanaa.com.br
 0.0.0.0 trek40.com
 0.0.0.0 trendcounter.com
 0.0.0.0 trendyolinc.com
+0.0.0.0 trenqorforge.shop
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
 0.0.0.0 trialfire.com
@@ -2077,6 +2084,7 @@
 0.0.0.0 veritasorb.digital
 0.0.0.0 verticalmass.com
 0.0.0.0 veryboys.com
+0.0.0.0 verzuverge.cyou
 0.0.0.0 vexonmods.shop
 0.0.0.0 vgtwlrlx.shop
 0.0.0.0 vidoomy.com
@@ -2117,6 +2125,8 @@
 0.0.0.0 wehrbedarf.de
 0.0.0.0 wehrvergabe.de
 0.0.0.0 weps.org
+0.0.0.0 wert-vision-gpt.click
+0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 wickedreports.com
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
@@ -2133,6 +2143,7 @@
 0.0.0.0 wittchensklep-pl.shop
 0.0.0.0 wittenhorst.eu
 0.0.0.0 wolphone.net
+0.0.0.0 wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev
 0.0.0.0 worldpulseiq.pro
 0.0.0.0 worldrealize.com
 0.0.0.0 wqrn59d.com
@@ -2140,6 +2151,7 @@
 0.0.0.0 www-banner.chat.ru
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 0.0.0.0 www-featherwallet.org
+0.0.0.0 www.885399.cc
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.ershoujian.com
@@ -2147,6 +2159,7 @@
 0.0.0.0 www.myproteinpolska.pl
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
+0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.tanasi.shop
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 x-com.help
@@ -2162,6 +2175,7 @@
 0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop
 0.0.0.0 xn--on3b15m2lco2u.com
 0.0.0.0 xn--yh4bx88a.com
+0.0.0.0 xoveniq.org
 0.0.0.0 xpu.samsungelectronics.com
 0.0.0.0 xshop.com.tr
 0.0.0.0 xtendmedia.com
@@ -2175,7 +2189,6 @@
 0.0.0.0 yieldads.com
 0.0.0.0 yieldmo.com
 0.0.0.0 yifayiapp.oss-cn-hongkong.aliyuncs.com
-0.0.0.0 ykas.org
 0.0.0.0 ymbbbklz4w24ikhj.public.blob.vercel-storage.com
 0.0.0.0 youradexchange.com
 0.0.0.0 youreonlymassive.com
@@ -2192,6 +2205,7 @@
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhigao5191.com
 0.0.0.0 zhikey.com
+0.0.0.0 zinnianame.com
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
 0.0.0.0 zvirugdoko-austria.sbs

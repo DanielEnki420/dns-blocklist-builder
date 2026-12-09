@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-08
-# Domains: 1035
+# Generated: 2026-12-09
+# Domains: 1049
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -20,7 +20,6 @@
 ||00216165.id-000165489149.com^
 ||003265981894265.com^
 ||003280451008150.com^
-||004-psd2.my-granitnyrt.com^
 ||0047cd6732994817bd3fe4e681358802.s3.eu-north-1.amazonaws.com^
 ||00581.eu.cc^
 ||008963466.weebly.com^
@@ -66,7 +65,6 @@
 ||0348104801249801.lol^
 ||035720.eu.cc^
 ||037yfw.lookgoodathletics.com^
-||038-psd2.my-granitnyrt.com^
 ||039456934.shop^
 ||03avtd.weebly.com^
 ||03fwbvcx.shop^
@@ -221,7 +219,6 @@
 ||1002h9h.xyz^
 ||100723.cfd^
 ||100responsible.com^
-||100tyesy.vercel.app^
 ||101.immrtl-hlpr.shop^
 ||101.press2lo.shop^
 ||101film.live^
@@ -236,7 +233,6 @@
 ||104-200-25-98.cprapid.com^
 ||104-237-130-180.cprapid.com^
 ||104-237-141-143.cprapid.com^
-||104tyesy.vercel.app^
 ||105419.cc^
 ||109644coinbase.com^
 ||109tyesy.vercel.app^
@@ -247,6 +243,7 @@
 ||10slotthailand.com^
 ||10thys5jkoo3.swjaxonfivs.xyz^
 ||10vor10.net^
+||111-dpglumwno1bn.edgeone.dev^
 ||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
 ||112932932398721112.lol^
 ||1130867761-doradztwo.storage.googleapis.com^
@@ -484,6 +481,8 @@
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
+||allegro.pl-oferta729122.sbs^
+||allegro.pl-oferta90230982390.cfd^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
 ||allegro.rezerwacja281049.pl^
@@ -498,7 +497,6 @@
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
 ||allegrolokalnie.lokalna-ofeta56438769712.shop^
-||allegrolokalnie.lokalna-ofeta9120.sbs^
 ||allegrolokalnie.oferta-21147874.cfd^
 ||allegrolokalnie.oferta0409394245332.cfd^
 ||allegrolokalnie.oferta109238129038.cfd^
@@ -517,6 +515,7 @@
 ||anglesmachine.coldcodesoftware.com^
 ||apartsbook.pl^
 ||apricotquaycorner.shop^
+||arabedisfo.store^
 ||aregicide.com^
 ||as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -603,7 +602,6 @@
 ||doriomavuel.info^
 ||dpd.jstctcl.com^
 ||dpdlocali-njw.bond^
-||dreadful-harlequin-cyozbwhl-dpr8i2bytrv5.edgeone.dev^
 ||drpbxlgn92q.alert-notifications.app^
 ||drshare.online^
 ||du-pa-co-online.weebly.com^
@@ -622,6 +620,7 @@
 ||enhancementsalmond.diplom-web.com^
 ||enovira.shop^
 ||epeirenbai.online^
+||epigaenlis.store^
 ||estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev^
 ||ethamg26system-com.pages.dev^
 ||eurosystem.tech^
@@ -635,6 +634,7 @@
 ||ezi-koapteka.pl^
 ||f8.binance-web.com^
 ||faamwinstiek.net^
+||family-doehrer-racing-dp8eptutukkm.edgeone.dev^
 ||fd1c90.lovessparkle.com^
 ||ferveurplacoire.net^
 ||finance95-dolores22.sbs^
@@ -660,8 +660,10 @@
 ||formularz-weryfikacji.top^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
+||fortirendovanz.pro^
 ||friumectam.lovable.app^
 ||frvncou.web.app^
+||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
 ||gabinetlexis.pl^
@@ -703,6 +705,8 @@
 ||io-simplswep-apps.wixstudio.com^
 ||ironcredmere.org^
 ||irresasnor.store^
+||isostradio.store^
+||issuamusco.store^
 ||itap-academic.org^
 ||itrjn.beauty^
 ||ivanhoemines-engine.com^
@@ -751,7 +755,6 @@
 ||malceramika.mom^
 ||maltorexiovalux.shop^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
-||managing-cyan-n60ltl73-dpbfv0k350og.edgeone.dev^
 ||mebledfgesign.shop^
 ||medicine-archive.pl^
 ||meligimpel.cyou^
@@ -779,6 +782,7 @@
 ||nj-vanwardheater.com^
 ||nobrefortunivo.com^
 ||nomos-finorix.net^
+||nonexspenz.store^
 ||norvenvault.live^
 ||nosohhighl.store^
 ||notoires-fr.com^
@@ -788,10 +792,12 @@
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||oferta94281.cfd^
+||oldgatetattoo.mom^
 ||olx-82725800.gp47.com^
 ||olx.53498893423.xyz^
 ||olx.dk-fk8128gc.sbs^
 ||olx.o30304031.sbs^
+||olx.ogloszenie24-89683926268.cfd^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
 ||olx.pi-off858158512.lat^
@@ -889,7 +895,6 @@
 ||rovemarketing-de.com^
 ||ruvnari.cc^
 ||safe-lkgdc.top^
-||safeworkplacewebsite.pages.dev^
 ||sale1.astuysep.shop^
 ||salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev^
 ||sanitatesse.com^
@@ -900,6 +905,7 @@
 ||sensacijapolsk.site^
 ||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
+||sgraturedi.casa^
 ||sharpinsightd.top^
 ||sikkerthjem.batteribevis.no^
 ||silvermapleunion.digital^
@@ -930,7 +936,6 @@
 ||swattlucre.cyou^
 ||switchhubapp.click^
 ||switchhubapp.net^
-||t8hair2.hair^
 ||tacticalabsx.shop^
 ||tapruno.shop^
 ||tatto-travel.com^
@@ -956,15 +961,17 @@
 ||the-news-spy.com^
 ||thegeldronaiupdates.org^
 ||thrivecapitalbase.com^
-||toolseo-dpx238fmrult.edgeone.dev^
 ||topperformancetc.info^
 ||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
+||tourvaloria.store^
 ||tradegpt-es.live^
 ||tradova.live^
 ||traleinds.com^
+||transakcja-eu-101358.sbs^
 ||translones.cyou^
 ||trendyolinc.com^
+||trenqorforge.shop^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||truly3-quos16.cfd^
@@ -995,6 +1002,7 @@
 ||ventueremi.cyou^
 ||verif.notiificationrep.com^
 ||veritasorb.digital^
+||verzuverge.cyou^
 ||vgtwlrlx.shop^
 ||vigierendoire.com^
 ||vinted.120029hdf.xyz^
@@ -1013,10 +1021,14 @@
 ||warsawexpo.smarttechempower.de^
 ||webmagnetmarketing.com^
 ||weps.org^
+||wert-vision-gpt.click^
+||weryf-x629n.eu.cc^
 ||windthistle.glazepro.info^
 ||wittchensklep-pl.shop^
 ||wolphone.net^
+||wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev^
 ||worldpulseiq.pro^
+||www.885399.cc^
 ||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
 ||www.ershoujian.com^
@@ -1024,21 +1036,23 @@
 ||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
+||www.stussy-polska.pl^
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||x-com.help^
 ||x4v9nb.lat^
 ||xfmobile-mail.weebly.com^
 ||xn--albilet-b9a.pl-oferta57423598.shop^
+||xoveniq.org^
 ||xuvrel.click^
 ||yahoostorage.weebly.com^
 ||yarnawharf.digital^
-||ykas.org^
 ||ysemtntwu.top^
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zenitkapitheim.net^
 ||zenquri.pro^
 ||zhbmusical.com^
+||zinnianame.com^
 ||zlatnariznavana.net^
 ||zvirugdoko-austria.sbs^
