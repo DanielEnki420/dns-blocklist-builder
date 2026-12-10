@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-10
-# Domains: 2230
+# Domains: 2245
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -743,6 +743,7 @@
 ||blankeyeo.com^
 ||blessdayservices.org^
 ||blingbucks.com^
+||blinuxshell.ir^
 ||blis.com^
 ||blockhcair.github.io^
 ||blockxtechnologies.online^
@@ -1224,6 +1225,7 @@
 ||homepageking.de^
 ||hop.rzdio.icu^
 ||horizonlauncher.net^
+||horno-rafelet.es^
 ||host-195-103-203-106.business.telecomitalia.it^
 ||host-95-230-215-65.business.telecomitalia.it^
 ||host-95-255-114-11.business.telecomitalia.it^
@@ -1242,6 +1244,7 @@
 ||humaneanimalpartner.screenconnect.com^
 ||hyperbanner.net^
 ||hypertracker.com^
+||i.niom99.top^
 ||iad.anm.co.uk^
 ||iadnet.com^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
@@ -1399,6 +1402,7 @@
 ||lnp05tpo15ka-yavi8.nc9pel.sbs^
 ||local-update.com^
 ||logromandatoro.com^
+||lol.businesstour.net^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
 ||longshotrecomp.com^
@@ -1576,9 +1580,11 @@
 ||olx.smar3465.shop^
 ||olx.zakupy-ioo24hc.top^
 ||omaegat.com^
+||omnirbx.cc^
 ||onegg.site^
 ||onestat.com^
 ||onfiltre.com.tr^
+||onmobile.co.za^
 ||open.oneplus.net^
 ||openprojecto.store^
 ||openx.net^
@@ -1721,6 +1727,8 @@
 ||quill-95.com^
 ||quillchant14.com^
 ||qvantaro-digital.pages.dev^
+||qwe.santa-clara-1.storage.gcore.dev^
+||qwer.santa-clara-1.storage.gcore.dev^
 ||qwyg9j.gans-law.com^
 ||ralimo.shop^
 ||ramiadison.cyou^
@@ -1736,7 +1744,10 @@
 ||razao.pt^
 ||rbxaimbot.com^
 ||rbxhub.pro^
+||rbxmulti.live^
 ||rbxmulti.pro^
+||rbxnexus.me^
+||rbxtool.me^
 ||rcf.co.mz^
 ||rconinatpon.lovable.app^
 ||rdm.91yunma.cn^
@@ -1763,6 +1774,7 @@
 ||rightstats.com^
 ||ritualsonline.shop^
 ||rlcdn.com^
+||ro-shade.top^
 ||robertrowe.com^
 ||roblox-executor.net^
 ||roblox-executr.com^
@@ -1836,11 +1848,13 @@
 ||sgeseducation.com^
 ||sgivertise.xyz^
 ||sgraturedi.casa^
+||shaderzone.org^
 ||sharethrough.com^
 ||sharpinsightd.top^
 ||shipminttracking.net^
 ||shqdown.ggzuhao.com^
 ||shrillspoon.com^
+||shwe5.com^
 ||siedle-balkan.com^
 ||sikkerthjem.batteribevis.no^
 ||silver-hubdachwohnwagen.de^
@@ -1883,6 +1897,7 @@
 ||solvavermburg.shop^
 ||soniamart.com^
 ||sonobi.com^
+||sooyun-hongkong.com.cn^
 ||sooyun-yun.com.cn^
 ||sorvelutic-nl.live^
 ||sourcemirrors.org^

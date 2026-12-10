@@ -4,12 +4,12 @@
 ; Categories: malware, phishing, tracking
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-10
-; Domains: 2230
+; Domains: 2245
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796871898 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796923197 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -1481,6 +1481,8 @@ blessdayservices.org CNAME .
 *.blessdayservices.org CNAME .
 blingbucks.com CNAME .
 *.blingbucks.com CNAME .
+blinuxshell.ir CNAME .
+*.blinuxshell.ir CNAME .
 blis.com CNAME .
 *.blis.com CNAME .
 blockhcair.github.io CNAME .
@@ -2443,6 +2445,8 @@ hop.rzdio.icu CNAME .
 *.hop.rzdio.icu CNAME .
 horizonlauncher.net CNAME .
 *.horizonlauncher.net CNAME .
+horno-rafelet.es CNAME .
+*.horno-rafelet.es CNAME .
 host-195-103-203-106.business.telecomitalia.it CNAME .
 *.host-195-103-203-106.business.telecomitalia.it CNAME .
 host-95-230-215-65.business.telecomitalia.it CNAME .
@@ -2479,6 +2483,8 @@ hyperbanner.net CNAME .
 *.hyperbanner.net CNAME .
 hypertracker.com CNAME .
 *.hypertracker.com CNAME .
+i.niom99.top CNAME .
+*.i.niom99.top CNAME .
 iad.anm.co.uk CNAME .
 *.iad.anm.co.uk CNAME .
 iadnet.com CNAME .
@@ -2793,6 +2799,8 @@ local-update.com CNAME .
 *.local-update.com CNAME .
 logromandatoro.com CNAME .
 *.logromandatoro.com CNAME .
+lol.businesstour.net CNAME .
+*.lol.businesstour.net CNAME .
 lomejordesalamanca.es CNAME .
 *.lomejordesalamanca.es CNAME .
 londonairportstransfer.co.uk CNAME .
@@ -3147,12 +3155,16 @@ olx.zakupy-ioo24hc.top CNAME .
 *.olx.zakupy-ioo24hc.top CNAME .
 omaegat.com CNAME .
 *.omaegat.com CNAME .
+omnirbx.cc CNAME .
+*.omnirbx.cc CNAME .
 onegg.site CNAME .
 *.onegg.site CNAME .
 onestat.com CNAME .
 *.onestat.com CNAME .
 onfiltre.com.tr CNAME .
 *.onfiltre.com.tr CNAME .
+onmobile.co.za CNAME .
+*.onmobile.co.za CNAME .
 open.oneplus.net CNAME .
 *.open.oneplus.net CNAME .
 openprojecto.store CNAME .
@@ -3437,6 +3449,10 @@ quillchant14.com CNAME .
 *.quillchant14.com CNAME .
 qvantaro-digital.pages.dev CNAME .
 *.qvantaro-digital.pages.dev CNAME .
+qwe.santa-clara-1.storage.gcore.dev CNAME .
+*.qwe.santa-clara-1.storage.gcore.dev CNAME .
+qwer.santa-clara-1.storage.gcore.dev CNAME .
+*.qwer.santa-clara-1.storage.gcore.dev CNAME .
 qwyg9j.gans-law.com CNAME .
 *.qwyg9j.gans-law.com CNAME .
 ralimo.shop CNAME .
@@ -3467,8 +3483,14 @@ rbxaimbot.com CNAME .
 *.rbxaimbot.com CNAME .
 rbxhub.pro CNAME .
 *.rbxhub.pro CNAME .
+rbxmulti.live CNAME .
+*.rbxmulti.live CNAME .
 rbxmulti.pro CNAME .
 *.rbxmulti.pro CNAME .
+rbxnexus.me CNAME .
+*.rbxnexus.me CNAME .
+rbxtool.me CNAME .
+*.rbxtool.me CNAME .
 rcf.co.mz CNAME .
 *.rcf.co.mz CNAME .
 rconinatpon.lovable.app CNAME .
@@ -3521,6 +3543,8 @@ ritualsonline.shop CNAME .
 *.ritualsonline.shop CNAME .
 rlcdn.com CNAME .
 *.rlcdn.com CNAME .
+ro-shade.top CNAME .
+*.ro-shade.top CNAME .
 robertrowe.com CNAME .
 *.robertrowe.com CNAME .
 roblox-executor.net CNAME .
@@ -3667,6 +3691,8 @@ sgivertise.xyz CNAME .
 *.sgivertise.xyz CNAME .
 sgraturedi.casa CNAME .
 *.sgraturedi.casa CNAME .
+shaderzone.org CNAME .
+*.shaderzone.org CNAME .
 sharethrough.com CNAME .
 *.sharethrough.com CNAME .
 sharpinsightd.top CNAME .
@@ -3677,6 +3703,8 @@ shqdown.ggzuhao.com CNAME .
 *.shqdown.ggzuhao.com CNAME .
 shrillspoon.com CNAME .
 *.shrillspoon.com CNAME .
+shwe5.com CNAME .
+*.shwe5.com CNAME .
 siedle-balkan.com CNAME .
 *.siedle-balkan.com CNAME .
 sikkerthjem.batteribevis.no CNAME .
@@ -3761,6 +3789,8 @@ soniamart.com CNAME .
 *.soniamart.com CNAME .
 sonobi.com CNAME .
 *.sonobi.com CNAME .
+sooyun-hongkong.com.cn CNAME .
+*.sooyun-hongkong.com.cn CNAME .
 sooyun-yun.com.cn CNAME .
 *.sooyun-yun.com.cn CNAME .
 sorvelutic-nl.live CNAME .

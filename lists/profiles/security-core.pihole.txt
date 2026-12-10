@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-10
-# Domains: 1769
+# Domains: 1784
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -617,6 +617,7 @@ bitmaxair9solution.shop
 bkktech-thai.com
 blankeyeo.com
 blessdayservices.org
+blinuxshell.ir
 blockhcair.github.io
 blockxtechnologies.online
 blogs.sokun.jp
@@ -987,6 +988,7 @@ hobobot.net
 hollingsworthkelley.com
 hop.rzdio.icu
 horizonlauncher.net
+horno-rafelet.es
 host-195-103-203-106.business.telecomitalia.it
 host-95-230-215-65.business.telecomitalia.it
 host-95-255-114-11.business.telecomitalia.it
@@ -1000,6 +1002,7 @@ hseda.com
 hskstrading.com
 htdentshop.com
 humaneanimalpartner.screenconnect.com
+i.niom99.top
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 icloudvsmapalocaliza.click
 icoffeecloud.com
@@ -1119,6 +1122,7 @@ livinginpurpose.co.za
 lnp05tpo15ka-yavi8.nc9pel.sbs
 local-update.com
 logromandatoro.com
+lol.businesstour.net
 lomejordesalamanca.es
 londonairportstransfer.co.uk
 longshotrecomp.com
@@ -1261,7 +1265,9 @@ olx.pt-zapakowane83641.cyou
 olx.smar3465.shop
 olx.zakupy-ioo24hc.top
 omaegat.com
+omnirbx.cc
 onfiltre.com.tr
+onmobile.co.za
 openprojecto.store
 orbistack.site
 orbyloop.site
@@ -1373,6 +1379,8 @@ quickrun31.cc
 quill-95.com
 quillchant14.com
 qvantaro-digital.pages.dev
+qwe.santa-clara-1.storage.gcore.dev
+qwer.santa-clara-1.storage.gcore.dev
 qwyg9j.gans-law.com
 ralimo.shop
 ramiadison.cyou
@@ -1384,7 +1392,10 @@ rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 razao.pt
 rbxaimbot.com
 rbxhub.pro
+rbxmulti.live
 rbxmulti.pro
+rbxnexus.me
+rbxtool.me
 rcf.co.mz
 rconinatpon.lovable.app
 rdm.91yunma.cn
@@ -1404,6 +1415,7 @@ riadarfin-dpv9rk3ezc36.edgeone.dev
 riderspin.com
 ridgevaultex.space
 ritualsonline.shop
+ro-shade.top
 robertrowe.com
 roblox-executor.net
 roblox-executr.com
@@ -1460,9 +1472,11 @@ sg123.net
 sgeseducation.com
 sgivertise.xyz
 sgraturedi.casa
+shaderzone.org
 sharpinsightd.top
 shipminttracking.net
 shqdown.ggzuhao.com
+shwe5.com
 siedle-balkan.com
 sikkerthjem.batteribevis.no
 silver-hubdachwohnwagen.de
@@ -1498,6 +1512,7 @@ solidariteitwelvaart.net
 solucita-ya.lovable.app
 solvavermburg.shop
 soniamart.com
+sooyun-hongkong.com.cn
 sooyun-yun.com.cn
 sorvelutic-nl.live
 sourcemirrors.org

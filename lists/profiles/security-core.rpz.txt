@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-10
-; Domains: 1769
+; Domains: 1784
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796871898 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1796923197 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -1229,6 +1229,8 @@ blankeyeo.com CNAME .
 *.blankeyeo.com CNAME .
 blessdayservices.org CNAME .
 *.blessdayservices.org CNAME .
+blinuxshell.ir CNAME .
+*.blinuxshell.ir CNAME .
 blockhcair.github.io CNAME .
 *.blockhcair.github.io CNAME .
 blockxtechnologies.online CNAME .
@@ -1969,6 +1971,8 @@ hop.rzdio.icu CNAME .
 *.hop.rzdio.icu CNAME .
 horizonlauncher.net CNAME .
 *.horizonlauncher.net CNAME .
+horno-rafelet.es CNAME .
+*.horno-rafelet.es CNAME .
 host-195-103-203-106.business.telecomitalia.it CNAME .
 *.host-195-103-203-106.business.telecomitalia.it CNAME .
 host-95-230-215-65.business.telecomitalia.it CNAME .
@@ -1995,6 +1999,8 @@ htdentshop.com CNAME .
 *.htdentshop.com CNAME .
 humaneanimalpartner.screenconnect.com CNAME .
 *.humaneanimalpartner.screenconnect.com CNAME .
+i.niom99.top CNAME .
+*.i.niom99.top CNAME .
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app CNAME .
 *.ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app CNAME .
 icloudvsmapalocaliza.click CNAME .
@@ -2233,6 +2239,8 @@ local-update.com CNAME .
 *.local-update.com CNAME .
 logromandatoro.com CNAME .
 *.logromandatoro.com CNAME .
+lol.businesstour.net CNAME .
+*.lol.businesstour.net CNAME .
 lomejordesalamanca.es CNAME .
 *.lomejordesalamanca.es CNAME .
 londonairportstransfer.co.uk CNAME .
@@ -2517,8 +2525,12 @@ olx.zakupy-ioo24hc.top CNAME .
 *.olx.zakupy-ioo24hc.top CNAME .
 omaegat.com CNAME .
 *.omaegat.com CNAME .
+omnirbx.cc CNAME .
+*.omnirbx.cc CNAME .
 onfiltre.com.tr CNAME .
 *.onfiltre.com.tr CNAME .
+onmobile.co.za CNAME .
+*.onmobile.co.za CNAME .
 openprojecto.store CNAME .
 *.openprojecto.store CNAME .
 orbistack.site CNAME .
@@ -2741,6 +2753,10 @@ quillchant14.com CNAME .
 *.quillchant14.com CNAME .
 qvantaro-digital.pages.dev CNAME .
 *.qvantaro-digital.pages.dev CNAME .
+qwe.santa-clara-1.storage.gcore.dev CNAME .
+*.qwe.santa-clara-1.storage.gcore.dev CNAME .
+qwer.santa-clara-1.storage.gcore.dev CNAME .
+*.qwer.santa-clara-1.storage.gcore.dev CNAME .
 qwyg9j.gans-law.com CNAME .
 *.qwyg9j.gans-law.com CNAME .
 ralimo.shop CNAME .
@@ -2763,8 +2779,14 @@ rbxaimbot.com CNAME .
 *.rbxaimbot.com CNAME .
 rbxhub.pro CNAME .
 *.rbxhub.pro CNAME .
+rbxmulti.live CNAME .
+*.rbxmulti.live CNAME .
 rbxmulti.pro CNAME .
 *.rbxmulti.pro CNAME .
+rbxnexus.me CNAME .
+*.rbxnexus.me CNAME .
+rbxtool.me CNAME .
+*.rbxtool.me CNAME .
 rcf.co.mz CNAME .
 *.rcf.co.mz CNAME .
 rconinatpon.lovable.app CNAME .
@@ -2803,6 +2825,8 @@ ridgevaultex.space CNAME .
 *.ridgevaultex.space CNAME .
 ritualsonline.shop CNAME .
 *.ritualsonline.shop CNAME .
+ro-shade.top CNAME .
+*.ro-shade.top CNAME .
 robertrowe.com CNAME .
 *.robertrowe.com CNAME .
 roblox-executor.net CNAME .
@@ -2915,12 +2939,16 @@ sgivertise.xyz CNAME .
 *.sgivertise.xyz CNAME .
 sgraturedi.casa CNAME .
 *.sgraturedi.casa CNAME .
+shaderzone.org CNAME .
+*.shaderzone.org CNAME .
 sharpinsightd.top CNAME .
 *.sharpinsightd.top CNAME .
 shipminttracking.net CNAME .
 *.shipminttracking.net CNAME .
 shqdown.ggzuhao.com CNAME .
 *.shqdown.ggzuhao.com CNAME .
+shwe5.com CNAME .
+*.shwe5.com CNAME .
 siedle-balkan.com CNAME .
 *.siedle-balkan.com CNAME .
 sikkerthjem.batteribevis.no CNAME .
@@ -2991,6 +3019,8 @@ solvavermburg.shop CNAME .
 *.solvavermburg.shop CNAME .
 soniamart.com CNAME .
 *.soniamart.com CNAME .
+sooyun-hongkong.com.cn CNAME .
+*.sooyun-hongkong.com.cn CNAME .
 sooyun-yun.com.cn CNAME .
 *.sooyun-yun.com.cn CNAME .
 sorvelutic-nl.live CNAME .

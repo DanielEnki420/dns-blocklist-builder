@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-10
-# Domains: 1769
+# Domains: 1784
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -617,6 +617,7 @@
 0.0.0.0 bkktech-thai.com
 0.0.0.0 blankeyeo.com
 0.0.0.0 blessdayservices.org
+0.0.0.0 blinuxshell.ir
 0.0.0.0 blockhcair.github.io
 0.0.0.0 blockxtechnologies.online
 0.0.0.0 blogs.sokun.jp
@@ -987,6 +988,7 @@
 0.0.0.0 hollingsworthkelley.com
 0.0.0.0 hop.rzdio.icu
 0.0.0.0 horizonlauncher.net
+0.0.0.0 horno-rafelet.es
 0.0.0.0 host-195-103-203-106.business.telecomitalia.it
 0.0.0.0 host-95-230-215-65.business.telecomitalia.it
 0.0.0.0 host-95-255-114-11.business.telecomitalia.it
@@ -1000,6 +1002,7 @@
 0.0.0.0 hskstrading.com
 0.0.0.0 htdentshop.com
 0.0.0.0 humaneanimalpartner.screenconnect.com
+0.0.0.0 i.niom99.top
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 icoffeecloud.com
@@ -1119,6 +1122,7 @@
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
 0.0.0.0 local-update.com
 0.0.0.0 logromandatoro.com
+0.0.0.0 lol.businesstour.net
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 longshotrecomp.com
@@ -1261,7 +1265,9 @@
 0.0.0.0 olx.smar3465.shop
 0.0.0.0 olx.zakupy-ioo24hc.top
 0.0.0.0 omaegat.com
+0.0.0.0 omnirbx.cc
 0.0.0.0 onfiltre.com.tr
+0.0.0.0 onmobile.co.za
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
 0.0.0.0 orbyloop.site
@@ -1373,6 +1379,8 @@
 0.0.0.0 quill-95.com
 0.0.0.0 quillchant14.com
 0.0.0.0 qvantaro-digital.pages.dev
+0.0.0.0 qwe.santa-clara-1.storage.gcore.dev
+0.0.0.0 qwer.santa-clara-1.storage.gcore.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
@@ -1384,7 +1392,10 @@
 0.0.0.0 razao.pt
 0.0.0.0 rbxaimbot.com
 0.0.0.0 rbxhub.pro
+0.0.0.0 rbxmulti.live
 0.0.0.0 rbxmulti.pro
+0.0.0.0 rbxnexus.me
+0.0.0.0 rbxtool.me
 0.0.0.0 rcf.co.mz
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 rdm.91yunma.cn
@@ -1404,6 +1415,7 @@
 0.0.0.0 riderspin.com
 0.0.0.0 ridgevaultex.space
 0.0.0.0 ritualsonline.shop
+0.0.0.0 ro-shade.top
 0.0.0.0 robertrowe.com
 0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-executr.com
@@ -1460,9 +1472,11 @@
 0.0.0.0 sgeseducation.com
 0.0.0.0 sgivertise.xyz
 0.0.0.0 sgraturedi.casa
+0.0.0.0 shaderzone.org
 0.0.0.0 sharpinsightd.top
 0.0.0.0 shipminttracking.net
 0.0.0.0 shqdown.ggzuhao.com
+0.0.0.0 shwe5.com
 0.0.0.0 siedle-balkan.com
 0.0.0.0 sikkerthjem.batteribevis.no
 0.0.0.0 silver-hubdachwohnwagen.de
@@ -1498,6 +1512,7 @@
 0.0.0.0 solucita-ya.lovable.app
 0.0.0.0 solvavermburg.shop
 0.0.0.0 soniamart.com
+0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 sooyun-yun.com.cn
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 sourcemirrors.org
