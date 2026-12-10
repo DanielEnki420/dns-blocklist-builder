@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-10
-# Domains: 1784
+# Domains: 1809
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -443,6 +443,7 @@
 6881221536-firmy.storage.googleapis.com
 6ae7d77987027fb6113ab10c.imgix.net
 6sim.vip
+84562356.top
 8862768766-miejsca.storage.googleapis.com
 a6sa5k.renacermujerhoy.com
 abudhabiwinch.com
@@ -537,6 +538,7 @@ allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta908212346.shop
 allegrolokalnie.pl-oferta99267993.top
+allegrolokalnie.qp-offertanr72683.cyou
 allegrolokalnie.shttp.sbs
 allendostmen.com
 allropeaccess.com
@@ -561,6 +563,7 @@ aregicide.com
 areyouready.co.za
 argon-client.com
 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
+asistenciabncr-cr.com
 assault-fire-free-weapons-giveaway.weebly.com
 assaygradepeptides.shop
 assentfund.click
@@ -640,6 +643,7 @@ brelzunki.net
 briannacorporation.com
 bridge73.com
 bridgeroad.maverickpreviews.com
+brinvora.pro
 browser-update.org
 bserail.com
 bt-cmp.link.cam
@@ -650,6 +654,7 @@ bvzrtsy.bond
 c.tvbox2.org
 c2.hostcon.st
 c2.reg3ork.bond
+c31kcg.quantumfuturedev.buzz
 caishouyadoru.com
 calyptra.pro
 cambodiatouristservice.com
@@ -718,6 +723,7 @@ controliumbt.com
 coolairesgroup.com
 coralinvertia.net
 coreprotector.org
+corvidventures.net
 courierguyzarr.weebly.com
 cpc188.day
 cpofficial.com
@@ -808,6 +814,7 @@ download.tg1101.com
 download2.huduntech.com
 dpd.jstctcl.com
 dpdlocali-njw.bond
+dpdlocall-pl.sbs
 draft-loop.com
 dreamwatchevent.com
 drgenov.com
@@ -833,7 +840,9 @@ ehrhfgbed.sbs
 eidoss.mx
 electri.billregulator.com
 elegant-frock.shop
+elenatopal.com
 elisans.novayonetim.com
+eliteqai.org
 elixirfoundry.xyz
 eloreance.net
 embalageral.hospedagemdesites.ws
@@ -856,6 +865,7 @@ evadidispi.cyou
 everydayvista.com
 evittghign.cyou
 ew-uniswap.vercel.app
+exazmcs.com
 exelonplatformaia.net
 extensionscoinbaisus.wixstudio.com
 ezi-koapteka.pl
@@ -945,6 +955,7 @@ gestordeconfort.com
 gestroom.it
 get.activiated.win
 getsolara.site
+gintfondovas.live
 gl3snh.top
 glaum-totch.shop
 globalbank.us
@@ -976,6 +987,7 @@ hanasrmt.ca
 happynewyearhehe.com
 hasalltalent.com
 haven-post.com
+haveningry-au.pro
 havenleaf3.com
 hewadexchange.com
 hgftuhfugefrkypkpadj.supabase.co
@@ -1096,6 +1108,7 @@ kral.shaderzone.org
 krenvuzo.shop
 kreuz-halbmeil.de
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
+kuldra.shop
 kuphela.com.mx
 kuvrothelx-ai.live
 kyramelindaphotography.com
@@ -1128,6 +1141,7 @@ londonairportstransfer.co.uk
 longshotrecomp.com
 low-peach-npinggkm-dpe34dau9gyw.edgeone.dev
 loyalvestwardship.net
+ludorija.com
 luizmatoso.com.br
 lumacrea.com
 lumen-ivory.com
@@ -1153,6 +1167,7 @@ mamabearcoffee.com
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 mandarin.net.au
 maple30.com
+markelt2276.online
 matlabworks.com
 mccl.com.vn
 meadow-facet.com
@@ -1239,6 +1254,7 @@ odinclient.net
 oferta78926.cfd
 oferta792341.shop
 oferta94281.cfd
+offer-vinted.com
 ojang.pe.kr
 okhan.net
 oknoplastik.sk
@@ -1249,6 +1265,7 @@ olx-82725800.gp47.com
 olx.53498893423.xyz
 olx.dk-fk8128gc.sbs
 olx.o30304031.sbs
+olx.ofep23891.shop
 olx.ogloszenie24-89683926268.cfd
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
@@ -1323,6 +1340,7 @@ pl-glurvextopinai.net
 pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pl-ogloszenia-firmowe-83445.click
+pl-playstation-5-oferta822.sbs
 plain-wnam-prod-public.komododecks.com
 playffarena.vercel.app
 plendrik.com
@@ -1408,6 +1426,7 @@ render-96.com
 rentixai-updates.org
 reportnowdump.info
 res.stackra.io
+reserve-night-here.com
 reshow35.com
 reutilizemais.co.mz
 rheddh.com
@@ -1415,6 +1434,7 @@ riadarfin-dpv9rk3ezc36.edgeone.dev
 riderspin.com
 ridgevaultex.space
 ritualsonline.shop
+riznacnik-hr.com
 ro-shade.top
 robertrowe.com
 roblox-executor.net
@@ -1617,6 +1637,7 @@ topperformancetc.info
 totallybrazenmassage.com
 touesquestiondossier.web.app
 tourvaloria.store
+tpaoyatirimplatformu-pro.pages.dev
 tpp.om-stock.com
 tradegpt-es.live
 tradova.live
@@ -1712,6 +1733,7 @@ vruktazelin.net
 vscode-service119.lol
 vuelaviajero.com
 vurigmonerix.click
+wagabonpolar.base44.app
 walstenmarkets.com
 warsawexpo.smarttechempower.de
 webmagnetmarketing.com
@@ -1736,6 +1758,7 @@ windowserrorfixer.com
 windriversfiles.imeitools.com
 windthistle.glazepro.info
 wintweakers.com
+wirespacep.site
 wittenhorst.eu
 wolphone.net
 wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev
@@ -1757,6 +1780,7 @@ www.pasaz.shop
 www.stussy-polska.pl
 www.tanasi.shop
 wwxhajudjgwjklckvzgs3.web.app
+wyxbf.com
 x-com.help
 x4v9nb.lat
 xaerosminimap.com
@@ -1783,6 +1807,7 @@ ysemtntwu.top
 ytxfbj.com
 zagran423.eu.cc
 zamilgroups.com
+zavkelo-mavdari-rulzumo.pages.dev
 zenitkapitheim.net
 zenquri.pro
 zhbmusical.com

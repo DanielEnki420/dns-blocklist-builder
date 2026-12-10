@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-10
-# Domains: 2245
+# Domains: 2270
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -445,6 +445,7 @@
 ||6881221536-firmy.storage.googleapis.com^
 ||6ae7d77987027fb6113ab10c.imgix.net^
 ||6sim.vip^
+||84562356.top^
 ||8862768766-miejsca.storage.googleapis.com^
 ||a6sa5k.renacermujerhoy.com^
 ||abudhabiwinch.com^
@@ -630,6 +631,7 @@
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta908212346.shop^
 ||allegrolokalnie.pl-oferta99267993.top^
+||allegrolokalnie.qp-offertanr72683.cyou^
 ||allegrolokalnie.shttp.sbs^
 ||allendostmen.com^
 ||allropeaccess.com^
@@ -666,6 +668,7 @@
 ||areyouready.co.za^
 ||argon-client.com^
 ||as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev^
+||asistenciabncr-cr.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assaygradepeptides.shop^
 ||assentfund.click^
@@ -774,6 +777,7 @@
 ||briannacorporation.com^
 ||bridge73.com^
 ||bridgeroad.maverickpreviews.com^
+||brinvora.pro^
 ||browser-update.org^
 ||bserail.com^
 ||bt-cmp.link.cam^
@@ -788,6 +792,7 @@
 ||c.tvbox2.org^
 ||c2.hostcon.st^
 ||c2.reg3ork.bond^
+||c31kcg.quantumfuturedev.buzz^
 ||caishouyadoru.com^
 ||calyptra.pro^
 ||cambodiatouristservice.com^
@@ -885,6 +890,7 @@
 ||coremetrics.com^
 ||coreprotector.org^
 ||correctedcode.com^
+||corvidventures.net^
 ||counter.rambler.ru^
 ||counter.snackly.co^
 ||courierguyzarr.weebly.com^
@@ -995,6 +1001,7 @@
 ||download2.huduntech.com^
 ||dpd.jstctcl.com^
 ||dpdlocali-njw.bond^
+||dpdlocall-pl.sbs^
 ||draft-loop.com^
 ||dreamwatchevent.com^
 ||drgenov.com^
@@ -1023,7 +1030,9 @@
 ||eidoss.mx^
 ||electri.billregulator.com^
 ||elegant-frock.shop^
+||elenatopal.com^
 ||elisans.novayonetim.com^
+||eliteqai.org^
 ||elixirfoundry.xyz^
 ||eloreance.net^
 ||embalageral.hospedagemdesites.ws^
@@ -1055,6 +1064,7 @@
 ||everydayvista.com^
 ||evittghign.cyou^
 ||ew-uniswap.vercel.app^
+||exazmcs.com^
 ||exchange-it.com^
 ||exelator.com^
 ||exelonplatformaia.net^
@@ -1163,6 +1173,7 @@
 ||get.activiated.win^
 ||getmyads.com^
 ||getsolara.site^
+||gintfondovas.live^
 ||gl3snh.top^
 ||glaum-totch.shop^
 ||globalbank.us^
@@ -1206,6 +1217,7 @@
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
+||haveningry-au.pro^
 ||havenleaf3.com^
 ||hellobar.com^
 ||hewadexchange.com^
@@ -1364,6 +1376,7 @@
 ||kreuz-halbmeil.de^
 ||krxd.net^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
+||kuldra.shop^
 ||kuphela.com.mx^
 ||kuvrothelx-ai.live^
 ||kyramelindaphotography.com^
@@ -1410,6 +1423,7 @@
 ||low-peach-npinggkm-dpe34dau9gyw.edgeone.dev^
 ||loyalvestwardship.net^
 ||luckyorange.com^
+||ludorija.com^
 ||luizmatoso.com.br^
 ||lumacrea.com^
 ||lumen-ivory.com^
@@ -1438,6 +1452,7 @@
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||mandarin.net.au^
 ||maple30.com^
+||markelt2276.online^
 ||marketingsolutions.yahoo.com^
 ||mathtag.com^
 ||matlabworks.com^
@@ -1552,6 +1567,7 @@
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||oferta94281.cfd^
+||offer-vinted.com^
 ||offshoregeology.com^
 ||ogury.com^
 ||ojang.pe.kr^
@@ -1564,6 +1580,7 @@
 ||olx.53498893423.xyz^
 ||olx.dk-fk8128gc.sbs^
 ||olx.o30304031.sbs^
+||olx.ofep23891.shop^
 ||olx.ogloszenie24-89683926268.cfd^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
@@ -1657,6 +1674,7 @@
 ||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
 ||pl-ogloszenia-firmowe-83445.click^
+||pl-playstation-5-oferta822.sbs^
 ||plain-wnam-prod-public.komododecks.com^
 ||playffarena.vercel.app^
 ||plendrik.com^
@@ -1762,6 +1780,7 @@
 ||rentixai-updates.org^
 ||reportnowdump.info^
 ||res.stackra.io^
+||reserve-night-here.com^
 ||reshow35.com^
 ||responsiveads.com^
 ||reutilizemais.co.mz^
@@ -1773,6 +1792,7 @@
 ||ridgevaultex.space^
 ||rightstats.com^
 ||ritualsonline.shop^
+||riznacnik-hr.com^
 ||rlcdn.com^
 ||ro-shade.top^
 ||robertrowe.com^
@@ -2034,6 +2054,7 @@
 ||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
+||tpaoyatirimplatformu-pro.pages.dev^
 ||tpp.om-stock.com^
 ||track.mailerlite.com^
 ||tracking.markethero.io^
@@ -2155,6 +2176,7 @@
 ||vuelaviajero.com^
 ||vungle.com^
 ||vurigmonerix.click^
+||wagabonpolar.base44.app^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||webcounter.cz^
@@ -2183,6 +2205,7 @@
 ||windriversfiles.imeitools.com^
 ||windthistle.glazepro.info^
 ||wintweakers.com^
+||wirespacep.site^
 ||wittenhorst.eu^
 ||wolphone.net^
 ||wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev^
@@ -2206,6 +2229,7 @@
 ||www.stussy-polska.pl^
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
+||wyxbf.com^
 ||x-com.help^
 ||x4v9nb.lat^
 ||xaerosminimap.com^
@@ -2243,6 +2267,7 @@
 ||zamilgroups.com^
 ||zangocash.com^
 ||zanox.com^
+||zavkelo-mavdari-rulzumo.pages.dev^
 ||zemanta.com^
 ||zenitkapitheim.net^
 ||zenquri.pro^
