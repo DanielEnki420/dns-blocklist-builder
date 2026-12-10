@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
-# Generated: 2026-12-09
-# Domains: 2519
+# Generated: 2026-12-10
+# Domains: 2538
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -283,7 +283,6 @@
 ||12029487h.xyz^
 ||12030oh5.xyz^
 ||120921988df.xyz^
-||1209438h403.shop^
 ||1209488ho4.xyz^
 ||1210c.mom^
 ||12200h0592.xyz^
@@ -315,7 +314,6 @@
 ||12908.weebly.com^
 ||12937.shop^
 ||12939h74.xyz^
-||12949280466.xyz^
 ||129513.help^
 ||129tyesy.vercel.app^
 ||12cd2.hair^
@@ -368,11 +366,11 @@
 ||161tyesy.vercel.app^
 ||162616.click^
 ||162tyesy.vercel.app^
-||163628482-wszystkie.shop^
 ||163tyesy.vercel.app^
 ||164tyesy.vercel.app^
 ||165-154-255-76.cpanel.site^
 ||165tyesy.vercel.app^
+||166572.eu.cc^
 ||166tyesy.vercel.app^
 ||167tyesy.vercel.app^
 ||16839.help^
@@ -573,6 +571,7 @@
 ||alabamacu.dev^
 ||alarmline.com.br^
 ||alaseeldates.com^
+||aldi.aridbreeze.shop^
 ||aldi.daminelite.shop^
 ||aldi.gemsetter.shop^
 ||aldi.nailheadstud.shop^
@@ -592,6 +591,7 @@
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
+||allegro-interbank-facebookddhl.ph^
 ||allegro.01201290.beauty^
 ||allegro.0989lh6534f1.shop^
 ||allegro.1200h8h.click^
@@ -605,6 +605,7 @@
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
 ||allegro.irqkategoria32342341.sbs^
+||allegro.lokalna-ofera94949493292.xyz^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
 ||allegro.oferta8597.click^
 ||allegro.pi-ofeta7934.sbs^
@@ -642,7 +643,6 @@
 ||alles-schallundrauch.blogspot.com^
 ||allropeaccess.com^
 ||alphonso.tv^
-||alright-crimson-ujb6pho8-dpkgkzlt6xco.edgeone.dev^
 ||alternativas.ru^
 ||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazingcounters.com^
@@ -755,6 +755,7 @@
 ||bitcoin-prime.app^
 ||bitcoin-revolution.com^
 ||bitcoin-up.live^
+||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
 ||bizographics.com^
@@ -804,11 +805,13 @@
 ||buysellads.com^
 ||buzzonclick.com^
 ||bvmatqnam.com.vn^
+||bvzrtsy.bond^
 ||c.trkn.it^
 ||c.tvbox2.org^
 ||c2.hostcon.st^
 ||c2.reg3ork.bond^
 ||c3headlines.com^
+||caishouyadoru.com^
 ||calyptra.pro^
 ||cambodiatouristservice.com^
 ||cariegabbe.cyou^
@@ -869,6 +872,7 @@
 ||churchmilitant.com^
 ||cjlog.com^
 ||cl.ssouy.com^
+||clara-contalia.online^
 ||clarfondavia.pro^
 ||class1004.dothome.co.kr^
 ||cleanmypc.com^
@@ -953,6 +957,7 @@
 ||criteo.com^
 ||criteo.net^
 ||crm.lanhsin.eu^
+||crowngpt.digital^
 ||crypto-bank.io^
 ||crypto-genius.app^
 ||crystalpvp.ru^
@@ -1034,6 +1039,7 @@
 ||donutsmpclient.net^
 ||doralumind.shop^
 ||doriomavuel.info^
+||dorkelo-mavzuko-rulvani-dpr.pages.dev^
 ||doubleclick.net^
 ||doubleverify.com^
 ||down.fwqlt.com^
@@ -1221,6 +1227,7 @@
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
 ||fourwinds10.com^
+||fpv6dk.elceego.pl^
 ||fr.minghui.org^
 ||frame-kite.com^
 ||frame97.com^
@@ -1564,6 +1571,7 @@
 ||maidforyou1985.com^
 ||mail-ads.google.com^
 ||mail1.mycollege.com.my^
+||maisonettea.vip^
 ||makemewin.club^
 ||malceramika.mom^
 ||maltorexiovalux.shop^
@@ -1685,6 +1693,7 @@
 ||noithaticon.vn^
 ||nomos-finorix.net^
 ||nonexspenz.store^
+||norevanto.com^
 ||norvenvault.live^
 ||nosohhighl.store^
 ||nossl.segfault.net^
@@ -1705,6 +1714,7 @@
 ||oann.com^
 ||obsidianmesa.com^
 ||occidentaldissent.com^
+||ochnikonline.shop^
 ||ockmarket.shop^
 ||odinclient.com^
 ||odinclient.net^
@@ -1726,6 +1736,7 @@
 ||olx.ogloszenie24-89683926268.cfd^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
+||olx.pi-577125.lat^
 ||olx.pi-off858158512.lat^
 ||olx.pl-438392.sbs^
 ||olx.pl-numerbiletu92930.sbs^
@@ -1737,6 +1748,7 @@
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
 ||olx.zakupy-ioo24hc.top^
+||omaegat.com^
 ||onegg.site^
 ||onestat.com^
 ||onfiltre.com.tr^
@@ -1752,6 +1764,7 @@
 ||orenthiovector.digital^
 ||orgfeeds.co.zw^
 ||oringo-client.com^
+||ornavkastlund.net^
 ||oss.sky678.cc^
 ||ossapp.suning.com^
 ||ota.cartrawler.com^
@@ -1797,6 +1810,7 @@
 ||perfectaudience.com^
 ||perfiliate.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
+||personalfinance-guard.live^
 ||personelsecme.com^
 ||pfatrivandrum.org^
 ||phasicasei.autos^
@@ -1864,6 +1878,7 @@
 ||programattik.com^
 ||projetodegente.com^
 ||proptwisters.org^
+||provechfirme.net^
 ||proximusai.live^
 ||psiodrip.site^
 ||pt.minghui.org^
@@ -1895,6 +1910,7 @@
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
 ||qstheory.cn^
+||quantezorio.live^
 ||quantserve.com^
 ||quantum-ai.app^
 ||quantum-capital.live^
@@ -2009,7 +2025,6 @@
 ||sail91.com^
 ||sale1.astuysep.shop^
 ||sales.ifree.page^
-||salty-tomato-axr8rohj-dpngcnqxorye.edgeone.dev^
 ||samiksha.com.sg^
 ||samrathalcabs.com^
 ||samsungads.com^
@@ -2254,6 +2269,7 @@
 ||thepostmillennial.com^
 ||therapistla.com^
 ||therightstuff.biz^
+||therushfund.com^
 ||thexfil.fit^
 ||thrivecapitalbase.com^
 ||tiacreation.club^
@@ -2352,6 +2368,7 @@
 ||upu.samsungelectronics.com^
 ||urbancityoutlet.shop^
 ||urbanpro.mycpanel.rs^
+||urbnfarm.com^
 ||utparral.edu.mx^
 ||uu.v2raynapps.com.cn^
 ||uyotrasel.click^
@@ -2395,6 +2412,7 @@
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
+||vinted.pi-oferta8975127.lat^
 ||vinted.pl-ofeta321291.sbs^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||vinted.pl-p45cr.sbs^
@@ -2449,7 +2467,6 @@
 ||windriversfiles.imeitools.com^
 ||windthistle.glazepro.info^
 ||wintweakers.com^
-||wittchensklep-pl.shop^
 ||wittenhorst.eu^
 ||wnd.com^
 ||wochenblick.at^
@@ -2460,6 +2477,7 @@
 ||worldrealize.com^
 ||worldtruth.tv^
 ||wqrn59d.com^
+||wtsvzt.click^
 ||wurstclient.org^
 ||www-banner.chat.ru^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
@@ -2468,6 +2486,7 @@
 ||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
 ||www.ershoujian.com^
+||www.hauteelegasnce.shop^
 ||www.hekrondal.sbs^
 ||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
