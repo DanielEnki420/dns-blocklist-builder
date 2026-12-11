@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-11
-# Domains: 1831
+# Domains: 1839
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -886,6 +886,7 @@ farmutils.com
 fcitantibot.pro
 fd.v2downf.shop
 fd1c90.lovessparkle.com
+fd2.eu
 fdstat.vip
 featherswallet.net
 feedweave14.com
@@ -934,6 +935,7 @@ forspeed.onlinedown.net
 forterichvere-fr.com
 fortezcapitoriaai.digital
 fortirendovanz.pro
+foxxdentalpbx.mtechli.com
 fpv6dk.elceego.pl
 frame-kite.com
 frame97.com
@@ -1443,6 +1445,7 @@ rentixai-updates.org
 reportnowdump.info
 res.stackra.io
 reserve-night-here.com
+reshade.lol
 reshow35.com
 reutilizemais.co.mz
 rheddh.com
@@ -1458,6 +1461,7 @@ roblox-executr.com
 robodashtron.site
 rollhop.bessts-diplomas.com
 romeopirlanta.com
+romulti.me
 roriverwoodlane.com
 rovemarketing-de.com
 royalindiancurryclub.com
@@ -1498,6 +1502,7 @@ sear-stahl.de
 sec.dashabi.in
 sec.xiaojiji.nl
 sec.xiaoshabi.nl
+securefileproof.date
 semencepourlavie.org
 sensacijapolsk.site
 seputartuban.com
@@ -1600,7 +1605,9 @@ swiftfusion.tech
 swiftonyx16.com
 switchhubapp.click
 switchhubapp.net
+syncpopcorn.com
 synergyconsulting.us
+syscore.sbs
 tabak.hr
 tacticalabsx.shop
 tanscarattorneys.co.tz
@@ -1754,6 +1761,7 @@ vruktazelin.net
 vscode-service119.lol
 vuelaviajero.com
 vurigmonerix.click
+w5q.eu
 wagabonpolar.base44.app
 walstenmarkets.com
 warsawexpo.smarttechempower.de

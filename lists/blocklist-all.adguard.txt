@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-11
 # Categories: 11
-# Domains: 2600
+# Domains: 2608
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -1188,6 +1188,7 @@
 ||fcitantibot.pro^
 ||fd.v2downf.shop^
 ||fd1c90.lovessparkle.com^
+||fd2.eu^
 ||fdstat.vip^
 ||featherswallet.net^
 ||feedbackresearch.com^
@@ -1244,6 +1245,7 @@
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
 ||fourwinds10.com^
+||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
 ||fr.minghui.org^
 ||frame-kite.com^
@@ -2010,6 +2012,7 @@
 ||reportnowdump.info^
 ||res.stackra.io^
 ||reserve-night-here.com^
+||reshade.lol^
 ||reshow35.com^
 ||resistthemainstream.com^
 ||responsiveads.com^
@@ -2036,6 +2039,7 @@
 ||rockstarwriter.com^
 ||rollhop.bessts-diplomas.com^
 ||romeopirlanta.com^
+||romulti.me^
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
@@ -2099,6 +2103,7 @@
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
+||securefileproof.date^
 ||selectivesummer.com^
 ||semasio.net^
 ||semencepourlavie.org^
@@ -2252,7 +2257,9 @@
 ||swiftonyx16.com^
 ||switchhubapp.click^
 ||switchhubapp.net^
+||syncpopcorn.com^
 ||synergyconsulting.us^
+||syscore.sbs^
 ||t.appsflyer.com^
 ||t.pubmatic.com^
 ||tabak.hr^
@@ -2490,6 +2497,7 @@
 ||vuelaviajero.com^
 ||vungle.com^
 ||vurigmonerix.click^
+||w5q.eu^
 ||wagabonpolar.base44.app^
 ||walstenmarkets.com^
 ||warfiles.ru^

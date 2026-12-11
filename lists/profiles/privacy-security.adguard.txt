@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-11
-# Domains: 2292
+# Domains: 2300
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -1091,6 +1091,7 @@
 ||fcitantibot.pro^
 ||fd.v2downf.shop^
 ||fd1c90.lovessparkle.com^
+||fd2.eu^
 ||fdstat.vip^
 ||featherswallet.net^
 ||feedbackresearch.com^
@@ -1144,6 +1145,7 @@
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
+||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
 ||frame-kite.com^
 ||frame97.com^
@@ -1797,6 +1799,7 @@
 ||reportnowdump.info^
 ||res.stackra.io^
 ||reserve-night-here.com^
+||reshade.lol^
 ||reshow35.com^
 ||responsiveads.com^
 ||reutilizemais.co.mz^
@@ -1819,6 +1822,7 @@
 ||rockstarwriter.com^
 ||rollhop.bessts-diplomas.com^
 ||romeopirlanta.com^
+||romulti.me^
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
@@ -1868,6 +1872,7 @@
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
+||securefileproof.date^
 ||selectivesummer.com^
 ||semasio.net^
 ||semencepourlavie.org^
@@ -2004,7 +2009,9 @@
 ||swiftonyx16.com^
 ||switchhubapp.click^
 ||switchhubapp.net^
+||syncpopcorn.com^
 ||synergyconsulting.us^
+||syscore.sbs^
 ||t.appsflyer.com^
 ||t.pubmatic.com^
 ||tabak.hr^
@@ -2197,6 +2204,7 @@
 ||vuelaviajero.com^
 ||vungle.com^
 ||vurigmonerix.click^
+||w5q.eu^
 ||wagabonpolar.base44.app^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^

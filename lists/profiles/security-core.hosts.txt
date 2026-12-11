@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-11
-# Domains: 1831
+# Domains: 1839
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -886,6 +886,7 @@
 0.0.0.0 fcitantibot.pro
 0.0.0.0 fd.v2downf.shop
 0.0.0.0 fd1c90.lovessparkle.com
+0.0.0.0 fd2.eu
 0.0.0.0 fdstat.vip
 0.0.0.0 featherswallet.net
 0.0.0.0 feedweave14.com
@@ -934,6 +935,7 @@
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortirendovanz.pro
+0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
@@ -1443,6 +1445,7 @@
 0.0.0.0 reportnowdump.info
 0.0.0.0 res.stackra.io
 0.0.0.0 reserve-night-here.com
+0.0.0.0 reshade.lol
 0.0.0.0 reshow35.com
 0.0.0.0 reutilizemais.co.mz
 0.0.0.0 rheddh.com
@@ -1458,6 +1461,7 @@
 0.0.0.0 robodashtron.site
 0.0.0.0 rollhop.bessts-diplomas.com
 0.0.0.0 romeopirlanta.com
+0.0.0.0 romulti.me
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
@@ -1498,6 +1502,7 @@
 0.0.0.0 sec.dashabi.in
 0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
+0.0.0.0 securefileproof.date
 0.0.0.0 semencepourlavie.org
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 seputartuban.com
@@ -1600,7 +1605,9 @@
 0.0.0.0 swiftonyx16.com
 0.0.0.0 switchhubapp.click
 0.0.0.0 switchhubapp.net
+0.0.0.0 syncpopcorn.com
 0.0.0.0 synergyconsulting.us
+0.0.0.0 syscore.sbs
 0.0.0.0 tabak.hr
 0.0.0.0 tacticalabsx.shop
 0.0.0.0 tanscarattorneys.co.tz
@@ -1754,6 +1761,7 @@
 0.0.0.0 vscode-service119.lol
 0.0.0.0 vuelaviajero.com
 0.0.0.0 vurigmonerix.click
+0.0.0.0 w5q.eu
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de

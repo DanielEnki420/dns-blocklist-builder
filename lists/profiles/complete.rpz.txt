@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-11
-; Domains: 2600
+; Domains: 2608
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797001792 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797014593 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -2371,6 +2371,8 @@ fd.v2downf.shop CNAME .
 *.fd.v2downf.shop CNAME .
 fd1c90.lovessparkle.com CNAME .
 *.fd1c90.lovessparkle.com CNAME .
+fd2.eu CNAME .
+*.fd2.eu CNAME .
 fdstat.vip CNAME .
 *.fdstat.vip CNAME .
 featherswallet.net CNAME .
@@ -2483,6 +2485,8 @@ fortirendovanz.pro CNAME .
 *.fortirendovanz.pro CNAME .
 fourwinds10.com CNAME .
 *.fourwinds10.com CNAME .
+foxxdentalpbx.mtechli.com CNAME .
+*.foxxdentalpbx.mtechli.com CNAME .
 fpv6dk.elceego.pl CNAME .
 *.fpv6dk.elceego.pl CNAME .
 fr.minghui.org CNAME .
@@ -4015,6 +4019,8 @@ res.stackra.io CNAME .
 *.res.stackra.io CNAME .
 reserve-night-here.com CNAME .
 *.reserve-night-here.com CNAME .
+reshade.lol CNAME .
+*.reshade.lol CNAME .
 reshow35.com CNAME .
 *.reshow35.com CNAME .
 resistthemainstream.com CNAME .
@@ -4067,6 +4073,8 @@ rollhop.bessts-diplomas.com CNAME .
 *.rollhop.bessts-diplomas.com CNAME .
 romeopirlanta.com CNAME .
 *.romeopirlanta.com CNAME .
+romulti.me CNAME .
+*.romulti.me CNAME .
 roriverwoodlane.com CNAME .
 *.roriverwoodlane.com CNAME .
 rovemarketing-de.com CNAME .
@@ -4193,6 +4201,8 @@ sec.xiaojiji.nl CNAME .
 *.sec.xiaojiji.nl CNAME .
 sec.xiaoshabi.nl CNAME .
 *.sec.xiaoshabi.nl CNAME .
+securefileproof.date CNAME .
+*.securefileproof.date CNAME .
 selectivesummer.com CNAME .
 *.selectivesummer.com CNAME .
 semasio.net CNAME .
@@ -4499,8 +4509,12 @@ switchhubapp.click CNAME .
 *.switchhubapp.click CNAME .
 switchhubapp.net CNAME .
 *.switchhubapp.net CNAME .
+syncpopcorn.com CNAME .
+*.syncpopcorn.com CNAME .
 synergyconsulting.us CNAME .
 *.synergyconsulting.us CNAME .
+syscore.sbs CNAME .
+*.syscore.sbs CNAME .
 t.appsflyer.com CNAME .
 *.t.appsflyer.com CNAME .
 t.pubmatic.com CNAME .
@@ -4975,6 +4989,8 @@ vungle.com CNAME .
 *.vungle.com CNAME .
 vurigmonerix.click CNAME .
 *.vurigmonerix.click CNAME .
+w5q.eu CNAME .
+*.w5q.eu CNAME .
 wagabonpolar.base44.app CNAME .
 *.wagabonpolar.base44.app CNAME .
 walstenmarkets.com CNAME .
