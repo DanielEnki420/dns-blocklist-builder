@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
-# Generated: 2026-12-10
-# Domains: 2578
+# Generated: 2026-12-11
+# Domains: 2600
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -446,6 +446,7 @@
 6881221536-firmy.storage.googleapis.com
 6ae7d77987027fb6113ab10c.imgix.net
 6sim.vip
+74u4cv.veralefufepiro.info
 81.cn
 84562356.top
 8862768766-miejsca.storage.googleapis.com
@@ -605,6 +606,7 @@ allegro.48tg34s1269h.beer
 allegro.5909f2s8rezerwacja.top
 allegro.85818521.click
 allegro.click-aukcja1832.lol
+allegro.dk-tranzportujemyinpost8259.cyou
 allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofera94949493292.xyz
 allegro.lokalna-ofeta21382173940112221.sbs
@@ -646,7 +648,6 @@ alles-schallundrauch.blogspot.com
 allropeaccess.com
 alphonso.tv
 alternativas.ru
-am0pl-e59-s2sc-omcym-02122026-aa.pages.dev
 amazingcounters.com
 amazon-adsystem.com
 amazonwebmailhosting.s3.us-east-1.amazonaws.com
@@ -669,6 +670,7 @@ api.affiliations.site
 api.wipmania.net
 apolut.net
 app-analytics-v2.snapchat.com
+app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 app.appzcvb.com
 applovin.com
 appnexus.com
@@ -691,6 +693,7 @@ assentfund.click
 astenterprises.com.pk
 astmata.info
 astral-studios.com
+asvbacysv.site
 aswpsdkus.com
 atasapka.com.tr
 atendimentosenioraqui.online
@@ -761,6 +764,7 @@ bitcoin-up.live
 bitfhsoft.pro
 bitmaxair9solution.shop
 bitmedianetwork.com
+bitnera-ai.com
 bizographics.com
 bkktech-thai.com
 bkrtx.com
@@ -988,6 +992,7 @@ dapper.net
 dashijie2026.oss-ap-southeast-7.aliyuncs.com
 data.hailuo.ai
 data.yhydl.com
+davidmcgibney.org
 dcrun.co.uk
 dcwblida.dz
 dd.feelkls.icu
@@ -1005,6 +1010,7 @@ demokratischer-widerstand.de
 dentasave.biz
 der-dritte-weg.de
 deswegen.net
+desyncompi.cyou
 dev.visualwebsiteoptimizer.com
 dezcom.com
 dfghfgd.sbs
@@ -1245,6 +1251,7 @@ frame97.com
 freepay.com
 freie-sachsen.de
 freshrelevance.com
+friendsmeal.cyou
 friendsofscience.org
 friumectam.lovable.app
 frvncou.web.app
@@ -1539,10 +1546,12 @@ leisureconnecting.com
 lesoirwarldyq.pro
 liadm.com
 libraryfacts.com
+librecreditance.live
 librehub.click
 life.ru
 lifesitenews.com
 lifezette.com
+liftwhazelnut.gestiondemovil.com
 ligatus.com
 lijit.com
 like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev
@@ -1576,6 +1585,7 @@ luminouspower.com.pk
 lumperaigto.xyz
 lvr-system.de
 lvz-system.de
+lymmfyjd.com
 lysfinthera-solution.com
 m-online.net
 m.jkoa.co.kr
@@ -1665,6 +1675,7 @@ muledo.com
 multipolar-magazin.de
 muniebiz.com
 munihuacho.gob.pe
+mutual-lavender-ed8oejor-dpv2osxofvy6.edgeone.dev
 mwgfd.org
 mwpbajfkkrozdtwazwzk.supabase.co
 mx-flow.de
@@ -1700,6 +1711,7 @@ newly6-dolore89.cfd
 news.cn
 newsmax.com
 newspunch.com
+nexellenergy.com
 nexiabitreich.digital
 nexorksystem.digital
 nextlevelagency.com
@@ -1752,6 +1764,7 @@ oldgatetattoo.mom
 olx-82725800.gp47.com
 olx.53498893423.xyz
 olx.dk-fk8128gc.sbs
+olx.dk927304.cyou
 olx.o30304031.sbs
 olx.ofep23891.shop
 olx.ogloszenie24-89683926268.cfd
@@ -1818,7 +1831,6 @@ paypalacc.shop
 pbterra.com
 pcspeedcat.com
 pcupd.com
-pduyor.shop
 peakvestholt.live
 pelamconte.store
 pelletgroup48.com
@@ -1910,9 +1922,11 @@ ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
+pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 public.demo.securecloudsandbox.com
+publication-gazette-5aa6.s3227.workers.dev
 publicidad.elmundo.es
 publiempresa.es
 pubmatic.com
@@ -1934,6 +1948,7 @@ qpress.de
 qqqwww2222222.tos-cn-shanghai.volces.com
 qqwwaa.tos-cn-hongkong.volces.com
 qstheory.cn
+quaniumai.pro
 quantezorio.live
 quantserve.com
 quantum-ai.app
@@ -1941,6 +1956,7 @@ quantum-capital.live
 querdenken-711.de
 questioningcovid.com
 quickrun31.cc
+quiglyai.net
 quill-95.com
 quillchant14.com
 qvantaro-digital.pages.dev
@@ -2250,6 +2266,7 @@ tapestryoftruth.com
 tapjoy.com
 tapruno.shop
 targetingnow.com
+tarnfundvane.online
 tartaklegnica.pl
 tass.com
 tass.ru
@@ -2309,6 +2326,8 @@ thexfil.fit
 thrivecapitalbase.com
 tiacreation.club
 tichyseinblick.de
+tickets-sprawnymarketing.com
+tiptayatirimlar.net
 tkp.at
 tm-women.ca
 tmcksa.com
@@ -2356,10 +2375,12 @@ triplelift.com
 trkweb.clinch.co
 trtmyanmar.com
 truckstomatoes.com
+truly2-odit29.cfd
 truly3-quos16.cfd
 trumpist.com
 trust-wallet-support.com
 truvantamarnoxispulse.com
+truvantamarnoxisventure.com
 tsargrad.tv
 tsyndicate.com
 tunnel-activation.cc
@@ -2393,7 +2414,6 @@ union.macoms.la
 unionapprenticeship.com
 unionterriensemble.web.app
 unojoin.com
-unukcy.digital
 unz.com
 unzensuriert.de
 upaicdn.xinmei365.com
@@ -2452,6 +2472,7 @@ vinted.pi-oferta8975127.lat
 vinted.pl-ofeta321291.sbs
 vinted.pl-ogloszenie-prywatne75634534.click
 vinted.pl-p45cr.sbs
+vinted.pl-zakupy54546767.top
 virgin-ai.click
 visam.info
 visiontimes.com
@@ -2526,6 +2547,7 @@ www.brt-nau.eu.cc
 www.ershoujian.com
 www.hauteelegasnce.shop
 www.hekrondal.sbs
+www.ly-facebook.blogspot.com
 www.myproteinpolska.pl
 www.ope-143109.pro
 www.pasaz.shop

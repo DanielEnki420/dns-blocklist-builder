@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-10
-# Domains: 1093
+# Generated: 2026-12-11
+# Domains: 1115
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -429,6 +429,7 @@
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||623466fa.top^
 ||6881221536-firmy.storage.googleapis.com^
+||74u4cv.veralefufepiro.info^
 ||84562356.top^
 ||8862768766-miejsca.storage.googleapis.com^
 ||a6sa5k.renacermujerhoy.com^
@@ -475,6 +476,7 @@
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
+||allegro.dk-tranzportujemyinpost8259.cyou^
 ||allegro.irqkategoria32342341.sbs^
 ||allegro.lokalna-ofera94949493292.xyz^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
@@ -511,11 +513,11 @@
 ||allegrolokalnie.qp-offertanr72683.cyou^
 ||allegrolokalnie.shttp.sbs^
 ||allropeaccess.com^
-||am0pl-e59-s2sc-omcym-02122026-aa.pages.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||andromacheverra.shop^
 ||anglesmachine.coldcodesoftware.com^
 ||apartsbook.pl^
+||app-i0dmmt6d-dpzmrzzkp716.edgeone.dev^
 ||apricotquaycorner.shop^
 ||arabedisfo.store^
 ||aregicide.com^
@@ -526,6 +528,7 @@
 ||assentfund.click^
 ||astmata.info^
 ||astral-studios.com^
+||asvbacysv.site^
 ||atendimentosenioraqui.online^
 ||auctisfin.com^
 ||aukcja-7496254.cfd^
@@ -553,6 +556,7 @@
 ||bitcoin-up.live^
 ||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
+||bitnera-ai.com^
 ||blockhcair.github.io^
 ||blockxtechnologies.online^
 ||booking.prearrival-guest-reg.com^
@@ -594,9 +598,11 @@
 ||crypto-bank.io^
 ||crypto-genius.app^
 ||daggiricre.cyou^
+||davidmcgibney.org^
 ||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||dentasave.biz^
+||desyncompi.cyou^
 ||dfghfgd.sbs^
 ||dfynelifeus.shop^
 ||dhlcyoa.eu.cc^
@@ -678,6 +684,7 @@
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
 ||fpv6dk.elceego.pl^
+||friendsmeal.cyou^
 ||friumectam.lovable.app^
 ||frvncou.web.app^
 ||fundpilotaianalisis.pro^
@@ -760,6 +767,8 @@
 ||lb1vso.sbs^
 ||ledgior-live.weebly.com^
 ||lesoirwarldyq.pro^
+||librecreditance.live^
+||liftwhazelnut.gestiondemovil.com^
 ||like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev^
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
@@ -769,6 +778,7 @@
 ||loyalvestwardship.net^
 ||ludorija.com^
 ||lumperaigto.xyz^
+||lymmfyjd.com^
 ||lysfinthera-solution.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
@@ -791,6 +801,7 @@
 ||moganstvo-rastic.live^
 ||moja-paczka.fieoia.icu^
 ||msgvpop.wixsite.com^
+||mutual-lavender-ed8oejor-dpv2osxofvy6.edgeone.dev^
 ||mx-flow.de^
 ||n7j3kf.lat^
 ||nest-trad.com^
@@ -798,6 +809,7 @@
 ||neustrade.com^
 ||neuvefondvrac.digital^
 ||newly6-dolore89.cfd^
+||nexellenergy.com^
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
 ||nft-profit.app^
@@ -822,6 +834,7 @@
 ||olx-82725800.gp47.com^
 ||olx.53498893423.xyz^
 ||olx.dk-fk8128gc.sbs^
+||olx.dk927304.cyou^
 ||olx.o30304031.sbs^
 ||olx.ofep23891.shop^
 ||olx.ogloszenie24-89683926268.cfd^
@@ -855,7 +868,6 @@
 ||panlivo.shop^
 ||payemoda.com^
 ||paypalacc.shop^
-||pduyor.shop^
 ||peakvestholt.live^
 ||pelamconte.store^
 ||pelletgroup48.com^
@@ -900,15 +912,19 @@
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-149d4d9c6d584b858c08016d778c9c30.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
+||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
+||publication-gazette-5aa6.s3227.workers.dev^
 ||pulsarvexline.click^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
 ||qarfina.online^
+||quaniumai.pro^
 ||quantezorio.live^
 ||quantum-ai.app^
 ||quantum-capital.live^
+||quiglyai.net^
 ||qvantaro-digital.pages.dev^
 ||qwyg9j.gans-law.com^
 ||ralimo.shop^
@@ -973,6 +989,7 @@
 ||switchhubapp.net^
 ||tacticalabsx.shop^
 ||tapruno.shop^
+||tarnfundvane.online^
 ||tatto-travel.com^
 ||tealovers.mom^
 ||tebyatirim.org^
@@ -997,6 +1014,8 @@
 ||thegeldronaiupdates.org^
 ||therushfund.com^
 ||thrivecapitalbase.com^
+||tickets-sprawnymarketing.com^
+||tiptayatirimlar.net^
 ||topperformancetc.info^
 ||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
@@ -1011,9 +1030,11 @@
 ||trenqorforge.shop^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
+||truly2-odit29.cfd^
 ||truly3-quos16.cfd^
 ||trust-wallet-support.com^
 ||truvantamarnoxispulse.com^
+||truvantamarnoxisventure.com^
 ||tuzkohozamvar.net^
 ||tworzymy.site^
 ||udarvenek.com^
@@ -1024,7 +1045,6 @@
 ||ultracloses.space^
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
-||unukcy.digital^
 ||uphold-en.zapier.app^
 ||urbancityoutlet.shop^
 ||urbnfarm.com^
@@ -1051,6 +1071,7 @@
 ||vinted.pl-ofeta321291.sbs^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||vinted.pl-p45cr.sbs^
+||vinted.pl-zakupy54546767.top^
 ||virgin-ai.click^
 ||vlamwaardiek.net^
 ||vreloprinosin.net^
@@ -1075,6 +1096,7 @@
 ||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
 ||www.hekrondal.sbs^
+||www.ly-facebook.blogspot.com^
 ||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
