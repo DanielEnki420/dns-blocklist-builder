@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-11
-# Domains: 1115
+# Generated: 2026-12-12
+# Domains: 1135
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -54,7 +54,6 @@
 027isi.com
 027xrf.com
 028-led.com
-0299wju3.work
 02ip.ru
 02jwye.garden
 02lx-intmo54.ak1tmu.qpon
@@ -294,7 +293,6 @@
 123210.shop
 1239812ht.baby
 1239h8453.shop
-123gsl.com
 123nettrade.com
 123paotui.com
 1250425534-doradztwo.storage.googleapis.com
@@ -424,6 +422,7 @@
 1fc2rwq.work
 3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 4fonlinesalepl.shop
+4rwe5rw.pics
 511374.eu.cc
 56748438793.cfd
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
@@ -458,7 +457,9 @@ aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.dk-oferta98234912.cyou
 alebilet.dk1213zazs3224.cyou
+alebilet.lokalna-ofera5982531.top
 alebilet.oferty.lol
+alebilet.pi-off858155.lat
 alebilet.pl-oferta749929.shop
 alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
@@ -486,6 +487,7 @@ allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
 allegro.pl-oferta-lokalna54351364.live
 allegro.pl-oferta729122.sbs
+allegro.pl-oferta748294820.shop
 allegro.pl-oferta90230982390.cfd
 allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
@@ -506,10 +508,12 @@ allegrolokalnie.oferta0409394245332.cfd
 allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
+allegrolokalnie.pl-830293242.shop
 allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta908212346.shop
 allegrolokalnie.pl-oferta99267993.top
+allegrolokalnie.pl01.rest
 allegrolokalnie.qp-offertanr72683.cyou
 allegrolokalnie.shttp.sbs
 allropeaccess.com
@@ -518,6 +522,7 @@ andromacheverra.shop
 anglesmachine.coldcodesoftware.com
 apartsbook.pl
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
+apps-ledgrr-live.wixstudio.com
 apricotquaycorner.shop
 arabedisfo.store
 aregicide.com
@@ -531,6 +536,7 @@ astral-studios.com
 asvbacysv.site
 atendimentosenioraqui.online
 auctisfin.com
+audiocleaner-dppgz1s37cd4.edgeone.dev
 aukcja-7496254.cfd
 aurilinebtc82trade.com
 auroralinkplatform.com
@@ -569,6 +575,7 @@ bt-cmp.link.cam
 btc-sincello.live
 bvzrtsy.bond
 c31kcg.quantumfuturedev.buzz
+cachedview.com
 caishouyadoru.com
 calyptra.pro
 cariegabbe.cyou
@@ -589,7 +596,6 @@ coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 comizcepha.store
 conexionfuturo.com
 conjecturerttozonization.info
-control.assayrahq.com
 coralinvertia.net
 corvidventures.net
 courierguyzarr.weebly.com
@@ -628,6 +634,7 @@ duranepoli.pro
 dynamictrevion.digital
 eabokbeobokok.web.app
 ecuanimefundanza.com
+ecvk5p.odcinek86.forum
 edge-official.com
 edgearbit-romania.com
 edgemshesmu.store
@@ -717,6 +724,7 @@ immediate-iplex.com
 immediate3000chantixsystem.com
 immediateprofit.org
 impunatten.cyou
+incipcarre.cyou
 incocphene.cyou
 indehover.site
 inowacjapl.site
@@ -733,7 +741,6 @@ ironcredmere.org
 irresasnor.store
 isostradio.store
 issuamusco.store
-itap-academic.org
 itrjn.beauty
 ivanhoemines-engine.com
 jarmeli.shop
@@ -742,7 +749,6 @@ jevuwim.ddnss.org
 jmqctu.vn-88aa.net
 johnmatthewalden.com
 jufrali.shop
-just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 jysk.outlook-mediagalaxy.shop
 k1cq8b.cfd
 k2r9x4b.lat
@@ -835,6 +841,8 @@ olx-82725800.gp47.com
 olx.53498893423.xyz
 olx.dk-fk8128gc.sbs
 olx.dk927304.cyou
+olx.id3f27jsd7x23872393.sbs
+olx.iikloete.icu
 olx.o30304031.sbs
 olx.ofep23891.shop
 olx.ogloszenie24-89683926268.cfd
@@ -845,7 +853,10 @@ olx.pi-off858158512.lat
 olx.pl-438392.sbs
 olx.pl-numerbiletu92930.sbs
 olx.pl-oferta-3283-8415-3821.sbs
+olx.pl-oferta04842855.shop
 olx.pl-oferta295938.shop
+olx.pl-ogloszenie-pawelostrowski-55.shop
+olx.pl-oqloszenie3843577879234523764.com
 olx.pl522we712.cyou
 olx.ploferta827472.lat
 olx.ps-transport603.top
@@ -889,6 +900,7 @@ pl-glurvextopinai.net
 pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pl-ogloszenia-firmowe-83445.click
+pl-payu-paczka.eu.cc
 pl-playstation-5-oferta822.sbs
 playffarena.vercel.app
 plendrik.com
@@ -962,8 +974,10 @@ sikkerthjem.batteribevis.no
 silvermapleunion.digital
 simoningag.store
 skellig-capithorn.net
+smart-futura-ai.live
 smart-oferta.sbs
 smilingdead.com
+smollinaus.store
 smoulknhyztra.web.app
 solidariteitwelvaart.net
 solucita-ya.lovable.app
@@ -981,6 +995,7 @@ sterkebetalholm-nl.live
 structuressplash.favornet.com
 studioswit.live
 sugsynosuite.site
+suitapp-ensite.wixstudio.com
 supenshophot.shop
 supocemu.blog
 swapavoirance-fr.live
@@ -993,6 +1008,7 @@ tarnfundvane.online
 tatto-travel.com
 tealovers.mom
 tebyatirim.org
+tejiwiuro.cyou
 telecisxsu.love
 telecorexo.help
 teleevatex.club
@@ -1045,6 +1061,7 @@ uk-aldi.glimmerthicket.shop
 ultracloses.space
 unionapprenticeship.com
 unionterriensemble.web.app
+unsplashcom.pages.dev
 uphold-en.zapier.app
 urbancityoutlet.shop
 urbnfarm.com
@@ -1060,6 +1077,7 @@ veloa.z9f6q3n.pics
 ventueremi.cyou
 verif.notiificationrep.com
 veritasorb.digital
+veroflux.site
 verzuverge.cyou
 vgtwlrlx.shop
 vigierendoire.com
@@ -1084,6 +1102,7 @@ webmagnetmarketing.com
 weps.org
 wert-vision-gpt.click
 weryf-x629n.eu.cc
+williamhomespace.com
 windthistle.glazepro.info
 wirespacep.site
 wolphone.net
@@ -1106,6 +1125,7 @@ wwxhajudjgwjklckvzgs3.web.app
 wyxbf.com
 x-com.help
 x4v9nb.lat
+xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 xfmobile-mail.weebly.com
 xn--albilet-b9a.pl-oferta57423598.shop
 xoveniq.org

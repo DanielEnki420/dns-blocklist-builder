@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-11
+# Generated: 2026-12-12
 # Categories: 11
-# Domains: 2608
+# Domains: 2628
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -55,7 +55,6 @@
 0.0.0.0 027isi.com
 0.0.0.0 027xrf.com
 0.0.0.0 028-led.com
-0.0.0.0 0299wju3.work
 0.0.0.0 02ip.ru
 0.0.0.0 02jwye.garden
 0.0.0.0 02lx-intmo54.ak1tmu.qpon
@@ -297,7 +296,6 @@
 0.0.0.0 123210.shop
 0.0.0.0 1239812ht.baby
 0.0.0.0 1239h8453.shop
-0.0.0.0 123gsl.com
 0.0.0.0 123nettrade.com
 0.0.0.0 123paotui.com
 0.0.0.0 1250425534-doradztwo.storage.googleapis.com
@@ -438,6 +436,7 @@
 0.0.0.0 3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 0.0.0.0 4eclient.com
 0.0.0.0 4fonlinesalepl.shop
+0.0.0.0 4rwe5rw.pics
 0.0.0.0 50websads.com
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
@@ -587,7 +586,9 @@
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.dk1213zazs3224.cyou
+0.0.0.0 alebilet.lokalna-ofera5982531.top
 0.0.0.0 alebilet.oferty.lol
+0.0.0.0 alebilet.pi-off858155.lat
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
@@ -616,6 +617,7 @@
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
 0.0.0.0 allegro.pl-oferta729122.sbs
+0.0.0.0 allegro.pl-oferta748294820.shop
 0.0.0.0 allegro.pl-oferta90230982390.cfd
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
@@ -637,10 +639,12 @@
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
+0.0.0.0 allegrolokalnie.pl-830293242.shop
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta908212346.shop
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
+0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allegrolokalnie.qp-offertanr72683.cyou
 0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allendostmen.com
@@ -674,6 +678,7 @@
 0.0.0.0 app.appzcvb.com
 0.0.0.0 applovin.com
 0.0.0.0 appnexus.com
+0.0.0.0 apps-ledgrr-live.wixstudio.com
 0.0.0.0 appsflyer.com
 0.0.0.0 apricotquaycorner.shop
 0.0.0.0 apsalar.com
@@ -701,6 +706,7 @@
 0.0.0.0 attach.66rpg.com
 0.0.0.0 auctisfin.com
 0.0.0.0 audicontadores.com
+0.0.0.0 audiocleaner-dppgz1s37cd4.edgeone.dev
 0.0.0.0 auf1.info
 0.0.0.0 auf1.tv
 0.0.0.0 aukcja-7496254.cfd
@@ -821,6 +827,7 @@
 0.0.0.0 c2.reg3ork.bond
 0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 c3headlines.com
+0.0.0.0 cachedview.com
 0.0.0.0 caishouyadoru.com
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
@@ -934,7 +941,6 @@
 0.0.0.0 cont.ws
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
-0.0.0.0 control.assayrahq.com
 0.0.0.0 controliumbt.com
 0.0.0.0 converge-digital.com
 0.0.0.0 convertingtraffic.com
@@ -1101,6 +1107,7 @@
 0.0.0.0 ebayadvertising.com
 0.0.0.0 ecns.cn
 0.0.0.0 ecuanimefundanza.com
+0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
 0.0.0.0 edgemshesmu.store
@@ -1413,6 +1420,7 @@
 0.0.0.0 impfkritik.de
 0.0.0.0 importexportsgenius.com
 0.0.0.0 impunatten.cyou
+0.0.0.0 incipcarre.cyou
 0.0.0.0 incocphene.cyou
 0.0.0.0 indehover.site
 0.0.0.0 indexexchange.com
@@ -1450,7 +1458,6 @@
 0.0.0.0 isiore.com.co
 0.0.0.0 isostradio.store
 0.0.0.0 issuamusco.store
-0.0.0.0 itap-academic.org
 0.0.0.0 itco.pe
 0.0.0.0 itop.cz
 0.0.0.0 itrackly.com
@@ -1480,7 +1487,6 @@
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
 0.0.0.0 junge-freiheit.de
-0.0.0.0 just-tan-jmhbuijq-dpp8z5hodxsz.edgeone.dev
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd
@@ -1767,6 +1773,8 @@
 0.0.0.0 olx.53498893423.xyz
 0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.dk927304.cyou
+0.0.0.0 olx.id3f27jsd7x23872393.sbs
+0.0.0.0 olx.iikloete.icu
 0.0.0.0 olx.o30304031.sbs
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.ogloszenie24-89683926268.cfd
@@ -1777,7 +1785,10 @@
 0.0.0.0 olx.pl-438392.sbs
 0.0.0.0 olx.pl-numerbiletu92930.sbs
 0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
+0.0.0.0 olx.pl-oferta04842855.shop
 0.0.0.0 olx.pl-oferta295938.shop
+0.0.0.0 olx.pl-ogloszenie-pawelostrowski-55.shop
+0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 olx.pl522we712.cyou
 0.0.0.0 olx.ploferta827472.lat
 0.0.0.0 olx.ps-transport603.top
@@ -1870,6 +1881,7 @@
 0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
+0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 pl-playstation-5-oferta822.sbs
 0.0.0.0 pladaily.com.cn
 0.0.0.0 plain-wnam-prod-public.komododecks.com
@@ -2153,11 +2165,13 @@
 0.0.0.0 slavyangrad.org
 0.0.0.0 slaynews.com
 0.0.0.0 smart-data-systems.com
+0.0.0.0 smart-futura-ai.live
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartadserver.com
 0.0.0.0 smartermail.host
 0.0.0.0 smartpcfixer.com
 0.0.0.0 smilingdead.com
+0.0.0.0 smollinaus.store
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 smrtb.com
 0.0.0.0 smthemebazar.com
@@ -2240,6 +2254,7 @@
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
 0.0.0.0 sugsynosuite.site
+0.0.0.0 suitapp-ensite.wixstudio.com
 0.0.0.0 sultanaexecutive.com
 0.0.0.0 supenshophot.shop
 0.0.0.0 superclix.de
@@ -2287,6 +2302,7 @@
 0.0.0.0 tebyatirim.org
 0.0.0.0 tecunonline.com
 0.0.0.0 tehnomag.rs
+0.0.0.0 tejiwiuro.cyou
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
@@ -2421,6 +2437,7 @@
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unojoin.com
+0.0.0.0 unsplashcom.pages.dev
 0.0.0.0 unz.com
 0.0.0.0 unzensuriert.de
 0.0.0.0 upaicdn.xinmei365.com
@@ -2461,6 +2478,7 @@
 0.0.0.0 vericlick.com
 0.0.0.0 verif.notiificationrep.com
 0.0.0.0 veritasorb.digital
+0.0.0.0 veroflux.site
 0.0.0.0 verticalmass.com
 0.0.0.0 veryboys.com
 0.0.0.0 verzuverge.cyou
@@ -2524,6 +2542,7 @@
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
+0.0.0.0 williamhomespace.com
 0.0.0.0 win-download.org
 0.0.0.0 win.down.55kantu.com
 0.0.0.0 winbitbrowser.com
@@ -2567,6 +2586,7 @@
 0.0.0.0 x4v9nb.lat
 0.0.0.0 xaerosminimap.com
 0.0.0.0 xdrig.com
+0.0.0.0 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
 0.0.0.0 xertive.com
