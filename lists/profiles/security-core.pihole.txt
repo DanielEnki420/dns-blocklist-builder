@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-12
-# Domains: 1859
+# Domains: 1883
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -641,6 +641,7 @@ bnet-api.playm8ru.win
 bnet.playm8ru.win
 bonboncraft.com
 book.rollingvideogames.com
+bookchins.com
 booking.prearrival-guest-reg.com
 boost-19.com
 boowellness.screenconnect.com
@@ -649,6 +650,7 @@ bostonrelocationcenter.com
 bradesco.atualize-acesso.click
 bratusferramentas.grupomoltz.com.br
 braviqueno.net
+breezeclient.org
 brelzunki.net
 briannacorporation.com
 bridge73.com
@@ -713,6 +715,7 @@ class1004.dothome.co.kr
 cleanmypc.com
 cleartrackautoglass.net
 cliffg.me
+cloud-quick.link
 clouddlumen.top
 cloudfare.agency
 clubdetiroelpicarcho.com
@@ -838,12 +841,14 @@ du-pa-co-online.weebly.com
 dubapkg.cmcmcdn.com
 duelvalenza.it
 duranepoli.pro
+dw7ibk87023bonus.top
 dx.fixlow.shop
 dx.kipifs.icu
 dxx.fixlow.shop
 dynamictrevion.digital
 eabokbeobokok.web.app
 easyrentbyowner.com
+echovoicechat.com
 ecuanimefundanza.com
 ecvk5p.odcinek86.forum
 edge-official.com
@@ -1008,18 +1013,21 @@ havenleaf3.com
 hewadexchange.com
 hgftuhfugefrkypkpadj.supabase.co
 hhautoinvestment.co.tz
+highon.top
 higreens.co.in
 hitman-pro.ru
 hitstation.nl
 hnjgdl.geps.glodon.com
 hobobot.net
 hollingsworthkelley.com
+home-client-stetament.online
 hop.rzdio.icu
 horizonlauncher.net
 horno-rafelet.es
 host-195-103-203-106.business.telecomitalia.it
 host-95-230-215-65.business.telecomitalia.it
 host-95-255-114-11.business.telecomitalia.it
+host.heck.id.vn
 hostingcloud.science
 hp.kipifs.icu
 hp.kiptip.icu
@@ -1030,6 +1038,7 @@ hseda.com
 hskstrading.com
 htdentshop.com
 humaneanimalpartner.screenconnect.com
+huzz-client.com
 i.niom99.top
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 icloudvsmapalocaliza.click
@@ -1125,6 +1134,7 @@ kreuz-halbmeil.de
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 kuldra.shop
 kuphela.com.mx
+kurocat.net
 kuvrothelx-ai.live
 kyramelindaphotography.com
 kzcixk.com
@@ -1142,6 +1152,7 @@ leisureconnecting.com
 lesoirwarldyq.pro
 librecreditance.live
 librehub.click
+license-gateway.sbs
 liftwhazelnut.gestiondemovil.com
 like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev
 lindnerelektroanlagen.de
@@ -1172,6 +1183,7 @@ m.jkoa.co.kr
 m.meta-dm.com
 m5trce.mkaffiliateinc.com
 m6qx5pt.skin
+maccy.at
 mackeeper.com
 mahlazkikadyalo.blogspot.com
 maidforyou1985.com
@@ -1264,6 +1276,7 @@ nossl.segfault.net
 notbak.com
 notoires-fr.com
 nova-75.com
+nova-client.com
 novasms.com.mx
 nowdiario.click
 obsidianmesa.com
@@ -1334,6 +1347,7 @@ p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 palharesinformatica.com.br
 panlivo.shop
+paradoxclient.xyz
 paretandassociates.screenconnect.com
 pay.aqiu6.com
 payemoda.com
@@ -1423,6 +1437,7 @@ quantezorio.live
 quantum-ai.app
 quantum-capital.live
 quickrun31.cc
+quiclkq.com
 quiglyai.net
 quill-95.com
 quillchant14.com
@@ -1452,6 +1467,7 @@ records.dennisign.se
 reifenquick.de
 reimage.com
 release-activation.sbs
+remote.apcsolutions.tech
 render-96.com
 rentixai-updates.org
 reportnowdump.info
@@ -1485,6 +1501,7 @@ runeliteplus.net
 runewild.org
 ruthaiv.com
 ruvnari.cc
+s53.eu
 s6k.hypstock.info
 saf-oil.ru
 safe-lkgdc.top
@@ -1501,6 +1518,8 @@ sanitatesse.com
 sashumohan.com
 satinmaple4.com
 sawmumkis.firebaseapp.com
+sblock.top
+sc.syiml.com
 scandalinen.live
 schemaleap1.com
 scoala1gherla.ro
@@ -1539,6 +1558,7 @@ site.hfgjjkrewjk.com
 site.jiancai008.com
 sk-comtel.com
 skellig-capithorn.net
+skyblock-addons.com
 skyblock-addons.org
 skyblock-extras.org
 skyblockaddons.org
@@ -1597,6 +1617,7 @@ stdown.dinju.com
 stellar-cannoli-26c75a.netlify.app
 stellaspicy.org
 sterkebetalholm-nl.live
+stitch15.com
 streammobs.com
 structuressplash.favornet.com
 studiogioeli.it
@@ -1704,6 +1725,7 @@ tunnel-activation.cc
 tunnel-gateway.cfd
 tunnel-gateway.sbs
 tunnel-latest.cc
+tunnel-release.lol
 tuzkohozamvar.net
 twitch.tj
 tworzymy.site
@@ -1739,6 +1761,7 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 vaibhavtripathi.in
 valenzaalpha-aiv.org
 valimoreza-ai.com
+valorantix.xyz
 valutorretrade.com
 vasterendesse.com
 vastruilaardschap.net
@@ -1796,6 +1819,7 @@ weryf-x629n.eu.cc
 wicreset.online
 wicresetconnect.com
 widexenmexico.com.mx
+wielixclient.net
 williamhomespace.com
 win-download.org
 win.down.55kantu.com

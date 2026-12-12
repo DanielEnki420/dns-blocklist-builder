@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-12
-# Domains: 2320
+# Domains: 2344
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -773,6 +773,7 @@ bnet-api.playm8ru.win
 bnet.playm8ru.win
 bonboncraft.com
 book.rollingvideogames.com
+bookchins.com
 booking.prearrival-guest-reg.com
 boost-19.com
 boowellness.screenconnect.com
@@ -783,6 +784,7 @@ bpu.samsungelectronics.com
 bradesco.atualize-acesso.click
 bratusferramentas.grupomoltz.com.br
 braviqueno.net
+breezeclient.org
 brelzunki.net
 briannacorporation.com
 bridge73.com
@@ -868,6 +870,7 @@ clicktracks.com
 clicktrade.com
 cliffg.me
 clkrev.com
+cloud-quick.link
 clouddlumen.top
 cloudfare.agency
 cloudflareinsights.com
@@ -1026,6 +1029,7 @@ du-pa-co-online.weebly.com
 dubapkg.cmcmcdn.com
 duelvalenza.it
 duranepoli.pro
+dw7ibk87023bonus.top
 dx.fixlow.shop
 dx.kipifs.icu
 dxx.fixlow.shop
@@ -1034,6 +1038,7 @@ eabokbeobokok.web.app
 eas.almamedia.fi
 easyrentbyowner.com
 ebayadvertising.com
+echovoicechat.com
 ecuanimefundanza.com
 ecvk5p.odcinek86.forum
 edge-official.com
@@ -1239,6 +1244,7 @@ hellobar.com
 hewadexchange.com
 hgftuhfugefrkypkpadj.supabase.co
 hhautoinvestment.co.tz
+highon.top
 hightrafficads.com
 higreens.co.in
 hitlist.ru
@@ -1250,6 +1256,7 @@ hitstation.nl
 hnjgdl.geps.glodon.com
 hobobot.net
 hollingsworthkelley.com
+home-client-stetament.online
 homepageking.de
 hop.rzdio.icu
 horizonlauncher.net
@@ -1257,6 +1264,7 @@ horno-rafelet.es
 host-195-103-203-106.business.telecomitalia.it
 host-95-230-215-65.business.telecomitalia.it
 host-95-255-114-11.business.telecomitalia.it
+host.heck.id.vn
 hostingcloud.science
 hotjar.com
 hp.kipifs.icu
@@ -1270,6 +1278,7 @@ hskstrading.com
 hsn.uqhv.net
 htdentshop.com
 humaneanimalpartner.screenconnect.com
+huzz-client.com
 hyperbanner.net
 hypertracker.com
 i.niom99.top
@@ -1393,6 +1402,7 @@ krxd.net
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 kuldra.shop
 kuphela.com.mx
+kurocat.net
 kuvrothelx-ai.live
 kyramelindaphotography.com
 kzcixk.com
@@ -1414,6 +1424,7 @@ liadm.com
 libraryfacts.com
 librecreditance.live
 librehub.click
+license-gateway.sbs
 liftwhazelnut.gestiondemovil.com
 ligatus.com
 lijit.com
@@ -1454,6 +1465,7 @@ m.jkoa.co.kr
 m.meta-dm.com
 m5trce.mkaffiliateinc.com
 m6qx5pt.skin
+maccy.at
 mackeeper.com
 madinad.com
 madvertise.de
@@ -1575,6 +1587,7 @@ nossl.segfault.net
 notbak.com
 notoires-fr.com
 nova-75.com
+nova-client.com
 novasms.com.mx
 nowaymail.com
 nowdiario.click
@@ -1659,6 +1672,7 @@ p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 palharesinformatica.com.br
 panlivo.shop
+paradoxclient.xyz
 parchedsofa.com
 paretandassociates.screenconnect.com
 pay.aqiu6.com
@@ -1771,6 +1785,7 @@ quantserve.com
 quantum-ai.app
 quantum-capital.live
 quickrun31.cc
+quiclkq.com
 quiglyai.net
 quill-95.com
 quillchant14.com
@@ -1806,6 +1821,7 @@ reifenquick.de
 reimage.com
 reklama.mironet.cz
 release-activation.sbs
+remote.apcsolutions.tech
 render-96.com
 rentixai-updates.org
 reportnowdump.info
@@ -1850,6 +1866,7 @@ ruthaiv.com
 ruvnari.cc
 s.adroll.com
 s.onlinharshmadia.com
+s53.eu
 s6k.hypstock.info
 saf-oil.ru
 safe-lkgdc.top
@@ -1868,6 +1885,8 @@ sashumohan.com
 satinmaple4.com
 sawmumkis.firebaseapp.com
 sbird.xyz
+sblock.top
+sc.syiml.com
 scandalinen.live
 scanscout.com
 schemaleap1.com
@@ -1918,6 +1937,7 @@ site.jiancai008.com
 sizmek.com
 sk-comtel.com
 skellig-capithorn.net
+skyblock-addons.com
 skyblock-addons.org
 skyblock-extras.org
 skyblockaddons.org
@@ -1998,6 +2018,7 @@ steelhouse.com
 stellar-cannoli-26c75a.netlify.app
 stellaspicy.org
 sterkebetalholm-nl.live
+stitch15.com
 streammobs.com
 structuressplash.favornet.com
 studiogioeli.it
@@ -2137,6 +2158,7 @@ tunnel-activation.cc
 tunnel-gateway.cfd
 tunnel-gateway.sbs
 tunnel-latest.cc
+tunnel-release.lol
 turn.com
 tuzkohozamvar.net
 twitch.tj
@@ -2176,6 +2198,7 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 vaibhavtripathi.in
 valenzaalpha-aiv.org
 valimoreza-ai.com
+valorantix.xyz
 valutorretrade.com
 vasterendesse.com
 vastruilaardschap.net
@@ -2243,6 +2266,7 @@ wickedreports.com
 wicreset.online
 wicresetconnect.com
 widexenmexico.com.mx
+wielixclient.net
 williamhomespace.com
 win-download.org
 win.down.55kantu.com

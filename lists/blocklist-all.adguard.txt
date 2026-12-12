@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-12
 # Categories: 11
-# Domains: 2628
+# Domains: 2652
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -795,6 +795,7 @@
 ||bnet.playm8ru.win^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
+||bookchins.com^
 ||booking.prearrival-guest-reg.com^
 ||boost-19.com^
 ||boowellness.screenconnect.com^
@@ -805,6 +806,7 @@
 ||bradesco.atualize-acesso.click^
 ||bratusferramentas.grupomoltz.com.br^
 ||braviqueno.net^
+||breezeclient.org^
 ||breitbart.com^
 ||brelzunki.net^
 ||briannacorporation.com^
@@ -911,6 +913,7 @@
 ||climaterealism.com^
 ||climatesciencenews.com^
 ||clkrev.com^
+||cloud-quick.link^
 ||clouddlumen.top^
 ||cloudfare.agency^
 ||cloudflareinsights.com^
@@ -1096,6 +1099,7 @@
 ||dubapkg.cmcmcdn.com^
 ||duelvalenza.it^
 ||duranepoli.pro^
+||dw7ibk87023bonus.top^
 ||dx.fixlow.shop^
 ||dx.kipifs.icu^
 ||dxx.fixlow.shop^
@@ -1105,6 +1109,7 @@
 ||eas.almamedia.fi^
 ||easyrentbyowner.com^
 ||ebayadvertising.com^
+||echovoicechat.com^
 ||ecns.cn^
 ||ecuanimefundanza.com^
 ||ecvk5p.odcinek86.forum^
@@ -1354,6 +1359,7 @@
 ||hewadexchange.com^
 ||hgftuhfugefrkypkpadj.supabase.co^
 ||hhautoinvestment.co.tz^
+||highon.top^
 ||hightrafficads.com^
 ||higreens.co.in^
 ||hintergrund.de^
@@ -1369,6 +1375,7 @@
 ||hobobot.net^
 ||hockeyschtick.blogspot.com^
 ||hollingsworthkelley.com^
+||home-client-stetament.online^
 ||homepageking.de^
 ||hop.rzdio.icu^
 ||horizonlauncher.net^
@@ -1376,6 +1383,7 @@
 ||host-195-103-203-106.business.telecomitalia.it^
 ||host-95-230-215-65.business.telecomitalia.it^
 ||host-95-255-114-11.business.telecomitalia.it^
+||host.heck.id.vn^
 ||hostingcloud.science^
 ||hotjar.com^
 ||hp.kipifs.icu^
@@ -1391,6 +1399,7 @@
 ||huanqiu.com^
 ||humaneanimalpartner.screenconnect.com^
 ||humansarefree.com^
+||huzz-client.com^
 ||hyperbanner.net^
 ||hypertracker.com^
 ||i.niom99.top^
@@ -1533,6 +1542,7 @@
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuldra.shop^
 ||kuphela.com.mx^
+||kurocat.net^
 ||kuvrothelx-ai.live^
 ||kyramelindaphotography.com^
 ||kzcixk.com^
@@ -1556,6 +1566,7 @@
 ||libraryfacts.com^
 ||librecreditance.live^
 ||librehub.click^
+||license-gateway.sbs^
 ||life.ru^
 ||lifesitenews.com^
 ||lifezette.com^
@@ -1600,6 +1611,7 @@
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
+||maccy.at^
 ||mackeeper.com^
 ||madinad.com^
 ||madvertise.de^
@@ -1741,6 +1753,7 @@
 ||notoires-fr.com^
 ||notrickszone.com^
 ||nova-75.com^
+||nova-client.com^
 ||novasms.com.mx^
 ||nowaymail.com^
 ||nowdiario.click^
@@ -1835,6 +1848,7 @@
 ||palharesinformatica.com.br^
 ||pandaily.com^
 ||panlivo.shop^
+||paradoxclient.xyz^
 ||parchedsofa.com^
 ||paretandassociates.screenconnect.com^
 ||patriotpulse.net^
@@ -1970,6 +1984,7 @@
 ||querdenken-711.de^
 ||questioningcovid.com^
 ||quickrun31.cc^
+||quiclkq.com^
 ||quiglyai.net^
 ||quill-95.com^
 ||quillchant14.com^
@@ -2016,6 +2031,7 @@
 ||reitschuster.de^
 ||reklama.mironet.cz^
 ||release-activation.sbs^
+||remote.apcsolutions.tech^
 ||ren.tv^
 ||render-96.com^
 ||rense.com^
@@ -2080,6 +2096,7 @@
 ||ruvnari.cc^
 ||s.adroll.com^
 ||s.onlinharshmadia.com^
+||s53.eu^
 ||s6k.hypstock.info^
 ||saf-oil.ru^
 ||safe-lkgdc.top^
@@ -2098,6 +2115,8 @@
 ||satinmaple4.com^
 ||sawmumkis.firebaseapp.com^
 ||sbird.xyz^
+||sblock.top^
+||sc.syiml.com^
 ||scandalinen.live^
 ||scanscout.com^
 ||schemaleap1.com^
@@ -2152,6 +2171,7 @@
 ||sizmek.com^
 ||sk-comtel.com^
 ||skellig-capithorn.net^
+||skyblock-addons.com^
 ||skyblock-addons.org^
 ||skyblock-extras.org^
 ||skyblockaddons.org^
@@ -2243,6 +2263,7 @@
 ||stellaspicy.org^
 ||sterkebetalholm-nl.live^
 ||stillnessinthestorm.com^
+||stitch15.com^
 ||stopworldcontrol.com^
 ||stormfront.org^
 ||streammobs.com^
@@ -2410,6 +2431,7 @@
 ||tunnel-gateway.cfd^
 ||tunnel-gateway.sbs^
 ||tunnel-latest.cc^
+||tunnel-release.lol^
 ||turn.com^
 ||tuzkohozamvar.net^
 ||tw.epochtimes.com^
@@ -2461,6 +2483,7 @@
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
 ||valimoreza-ai.com^
+||valorantix.xyz^
 ||valutorretrade.com^
 ||vasterendesse.com^
 ||vastruilaardschap.net^
@@ -2542,6 +2565,7 @@
 ||wicreset.online^
 ||wicresetconnect.com^
 ||widexenmexico.com.mx^
+||wielixclient.net^
 ||williamhomespace.com^
 ||win-download.org^
 ||win.down.55kantu.com^

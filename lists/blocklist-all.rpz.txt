@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-12
 ; Categories: 11
-; Domains: 2628
+; Domains: 2652
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797068290 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797096161 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -1585,6 +1585,8 @@ bonboncraft.com CNAME .
 *.bonboncraft.com CNAME .
 book.rollingvideogames.com CNAME .
 *.book.rollingvideogames.com CNAME .
+bookchins.com CNAME .
+*.bookchins.com CNAME .
 booking.prearrival-guest-reg.com CNAME .
 *.booking.prearrival-guest-reg.com CNAME .
 boost-19.com CNAME .
@@ -1605,6 +1607,8 @@ bratusferramentas.grupomoltz.com.br CNAME .
 *.bratusferramentas.grupomoltz.com.br CNAME .
 braviqueno.net CNAME .
 *.braviqueno.net CNAME .
+breezeclient.org CNAME .
+*.breezeclient.org CNAME .
 breitbart.com CNAME .
 *.breitbart.com CNAME .
 brelzunki.net CNAME .
@@ -1817,6 +1821,8 @@ climatesciencenews.com CNAME .
 *.climatesciencenews.com CNAME .
 clkrev.com CNAME .
 *.clkrev.com CNAME .
+cloud-quick.link CNAME .
+*.cloud-quick.link CNAME .
 clouddlumen.top CNAME .
 *.clouddlumen.top CNAME .
 cloudfare.agency CNAME .
@@ -2187,6 +2193,8 @@ duelvalenza.it CNAME .
 *.duelvalenza.it CNAME .
 duranepoli.pro CNAME .
 *.duranepoli.pro CNAME .
+dw7ibk87023bonus.top CNAME .
+*.dw7ibk87023bonus.top CNAME .
 dx.fixlow.shop CNAME .
 *.dx.fixlow.shop CNAME .
 dx.kipifs.icu CNAME .
@@ -2205,6 +2213,8 @@ easyrentbyowner.com CNAME .
 *.easyrentbyowner.com CNAME .
 ebayadvertising.com CNAME .
 *.ebayadvertising.com CNAME .
+echovoicechat.com CNAME .
+*.echovoicechat.com CNAME .
 ecns.cn CNAME .
 *.ecns.cn CNAME .
 ecuanimefundanza.com CNAME .
@@ -2703,6 +2713,8 @@ hgftuhfugefrkypkpadj.supabase.co CNAME .
 *.hgftuhfugefrkypkpadj.supabase.co CNAME .
 hhautoinvestment.co.tz CNAME .
 *.hhautoinvestment.co.tz CNAME .
+highon.top CNAME .
+*.highon.top CNAME .
 hightrafficads.com CNAME .
 *.hightrafficads.com CNAME .
 higreens.co.in CNAME .
@@ -2733,6 +2745,8 @@ hockeyschtick.blogspot.com CNAME .
 *.hockeyschtick.blogspot.com CNAME .
 hollingsworthkelley.com CNAME .
 *.hollingsworthkelley.com CNAME .
+home-client-stetament.online CNAME .
+*.home-client-stetament.online CNAME .
 homepageking.de CNAME .
 *.homepageking.de CNAME .
 hop.rzdio.icu CNAME .
@@ -2747,6 +2761,8 @@ host-95-230-215-65.business.telecomitalia.it CNAME .
 *.host-95-230-215-65.business.telecomitalia.it CNAME .
 host-95-255-114-11.business.telecomitalia.it CNAME .
 *.host-95-255-114-11.business.telecomitalia.it CNAME .
+host.heck.id.vn CNAME .
+*.host.heck.id.vn CNAME .
 hostingcloud.science CNAME .
 *.hostingcloud.science CNAME .
 hotjar.com CNAME .
@@ -2777,6 +2793,8 @@ humaneanimalpartner.screenconnect.com CNAME .
 *.humaneanimalpartner.screenconnect.com CNAME .
 humansarefree.com CNAME .
 *.humansarefree.com CNAME .
+huzz-client.com CNAME .
+*.huzz-client.com CNAME .
 hyperbanner.net CNAME .
 *.hyperbanner.net CNAME .
 hypertracker.com CNAME .
@@ -3061,6 +3079,8 @@ kuldra.shop CNAME .
 *.kuldra.shop CNAME .
 kuphela.com.mx CNAME .
 *.kuphela.com.mx CNAME .
+kurocat.net CNAME .
+*.kurocat.net CNAME .
 kuvrothelx-ai.live CNAME .
 *.kuvrothelx-ai.live CNAME .
 kyramelindaphotography.com CNAME .
@@ -3107,6 +3127,8 @@ librecreditance.live CNAME .
 *.librecreditance.live CNAME .
 librehub.click CNAME .
 *.librehub.click CNAME .
+license-gateway.sbs CNAME .
+*.license-gateway.sbs CNAME .
 life.ru CNAME .
 *.life.ru CNAME .
 lifesitenews.com CNAME .
@@ -3195,6 +3217,8 @@ m5trce.mkaffiliateinc.com CNAME .
 *.m5trce.mkaffiliateinc.com CNAME .
 m6qx5pt.skin CNAME .
 *.m6qx5pt.skin CNAME .
+maccy.at CNAME .
+*.maccy.at CNAME .
 mackeeper.com CNAME .
 *.mackeeper.com CNAME .
 madinad.com CNAME .
@@ -3477,6 +3501,8 @@ notrickszone.com CNAME .
 *.notrickszone.com CNAME .
 nova-75.com CNAME .
 *.nova-75.com CNAME .
+nova-client.com CNAME .
+*.nova-client.com CNAME .
 novasms.com.mx CNAME .
 *.novasms.com.mx CNAME .
 nowaymail.com CNAME .
@@ -3665,6 +3691,8 @@ pandaily.com CNAME .
 *.pandaily.com CNAME .
 panlivo.shop CNAME .
 *.panlivo.shop CNAME .
+paradoxclient.xyz CNAME .
+*.paradoxclient.xyz CNAME .
 parchedsofa.com CNAME .
 *.parchedsofa.com CNAME .
 paretandassociates.screenconnect.com CNAME .
@@ -3935,6 +3963,8 @@ questioningcovid.com CNAME .
 *.questioningcovid.com CNAME .
 quickrun31.cc CNAME .
 *.quickrun31.cc CNAME .
+quiclkq.com CNAME .
+*.quiclkq.com CNAME .
 quiglyai.net CNAME .
 *.quiglyai.net CNAME .
 quill-95.com CNAME .
@@ -4027,6 +4057,8 @@ reklama.mironet.cz CNAME .
 *.reklama.mironet.cz CNAME .
 release-activation.sbs CNAME .
 *.release-activation.sbs CNAME .
+remote.apcsolutions.tech CNAME .
+*.remote.apcsolutions.tech CNAME .
 ren.tv CNAME .
 *.ren.tv CNAME .
 render-96.com CNAME .
@@ -4155,6 +4187,8 @@ s.adroll.com CNAME .
 *.s.adroll.com CNAME .
 s.onlinharshmadia.com CNAME .
 *.s.onlinharshmadia.com CNAME .
+s53.eu CNAME .
+*.s53.eu CNAME .
 s6k.hypstock.info CNAME .
 *.s6k.hypstock.info CNAME .
 saf-oil.ru CNAME .
@@ -4191,6 +4225,10 @@ sawmumkis.firebaseapp.com CNAME .
 *.sawmumkis.firebaseapp.com CNAME .
 sbird.xyz CNAME .
 *.sbird.xyz CNAME .
+sblock.top CNAME .
+*.sblock.top CNAME .
+sc.syiml.com CNAME .
+*.sc.syiml.com CNAME .
 scandalinen.live CNAME .
 *.scandalinen.live CNAME .
 scanscout.com CNAME .
@@ -4299,6 +4337,8 @@ sk-comtel.com CNAME .
 *.sk-comtel.com CNAME .
 skellig-capithorn.net CNAME .
 *.skellig-capithorn.net CNAME .
+skyblock-addons.com CNAME .
+*.skyblock-addons.com CNAME .
 skyblock-addons.org CNAME .
 *.skyblock-addons.org CNAME .
 skyblock-extras.org CNAME .
@@ -4481,6 +4521,8 @@ sterkebetalholm-nl.live CNAME .
 *.sterkebetalholm-nl.live CNAME .
 stillnessinthestorm.com CNAME .
 *.stillnessinthestorm.com CNAME .
+stitch15.com CNAME .
+*.stitch15.com CNAME .
 stopworldcontrol.com CNAME .
 *.stopworldcontrol.com CNAME .
 stormfront.org CNAME .
@@ -4815,6 +4857,8 @@ tunnel-gateway.sbs CNAME .
 *.tunnel-gateway.sbs CNAME .
 tunnel-latest.cc CNAME .
 *.tunnel-latest.cc CNAME .
+tunnel-release.lol CNAME .
+*.tunnel-release.lol CNAME .
 turn.com CNAME .
 *.turn.com CNAME .
 tuzkohozamvar.net CNAME .
@@ -4917,6 +4961,8 @@ valenzaalpha-aiv.org CNAME .
 *.valenzaalpha-aiv.org CNAME .
 valimoreza-ai.com CNAME .
 *.valimoreza-ai.com CNAME .
+valorantix.xyz CNAME .
+*.valorantix.xyz CNAME .
 valutorretrade.com CNAME .
 *.valutorretrade.com CNAME .
 vasterendesse.com CNAME .
@@ -5079,6 +5125,8 @@ wicresetconnect.com CNAME .
 *.wicresetconnect.com CNAME .
 widexenmexico.com.mx CNAME .
 *.widexenmexico.com.mx CNAME .
+wielixclient.net CNAME .
+*.wielixclient.net CNAME .
 williamhomespace.com CNAME .
 *.williamhomespace.com CNAME .
 win-download.org CNAME .

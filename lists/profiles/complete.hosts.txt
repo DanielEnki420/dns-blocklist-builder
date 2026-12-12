@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-12
-# Domains: 2628
+# Domains: 2652
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -795,6 +795,7 @@
 0.0.0.0 bnet.playm8ru.win
 0.0.0.0 bonboncraft.com
 0.0.0.0 book.rollingvideogames.com
+0.0.0.0 bookchins.com
 0.0.0.0 booking.prearrival-guest-reg.com
 0.0.0.0 boost-19.com
 0.0.0.0 boowellness.screenconnect.com
@@ -805,6 +806,7 @@
 0.0.0.0 bradesco.atualize-acesso.click
 0.0.0.0 bratusferramentas.grupomoltz.com.br
 0.0.0.0 braviqueno.net
+0.0.0.0 breezeclient.org
 0.0.0.0 breitbart.com
 0.0.0.0 brelzunki.net
 0.0.0.0 briannacorporation.com
@@ -911,6 +913,7 @@
 0.0.0.0 climaterealism.com
 0.0.0.0 climatesciencenews.com
 0.0.0.0 clkrev.com
+0.0.0.0 cloud-quick.link
 0.0.0.0 clouddlumen.top
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudflareinsights.com
@@ -1096,6 +1099,7 @@
 0.0.0.0 dubapkg.cmcmcdn.com
 0.0.0.0 duelvalenza.it
 0.0.0.0 duranepoli.pro
+0.0.0.0 dw7ibk87023bonus.top
 0.0.0.0 dx.fixlow.shop
 0.0.0.0 dx.kipifs.icu
 0.0.0.0 dxx.fixlow.shop
@@ -1105,6 +1109,7 @@
 0.0.0.0 eas.almamedia.fi
 0.0.0.0 easyrentbyowner.com
 0.0.0.0 ebayadvertising.com
+0.0.0.0 echovoicechat.com
 0.0.0.0 ecns.cn
 0.0.0.0 ecuanimefundanza.com
 0.0.0.0 ecvk5p.odcinek86.forum
@@ -1354,6 +1359,7 @@
 0.0.0.0 hewadexchange.com
 0.0.0.0 hgftuhfugefrkypkpadj.supabase.co
 0.0.0.0 hhautoinvestment.co.tz
+0.0.0.0 highon.top
 0.0.0.0 hightrafficads.com
 0.0.0.0 higreens.co.in
 0.0.0.0 hintergrund.de
@@ -1369,6 +1375,7 @@
 0.0.0.0 hobobot.net
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 hollingsworthkelley.com
+0.0.0.0 home-client-stetament.online
 0.0.0.0 homepageking.de
 0.0.0.0 hop.rzdio.icu
 0.0.0.0 horizonlauncher.net
@@ -1376,6 +1383,7 @@
 0.0.0.0 host-195-103-203-106.business.telecomitalia.it
 0.0.0.0 host-95-230-215-65.business.telecomitalia.it
 0.0.0.0 host-95-255-114-11.business.telecomitalia.it
+0.0.0.0 host.heck.id.vn
 0.0.0.0 hostingcloud.science
 0.0.0.0 hotjar.com
 0.0.0.0 hp.kipifs.icu
@@ -1391,6 +1399,7 @@
 0.0.0.0 huanqiu.com
 0.0.0.0 humaneanimalpartner.screenconnect.com
 0.0.0.0 humansarefree.com
+0.0.0.0 huzz-client.com
 0.0.0.0 hyperbanner.net
 0.0.0.0 hypertracker.com
 0.0.0.0 i.niom99.top
@@ -1533,6 +1542,7 @@
 0.0.0.0 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 kuldra.shop
 0.0.0.0 kuphela.com.mx
+0.0.0.0 kurocat.net
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kyramelindaphotography.com
 0.0.0.0 kzcixk.com
@@ -1556,6 +1566,7 @@
 0.0.0.0 libraryfacts.com
 0.0.0.0 librecreditance.live
 0.0.0.0 librehub.click
+0.0.0.0 license-gateway.sbs
 0.0.0.0 life.ru
 0.0.0.0 lifesitenews.com
 0.0.0.0 lifezette.com
@@ -1600,6 +1611,7 @@
 0.0.0.0 m.meta-dm.com
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
+0.0.0.0 maccy.at
 0.0.0.0 mackeeper.com
 0.0.0.0 madinad.com
 0.0.0.0 madvertise.de
@@ -1741,6 +1753,7 @@
 0.0.0.0 notoires-fr.com
 0.0.0.0 notrickszone.com
 0.0.0.0 nova-75.com
+0.0.0.0 nova-client.com
 0.0.0.0 novasms.com.mx
 0.0.0.0 nowaymail.com
 0.0.0.0 nowdiario.click
@@ -1835,6 +1848,7 @@
 0.0.0.0 palharesinformatica.com.br
 0.0.0.0 pandaily.com
 0.0.0.0 panlivo.shop
+0.0.0.0 paradoxclient.xyz
 0.0.0.0 parchedsofa.com
 0.0.0.0 paretandassociates.screenconnect.com
 0.0.0.0 patriotpulse.net
@@ -1970,6 +1984,7 @@
 0.0.0.0 querdenken-711.de
 0.0.0.0 questioningcovid.com
 0.0.0.0 quickrun31.cc
+0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
 0.0.0.0 quill-95.com
 0.0.0.0 quillchant14.com
@@ -2016,6 +2031,7 @@
 0.0.0.0 reitschuster.de
 0.0.0.0 reklama.mironet.cz
 0.0.0.0 release-activation.sbs
+0.0.0.0 remote.apcsolutions.tech
 0.0.0.0 ren.tv
 0.0.0.0 render-96.com
 0.0.0.0 rense.com
@@ -2080,6 +2096,7 @@
 0.0.0.0 ruvnari.cc
 0.0.0.0 s.adroll.com
 0.0.0.0 s.onlinharshmadia.com
+0.0.0.0 s53.eu
 0.0.0.0 s6k.hypstock.info
 0.0.0.0 saf-oil.ru
 0.0.0.0 safe-lkgdc.top
@@ -2098,6 +2115,8 @@
 0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 sbird.xyz
+0.0.0.0 sblock.top
+0.0.0.0 sc.syiml.com
 0.0.0.0 scandalinen.live
 0.0.0.0 scanscout.com
 0.0.0.0 schemaleap1.com
@@ -2152,6 +2171,7 @@
 0.0.0.0 sizmek.com
 0.0.0.0 sk-comtel.com
 0.0.0.0 skellig-capithorn.net
+0.0.0.0 skyblock-addons.com
 0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
@@ -2243,6 +2263,7 @@
 0.0.0.0 stellaspicy.org
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stillnessinthestorm.com
+0.0.0.0 stitch15.com
 0.0.0.0 stopworldcontrol.com
 0.0.0.0 stormfront.org
 0.0.0.0 streammobs.com
@@ -2410,6 +2431,7 @@
 0.0.0.0 tunnel-gateway.cfd
 0.0.0.0 tunnel-gateway.sbs
 0.0.0.0 tunnel-latest.cc
+0.0.0.0 tunnel-release.lol
 0.0.0.0 turn.com
 0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tw.epochtimes.com
@@ -2461,6 +2483,7 @@
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valimoreza-ai.com
+0.0.0.0 valorantix.xyz
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
 0.0.0.0 vastruilaardschap.net
@@ -2542,6 +2565,7 @@
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
+0.0.0.0 wielixclient.net
 0.0.0.0 williamhomespace.com
 0.0.0.0 win-download.org
 0.0.0.0 win.down.55kantu.com
