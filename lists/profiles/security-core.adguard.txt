@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-13
-# Domains: 1902
+# Domains: 1908
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -443,6 +443,7 @@
 ||74u4cv.veralefufepiro.info^
 ||84562356.top^
 ||8862768766-miejsca.storage.googleapis.com^
+||a.asdwq8.top^
 ||a6sa5k.renacermujerhoy.com^
 ||abudhabiwinch.com^
 ||acc.jiangsujiaxue.com^
@@ -655,6 +656,7 @@
 ||briannacorporation.com^
 ||bridge73.com^
 ||bridgeroad.maverickpreviews.com^
+||bright.moonlightcodex.us^
 ||brinvora.pro^
 ||browser-update.org^
 ||bserail.com^
@@ -1161,6 +1163,7 @@
 ||librehub.click^
 ||license-gateway.sbs^
 ||liftwhazelnut.gestiondemovil.com^
+||lightcord.one^
 ||like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev^
 ||lindnerelektroanlagen.de^
 ||linenquill.com^
@@ -1253,6 +1256,7 @@
 ||n7j3kf.lat^
 ||namuvpn.com^
 ||nb1d5v.com^
+||ncxps.com^
 ||nerve.untergrund.net^
 ||nest-52.com^
 ||nest-trad.com^
@@ -1407,6 +1411,7 @@
 ||postelnini.mk^
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
+||press98.com^
 ||previo-app.com^
 ||prim-clients.com^
 ||print.syniexa.de^
@@ -1467,6 +1472,7 @@
 ||rbxmulti.live^
 ||rbxmulti.pro^
 ||rbxnexus.me^
+||rbxshade.com^
 ||rbxtool.me^
 ||rcf.co.mz^
 ||rconinatpon.lovable.app^

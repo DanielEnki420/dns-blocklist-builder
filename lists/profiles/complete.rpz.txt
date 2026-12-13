@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-13
-; Domains: 2671
+; Domains: 2677
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797136181 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797180164 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -891,6 +891,8 @@ $TTL 3600
 *.8862768766-miejsca.storage.googleapis.com CNAME .
 8kun.top CNAME .
 *.8kun.top CNAME .
+a.asdwq8.top CNAME .
+*.a.asdwq8.top CNAME .
 a6sa5k.renacermujerhoy.com CNAME .
 *.a6sa5k.renacermujerhoy.com CNAME .
 abudhabiwinch.com CNAME .
@@ -1619,6 +1621,8 @@ bridge73.com CNAME .
 *.bridge73.com CNAME .
 bridgeroad.maverickpreviews.com CNAME .
 *.bridgeroad.maverickpreviews.com CNAME .
+bright.moonlightcodex.us CNAME .
+*.bright.moonlightcodex.us CNAME .
 brinvora.pro CNAME .
 *.brinvora.pro CNAME .
 browser-update.org CNAME .
@@ -3153,6 +3157,8 @@ liftwhazelnut.gestiondemovil.com CNAME .
 *.liftwhazelnut.gestiondemovil.com CNAME .
 ligatus.com CNAME .
 *.ligatus.com CNAME .
+lightcord.one CNAME .
+*.lightcord.one CNAME .
 lijit.com CNAME .
 *.lijit.com CNAME .
 like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev CNAME .
@@ -3435,6 +3441,8 @@ naturalnews.com CNAME .
 *.naturalnews.com CNAME .
 nb1d5v.com CNAME .
 *.nb1d5v.com CNAME .
+ncxps.com CNAME .
+*.ncxps.com CNAME .
 neonnettle.com CNAME .
 *.neonnettle.com CNAME .
 nerve.untergrund.net CNAME .
@@ -3863,6 +3871,8 @@ prepperwebsite.com CNAME .
 *.prepperwebsite.com CNAME .
 prepstarcenter.com CNAME .
 *.prepstarcenter.com CNAME .
+press98.com CNAME .
+*.press98.com CNAME .
 previo-app.com CNAME .
 *.previo-app.com CNAME .
 pricklydebt.com CNAME .
@@ -4035,6 +4045,8 @@ rbxmulti.pro CNAME .
 *.rbxmulti.pro CNAME .
 rbxnexus.me CNAME .
 *.rbxnexus.me CNAME .
+rbxshade.com CNAME .
+*.rbxshade.com CNAME .
 rbxtool.me CNAME .
 *.rbxtool.me CNAME .
 rcf.co.mz CNAME .

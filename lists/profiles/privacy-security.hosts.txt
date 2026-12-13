@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-13
-# Domains: 2363
+# Domains: 2369
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -445,6 +445,7 @@
 0.0.0.0 74u4cv.veralefufepiro.info
 0.0.0.0 84562356.top
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
+0.0.0.0 a.asdwq8.top
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 abudhabiwinch.com
 0.0.0.0 ac.rnm.ca
@@ -789,6 +790,7 @@
 0.0.0.0 briannacorporation.com
 0.0.0.0 bridge73.com
 0.0.0.0 bridgeroad.maverickpreviews.com
+0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brinvora.pro
 0.0.0.0 browser-update.org
 0.0.0.0 bserail.com
@@ -1434,6 +1436,7 @@
 0.0.0.0 license-gateway.sbs
 0.0.0.0 liftwhazelnut.gestiondemovil.com
 0.0.0.0 ligatus.com
+0.0.0.0 lightcord.one
 0.0.0.0 lijit.com
 0.0.0.0 like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev
 0.0.0.0 lindnerelektroanlagen.de
@@ -1562,6 +1565,7 @@
 0.0.0.0 n7j3kf.lat
 0.0.0.0 namuvpn.com
 0.0.0.0 nb1d5v.com
+0.0.0.0 ncxps.com
 0.0.0.0 nerve.untergrund.net
 0.0.0.0 nest-52.com
 0.0.0.0 nest-trad.com
@@ -1746,6 +1750,7 @@
 0.0.0.0 prchecker.info
 0.0.0.0 preciosasjoyitas.com.mx
 0.0.0.0 prepstarcenter.com
+0.0.0.0 press98.com
 0.0.0.0 previo-app.com
 0.0.0.0 pricklydebt.com
 0.0.0.0 prim-clients.com
@@ -1819,6 +1824,7 @@
 0.0.0.0 rbxmulti.live
 0.0.0.0 rbxmulti.pro
 0.0.0.0 rbxnexus.me
+0.0.0.0 rbxshade.com
 0.0.0.0 rbxtool.me
 0.0.0.0 rcf.co.mz
 0.0.0.0 rconinatpon.lovable.app

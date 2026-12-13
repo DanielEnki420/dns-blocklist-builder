@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-13
 # Categories: 11
-# Domains: 2671
+# Domains: 2677
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -448,6 +448,7 @@
 0.0.0.0 84562356.top
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 8kun.top
+0.0.0.0 a.asdwq8.top
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 abudhabiwinch.com
 0.0.0.0 abundanthope.net
@@ -812,6 +813,7 @@
 0.0.0.0 briannacorporation.com
 0.0.0.0 bridge73.com
 0.0.0.0 bridgeroad.maverickpreviews.com
+0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brinvora.pro
 0.0.0.0 browser-update.org
 0.0.0.0 bserail.com
@@ -1579,6 +1581,7 @@
 0.0.0.0 lifezette.com
 0.0.0.0 liftwhazelnut.gestiondemovil.com
 0.0.0.0 ligatus.com
+0.0.0.0 lightcord.one
 0.0.0.0 lijit.com
 0.0.0.0 like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev
 0.0.0.0 lindnerelektroanlagen.de
@@ -1720,6 +1723,7 @@
 0.0.0.0 nationalvanguard.org
 0.0.0.0 naturalnews.com
 0.0.0.0 nb1d5v.com
+0.0.0.0 ncxps.com
 0.0.0.0 neonnettle.com
 0.0.0.0 nerve.untergrund.net
 0.0.0.0 nest-52.com
@@ -1934,6 +1938,7 @@
 0.0.0.0 prepareforchange.net
 0.0.0.0 prepperwebsite.com
 0.0.0.0 prepstarcenter.com
+0.0.0.0 press98.com
 0.0.0.0 previo-app.com
 0.0.0.0 pricklydebt.com
 0.0.0.0 prim-clients.com
@@ -2020,6 +2025,7 @@
 0.0.0.0 rbxmulti.live
 0.0.0.0 rbxmulti.pro
 0.0.0.0 rbxnexus.me
+0.0.0.0 rbxshade.com
 0.0.0.0 rbxtool.me
 0.0.0.0 rcf.co.mz
 0.0.0.0 rclutz.com
