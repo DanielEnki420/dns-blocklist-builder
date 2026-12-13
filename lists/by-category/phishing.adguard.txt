@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-13
-# Domains: 1154
+# Domains: 1179
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -459,6 +459,7 @@
 ||alebilet.lokalna-ofera5982531.top^
 ||alebilet.oferty.lol^
 ||alebilet.pi-off858155.lat^
+||alebilet.pl-dn0produkt7847621934.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
@@ -477,6 +478,8 @@
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
 ||allegro.dk-tranzportujemyinpost8259.cyou^
+||allegro.dl-tranzport8375inpost.cyou^
+||allegro.dla-transptrinpost826572.cyou^
 ||allegro.irqkategoria32342341.sbs^
 ||allegro.lokalna-ofera94949493292.xyz^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
@@ -499,6 +502,7 @@
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
 ||allegrolokalnie.7494921.mom^
+||allegrolokalnie.esmart-oferta.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
 ||allegrolokalnie.lokalna-ofeta56438769712.shop^
@@ -579,9 +583,12 @@
 ||caishouyadoru.com^
 ||calyptra.pro^
 ||cariegabbe.cyou^
+||carmine-sandals.shop^
 ||carpuswealth.com^
 ||cendorvale.net^
+||cerzisubal.cyou^
 ||cethub.com^
+||cf99a7.yl029.com^
 ||chengyu-esports-dp6ghnlno1rv.edgeone.dev^
 ||chivukuvuku.com^
 ||chmiwgge.shop^
@@ -605,6 +612,7 @@
 ||crypto-genius.app^
 ||daggiricre.cyou^
 ||davidmcgibney.org^
+||de.9hdxhairs.com^
 ||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||dentasave.biz^
@@ -613,6 +621,7 @@
 ||dfynelifeus.shop^
 ||dhlcyoa.eu.cc^
 ||disasoraco.cyou^
+||displsfrom.casa^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
 ||dkupteraz.shop^
@@ -660,9 +669,11 @@
 ||ew-uniswap.vercel.app^
 ||exazmcs.com^
 ||exchange-pairs.live^
+||exegestion77-dpbflu1czlvs.edgeone.dev^
 ||exelonplatformaia.net^
 ||extensionscoinbaisus.wixstudio.com^
 ||ezi-koapteka.pl^
+||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
 ||faamwinstiek.net^
 ||family-doehrer-racing-dp8eptutukkm.edgeone.dev^
@@ -679,7 +690,9 @@
 ||finsy1-sit10.cyou^
 ||finsy6-quidem51.sbs^
 ||finsy8-corporis84.cfd^
+||finsy9-occaecati55.sbs^
 ||finvardo.net^
+||finzy8-ut19.sbs^
 ||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
 ||fipoxoo.com^
@@ -705,6 +718,7 @@
 ||gabinetlexis.pl^
 ||galaxplaza.com^
 ||gealpha.shop^
+||gewinnekta.live^
 ||gintfondovas.live^
 ||gl3snh.top^
 ||glaum-totch.shop^
@@ -717,11 +731,13 @@
 ||h1aa5m.dooropeneracademy.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
+||hallwaytray.shop^
 ||hamiltonuae.com^
 ||haveningry-au.pro^
 ||hregafitep.lovable.app^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||icloudvsmapalocaliza.click^
+||id-review-case-10004285.firebaseapp.com^
 ||id2199785904.sbs^
 ||ikujg.3hgw2w.cyou^
 ||immediate-edge.co^
@@ -808,6 +824,7 @@
 ||mercadolibre-capital.live^
 ||mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev^
 ||metafb-jhyeins.firebaseapp.com^
+||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
@@ -846,6 +863,7 @@
 ||oldgatetattoo.mom^
 ||olx-82725800.gp47.com^
 ||olx.53498893423.xyz^
+||olx.com-oferta3491293912.sbs^
 ||olx.dk-fk8128gc.sbs^
 ||olx.dk927304.cyou^
 ||olx.id3f27jsd7x23872393.sbs^
@@ -958,6 +976,7 @@
 ||rentixai-updates.org^
 ||reportnowdump.info^
 ||reserve-night-here.com^
+||reserve.xingchuanxiang.com^
 ||riadarfin-dpv9rk3ezc36.edgeone.dev^
 ||ridgevaultex.space^
 ||ritualsonline.shop^
@@ -976,12 +995,15 @@
 ||scandalinen.live^
 ||scuffers-uk.top^
 ||sensacijapolsk.site^
+||serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev^
 ||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
+||setesdalmonitor.info^
 ||sgraturedi.casa^
 ||sharpinsightd.top^
 ||silvermapleunion.digital^
 ||simoningag.store^
+||simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev^
 ||skellig-capithorn.net^
 ||smart-futura-ai.live^
 ||smart-oferta.sbs^
@@ -1031,6 +1053,7 @@
 ||teleshadoi.help^
 ||teletlnexs.beer^
 ||televelpro.club^
+||tendeengro.rest^
 ||tenutaaurelia.live^
 ||tesler-gpt.com^
 ||tessboost.info^
@@ -1050,6 +1073,7 @@
 ||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
+||tpaohisseleri.pro^
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tradegpt-es.live^
 ||tradova.live^
@@ -1083,6 +1107,7 @@
 ||urbnfarm.com^
 ||uyotrasel.click^
 ||valenzaalpha-aiv.org^
+||valerande.online^
 ||valimoreza-ai.com^
 ||valutorretrade.com^
 ||vasterendesse.com^

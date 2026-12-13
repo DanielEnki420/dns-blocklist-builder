@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-13
-# Domains: 2677
+# Domains: 2702
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -589,6 +589,7 @@
 0.0.0.0 alebilet.lokalna-ofera5982531.top
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pi-off858155.lat
+0.0.0.0 alebilet.pl-dn0produkt7847621934.lol
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
@@ -608,6 +609,8 @@
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
 0.0.0.0 allegro.dk-tranzportujemyinpost8259.cyou
+0.0.0.0 allegro.dl-tranzport8375inpost.cyou
+0.0.0.0 allegro.dla-transptrinpost826572.cyou
 0.0.0.0 allegro.irqkategoria32342341.sbs
 0.0.0.0 allegro.lokalna-ofera94949493292.xyz
 0.0.0.0 allegro.lokalna-ofeta21382173940112221.sbs
@@ -631,6 +634,7 @@
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.72362.click
 0.0.0.0 allegrolokalnie.7494921.mom
+0.0.0.0 allegrolokalnie.esmart-oferta.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
 0.0.0.0 allegrolokalnie.lokalna-ofeta56438769712.shop
@@ -836,6 +840,7 @@
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
 0.0.0.0 cariegabbe.cyou
+0.0.0.0 carmine-sandals.shop
 0.0.0.0 carpuswealth.com
 0.0.0.0 carvecakes.com
 0.0.0.0 casalemedia.com
@@ -859,8 +864,10 @@
 0.0.0.0 celebratingseniors.net
 0.0.0.0 cendorvale.net
 0.0.0.0 ceramicasaosebastiao.com.br
+0.0.0.0 cerzisubal.cyou
 0.0.0.0 cethub.com
 0.0.0.0 cf-webapi.cfd
+0.0.0.0 cf99a7.yl029.com
 0.0.0.0 cfact.org
 0.0.0.0 cfs10.blog.daum.net
 0.0.0.0 cfs13.tistory.com
@@ -1007,6 +1014,7 @@
 0.0.0.0 dcrun.co.uk
 0.0.0.0 dcwblida.dz
 0.0.0.0 dd.feelkls.icu
+0.0.0.0 de.9hdxhairs.com
 0.0.0.0 de.minghui.org
 0.0.0.0 de.rt.com
 0.0.0.0 deagroup-ks.com
@@ -1037,6 +1045,7 @@
 0.0.0.0 discernreport.com
 0.0.0.0 discover-tech.io
 0.0.0.0 disk.accord1key.cn
+0.0.0.0 displsfrom.casa
 0.0.0.0 distillery.wistia.com
 0.0.0.0 distrdisch.store
 0.0.0.0 dk790weq183txz.cyou
@@ -1183,6 +1192,7 @@
 0.0.0.0 exazmcs.com
 0.0.0.0 exchange-it.com
 0.0.0.0 exchange-pairs.live
+0.0.0.0 exegestion77-dpbflu1czlvs.edgeone.dev
 0.0.0.0 exelator.com
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
@@ -1192,6 +1202,7 @@
 0.0.0.0 ezi-koapteka.pl
 0.0.0.0 ezula.com
 0.0.0.0 f24-zfcloud.zdn.vn
+0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 f8.binance-web.com
 0.0.0.0 faamwinstiek.net
 0.0.0.0 fable-shine.com
@@ -1229,7 +1240,9 @@
 0.0.0.0 finsy1-sit10.cyou
 0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finsy8-corporis84.cfd
+0.0.0.0 finsy9-occaecati55.sbs
 0.0.0.0 finvardo.net
+0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 fipoxoo.com
@@ -1307,6 +1320,7 @@
 0.0.0.0 get.activiated.win
 0.0.0.0 getmyads.com
 0.0.0.0 getsolara.site
+0.0.0.0 gewinnekta.live
 0.0.0.0 gintfondovas.live
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
@@ -1349,6 +1363,7 @@
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
+0.0.0.0 hallwaytray.shop
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hammerhearing.com
 0.0.0.0 hanasrmt.ca
@@ -1415,6 +1430,7 @@
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 icoffeecloud.com
+0.0.0.0 id-review-case-10004285.firebaseapp.com
 0.0.0.0 id2199785904.sbs
 0.0.0.0 idealadvertising.net
 0.0.0.0 identitaere.at
@@ -1670,6 +1686,7 @@
 0.0.0.0 mibd.org
 0.0.0.0 michael-mannheimer.net
 0.0.0.0 microticker.com
+0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 minewhat.com
 0.0.0.0 minghui.org
@@ -1795,6 +1812,7 @@
 0.0.0.0 oldgatetattoo.mom
 0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.53498893423.xyz
+0.0.0.0 olx.com-oferta3491293912.sbs
 0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.dk927304.cyou
 0.0.0.0 olx.id3f27jsd7x23872393.sbs
@@ -2055,6 +2073,7 @@
 0.0.0.0 reportnowdump.info
 0.0.0.0 res.stackra.io
 0.0.0.0 reserve-night-here.com
+0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 reshade.lol
 0.0.0.0 reshow35.com
 0.0.0.0 resistthemainstream.com
@@ -2157,11 +2176,13 @@
 0.0.0.0 sendmepixel.com
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 seputartuban.com
+0.0.0.0 serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev
 0.0.0.0 sermazade-app.shop
 0.0.0.0 server.toeicswt.co.kr
 0.0.0.0 servethis.com
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 sessioncam.com
+0.0.0.0 setesdalmonitor.info
 0.0.0.0 sextracker.com
 0.0.0.0 sg123.net
 0.0.0.0 sgeseducation.com
@@ -2180,6 +2201,7 @@
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
+0.0.0.0 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 site.jiancai008.com
 0.0.0.0 sixthtone.com
@@ -2352,6 +2374,7 @@
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
 0.0.0.0 televelpro.club
+0.0.0.0 tendeengro.rest
 0.0.0.0 tengfeidn.cn
 0.0.0.0 tenis-team-km.com
 0.0.0.0 tenutaaurelia.live
@@ -2406,6 +2429,7 @@
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townhall.com
+0.0.0.0 tpaohisseleri.pro
 0.0.0.0 tpaoyatirimplatformu-pro.pages.dev
 0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpusa.com
@@ -2504,6 +2528,7 @@
 0.0.0.0 vaccineimpact.com
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valerande.online
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valorantix.xyz
 0.0.0.0 valutorretrade.com
