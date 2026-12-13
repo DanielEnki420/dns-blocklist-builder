@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-12
-# Domains: 1883
+# Generated: 2026-12-13
+# Domains: 1902
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -422,7 +422,6 @@
 ||1945jkk.shop^
 ||1cftplatforma.digital^
 ||1earthliving.org^
-||1f2d5rwf.garden^
 ||1f2t2yty.rest^
 ||1fc2rwq.work^
 ||1wvfp73huh.ufs.sh^
@@ -431,7 +430,6 @@
 ||2glossy.com^
 ||2goelectricity.cloud^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
-||3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev^
 ||4eclient.com^
 ||4fonlinesalepl.shop^
 ||4rwe5rw.pics^
@@ -474,6 +472,7 @@
 ||aldi.aridbreeze.shop^
 ||aldi.daminelite.shop^
 ||aldi.gemsetter.shop^
+||aldi.grivmart.shop^
 ||aldi.nailheadstud.shop^
 ||aldi.snowspark.shop^
 ||aldideals.alderstonepantry.shop^
@@ -539,6 +538,7 @@
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-830293242.shop^
+||allegrolokalnie.pl-986712.sbs^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta908212346.shop^
@@ -700,6 +700,7 @@
 ||cheatscan.club^
 ||checkfivem.com^
 ||checkinidadd.com^
+||chengyu-esports-dp6ghnlno1rv.edgeone.dev^
 ||chenwangqiao.com^
 ||chiptune.com^
 ||chivukuvuku.com^
@@ -724,7 +725,6 @@
 ||cn.unionlever.com^
 ||coassistingvaxxnadates.info^
 ||cokcekiciyiz.net^
-||coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev^
 ||comizcepha.store^
 ||compuserviceonline.com.br^
 ||conexionfuturo.com^
@@ -866,6 +866,7 @@
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
 ||en.taichuan.com^
+||enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev^
 ||enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev^
 ||endeaesemp.cyou^
 ||enhancementsalmond.diplom-web.com^
@@ -884,6 +885,7 @@
 ||evittghign.cyou^
 ||ew-uniswap.vercel.app^
 ||exazmcs.com^
+||exchange-pairs.live^
 ||exelonplatformaia.net^
 ||extensionscoinbaisus.wixstudio.com^
 ||ezi-koapteka.pl^
@@ -918,7 +920,9 @@
 ||finlab9-provident49.sbs^
 ||finmanage.live^
 ||finsy1-et20.cfd^
+||finsy1-sit10.cyou^
 ||finsy6-quidem51.sbs^
+||finsy8-corporis84.cfd^
 ||finvardo.net^
 ||finzy9-nemo80.sbs^
 ||finzy9-sunt93.sbs^
@@ -943,6 +947,7 @@
 ||forge-copper.com^
 ||form.2341sm.com^
 ||formularz-weryfikacji.top^
+||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
@@ -1078,6 +1083,7 @@
 ||ios88.my^
 ||ircftp.net^
 ||ironcredmere.org^
+||irpo812029.help^
 ||irresasnor.store^
 ||isiore.com.co^
 ||isostradio.store^
@@ -1086,6 +1092,7 @@
 ||itrjn.beauty^
 ||itssprout.com^
 ||ivanhoemines-engine.com^
+||jamesdanthony.com^
 ||jarmeli.shop^
 ||java-update.org^
 ||jawaratekno.com^
@@ -1225,7 +1232,6 @@
 ||mm2027.oss-cn-hangzhou.aliyuncs.com^
 ||mmns.oss-me-east-1.aliyuncs.com^
 ||mnurlogistics.az^
-||modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev^
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
 ||mogimall.com^
@@ -1252,6 +1258,7 @@
 ||nest-trad.com^
 ||net-killer.cameraddns.net^
 ||netflix.gr.com^
+||neuralprofit.net^
 ||neustrade.com^
 ||neuvefondvrac.digital^
 ||newkey.co.kr^
@@ -1351,7 +1358,6 @@
 ||paretandassociates.screenconnect.com^
 ||pay.aqiu6.com^
 ||payemoda.com^
-||paypalacc.shop^
 ||pcspeedcat.com^
 ||pcupd.com^
 ||peakvestholt.live^
@@ -1367,6 +1373,7 @@
 ||phasicasei.autos^
 ||phaslevel.site^
 ||photehtoguys.vu^
+||photonix-sigma.net^
 ||pi-ofeta874231.sbs^
 ||pictureurl.com^
 ||pjsn.hi2.ro^
@@ -1445,11 +1452,13 @@
 ||qwe.santa-clara-1.storage.gcore.dev^
 ||qwer.santa-clara-1.storage.gcore.dev^
 ||qwyg9j.gans-law.com^
+||raldevorn-es.sbs^
 ||ralimo.shop^
 ||ramiadison.cyou^
 ||ramirex.ro^
 ||randamira-ro.com^
 ||raster15.com^
+||rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev^
 ||ravennaguadagivonai-it.live^
 ||rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev^
 ||razao.pt^
@@ -1491,6 +1500,7 @@
 ||romeopirlanta.com^
 ||romulti.me^
 ||roriverwoodlane.com^
+||rossmann.lekarnas.help^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
 ||runelight.net^
@@ -1550,7 +1560,6 @@
 ||shqdown.ggzuhao.com^
 ||shwe5.com^
 ||siedle-balkan.com^
-||sikkerthjem.batteribevis.no^
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
@@ -1589,7 +1598,9 @@
 ||soniamart.com^
 ||sooyun-hongkong.com.cn^
 ||sooyun-yun.com.cn^
+||sorvelutic-de.live^
 ||sorvelutic-nl.live^
+||sottoalber.cyou^
 ||sourcemirrors.org^
 ||southernalarm.screenconnect.com^
 ||southwindsfineart.com^
@@ -1609,6 +1620,7 @@
 ||starcountry.net^
 ||stardexnexovumlydynamics.com^
 ||starkkapholm.com^
+||startingiotrexio.wixstudio.com^
 ||static.filecr.com^
 ||static.ilclock.com^
 ||static.topxgun.com^
@@ -1646,6 +1658,7 @@
 ||syscore.sbs^
 ||tabak.hr^
 ||tacticalabsx.shop^
+||tampaslope.store^
 ||tanscarattorneys.co.tz^
 ||tapestryoftruth.com^
 ||tapruno.shop^
@@ -1653,6 +1666,7 @@
 ||tartaklegnica.pl^
 ||tatto-travel.com^
 ||taunahi.st^
+||taxonepath.digital^
 ||tealovers.mom^
 ||teambounder.com^
 ||teamfreightdk.com^
@@ -1714,6 +1728,7 @@
 ||trenqorforge.shop^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
+||trezor-design-studio-shares.pages.dev^
 ||tribot.co.uk^
 ||trtmyanmar.com^
 ||truly2-odit29.cfd^
@@ -1736,6 +1751,7 @@
 ||ugg-eur.com^
 ||uidaidsjaioepsads.site^
 ||uk-aldi.glimmerthicket.shop^
+||ukmister.net^
 ||ultracloses.space^
 ||umutlukoop.com^
 ||uni.site.je^
@@ -1807,6 +1823,7 @@
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||webmagnetmarketing.com^
+||websdwersfidufsdposfl.site^
 ||websenorllc.com^
 ||website.mypetapp.co.za^
 ||weco2.oss-me-east-1.aliyuncs.com^
@@ -1835,6 +1852,7 @@
 ||wolphone.net^
 ||wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev^
 ||worldpulseiq.pro^
+||wpoprzekgdanskawbiegupoziemnym.top^
 ||wqrn59d.com^
 ||wtsvzt.click^
 ||wurstclient.org^
@@ -1857,6 +1875,7 @@
 ||x-com.help^
 ||x4v9nb.lat^
 ||xaerosminimap.com^
+||xavqeni-mpt-zelmuro-k6x7pe88.pages.dev^
 ||xelzunmorquanthium-bravplavendral-qeldrix.pages.dev^
 ||xenon.studio^
 ||xenonclient.com^

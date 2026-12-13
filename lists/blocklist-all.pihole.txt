@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: Pi-hole adlist
-# Generated: 2026-12-12
+# Generated: 2026-12-13
 # Categories: 11
-# Domains: 2652
+# Domains: 2671
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -423,7 +423,6 @@
 1945jkk.shop
 1cftplatforma.digital
 1earthliving.org
-1f2d5rwf.garden
 1f2t2yty.rest
 1fc2rwq.work
 1wvfp73huh.ufs.sh
@@ -433,7 +432,6 @@
 2goelectricity.cloud
 33across.com
 3byy0j.oss-cn-beijing.aliyuncs.com
-3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 4eclient.com
 4fonlinesalepl.shop
 4rwe5rw.pics
@@ -575,6 +573,7 @@ alaseeldates.com
 aldi.aridbreeze.shop
 aldi.daminelite.shop
 aldi.gemsetter.shop
+aldi.grivmart.shop
 aldi.nailheadstud.shop
 aldi.snowspark.shop
 aldideals.alderstonepantry.shop
@@ -640,6 +639,7 @@ allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
 allegrolokalnie.pl-830293242.shop
+allegrolokalnie.pl-986712.sbs
 allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta908212346.shop
@@ -874,6 +874,7 @@ chat-server.maverickpreviews.com
 cheatscan.club
 checkfivem.com
 checkinidadd.com
+chengyu-esports-dp6ghnlno1rv.edgeone.dev
 chenwangqiao.com
 cherriescare.com
 childrenshealthdefense.org
@@ -930,7 +931,6 @@ cointraffic.io
 cokcekiciyiz.net
 collector.cdp.cnn.com
 coloroptimizer.com
-coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 comizcepha.store
 compact-online.de
 compactbanner.com
@@ -1134,6 +1134,7 @@ emltrk.com
 emxdigital.com
 en.minghui.org
 en.taichuan.com
+enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
 enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 endeaesemp.cyou
 endthevax.com
@@ -1179,6 +1180,7 @@ evittghign.cyou
 ew-uniswap.vercel.app
 exazmcs.com
 exchange-it.com
+exchange-pairs.live
 exelator.com
 exelonplatformaia.net
 exitfuel.com
@@ -1222,7 +1224,9 @@ finlab4-eligendi70.sbs
 finlab9-provident49.sbs
 finmanage.live
 finsy1-et20.cfd
+finsy1-sit10.cyou
 finsy6-quidem51.sbs
+finsy8-corporis84.cfd
 finvardo.net
 finzy9-nemo80.sbs
 finzy9-sunt93.sbs
@@ -1252,6 +1256,7 @@ forex-affiliate.net
 forge-copper.com
 form.2341sm.com
 formularz-weryfikacji.top
+formule-retractionprime.com
 forspeed.onlinedown.net
 forterichvere-fr.com
 fortezcapitoriaai.digital
@@ -1463,6 +1468,7 @@ iperceptions.com
 ipredictive.com
 ircftp.net
 ironcredmere.org
+irpo812029.help
 irresasnor.store
 isiore.com.co
 isostradio.store
@@ -1475,6 +1481,7 @@ itssprout.com
 ivanhoemines-engine.com
 izcle.com
 jads.co
+jamesdanthony.com
 jarmeli.shop
 java-update.org
 jawaratekno.com
@@ -1678,7 +1685,6 @@ mnurlogistics.az
 moatads.com
 mobileanalytics.us-east-1.amazonaws.com
 mod.gov.cn
-modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 mof-gov.web.app
 moganstvo-rastic.live
 mogimall.com
@@ -1724,6 +1730,7 @@ netpool.netbookia.net
 netshelter.net
 neue-debatte.com
 neulandrebellen.de
+neuralprofit.net
 neustrade.com
 neuvefondvrac.digital
 newkey.co.kr
@@ -1854,7 +1861,6 @@ paretandassociates.screenconnect.com
 patriotpulse.net
 pay.aqiu6.com
 payemoda.com
-paypalacc.shop
 pbterra.com
 pcspeedcat.com
 pcupd.com
@@ -1879,6 +1885,7 @@ phasicasei.autos
 phaslevel.site
 philosophia-perennis.com
 photehtoguys.vu
+photonix-sigma.net
 pi-news.net
 pi-ofeta874231.sbs
 pictureurl.com
@@ -1994,6 +2001,7 @@ qwer.santa-clara-1.storage.gcore.dev
 qwyg9j.gans-law.com
 radii.co
 radixjournal.com
+raldevorn-es.sbs
 ralimo.shop
 ramiadison.cyou
 ramirex.ro
@@ -2002,6 +2010,7 @@ rankchamp.de
 ranking-hits.de
 rapidcounter.com
 raster15.com
+rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 ravennaguadagivonai-it.live
 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 rayjump.com
@@ -2069,6 +2078,7 @@ rollhop.bessts-diplomas.com
 romeopirlanta.com
 romulti.me
 roriverwoodlane.com
+rossmann.lekarnas.help
 rovemarketing-de.com
 royalindiancurryclub.com
 rt.com
@@ -2161,7 +2171,6 @@ shqdown.ggzuhao.com
 shrillspoon.com
 shwe5.com
 siedle-balkan.com
-sikkerthjem.batteribevis.no
 silver-hubdachwohnwagen.de
 silvermapleunion.digital
 simoningag.store
@@ -2210,7 +2219,9 @@ soniamart.com
 sonobi.com
 sooyun-hongkong.com.cn
 sooyun-yun.com.cn
+sorvelutic-de.live
 sorvelutic-nl.live
+sottoalber.cyou
 soundofhope.org
 sourcemirrors.org
 southernalarm.screenconnect.com
@@ -2247,6 +2258,7 @@ starcountry.net
 stardexnexovumlydynamics.com
 starffa.com
 starkkapholm.com
+startingiotrexio.wixstudio.com
 stat-track.com
 static.filecr.com
 static.ilclock.com
@@ -2304,6 +2316,7 @@ tacticalabsx.shop
 tagesstimme.com
 takimag.com
 takungpao.com
+tampaslope.store
 tanscarattorneys.co.tz
 tapestryoftruth.com
 tapjoy.com
@@ -2315,6 +2328,7 @@ tass.com
 tass.ru
 tatto-travel.com
 taunahi.st
+taxonepath.digital
 teads.tv
 tealeaf.com
 tealovers.mom
@@ -2412,6 +2426,7 @@ trendyolinc.com
 trenqorforge.shop
 treuzinsorplatform.com
 trevlico.cyou
+trezor-design-studio-shares.pages.dev
 trialfire.com
 tribalfusion.com
 tribot.co.uk
@@ -2446,6 +2461,7 @@ ugg-eur.com
 uidaidsjaioepsads.site
 uk-aldi.glimmerthicket.shop
 ukcolumn.org
+ukmister.net
 ukraina.ru
 ultracloses.space
 umutlukoop.com
@@ -2547,6 +2563,7 @@ wattsupwiththat.com
 webcounter.cz
 webcounter.goweb.de
 webmagnetmarketing.com
+websdwersfidufsdposfl.site
 websenorllc.com
 webseoanalytics.com
 website.mypetapp.co.za
@@ -2586,6 +2603,7 @@ worlddoctorsalliance.com
 worldpulseiq.pro
 worldrealize.com
 worldtruth.tv
+wpoprzekgdanskawbiegupoziemnym.top
 wqrn59d.com
 wtsvzt.click
 wurstclient.org
@@ -2609,6 +2627,7 @@ wyxbf.com
 x-com.help
 x4v9nb.lat
 xaerosminimap.com
+xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 xdrig.com
 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 xenon.studio

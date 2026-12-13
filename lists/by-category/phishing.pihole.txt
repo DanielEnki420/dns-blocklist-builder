@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-12
-# Domains: 1135
+# Generated: 2026-12-13
+# Domains: 1154
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -417,10 +417,8 @@
 1945jkk.shop
 1cftplatforma.digital
 1earthliving.org
-1f2d5rwf.garden
 1f2t2yty.rest
 1fc2rwq.work
-3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 4fonlinesalepl.shop
 4rwe5rw.pics
 511374.eu.cc
@@ -446,6 +444,7 @@ alabamacu.dev
 aldi.aridbreeze.shop
 aldi.daminelite.shop
 aldi.gemsetter.shop
+aldi.grivmart.shop
 aldi.nailheadstud.shop
 aldi.snowspark.shop
 aldideals.alderstonepantry.shop
@@ -509,6 +508,7 @@ allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
 allegrolokalnie.pl-830293242.shop
+allegrolokalnie.pl-986712.sbs
 allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
 allegrolokalnie.pl-oferta908212346.shop
@@ -582,6 +582,7 @@ cariegabbe.cyou
 carpuswealth.com
 cendorvale.net
 cethub.com
+chengyu-esports-dp6ghnlno1rv.edgeone.dev
 chivukuvuku.com
 chmiwgge.shop
 chocolate-ilove.sbs
@@ -592,7 +593,6 @@ clouddlumen.top
 cmd-autenticar-govpt.online
 coassistingvaxxnadates.info
 cokcekiciyiz.net
-coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 comizcepha.store
 conexionfuturo.com
 conjecturerttozonization.info
@@ -643,6 +643,7 @@ elegant-frock.shop
 elenatopal.com
 eliteqai.org
 eloreance.net
+enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
 enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 endeaesemp.cyou
 enhancementsalmond.diplom-web.com
@@ -658,6 +659,7 @@ everydayvista.com
 evittghign.cyou
 ew-uniswap.vercel.app
 exazmcs.com
+exchange-pairs.live
 exelonplatformaia.net
 extensionscoinbaisus.wixstudio.com
 ezi-koapteka.pl
@@ -674,7 +676,9 @@ finlab4-eligendi70.sbs
 finlab9-provident49.sbs
 finmanage.live
 finsy1-et20.cfd
+finsy1-sit10.cyou
 finsy6-quidem51.sbs
+finsy8-corporis84.cfd
 finvardo.net
 finzy9-nemo80.sbs
 finzy9-sunt93.sbs
@@ -687,6 +691,7 @@ flowfoundex.net
 fonq-nl.top
 form.2341sm.com
 formularz-weryfikacji.top
+formule-retractionprime.com
 forterichvere-fr.com
 fortezcapitoriaai.digital
 fortirendovanz.pro
@@ -738,11 +743,13 @@ internetmarketercenter.com
 intralitmu.cyou
 io-simplswep-apps.wixstudio.com
 ironcredmere.org
+irpo812029.help
 irresasnor.store
 isostradio.store
 issuamusco.store
 itrjn.beauty
 ivanhoemines-engine.com
+jamesdanthony.com
 jarmeli.shop
 jbentr.captionedapp.com
 jevuwim.ddnss.org
@@ -802,7 +809,6 @@ mercadolibre-capital.live
 mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev
 metafb-jhyeins.firebaseapp.com
 mikjv2zuc2ct-pages-dev.translate.goog
-modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 mof-gov.web.app
 moganstvo-rastic.live
 moja-paczka.fieoia.icu
@@ -812,6 +818,7 @@ mx-flow.de
 n7j3kf.lat
 nest-trad.com
 netflix.gr.com
+neuralprofit.net
 neustrade.com
 neuvefondvrac.digital
 newly6-dolore89.cfd
@@ -878,7 +885,6 @@ p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 panlivo.shop
 payemoda.com
-paypalacc.shop
 peakvestholt.live
 pelamconte.store
 pelletgroup48.com
@@ -890,6 +896,7 @@ personelsecme.com
 phasicasei.autos
 phaslevel.site
 photehtoguys.vu
+photonix-sigma.net
 pi-ofeta874231.sbs
 pl-0i4w-pkobiznes-firma.mozesz.net
 pl-124897a45.sbs
@@ -939,9 +946,11 @@ quantum-capital.live
 quiglyai.net
 qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
+raldevorn-es.sbs
 ralimo.shop
 ramiadison.cyou
 randamira-ro.com
+rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 ravennaguadagivonai-it.live
 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 rconinatpon.lovable.app
@@ -956,6 +965,7 @@ riznacnik-hr.com
 robodashtron.site
 rollhop.bessts-diplomas.com
 roriverwoodlane.com
+rossmann.lekarnas.help
 rovemarketing-de.com
 ruvnari.cc
 safe-lkgdc.top
@@ -970,7 +980,6 @@ sermazade-app.shop
 sesja-0y4s-pkobiznes-firma.lapaxe.com
 sgraturedi.casa
 sharpinsightd.top
-sikkerthjem.batteribevis.no
 silvermapleunion.digital
 simoningag.store
 skellig-capithorn.net
@@ -982,7 +991,9 @@ smoulknhyztra.web.app
 solidariteitwelvaart.net
 solucita-ya.lovable.app
 solvavermburg.shop
+sorvelutic-de.live
 sorvelutic-nl.live
+sottoalber.cyou
 sp5108.craftum.io
 speaknoevilsnl2.blogspot.com
 staerkvaekstelse.net
@@ -990,6 +1001,7 @@ stakato.mom
 standardsformentoring.com
 stardexnexovumlydynamics.com
 starkkapholm.com
+startingiotrexio.wixstudio.com
 stellar-cannoli-26c75a.netlify.app
 sterkebetalholm-nl.live
 structuressplash.favornet.com
@@ -1003,9 +1015,11 @@ swattlucre.cyou
 switchhubapp.click
 switchhubapp.net
 tacticalabsx.shop
+tampaslope.store
 tapruno.shop
 tarnfundvane.online
 tatto-travel.com
+taxonepath.digital
 tealovers.mom
 tebyatirim.org
 tejiwiuro.cyou
@@ -1046,6 +1060,7 @@ trendyolinc.com
 trenqorforge.shop
 treuzinsorplatform.com
 trevlico.cyou
+trezor-design-studio-shares.pages.dev
 truly2-odit29.cfd
 truly3-quos16.cfd
 trust-wallet-support.com
@@ -1058,6 +1073,7 @@ ugby1uh.eu.cc
 ugg-eur.com
 uidaidsjaioepsads.site
 uk-aldi.glimmerthicket.shop
+ukmister.net
 ultracloses.space
 unionapprenticeship.com
 unionterriensemble.web.app
@@ -1099,6 +1115,7 @@ wagabonpolar.base44.app
 walstenmarkets.com
 warsawexpo.smarttechempower.de
 webmagnetmarketing.com
+websdwersfidufsdposfl.site
 weps.org
 wert-vision-gpt.click
 weryf-x629n.eu.cc
@@ -1108,6 +1125,7 @@ wirespacep.site
 wolphone.net
 wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev
 worldpulseiq.pro
+wpoprzekgdanskawbiegupoziemnym.top
 wtsvzt.click
 www.885399.cc
 www.bosepolska.pl
@@ -1125,6 +1143,7 @@ wwxhajudjgwjklckvzgs3.web.app
 wyxbf.com
 x-com.help
 x4v9nb.lat
+xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 xfmobile-mail.weebly.com
 xn--albilet-b9a.pl-oferta57423598.shop

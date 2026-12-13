@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-12
-# Domains: 2652
+# Generated: 2026-12-13
+# Domains: 2671
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -423,7 +423,6 @@
 0.0.0.0 1945jkk.shop
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
-0.0.0.0 1f2d5rwf.garden
 0.0.0.0 1f2t2yty.rest
 0.0.0.0 1fc2rwq.work
 0.0.0.0 1wvfp73huh.ufs.sh
@@ -433,7 +432,6 @@
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 33across.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
-0.0.0.0 3r56v-398-krq9-t07ye-17-11-2026-aa.pages.dev
 0.0.0.0 4eclient.com
 0.0.0.0 4fonlinesalepl.shop
 0.0.0.0 4rwe5rw.pics
@@ -575,6 +573,7 @@
 0.0.0.0 aldi.aridbreeze.shop
 0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldi.gemsetter.shop
+0.0.0.0 aldi.grivmart.shop
 0.0.0.0 aldi.nailheadstud.shop
 0.0.0.0 aldi.snowspark.shop
 0.0.0.0 aldideals.alderstonepantry.shop
@@ -640,6 +639,7 @@
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-830293242.shop
+0.0.0.0 allegrolokalnie.pl-986712.sbs
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta908212346.shop
@@ -874,6 +874,7 @@
 0.0.0.0 cheatscan.club
 0.0.0.0 checkfivem.com
 0.0.0.0 checkinidadd.com
+0.0.0.0 chengyu-esports-dp6ghnlno1rv.edgeone.dev
 0.0.0.0 chenwangqiao.com
 0.0.0.0 cherriescare.com
 0.0.0.0 childrenshealthdefense.org
@@ -930,7 +931,6 @@
 0.0.0.0 cokcekiciyiz.net
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
-0.0.0.0 coming-copper-vvxkm15j-dpxof86kdt63.edgeone.dev
 0.0.0.0 comizcepha.store
 0.0.0.0 compact-online.de
 0.0.0.0 compactbanner.com
@@ -1134,6 +1134,7 @@
 0.0.0.0 emxdigital.com
 0.0.0.0 en.minghui.org
 0.0.0.0 en.taichuan.com
+0.0.0.0 enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
 0.0.0.0 enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 0.0.0.0 endeaesemp.cyou
 0.0.0.0 endthevax.com
@@ -1179,6 +1180,7 @@
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exazmcs.com
 0.0.0.0 exchange-it.com
+0.0.0.0 exchange-pairs.live
 0.0.0.0 exelator.com
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
@@ -1222,7 +1224,9 @@
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
 0.0.0.0 finsy1-et20.cfd
+0.0.0.0 finsy1-sit10.cyou
 0.0.0.0 finsy6-quidem51.sbs
+0.0.0.0 finsy8-corporis84.cfd
 0.0.0.0 finvardo.net
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 finzy9-sunt93.sbs
@@ -1252,6 +1256,7 @@
 0.0.0.0 forge-copper.com
 0.0.0.0 form.2341sm.com
 0.0.0.0 formularz-weryfikacji.top
+0.0.0.0 formule-retractionprime.com
 0.0.0.0 forspeed.onlinedown.net
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
@@ -1463,6 +1468,7 @@
 0.0.0.0 ipredictive.com
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
+0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
 0.0.0.0 isiore.com.co
 0.0.0.0 isostradio.store
@@ -1475,6 +1481,7 @@
 0.0.0.0 ivanhoemines-engine.com
 0.0.0.0 izcle.com
 0.0.0.0 jads.co
+0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 java-update.org
 0.0.0.0 jawaratekno.com
@@ -1678,7 +1685,6 @@
 0.0.0.0 moatads.com
 0.0.0.0 mobileanalytics.us-east-1.amazonaws.com
 0.0.0.0 mod.gov.cn
-0.0.0.0 modern-emerald-xnpbewkw-dp6uyimmd5mu.edgeone.dev
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moganstvo-rastic.live
 0.0.0.0 mogimall.com
@@ -1724,6 +1730,7 @@
 0.0.0.0 netshelter.net
 0.0.0.0 neue-debatte.com
 0.0.0.0 neulandrebellen.de
+0.0.0.0 neuralprofit.net
 0.0.0.0 neustrade.com
 0.0.0.0 neuvefondvrac.digital
 0.0.0.0 newkey.co.kr
@@ -1854,7 +1861,6 @@
 0.0.0.0 patriotpulse.net
 0.0.0.0 pay.aqiu6.com
 0.0.0.0 payemoda.com
-0.0.0.0 paypalacc.shop
 0.0.0.0 pbterra.com
 0.0.0.0 pcspeedcat.com
 0.0.0.0 pcupd.com
@@ -1879,6 +1885,7 @@
 0.0.0.0 phaslevel.site
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 photehtoguys.vu
+0.0.0.0 photonix-sigma.net
 0.0.0.0 pi-news.net
 0.0.0.0 pi-ofeta874231.sbs
 0.0.0.0 pictureurl.com
@@ -1994,6 +2001,7 @@
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 radii.co
 0.0.0.0 radixjournal.com
+0.0.0.0 raldevorn-es.sbs
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
@@ -2002,6 +2010,7 @@
 0.0.0.0 ranking-hits.de
 0.0.0.0 rapidcounter.com
 0.0.0.0 raster15.com
+0.0.0.0 rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 0.0.0.0 rayjump.com
@@ -2069,6 +2078,7 @@
 0.0.0.0 romeopirlanta.com
 0.0.0.0 romulti.me
 0.0.0.0 roriverwoodlane.com
+0.0.0.0 rossmann.lekarnas.help
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
 0.0.0.0 rt.com
@@ -2161,7 +2171,6 @@
 0.0.0.0 shrillspoon.com
 0.0.0.0 shwe5.com
 0.0.0.0 siedle-balkan.com
-0.0.0.0 sikkerthjem.batteribevis.no
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
@@ -2210,7 +2219,9 @@
 0.0.0.0 sonobi.com
 0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 sooyun-yun.com.cn
+0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
+0.0.0.0 sottoalber.cyou
 0.0.0.0 soundofhope.org
 0.0.0.0 sourcemirrors.org
 0.0.0.0 southernalarm.screenconnect.com
@@ -2247,6 +2258,7 @@
 0.0.0.0 stardexnexovumlydynamics.com
 0.0.0.0 starffa.com
 0.0.0.0 starkkapholm.com
+0.0.0.0 startingiotrexio.wixstudio.com
 0.0.0.0 stat-track.com
 0.0.0.0 static.filecr.com
 0.0.0.0 static.ilclock.com
@@ -2304,6 +2316,7 @@
 0.0.0.0 tagesstimme.com
 0.0.0.0 takimag.com
 0.0.0.0 takungpao.com
+0.0.0.0 tampaslope.store
 0.0.0.0 tanscarattorneys.co.tz
 0.0.0.0 tapestryoftruth.com
 0.0.0.0 tapjoy.com
@@ -2315,6 +2328,7 @@
 0.0.0.0 tass.ru
 0.0.0.0 tatto-travel.com
 0.0.0.0 taunahi.st
+0.0.0.0 taxonepath.digital
 0.0.0.0 teads.tv
 0.0.0.0 tealeaf.com
 0.0.0.0 tealovers.mom
@@ -2412,6 +2426,7 @@
 0.0.0.0 trenqorforge.shop
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
+0.0.0.0 trezor-design-studio-shares.pages.dev
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
 0.0.0.0 tribot.co.uk
@@ -2446,6 +2461,7 @@
 0.0.0.0 uidaidsjaioepsads.site
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukcolumn.org
+0.0.0.0 ukmister.net
 0.0.0.0 ukraina.ru
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
@@ -2547,6 +2563,7 @@
 0.0.0.0 webcounter.cz
 0.0.0.0 webcounter.goweb.de
 0.0.0.0 webmagnetmarketing.com
+0.0.0.0 websdwersfidufsdposfl.site
 0.0.0.0 websenorllc.com
 0.0.0.0 webseoanalytics.com
 0.0.0.0 website.mypetapp.co.za
@@ -2586,6 +2603,7 @@
 0.0.0.0 worldpulseiq.pro
 0.0.0.0 worldrealize.com
 0.0.0.0 worldtruth.tv
+0.0.0.0 wpoprzekgdanskawbiegupoziemnym.top
 0.0.0.0 wqrn59d.com
 0.0.0.0 wtsvzt.click
 0.0.0.0 wurstclient.org
@@ -2609,6 +2627,7 @@
 0.0.0.0 x-com.help
 0.0.0.0 x4v9nb.lat
 0.0.0.0 xaerosminimap.com
+0.0.0.0 xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 0.0.0.0 xdrig.com
 0.0.0.0 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 0.0.0.0 xenon.studio
