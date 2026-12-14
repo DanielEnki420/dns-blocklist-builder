@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-13
-# Domains: 1179
+# Generated: 2026-12-14
+# Domains: 1192
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -397,6 +397,7 @@
 17fjdnnfjdngfkdngdfkgnfdj.site
 17gu4l.minhaparapsi.com
 17jiehun8.com
+180k-citi-anthropic-20261214.pages.dev
 180tyesy.vercel.app
 181tyesy.vercel.app
 1823trtrtttttt.com
@@ -418,7 +419,6 @@
 1cftplatforma.digital
 1earthliving.org
 1f2t2yty.rest
-1fc2rwq.work
 4fonlinesalepl.shop
 4rwe5rw.pics
 511374.eu.cc
@@ -429,12 +429,12 @@
 74u4cv.veralefufepiro.info
 84562356.top
 8862768766-miejsca.storage.googleapis.com
+9ubzya.info
 a6sa5k.renacermujerhoy.com
 accettelem.store
 accogporti.store
 accorranni.cyou
 activitydocfresh.firebaseapp.com
-adadadashsedhydheuishurdd-dp5a5qus5udk.edgeone.dev
 addizbusca.store
 ahoystack.com
 ai-bot-iplex.com
@@ -448,6 +448,7 @@ aldi.grivmart.shop
 aldi.nailheadstud.shop
 aldi.snowspark.shop
 aldideals.alderstonepantry.shop
+aldideals.emskor.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldimart.northmeadowgrocer.shop
@@ -495,6 +496,7 @@ allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
 allegro.rezerwacja281049.pl
 allegro.swsws.skin
+allegrolokainie.questextend.sbs
 allegrolokalne.bih4837h4h93.shop
 allegrolokalne.o45ih452.lol
 allegrolokalnie.1209488ho4.xyz
@@ -504,6 +506,7 @@ allegrolokalnie.72362.click
 allegrolokalnie.7494921.mom
 allegrolokalnie.esmart-oferta.sbs
 allegrolokalnie.id-7543n283sjd4lk2.club
+allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.letnie-okazje97432761.cyou
 allegrolokalnie.lokalna-ofeta56438769712.shop
 allegrolokalnie.oferta-21147874.cfd
@@ -511,6 +514,7 @@ allegrolokalnie.oferta0409394245332.cfd
 allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
+allegrolokalnie.pl-283427.lol
 allegrolokalnie.pl-830293242.shop
 allegrolokalnie.pl-986712.sbs
 allegrolokalnie.pl-oferta018272938000173718.shop
@@ -521,9 +525,11 @@ allegrolokalnie.pl01.rest
 allegrolokalnie.qp-offertanr72683.cyou
 allegrolokalnie.shttp.sbs
 allropeaccess.com
+alright-rose-bzbejtix-dpmaxxv5ww84.edgeone.dev
 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 andromacheverra.shop
 anglesmachine.coldcodesoftware.com
+annlivesley.wixsite.com
 apartsbook.pl
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 apps-ledgrr-live.wixstudio.com
@@ -555,7 +561,6 @@ becudgelledooecholalic.info
 beinverontrade.com
 benmeammin.store
 bestoffers.it.com
-better-crimson-cgozhcyh-dpux0k9qqk1o.edgeone.dev
 bgxai.app
 bisdank.cyou
 bitcoin-buyer.app
@@ -653,17 +658,16 @@ elenatopal.com
 eliteqai.org
 eloreance.net
 enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
-enchanting-scarlet-n0frfvqn-dpfq6j7rlceq.edgeone.dev
 endeaesemp.cyou
 enhancementsalmond.diplom-web.com
 enovira.shop
 epeirenbai.online
 epigaenlis.store
-estimated-violet-pjrrescs-dpq0pv2gyxsg.edgeone.dev
 ethamg26system-com.pages.dev
 eurosystem.tech
 euywhq.mkaffiliateinc.com
 evadidispi.cyou
+everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev
 everydayvista.com
 evittghign.cyou
 ew-uniswap.vercel.app
@@ -722,6 +726,7 @@ gewinnekta.live
 gintfondovas.live
 gl3snh.top
 glaum-totch.shop
+gls.rvkkzp.cfd
 gokazar.shop
 grandepargence.com
 gsports.info
@@ -745,6 +750,7 @@ immediate-iplex.com
 immediate3000chantixsystem.com
 immediateprofit.org
 impunatten.cyou
+inadmevagi.cyou
 incipcarre.cyou
 incocphene.cyou
 indehover.site
@@ -798,13 +804,12 @@ ledgior-live.weebly.com
 lesoirwarldyq.pro
 librecreditance.live
 liftwhazelnut.gestiondemovil.com
-like-brown-taw2h6av-dpjoydm20qlx.edgeone.dev
 lit-software-services.firebaseapp.com
 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 lnp05tpo15ka-yavi8.nc9pel.sbs
 logromandatoro.com
-low-peach-npinggkm-dpe34dau9gyw.edgeone.dev
 loyalvestwardship.net
+ltzxsfr.bond
 ludorija.com
 lumperaigto.xyz
 lymmfyjd.com
@@ -812,23 +817,27 @@ lysfinthera-solution.com
 m5trce.mkaffiliateinc.com
 m6qx5pt.skin
 mahlazkikadyalo.blogspot.com
+main.dlajisqvhequt.amplifyapp.com
 maisonettea.vip
 malceramika.mom
 maltorexiovalux.shop
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 markelt2276.online
+mavdari-zermuko-kavzelo.pages.dev
 mebledfgesign.shop
 medicine-archive.pl
 meligimpel.cyou
 melissajoymanning.mom
 mercadolibre-capital.live
 mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev
+metafb-c7517ar.web.app
 metafb-jhyeins.firebaseapp.com
 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 mikjv2zuc2ct-pages-dev.translate.goog
 mof-gov.web.app
 moganstvo-rastic.live
 moja-paczka.fieoia.icu
+mozzapanel-dpyr0r25hq1m.edgeone.dev
 msgvpop.wixsite.com
 mutual-lavender-ed8oejor-dpv2osxofvy6.edgeone.dev
 mx-flow.de
@@ -899,7 +908,6 @@ outlook4-de.weebly.com
 oxcssscomm.weebly.com
 oyear.dragme.com
 oylumex.live
-p452v-08b-la8m-j6kbo-02122026-aa.pages.dev
 pakaz-id32849.eu.cc
 panlivo.shop
 payemoda.com
@@ -930,6 +938,7 @@ pl-playstation-5-oferta822.sbs
 playffarena.vercel.app
 plendrik.com
 plissumap.site
+plpertto.com
 plurisaipl.com
 podatki-htm.poldsr.com
 podslyszanezparapetuobokpiekarninowej.pro
@@ -947,7 +956,6 @@ proximusai.live
 psiodrip.site
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
-pub-149d4d9c6d584b858c08016d778c9c30.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
@@ -970,15 +978,16 @@ ramiadison.cyou
 randamira-ro.com
 rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 ravennaguadagivonai-it.live
-rawad-hair-salon-dpp2dfmxa7wf.edgeone.dev
 rconinatpon.lovable.app
 realgar-transom.shop
+recv-proj-fkbbtbcv-dp4j1y3daal4.edgeone.dev
 rentixai-updates.org
 reportnowdump.info
 reserve-night-here.com
 reserve.xingchuanxiang.com
 riadarfin-dpv9rk3ezc36.edgeone.dev
 ridgevaultex.space
+ringrchitc.store
 ritualsonline.shop
 riznacnik-hr.com
 robodashtron.site
@@ -986,10 +995,10 @@ rollhop.bessts-diplomas.com
 roriverwoodlane.com
 rossmann.lekarnas.help
 rovemarketing-de.com
+runfun-dpqcqd8yj82z.edgeone.dev
 ruvnari.cc
 safe-lkgdc.top
 sale1.astuysep.shop
-sanitatesse.com
 sashumohan.com
 sawmumkis.firebaseapp.com
 scandalinen.live
@@ -998,6 +1007,7 @@ sensacijapolsk.site
 serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev
 sermazade-app.shop
 sesja-0y4s-pkobiznes-firma.lapaxe.com
+sesja-9f7l-pkobiznes-firma.lapaxe.com
 setesdalmonitor.info
 sgraturedi.casa
 sharpinsightd.top
@@ -1034,6 +1044,7 @@ supenshophot.shop
 supocemu.blog
 swapavoirance-fr.live
 swattlucre.cyou
+swiat-whisky.online
 switchhubapp.click
 switchhubapp.net
 tacticalabsx.shop
@@ -1073,8 +1084,10 @@ topperformancetc.info
 totallybrazenmassage.com
 touesquestiondossier.web.app
 tourvaloria.store
+townlifejournal.live
 tpaohisseleri.pro
 tpaoyatirimplatformu-pro.pages.dev
+track-akpro-100.net
 tradegpt-es.live
 tradova.live
 traleinds.com
@@ -1095,7 +1108,6 @@ tworzymy.site
 udarvenek.com
 ugby1uh.eu.cc
 ugg-eur.com
-uidaidsjaioepsads.site
 uk-aldi.glimmerthicket.shop
 ukmister.net
 ultracloses.space
@@ -1127,6 +1139,7 @@ vinted.etnie-okazje6271392.shop
 vinted.innofertanumer212432342.sbs
 vinted.pi-4615125.lat
 vinted.pi-oferta8975127.lat
+vinted.pl-oferta9482.sbs
 vinted.pl-ofeta321291.sbs
 vinted.pl-ogloszenie-prywatne75634534.click
 vinted.pl-p45cr.sbs
