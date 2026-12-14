@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-14
-# Domains: 1958
+# Domains: 1983
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -458,6 +458,7 @@
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 adcentral.com.mx
 0.0.0.0 addizbusca.store
+0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 admin.byte.in.ua
 0.0.0.0 adnanrahim.co
 0.0.0.0 adscheckvetoke.com
@@ -582,6 +583,7 @@
 0.0.0.0 aregicide.com
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
+0.0.0.0 arvobrief.com
 0.0.0.0 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
@@ -619,6 +621,7 @@
 0.0.0.0 bd1lnn.top
 0.0.0.0 be7bnq.cfd
 0.0.0.0 beak.in
+0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
 0.0.0.0 beinverontrade.com
 0.0.0.0 benmeammin.store
@@ -628,6 +631,7 @@
 0.0.0.0 bestoffers.it.com
 0.0.0.0 bgxai.app
 0.0.0.0 bigs.bikershop.biz
+0.0.0.0 binanceanzhuobanbenxiazai.com.cn
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 bitcoin-buyer.app
@@ -651,6 +655,7 @@
 0.0.0.0 bmdcompany.com
 0.0.0.0 bnet-api.playm8ru.win
 0.0.0.0 bnet.playm8ru.win
+0.0.0.0 bocageeks.com
 0.0.0.0 bonboncraft.com
 0.0.0.0 book.rollingvideogames.com
 0.0.0.0 bookchins.com
@@ -672,6 +677,7 @@
 0.0.0.0 browser-update.org
 0.0.0.0 bserail.com
 0.0.0.0 bt-cmp.link.cam
+0.0.0.0 btc-melora254.live
 0.0.0.0 btc-sincello.live
 0.0.0.0 bundle.kpzip.com
 0.0.0.0 bvmatqnam.com.vn
@@ -727,8 +733,10 @@
 0.0.0.0 churchinmanila.org
 0.0.0.0 cl.ssouy.com
 0.0.0.0 clara-contalia.online
+0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
+0.0.0.0 classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev
 0.0.0.0 cleanmypc.com
 0.0.0.0 cleartrackautoglass.net
 0.0.0.0 cliffg.me
@@ -747,6 +755,7 @@
 0.0.0.0 config-set.online
 0.0.0.0 config-test.online
 0.0.0.0 conjecturerttozonization.info
+0.0.0.0 consonanceanddissonance.com
 0.0.0.0 continentalgroup.net.in
 0.0.0.0 controliumbt.com
 0.0.0.0 coolairesgroup.com
@@ -956,6 +965,7 @@
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
+0.0.0.0 fisio2-ea6.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fixerrorsnow.com
@@ -1009,6 +1019,7 @@
 0.0.0.0 glaum-totch.shop
 0.0.0.0 globalbank.us
 0.0.0.0 globaloneassist.com
+0.0.0.0 globaltraderscorporation.net
 0.0.0.0 gls.rvkkzp.cfd
 0.0.0.0 gokazar.shop
 0.0.0.0 goodlandfp.com
@@ -1071,6 +1082,7 @@
 0.0.0.0 humaneanimalpartner.screenconnect.com
 0.0.0.0 huzz-client.com
 0.0.0.0 i.niom99.top
+0.0.0.0 i4k1z6n.pics
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 icoffeecloud.com
@@ -1095,6 +1107,7 @@
 0.0.0.0 incocphene.cyou
 0.0.0.0 indehover.site
 0.0.0.0 inowacjapl.site
+0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 inpolst.val26vu6.cfd
 0.0.0.0 inpost.paypay-pl6.my.id
 0.0.0.0 insightbreakinghub.pro
@@ -1126,6 +1139,7 @@
 0.0.0.0 jawaratekno.com
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jd-forever.com
+0.0.0.0 jejalgolabs.site
 0.0.0.0 jenavps.site
 0.0.0.0 jenniferloeffler.com
 0.0.0.0 jessespridecharters.com
@@ -1199,6 +1213,7 @@
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 livinginpurpose.co.za
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
+0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
 0.0.0.0 logromandatoro.com
 0.0.0.0 lol.businesstour.net
@@ -1272,6 +1287,7 @@
 0.0.0.0 mogimall.com
 0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 moniquejhingon.com
+0.0.0.0 motufondura.pro
 0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
 0.0.0.0 mparivahannxtgen.org
 0.0.0.0 mrkhalednasr.com
@@ -1401,6 +1417,7 @@
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
 0.0.0.0 pelletgroup48.com
+0.0.0.0 penfed.at
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
 0.0.0.0 pentest-pages.six-two.dev
@@ -1418,6 +1435,7 @@
 0.0.0.0 pl-0i4w-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-124897a45.sbs
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
+0.0.0.0 pl-5v0d-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-6728618.shop
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
@@ -1456,6 +1474,7 @@
 0.0.0.0 programandojuntos.us.tempcloudsite.com
 0.0.0.0 projetodegente.com
 0.0.0.0 proptwisters.org
+0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
 0.0.0.0 psiodrip.site
@@ -1475,6 +1494,7 @@
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
 0.0.0.0 qarfina.online
+0.0.0.0 qelvadriktech.click
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 qqwwaa.tos-cn-hongkong.volces.com
@@ -1625,6 +1645,7 @@
 0.0.0.0 skyblockrpc.com
 0.0.0.0 skyhanni.me
 0.0.0.0 skyhanni.st
+0.0.0.0 smart-ai-pl.com
 0.0.0.0 smart-futura-ai.live
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartermail.host
@@ -1654,11 +1675,13 @@
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 spaceware.to
 0.0.0.0 speaknoevilsnl2.blogspot.com
+0.0.0.0 specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev
 0.0.0.0 speedupmypc.com
 0.0.0.0 spgint.com
 0.0.0.0 spook.cat
 0.0.0.0 src1.minibai.com
 0.0.0.0 srsorvete.com.br
+0.0.0.0 stable-beige-puehizob-dphx2rj4hcji.edgeone.dev
 0.0.0.0 stacysublett.com
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 stakato.mom
@@ -1776,6 +1799,7 @@
 0.0.0.0 transakcja-eu-101358.sbs
 0.0.0.0 translones.cyou
 0.0.0.0 transparenciacanaa.com.br
+0.0.0.0 traveqinorux.pro
 0.0.0.0 trek40.com
 0.0.0.0 trendyolinc.com
 0.0.0.0 trenqorforge.shop
@@ -1799,6 +1823,7 @@
 0.0.0.0 tworzymy.site
 0.0.0.0 twu-hwt.org
 0.0.0.0 txt.fixlow.shop
+0.0.0.0 u2m8vp.lat
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com

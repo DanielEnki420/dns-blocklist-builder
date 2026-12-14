@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-14
-; Domains: 1958
+; Domains: 1983
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797271298 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797271858 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -911,6 +911,8 @@ adcentral.com.mx CNAME .
 *.adcentral.com.mx CNAME .
 addizbusca.store CNAME .
 *.addizbusca.store CNAME .
+addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev CNAME .
+*.addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev CNAME .
 admin.byte.in.ua CNAME .
 *.admin.byte.in.ua CNAME .
 adnanrahim.co CNAME .
@@ -1159,6 +1161,8 @@ areyouready.co.za CNAME .
 *.areyouready.co.za CNAME .
 argon-client.com CNAME .
 *.argon-client.com CNAME .
+arvobrief.com CNAME .
+*.arvobrief.com CNAME .
 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev CNAME .
 *.as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev CNAME .
 asistenciabncr-cr.com CNAME .
@@ -1233,6 +1237,8 @@ be7bnq.cfd CNAME .
 *.be7bnq.cfd CNAME .
 beak.in CNAME .
 *.beak.in CNAME .
+beanpulse.shop CNAME .
+*.beanpulse.shop CNAME .
 becudgelledooecholalic.info CNAME .
 *.becudgelledooecholalic.info CNAME .
 beinverontrade.com CNAME .
@@ -1251,6 +1257,8 @@ bgxai.app CNAME .
 *.bgxai.app CNAME .
 bigs.bikershop.biz CNAME .
 *.bigs.bikershop.biz CNAME .
+binanceanzhuobanbenxiazai.com.cn CNAME .
+*.binanceanzhuobanbenxiazai.com.cn CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
 bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
@@ -1297,6 +1305,8 @@ bnet-api.playm8ru.win CNAME .
 *.bnet-api.playm8ru.win CNAME .
 bnet.playm8ru.win CNAME .
 *.bnet.playm8ru.win CNAME .
+bocageeks.com CNAME .
+*.bocageeks.com CNAME .
 bonboncraft.com CNAME .
 *.bonboncraft.com CNAME .
 book.rollingvideogames.com CNAME .
@@ -1339,6 +1349,8 @@ bserail.com CNAME .
 *.bserail.com CNAME .
 bt-cmp.link.cam CNAME .
 *.bt-cmp.link.cam CNAME .
+btc-melora254.live CNAME .
+*.btc-melora254.live CNAME .
 btc-sincello.live CNAME .
 *.btc-sincello.live CNAME .
 bundle.kpzip.com CNAME .
@@ -1449,10 +1461,14 @@ cl.ssouy.com CNAME .
 *.cl.ssouy.com CNAME .
 clara-contalia.online CNAME .
 *.clara-contalia.online CNAME .
+claracontalia-br.com CNAME .
+*.claracontalia-br.com CNAME .
 clarfondavia.pro CNAME .
 *.clarfondavia.pro CNAME .
 class1004.dothome.co.kr CNAME .
 *.class1004.dothome.co.kr CNAME .
+classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev CNAME .
+*.classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev CNAME .
 cleanmypc.com CNAME .
 *.cleanmypc.com CNAME .
 cleartrackautoglass.net CNAME .
@@ -1489,6 +1505,8 @@ config-test.online CNAME .
 *.config-test.online CNAME .
 conjecturerttozonization.info CNAME .
 *.conjecturerttozonization.info CNAME .
+consonanceanddissonance.com CNAME .
+*.consonanceanddissonance.com CNAME .
 continentalgroup.net.in CNAME .
 *.continentalgroup.net.in CNAME .
 controliumbt.com CNAME .
@@ -1907,6 +1925,8 @@ fisio0-quis95.sbs CNAME .
 *.fisio0-quis95.sbs CNAME .
 fisio1-velit24.sbs CNAME .
 *.fisio1-velit24.sbs CNAME .
+fisio2-ea6.sbs CNAME .
+*.fisio2-ea6.sbs CNAME .
 fisio9-nam14.sbs CNAME .
 *.fisio9-nam14.sbs CNAME .
 fisios4-molestiae29.sbs CNAME .
@@ -2013,6 +2033,8 @@ globalbank.us CNAME .
 *.globalbank.us CNAME .
 globaloneassist.com CNAME .
 *.globaloneassist.com CNAME .
+globaltraderscorporation.net CNAME .
+*.globaltraderscorporation.net CNAME .
 gls.rvkkzp.cfd CNAME .
 *.gls.rvkkzp.cfd CNAME .
 gokazar.shop CNAME .
@@ -2137,6 +2159,8 @@ huzz-client.com CNAME .
 *.huzz-client.com CNAME .
 i.niom99.top CNAME .
 *.i.niom99.top CNAME .
+i4k1z6n.pics CNAME .
+*.i4k1z6n.pics CNAME .
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app CNAME .
 *.ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app CNAME .
 icloudvsmapalocaliza.click CNAME .
@@ -2185,6 +2209,8 @@ indehover.site CNAME .
 *.indehover.site CNAME .
 inowacjapl.site CNAME .
 *.inowacjapl.site CNAME .
+inpolst.2j1ka2d.click CNAME .
+*.inpolst.2j1ka2d.click CNAME .
 inpolst.val26vu6.cfd CNAME .
 *.inpolst.val26vu6.cfd CNAME .
 inpost.paypay-pl6.my.id CNAME .
@@ -2247,6 +2273,8 @@ jbentr.captionedapp.com CNAME .
 *.jbentr.captionedapp.com CNAME .
 jd-forever.com CNAME .
 *.jd-forever.com CNAME .
+jejalgolabs.site CNAME .
+*.jejalgolabs.site CNAME .
 jenavps.site CNAME .
 *.jenavps.site CNAME .
 jenniferloeffler.com CNAME .
@@ -2393,6 +2421,8 @@ livinginpurpose.co.za CNAME .
 *.livinginpurpose.co.za CNAME .
 lnp05tpo15ka-yavi8.nc9pel.sbs CNAME .
 *.lnp05tpo15ka-yavi8.nc9pel.sbs CNAME .
+lnpostpols2ka-web-kavo7.v8lpvx.casa CNAME .
+*.lnpostpols2ka-web-kavo7.v8lpvx.casa CNAME .
 local-update.com CNAME .
 *.local-update.com CNAME .
 logromandatoro.com CNAME .
@@ -2539,6 +2569,8 @@ moja-paczka.fieoia.icu CNAME .
 *.moja-paczka.fieoia.icu CNAME .
 moniquejhingon.com CNAME .
 *.moniquejhingon.com CNAME .
+motufondura.pro CNAME .
+*.motufondura.pro CNAME .
 mozzapanel-dpyr0r25hq1m.edgeone.dev CNAME .
 *.mozzapanel-dpyr0r25hq1m.edgeone.dev CNAME .
 mparivahannxtgen.org CNAME .
@@ -2797,6 +2829,8 @@ pelamconte.store CNAME .
 *.pelamconte.store CNAME .
 pelletgroup48.com CNAME .
 *.pelletgroup48.com CNAME .
+penfed.at CNAME .
+*.penfed.at CNAME .
 penky.shop CNAME .
 *.penky.shop CNAME .
 pensiotrade.com CNAME .
@@ -2831,6 +2865,8 @@ pl-124897a45.sbs CNAME .
 *.pl-124897a45.sbs CNAME .
 pl-2p6d-pkobiznes-firma.mozesz.net CNAME .
 *.pl-2p6d-pkobiznes-firma.mozesz.net CNAME .
+pl-5v0d-pkobiznes.bankowosc-elektroniczna.net CNAME .
+*.pl-5v0d-pkobiznes.bankowosc-elektroniczna.net CNAME .
 pl-6728618.shop CNAME .
 *.pl-6728618.shop CNAME .
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net CNAME .
@@ -2907,6 +2943,8 @@ projetodegente.com CNAME .
 *.projetodegente.com CNAME .
 proptwisters.org CNAME .
 *.proptwisters.org CNAME .
+proud-unit-48e5.orlandohoward834raj2.workers.dev CNAME .
+*.proud-unit-48e5.orlandohoward834raj2.workers.dev CNAME .
 provechfirme.net CNAME .
 *.provechfirme.net CNAME .
 proximusai.live CNAME .
@@ -2945,6 +2983,8 @@ q3qtyo.qpon CNAME .
 *.q3qtyo.qpon CNAME .
 qarfina.online CNAME .
 *.qarfina.online CNAME .
+qelvadriktech.click CNAME .
+*.qelvadriktech.click CNAME .
 qiniuyunxz.yxflzs.com CNAME .
 *.qiniuyunxz.yxflzs.com CNAME .
 qqqwww2222222.tos-cn-shanghai.volces.com CNAME .
@@ -3245,6 +3285,8 @@ skyhanni.me CNAME .
 *.skyhanni.me CNAME .
 skyhanni.st CNAME .
 *.skyhanni.st CNAME .
+smart-ai-pl.com CNAME .
+*.smart-ai-pl.com CNAME .
 smart-futura-ai.live CNAME .
 *.smart-futura-ai.live CNAME .
 smart-oferta.sbs CNAME .
@@ -3303,6 +3345,8 @@ spaceware.to CNAME .
 *.spaceware.to CNAME .
 speaknoevilsnl2.blogspot.com CNAME .
 *.speaknoevilsnl2.blogspot.com CNAME .
+specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev CNAME .
+*.specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev CNAME .
 speedupmypc.com CNAME .
 *.speedupmypc.com CNAME .
 spgint.com CNAME .
@@ -3313,6 +3357,8 @@ src1.minibai.com CNAME .
 *.src1.minibai.com CNAME .
 srsorvete.com.br CNAME .
 *.srsorvete.com.br CNAME .
+stable-beige-puehizob-dphx2rj4hcji.edgeone.dev CNAME .
+*.stable-beige-puehizob-dphx2rj4hcji.edgeone.dev CNAME .
 stacysublett.com CNAME .
 *.stacysublett.com CNAME .
 staerkvaekstelse.net CNAME .
@@ -3547,6 +3593,8 @@ translones.cyou CNAME .
 *.translones.cyou CNAME .
 transparenciacanaa.com.br CNAME .
 *.transparenciacanaa.com.br CNAME .
+traveqinorux.pro CNAME .
+*.traveqinorux.pro CNAME .
 trek40.com CNAME .
 *.trek40.com CNAME .
 trendyolinc.com CNAME .
@@ -3593,6 +3641,8 @@ twu-hwt.org CNAME .
 *.twu-hwt.org CNAME .
 txt.fixlow.shop CNAME .
 *.txt.fixlow.shop CNAME .
+u2m8vp.lat CNAME .
+*.u2m8vp.lat CNAME .
 udarvenek.com CNAME .
 *.udarvenek.com CNAME .
 ugby1uh.eu.cc CNAME .

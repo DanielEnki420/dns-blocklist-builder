@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-14
-# Domains: 1192
+# Domains: 1217
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -436,6 +436,7 @@ accogporti.store
 accorranni.cyou
 activitydocfresh.firebaseapp.com
 addizbusca.store
+addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 ahoystack.com
 ai-bot-iplex.com
 aiutrassis.cyou
@@ -536,6 +537,7 @@ apps-ledgrr-live.wixstudio.com
 apricotquaycorner.shop
 arabedisfo.store
 aregicide.com
+arvobrief.com
 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
 asistenciabncr-cr.com
 assault-fire-free-weapons-giveaway.weebly.com
@@ -557,11 +559,13 @@ baxleri.shop
 bd-digital.store
 bd1lnn.top
 be7bnq.cfd
+beanpulse.shop
 becudgelledooecholalic.info
 beinverontrade.com
 benmeammin.store
 bestoffers.it.com
 bgxai.app
+binanceanzhuobanbenxiazai.com.cn
 bisdank.cyou
 bitcoin-buyer.app
 bitcoin-evolution.com
@@ -574,6 +578,7 @@ bitmaxair9solution.shop
 bitnera-ai.com
 blockhcair.github.io
 blockxtechnologies.online
+bocageeks.com
 booking.prearrival-guest-reg.com
 bostonrelocationcenter.com
 bradesco.atualize-acesso.click
@@ -581,6 +586,7 @@ braviqueno.net
 brelzunki.net
 brinvora.pro
 bt-cmp.link.cam
+btc-melora254.live
 btc-sincello.live
 bvzrtsy.bond
 c31kcg.quantumfuturedev.buzz
@@ -599,7 +605,9 @@ chivukuvuku.com
 chmiwgge.shop
 chocolate-ilove.sbs
 clara-contalia.online
+claracontalia-br.com
 clarfondavia.pro
+classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev
 cleartrackautoglass.net
 clouddlumen.top
 cmd-autenticar-govpt.online
@@ -608,6 +616,7 @@ cokcekiciyiz.net
 comizcepha.store
 conexionfuturo.com
 conjecturerttozonization.info
+consonanceanddissonance.com
 coralinvertia.net
 corvidventures.net
 courierguyzarr.weebly.com
@@ -702,6 +711,7 @@ finzy9-sunt93.sbs
 fipoxoo.com
 fisio0-quis95.sbs
 fisio1-velit24.sbs
+fisio2-ea6.sbs
 fisio9-nam14.sbs
 fisios4-molestiae29.sbs
 flowfoundex.net
@@ -726,6 +736,7 @@ gewinnekta.live
 gintfondovas.live
 gl3snh.top
 glaum-totch.shop
+globaltraderscorporation.net
 gls.rvkkzp.cfd
 gokazar.shop
 grandepargence.com
@@ -740,6 +751,7 @@ hallwaytray.shop
 hamiltonuae.com
 haveningry-au.pro
 hregafitep.lovable.app
+i4k1z6n.pics
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 icloudvsmapalocaliza.click
 id-review-case-10004285.firebaseapp.com
@@ -755,6 +767,7 @@ incipcarre.cyou
 incocphene.cyou
 indehover.site
 inowacjapl.site
+inpolst.2j1ka2d.click
 inpolst.val26vu6.cfd
 inpost.paypay-pl6.my.id
 insightbreakinghub.pro
@@ -774,6 +787,7 @@ ivanhoemines-engine.com
 jamesdanthony.com
 jarmeli.shop
 jbentr.captionedapp.com
+jejalgolabs.site
 jevuwim.ddnss.org
 jmqctu.vn-88aa.net
 johnmatthewalden.com
@@ -807,6 +821,7 @@ liftwhazelnut.gestiondemovil.com
 lit-software-services.firebaseapp.com
 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 lnp05tpo15ka-yavi8.nc9pel.sbs
+lnpostpols2ka-web-kavo7.v8lpvx.casa
 logromandatoro.com
 loyalvestwardship.net
 ltzxsfr.bond
@@ -837,6 +852,7 @@ mikjv2zuc2ct-pages-dev.translate.goog
 mof-gov.web.app
 moganstvo-rastic.live
 moja-paczka.fieoia.icu
+motufondura.pro
 mozzapanel-dpyr0r25hq1m.edgeone.dev
 msgvpop.wixsite.com
 mutual-lavender-ed8oejor-dpv2osxofvy6.edgeone.dev
@@ -914,6 +930,7 @@ payemoda.com
 peakvestholt.live
 pelamconte.store
 pelletgroup48.com
+penfed.at
 penky.shop
 pensiotrade.com
 perfumeria.vftewfsdfescdsanharen-nl.sbs
@@ -927,6 +944,7 @@ pi-ofeta874231.sbs
 pl-0i4w-pkobiznes-firma.mozesz.net
 pl-124897a45.sbs
 pl-2p6d-pkobiznes-firma.mozesz.net
+pl-5v0d-pkobiznes.bankowosc-elektroniczna.net
 pl-6728618.shop
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
@@ -951,6 +969,7 @@ prim-clients.com
 print.syniexa.de
 profit-edge.com
 proptwisters.org
+proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
 proximusai.live
 psiodrip.site
@@ -965,6 +984,7 @@ pulsarvexline.click
 pyygis.ppma.pl
 q3qtyo.qpon
 qarfina.online
+qelvadriktech.click
 quaniumai.pro
 quantezorio.live
 quantum-ai.app
@@ -1015,6 +1035,7 @@ silvermapleunion.digital
 simoningag.store
 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 skellig-capithorn.net
+smart-ai-pl.com
 smart-futura-ai.live
 smart-oferta.sbs
 smilingdead.com
@@ -1028,6 +1049,8 @@ sorvelutic-nl.live
 sottoalber.cyou
 sp5108.craftum.io
 speaknoevilsnl2.blogspot.com
+specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev
+stable-beige-puehizob-dphx2rj4hcji.edgeone.dev
 staerkvaekstelse.net
 stakato.mom
 standardsformentoring.com
@@ -1093,6 +1116,7 @@ tradova.live
 traleinds.com
 transakcja-eu-101358.sbs
 translones.cyou
+traveqinorux.pro
 trendyolinc.com
 trenqorforge.shop
 treuzinsorplatform.com
@@ -1105,6 +1129,7 @@ truvantamarnoxispulse.com
 truvantamarnoxisventure.com
 tuzkohozamvar.net
 tworzymy.site
+u2m8vp.lat
 udarvenek.com
 ugby1uh.eu.cc
 ugg-eur.com

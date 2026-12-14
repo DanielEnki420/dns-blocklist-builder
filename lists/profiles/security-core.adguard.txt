@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-14
-# Domains: 1958
+# Domains: 1983
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -458,6 +458,7 @@
 ||activitydocfresh.firebaseapp.com^
 ||adcentral.com.mx^
 ||addizbusca.store^
+||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||admin.byte.in.ua^
 ||adnanrahim.co^
 ||adscheckvetoke.com^
@@ -582,6 +583,7 @@
 ||aregicide.com^
 ||areyouready.co.za^
 ||argon-client.com^
+||arvobrief.com^
 ||as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev^
 ||asistenciabncr-cr.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -619,6 +621,7 @@
 ||bd1lnn.top^
 ||be7bnq.cfd^
 ||beak.in^
+||beanpulse.shop^
 ||becudgelledooecholalic.info^
 ||beinverontrade.com^
 ||benmeammin.store^
@@ -628,6 +631,7 @@
 ||bestoffers.it.com^
 ||bgxai.app^
 ||bigs.bikershop.biz^
+||binanceanzhuobanbenxiazai.com.cn^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitcoin-buyer.app^
@@ -651,6 +655,7 @@
 ||bmdcompany.com^
 ||bnet-api.playm8ru.win^
 ||bnet.playm8ru.win^
+||bocageeks.com^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
 ||bookchins.com^
@@ -672,6 +677,7 @@
 ||browser-update.org^
 ||bserail.com^
 ||bt-cmp.link.cam^
+||btc-melora254.live^
 ||btc-sincello.live^
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
@@ -727,8 +733,10 @@
 ||churchinmanila.org^
 ||cl.ssouy.com^
 ||clara-contalia.online^
+||claracontalia-br.com^
 ||clarfondavia.pro^
 ||class1004.dothome.co.kr^
+||classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev^
 ||cleanmypc.com^
 ||cleartrackautoglass.net^
 ||cliffg.me^
@@ -747,6 +755,7 @@
 ||config-set.online^
 ||config-test.online^
 ||conjecturerttozonization.info^
+||consonanceanddissonance.com^
 ||continentalgroup.net.in^
 ||controliumbt.com^
 ||coolairesgroup.com^
@@ -956,6 +965,7 @@
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
 ||fisio1-velit24.sbs^
+||fisio2-ea6.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
@@ -1009,6 +1019,7 @@
 ||glaum-totch.shop^
 ||globalbank.us^
 ||globaloneassist.com^
+||globaltraderscorporation.net^
 ||gls.rvkkzp.cfd^
 ||gokazar.shop^
 ||goodlandfp.com^
@@ -1071,6 +1082,7 @@
 ||humaneanimalpartner.screenconnect.com^
 ||huzz-client.com^
 ||i.niom99.top^
+||i4k1z6n.pics^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||icloudvsmapalocaliza.click^
 ||icoffeecloud.com^
@@ -1095,6 +1107,7 @@
 ||incocphene.cyou^
 ||indehover.site^
 ||inowacjapl.site^
+||inpolst.2j1ka2d.click^
 ||inpolst.val26vu6.cfd^
 ||inpost.paypay-pl6.my.id^
 ||insightbreakinghub.pro^
@@ -1126,6 +1139,7 @@
 ||jawaratekno.com^
 ||jbentr.captionedapp.com^
 ||jd-forever.com^
+||jejalgolabs.site^
 ||jenavps.site^
 ||jenniferloeffler.com^
 ||jessespridecharters.com^
@@ -1199,6 +1213,7 @@
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||livinginpurpose.co.za^
 ||lnp05tpo15ka-yavi8.nc9pel.sbs^
+||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
 ||logromandatoro.com^
 ||lol.businesstour.net^
@@ -1272,6 +1287,7 @@
 ||mogimall.com^
 ||moja-paczka.fieoia.icu^
 ||moniquejhingon.com^
+||motufondura.pro^
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
 ||mparivahannxtgen.org^
 ||mrkhalednasr.com^
@@ -1401,6 +1417,7 @@
 ||peakvestholt.live^
 ||pelamconte.store^
 ||pelletgroup48.com^
+||penfed.at^
 ||penky.shop^
 ||pensiotrade.com^
 ||pentest-pages.six-two.dev^
@@ -1418,6 +1435,7 @@
 ||pl-0i4w-pkobiznes-firma.mozesz.net^
 ||pl-124897a45.sbs^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
+||pl-5v0d-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-6728618.shop^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
@@ -1456,6 +1474,7 @@
 ||programandojuntos.us.tempcloudsite.com^
 ||projetodegente.com^
 ||proptwisters.org^
+||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
 ||psiodrip.site^
@@ -1475,6 +1494,7 @@
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
 ||qarfina.online^
+||qelvadriktech.click^
 ||qiniuyunxz.yxflzs.com^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
@@ -1625,6 +1645,7 @@
 ||skyblockrpc.com^
 ||skyhanni.me^
 ||skyhanni.st^
+||smart-ai-pl.com^
 ||smart-futura-ai.live^
 ||smart-oferta.sbs^
 ||smartermail.host^
@@ -1654,11 +1675,13 @@
 ||sp5108.craftum.io^
 ||spaceware.to^
 ||speaknoevilsnl2.blogspot.com^
+||specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev^
 ||speedupmypc.com^
 ||spgint.com^
 ||spook.cat^
 ||src1.minibai.com^
 ||srsorvete.com.br^
+||stable-beige-puehizob-dphx2rj4hcji.edgeone.dev^
 ||stacysublett.com^
 ||staerkvaekstelse.net^
 ||stakato.mom^
@@ -1776,6 +1799,7 @@
 ||transakcja-eu-101358.sbs^
 ||translones.cyou^
 ||transparenciacanaa.com.br^
+||traveqinorux.pro^
 ||trek40.com^
 ||trendyolinc.com^
 ||trenqorforge.shop^
@@ -1799,6 +1823,7 @@
 ||tworzymy.site^
 ||twu-hwt.org^
 ||txt.fixlow.shop^
+||u2m8vp.lat^
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^

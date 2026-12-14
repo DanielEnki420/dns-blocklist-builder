@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-14
-# Domains: 1192
+# Domains: 1217
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -436,6 +436,7 @@
 0.0.0.0 accorranni.cyou
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 addizbusca.store
+0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-bot-iplex.com
 0.0.0.0 aiutrassis.cyou
@@ -536,6 +537,7 @@
 0.0.0.0 apricotquaycorner.shop
 0.0.0.0 arabedisfo.store
 0.0.0.0 aregicide.com
+0.0.0.0 arvobrief.com
 0.0.0.0 as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
@@ -557,11 +559,13 @@
 0.0.0.0 bd-digital.store
 0.0.0.0 bd1lnn.top
 0.0.0.0 be7bnq.cfd
+0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
 0.0.0.0 beinverontrade.com
 0.0.0.0 benmeammin.store
 0.0.0.0 bestoffers.it.com
 0.0.0.0 bgxai.app
+0.0.0.0 binanceanzhuobanbenxiazai.com.cn
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitcoin-buyer.app
 0.0.0.0 bitcoin-evolution.com
@@ -574,6 +578,7 @@
 0.0.0.0 bitnera-ai.com
 0.0.0.0 blockhcair.github.io
 0.0.0.0 blockxtechnologies.online
+0.0.0.0 bocageeks.com
 0.0.0.0 booking.prearrival-guest-reg.com
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bradesco.atualize-acesso.click
@@ -581,6 +586,7 @@
 0.0.0.0 brelzunki.net
 0.0.0.0 brinvora.pro
 0.0.0.0 bt-cmp.link.cam
+0.0.0.0 btc-melora254.live
 0.0.0.0 btc-sincello.live
 0.0.0.0 bvzrtsy.bond
 0.0.0.0 c31kcg.quantumfuturedev.buzz
@@ -599,7 +605,9 @@
 0.0.0.0 chmiwgge.shop
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 clara-contalia.online
+0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
+0.0.0.0 classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev
 0.0.0.0 cleartrackautoglass.net
 0.0.0.0 clouddlumen.top
 0.0.0.0 cmd-autenticar-govpt.online
@@ -608,6 +616,7 @@
 0.0.0.0 comizcepha.store
 0.0.0.0 conexionfuturo.com
 0.0.0.0 conjecturerttozonization.info
+0.0.0.0 consonanceanddissonance.com
 0.0.0.0 coralinvertia.net
 0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
@@ -702,6 +711,7 @@
 0.0.0.0 fipoxoo.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
+0.0.0.0 fisio2-ea6.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 flowfoundex.net
@@ -726,6 +736,7 @@
 0.0.0.0 gintfondovas.live
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
+0.0.0.0 globaltraderscorporation.net
 0.0.0.0 gls.rvkkzp.cfd
 0.0.0.0 gokazar.shop
 0.0.0.0 grandepargence.com
@@ -740,6 +751,7 @@
 0.0.0.0 hamiltonuae.com
 0.0.0.0 haveningry-au.pro
 0.0.0.0 hregafitep.lovable.app
+0.0.0.0 i4k1z6n.pics
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 icloudvsmapalocaliza.click
 0.0.0.0 id-review-case-10004285.firebaseapp.com
@@ -755,6 +767,7 @@
 0.0.0.0 incocphene.cyou
 0.0.0.0 indehover.site
 0.0.0.0 inowacjapl.site
+0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 inpolst.val26vu6.cfd
 0.0.0.0 inpost.paypay-pl6.my.id
 0.0.0.0 insightbreakinghub.pro
@@ -774,6 +787,7 @@
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jbentr.captionedapp.com
+0.0.0.0 jejalgolabs.site
 0.0.0.0 jevuwim.ddnss.org
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
@@ -807,6 +821,7 @@
 0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
+0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 logromandatoro.com
 0.0.0.0 loyalvestwardship.net
 0.0.0.0 ltzxsfr.bond
@@ -837,6 +852,7 @@
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moganstvo-rastic.live
 0.0.0.0 moja-paczka.fieoia.icu
+0.0.0.0 motufondura.pro
 0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mutual-lavender-ed8oejor-dpv2osxofvy6.edgeone.dev
@@ -914,6 +930,7 @@
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
 0.0.0.0 pelletgroup48.com
+0.0.0.0 penfed.at
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
@@ -927,6 +944,7 @@
 0.0.0.0 pl-0i4w-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-124897a45.sbs
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
+0.0.0.0 pl-5v0d-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-6728618.shop
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
@@ -951,6 +969,7 @@
 0.0.0.0 print.syniexa.de
 0.0.0.0 profit-edge.com
 0.0.0.0 proptwisters.org
+0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
 0.0.0.0 psiodrip.site
@@ -965,6 +984,7 @@
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
 0.0.0.0 qarfina.online
+0.0.0.0 qelvadriktech.click
 0.0.0.0 quaniumai.pro
 0.0.0.0 quantezorio.live
 0.0.0.0 quantum-ai.app
@@ -1015,6 +1035,7 @@
 0.0.0.0 simoningag.store
 0.0.0.0 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 0.0.0.0 skellig-capithorn.net
+0.0.0.0 smart-ai-pl.com
 0.0.0.0 smart-futura-ai.live
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smilingdead.com
@@ -1028,6 +1049,8 @@
 0.0.0.0 sottoalber.cyou
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 speaknoevilsnl2.blogspot.com
+0.0.0.0 specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev
+0.0.0.0 stable-beige-puehizob-dphx2rj4hcji.edgeone.dev
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 stakato.mom
 0.0.0.0 standardsformentoring.com
@@ -1093,6 +1116,7 @@
 0.0.0.0 traleinds.com
 0.0.0.0 transakcja-eu-101358.sbs
 0.0.0.0 translones.cyou
+0.0.0.0 traveqinorux.pro
 0.0.0.0 trendyolinc.com
 0.0.0.0 trenqorforge.shop
 0.0.0.0 treuzinsorplatform.com
@@ -1105,6 +1129,7 @@
 0.0.0.0 truvantamarnoxisventure.com
 0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tworzymy.site
+0.0.0.0 u2m8vp.lat
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
