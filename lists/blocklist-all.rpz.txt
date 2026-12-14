@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-14
 ; Categories: 11
-; Domains: 2852
+; Domains: 2850
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797271858 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797276907 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -3039,12 +3039,8 @@ imagefiles-backup.oss-ap-southeast-7.aliyuncs.com CNAME .
 *.imagefiles-backup.oss-ap-southeast-7.aliyuncs.com CNAME .
 immediate-edge.co CNAME .
 *.immediate-edge.co CNAME .
-immediate-iplex.com CNAME .
-*.immediate-iplex.com CNAME .
 immediate3000chantixsystem.com CNAME .
 *.immediate3000chantixsystem.com CNAME .
-immediateprofit.org CNAME .
-*.immediateprofit.org CNAME .
 immortaldefense.biz CNAME .
 *.immortaldefense.biz CNAME .
 impectorinternational.com CNAME .

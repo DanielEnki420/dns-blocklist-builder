@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-14
-# Domains: 1217
+# Domains: 1215
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -758,9 +758,7 @@
 0.0.0.0 id2199785904.sbs
 0.0.0.0 ikujg.3hgw2w.cyou
 0.0.0.0 immediate-edge.co
-0.0.0.0 immediate-iplex.com
 0.0.0.0 immediate3000chantixsystem.com
-0.0.0.0 immediateprofit.org
 0.0.0.0 impunatten.cyou
 0.0.0.0 inadmevagi.cyou
 0.0.0.0 incipcarre.cyou

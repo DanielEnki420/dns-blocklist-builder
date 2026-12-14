@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-14
-# Domains: 1983
+# Domains: 1981
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -1094,9 +1094,7 @@
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||immediate-edge.co^
-||immediate-iplex.com^
 ||immediate3000chantixsystem.com^
-||immediateprofit.org^
 ||immortaldefense.biz^
 ||impectorinternational.com^
 ||imperia243.com^

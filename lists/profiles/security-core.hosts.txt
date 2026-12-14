@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-14
-# Domains: 1983
+# Domains: 1981
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -1094,9 +1094,7 @@
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
-0.0.0.0 immediate-iplex.com
 0.0.0.0 immediate3000chantixsystem.com
-0.0.0.0 immediateprofit.org
 0.0.0.0 immortaldefense.biz
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
