@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-14
-# Domains: 2715
+# Domains: 2727
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -462,6 +462,7 @@
 ||achgut.com^
 ||acms.saleseos.com^
 ||activation-full.sbs^
+||activation-gate.sbs^
 ||activistpost.com^
 ||activitydocfresh.firebaseapp.com^
 ||ad.allboxing.ru^
@@ -683,6 +684,7 @@
 ||apexfilehosting.xyz^
 ||api.affiliations.site^
 ||api.wipmania.net^
+||apk.penpalapp.me^
 ||apolut.net^
 ||app-analytics-v2.snapchat.com^
 ||app-i0dmmt6d-dpzmrzzkp716.edgeone.dev^
@@ -970,6 +972,7 @@
 ||corona-transition.org^
 ||correctedcode.com^
 ||corvidventures.net^
+||corzclient.cc^
 ||counter-currents.com^
 ||counter.rambler.ru^
 ||counter.snackly.co^
@@ -1371,6 +1374,7 @@
 ||hallwaytray.shop^
 ||hamiltonuae.com^
 ||hammerhearing.com^
+||hana.by^
 ||hanasrmt.ca^
 ||hannity.com^
 ||happynewyearhehe.com^
@@ -1569,6 +1573,7 @@
 ||kral.shaderzone.org^
 ||krenvuzo.shop^
 ||kreuz-halbmeil.de^
+||krungsriv1.com^
 ||krxd.net^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuldra.shop^
@@ -1588,6 +1593,7 @@
 ||lbn.ru^
 ||ld-me.sbs^
 ||leadclick.com^
+||leap-bronze.com^
 ||ledgior-live.weebly.com^
 ||legaldaily.com.cn^
 ||legitim.ch^
@@ -1603,6 +1609,7 @@
 ||lifezette.com^
 ||liftwhazelnut.gestiondemovil.com^
 ||ligatus.com^
+||lightcord.net^
 ||lightcord.one^
 ||lijit.com^
 ||lindnerelektroanlagen.de^
@@ -1722,6 +1729,7 @@
 ||monkeyapes.com^
 ||motionspots.com^
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
+||mparivahannxtgen.org^
 ||mrkhalednasr.com^
 ||mrsweaterltd.com^
 ||msgvpop.wixsite.com^
@@ -2107,6 +2115,7 @@
 ||roblox-executr.com^
 ||robodashtron.site^
 ||robotrefinery.com^
+||robrunexp.pro^
 ||rockstarwriter.com^
 ||rollhop.bessts-diplomas.com^
 ||romeopirlanta.com^
@@ -2431,6 +2440,7 @@
 ||tmcksa.com^
 ||todenk.com.cn^
 ||toolshare.com.tr^
+||toosilky.com^
 ||top.mail.ru^
 ||top8onlinegame.com^
 ||toplistcity.com^
@@ -2505,6 +2515,7 @@
 ||ukcolumn.org^
 ||ukmister.net^
 ||ukraina.ru^
+||ukrainian-queens.com^
 ||ultracloses.space^
 ||umutlukoop.com^
 ||uncensored.co.nz^
@@ -2677,6 +2688,7 @@
 ||xenon.studio^
 ||xenonclient.com^
 ||xertive.com^
+||xfer.micasoft.co^
 ||xfmobile-mail.weebly.com^
 ||xiaozzz.oss-me-east-1.aliyuncs.com^
 ||xinhuanet.com^

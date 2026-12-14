@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-14
-# Domains: 1946
+# Domains: 1958
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -454,6 +454,7 @@ accorranni.cyou
 acd.munber.life
 acms.saleseos.com
 activation-full.sbs
+activation-gate.sbs
 activitydocfresh.firebaseapp.com
 adcentral.com.mx
 addizbusca.store
@@ -570,6 +571,7 @@ anvil13.com
 apartsbook.pl
 apexfilehosting.xyz
 api.wipmania.net
+apk.penpalapp.me
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 app.appzcvb.com
 apps-ledgrr-live.wixstudio.com
@@ -751,6 +753,7 @@ coolairesgroup.com
 coralinvertia.net
 coreprotector.org
 corvidventures.net
+corzclient.cc
 courierguyzarr.weebly.com
 cpc188.day
 cpofficial.com
@@ -1031,6 +1034,7 @@ halkidiki-realestate.gr
 hallaremarkets.com
 hallwaytray.shop
 hamiltonuae.com
+hana.by
 hanasrmt.ca
 happynewyearhehe.com
 hasalltalent.com
@@ -1162,6 +1166,7 @@ kplkss.hypstok.info
 kral.shaderzone.org
 krenvuzo.shop
 kreuz-halbmeil.de
+krungsriv1.com
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 kuldra.shop
 kuphela.com.mx
@@ -1178,6 +1183,7 @@ larg-profitarian.pro
 lawfirm.paperbirdtech.com
 lb1vso.sbs
 ld-me.sbs
+leap-bronze.com
 ledgior-live.weebly.com
 leisureconnecting.com
 lesoirwarldyq.pro
@@ -1185,6 +1191,7 @@ librecreditance.live
 librehub.click
 license-gateway.sbs
 liftwhazelnut.gestiondemovil.com
+lightcord.net
 lightcord.one
 lindnerelektroanlagen.de
 linenquill.com
@@ -1266,6 +1273,7 @@ mogimall.com
 moja-paczka.fieoia.icu
 moniquejhingon.com
 mozzapanel-dpyr0r25hq1m.edgeone.dev
+mparivahannxtgen.org
 mrkhalednasr.com
 mrsweaterltd.com
 msgvpop.wixsite.com
@@ -1530,6 +1538,7 @@ robertrowe.com
 roblox-executor.net
 roblox-executr.com
 robodashtron.site
+robrunexp.pro
 rollhop.bessts-diplomas.com
 romeopirlanta.com
 romulti.me
@@ -1749,6 +1758,7 @@ tm-women.ca
 tmcksa.com
 todenk.com.cn
 toolshare.com.tr
+toosilky.com
 top8onlinegame.com
 topperformancetc.info
 totallybrazenmassage.com
@@ -1794,6 +1804,7 @@ ugby1uh.eu.cc
 ugg-eur.com
 uk-aldi.glimmerthicket.shop
 ukmister.net
+ukrainian-queens.com
 ultracloses.space
 umutlukoop.com
 uni.site.je
@@ -1923,6 +1934,7 @@ xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 xenon.studio
 xenonclient.com
+xfer.micasoft.co
 xfmobile-mail.weebly.com
 xiaozzz.oss-me-east-1.aliyuncs.com
 xn--albilet-b9a.pl-oferta57423598.shop

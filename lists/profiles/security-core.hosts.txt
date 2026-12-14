@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-14
-# Domains: 1946
+# Domains: 1958
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -454,6 +454,7 @@
 0.0.0.0 acd.munber.life
 0.0.0.0 acms.saleseos.com
 0.0.0.0 activation-full.sbs
+0.0.0.0 activation-gate.sbs
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 adcentral.com.mx
 0.0.0.0 addizbusca.store
@@ -570,6 +571,7 @@
 0.0.0.0 apartsbook.pl
 0.0.0.0 apexfilehosting.xyz
 0.0.0.0 api.wipmania.net
+0.0.0.0 apk.penpalapp.me
 0.0.0.0 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 0.0.0.0 app.appzcvb.com
 0.0.0.0 apps-ledgrr-live.wixstudio.com
@@ -751,6 +753,7 @@
 0.0.0.0 coralinvertia.net
 0.0.0.0 coreprotector.org
 0.0.0.0 corvidventures.net
+0.0.0.0 corzclient.cc
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 cpc188.day
 0.0.0.0 cpofficial.com
@@ -1031,6 +1034,7 @@
 0.0.0.0 hallaremarkets.com
 0.0.0.0 hallwaytray.shop
 0.0.0.0 hamiltonuae.com
+0.0.0.0 hana.by
 0.0.0.0 hanasrmt.ca
 0.0.0.0 happynewyearhehe.com
 0.0.0.0 hasalltalent.com
@@ -1162,6 +1166,7 @@
 0.0.0.0 kral.shaderzone.org
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
+0.0.0.0 krungsriv1.com
 0.0.0.0 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 kuldra.shop
 0.0.0.0 kuphela.com.mx
@@ -1178,6 +1183,7 @@
 0.0.0.0 lawfirm.paperbirdtech.com
 0.0.0.0 lb1vso.sbs
 0.0.0.0 ld-me.sbs
+0.0.0.0 leap-bronze.com
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 leisureconnecting.com
 0.0.0.0 lesoirwarldyq.pro
@@ -1185,6 +1191,7 @@
 0.0.0.0 librehub.click
 0.0.0.0 license-gateway.sbs
 0.0.0.0 liftwhazelnut.gestiondemovil.com
+0.0.0.0 lightcord.net
 0.0.0.0 lightcord.one
 0.0.0.0 lindnerelektroanlagen.de
 0.0.0.0 linenquill.com
@@ -1266,6 +1273,7 @@
 0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 moniquejhingon.com
 0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
+0.0.0.0 mparivahannxtgen.org
 0.0.0.0 mrkhalednasr.com
 0.0.0.0 mrsweaterltd.com
 0.0.0.0 msgvpop.wixsite.com
@@ -1530,6 +1538,7 @@
 0.0.0.0 roblox-executor.net
 0.0.0.0 roblox-executr.com
 0.0.0.0 robodashtron.site
+0.0.0.0 robrunexp.pro
 0.0.0.0 rollhop.bessts-diplomas.com
 0.0.0.0 romeopirlanta.com
 0.0.0.0 romulti.me
@@ -1749,6 +1758,7 @@
 0.0.0.0 tmcksa.com
 0.0.0.0 todenk.com.cn
 0.0.0.0 toolshare.com.tr
+0.0.0.0 toosilky.com
 0.0.0.0 top8onlinegame.com
 0.0.0.0 topperformancetc.info
 0.0.0.0 totallybrazenmassage.com
@@ -1794,6 +1804,7 @@
 0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukmister.net
+0.0.0.0 ukrainian-queens.com
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
 0.0.0.0 uni.site.je
@@ -1923,6 +1934,7 @@
 0.0.0.0 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
+0.0.0.0 xfer.micasoft.co
 0.0.0.0 xfmobile-mail.weebly.com
 0.0.0.0 xiaozzz.oss-me-east-1.aliyuncs.com
 0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop

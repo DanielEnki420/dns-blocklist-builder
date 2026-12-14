@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-14
-# Domains: 2407
+# Domains: 2419
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -457,6 +457,7 @@
 ||acd.munber.life^
 ||acms.saleseos.com^
 ||activation-full.sbs^
+||activation-gate.sbs^
 ||activitydocfresh.firebaseapp.com^
 ||ad.allboxing.ru^
 ||ad.dnoticias.pt^
@@ -669,6 +670,7 @@
 ||apexfilehosting.xyz^
 ||api.affiliations.site^
 ||api.wipmania.net^
+||apk.penpalapp.me^
 ||app-analytics-v2.snapchat.com^
 ||app-i0dmmt6d-dpzmrzzkp716.edgeone.dev^
 ||app.appzcvb.com^
@@ -918,6 +920,7 @@
 ||coreprotector.org^
 ||correctedcode.com^
 ||corvidventures.net^
+||corzclient.cc^
 ||counter.rambler.ru^
 ||counter.snackly.co^
 ||courierguyzarr.weebly.com^
@@ -1261,6 +1264,7 @@
 ||hallwaytray.shop^
 ||hamiltonuae.com^
 ||hammerhearing.com^
+||hana.by^
 ||hanasrmt.ca^
 ||happynewyearhehe.com^
 ||hasalltalent.com^
@@ -1429,6 +1433,7 @@
 ||kral.shaderzone.org^
 ||krenvuzo.shop^
 ||kreuz-halbmeil.de^
+||krungsriv1.com^
 ||krxd.net^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuldra.shop^
@@ -1448,6 +1453,7 @@
 ||lbn.ru^
 ||ld-me.sbs^
 ||leadclick.com^
+||leap-bronze.com^
 ||ledgior-live.weebly.com^
 ||leisureconnecting.com^
 ||lesoirwarldyq.pro^
@@ -1458,6 +1464,7 @@
 ||license-gateway.sbs^
 ||liftwhazelnut.gestiondemovil.com^
 ||ligatus.com^
+||lightcord.net^
 ||lightcord.one^
 ||lijit.com^
 ||lindnerelektroanlagen.de^
@@ -1571,6 +1578,7 @@
 ||monkeyapes.com^
 ||motionspots.com^
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
+||mparivahannxtgen.org^
 ||mrkhalednasr.com^
 ||mrsweaterltd.com^
 ||msgvpop.wixsite.com^
@@ -1890,6 +1898,7 @@
 ||roblox-executr.com^
 ||robodashtron.site^
 ||robotrefinery.com^
+||robrunexp.pro^
 ||rockstarwriter.com^
 ||rollhop.bessts-diplomas.com^
 ||romeopirlanta.com^
@@ -2164,6 +2173,7 @@
 ||tmcksa.com^
 ||todenk.com.cn^
 ||toolshare.com.tr^
+||toosilky.com^
 ||top.mail.ru^
 ||top8onlinegame.com^
 ||toplistcity.com^
@@ -2228,6 +2238,7 @@
 ||ugg-eur.com^
 ||uk-aldi.glimmerthicket.shop^
 ||ukmister.net^
+||ukrainian-queens.com^
 ||ultracloses.space^
 ||umutlukoop.com^
 ||undertone.com^
@@ -2374,6 +2385,7 @@
 ||xenon.studio^
 ||xenonclient.com^
 ||xertive.com^
+||xfer.micasoft.co^
 ||xfmobile-mail.weebly.com^
 ||xiaozzz.oss-me-east-1.aliyuncs.com^
 ||xiti.com^

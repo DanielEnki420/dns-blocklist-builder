@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-14
-# Domains: 2407
+# Domains: 2419
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -457,6 +457,7 @@
 0.0.0.0 acd.munber.life
 0.0.0.0 acms.saleseos.com
 0.0.0.0 activation-full.sbs
+0.0.0.0 activation-gate.sbs
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 ad.allboxing.ru
 0.0.0.0 ad.dnoticias.pt
@@ -669,6 +670,7 @@
 0.0.0.0 apexfilehosting.xyz
 0.0.0.0 api.affiliations.site
 0.0.0.0 api.wipmania.net
+0.0.0.0 apk.penpalapp.me
 0.0.0.0 app-analytics-v2.snapchat.com
 0.0.0.0 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 0.0.0.0 app.appzcvb.com
@@ -918,6 +920,7 @@
 0.0.0.0 coreprotector.org
 0.0.0.0 correctedcode.com
 0.0.0.0 corvidventures.net
+0.0.0.0 corzclient.cc
 0.0.0.0 counter.rambler.ru
 0.0.0.0 counter.snackly.co
 0.0.0.0 courierguyzarr.weebly.com
@@ -1261,6 +1264,7 @@
 0.0.0.0 hallwaytray.shop
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hammerhearing.com
+0.0.0.0 hana.by
 0.0.0.0 hanasrmt.ca
 0.0.0.0 happynewyearhehe.com
 0.0.0.0 hasalltalent.com
@@ -1429,6 +1433,7 @@
 0.0.0.0 kral.shaderzone.org
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
+0.0.0.0 krungsriv1.com
 0.0.0.0 krxd.net
 0.0.0.0 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 kuldra.shop
@@ -1448,6 +1453,7 @@
 0.0.0.0 lbn.ru
 0.0.0.0 ld-me.sbs
 0.0.0.0 leadclick.com
+0.0.0.0 leap-bronze.com
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 leisureconnecting.com
 0.0.0.0 lesoirwarldyq.pro
@@ -1458,6 +1464,7 @@
 0.0.0.0 license-gateway.sbs
 0.0.0.0 liftwhazelnut.gestiondemovil.com
 0.0.0.0 ligatus.com
+0.0.0.0 lightcord.net
 0.0.0.0 lightcord.one
 0.0.0.0 lijit.com
 0.0.0.0 lindnerelektroanlagen.de
@@ -1571,6 +1578,7 @@
 0.0.0.0 monkeyapes.com
 0.0.0.0 motionspots.com
 0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
+0.0.0.0 mparivahannxtgen.org
 0.0.0.0 mrkhalednasr.com
 0.0.0.0 mrsweaterltd.com
 0.0.0.0 msgvpop.wixsite.com
@@ -1890,6 +1898,7 @@
 0.0.0.0 roblox-executr.com
 0.0.0.0 robodashtron.site
 0.0.0.0 robotrefinery.com
+0.0.0.0 robrunexp.pro
 0.0.0.0 rockstarwriter.com
 0.0.0.0 rollhop.bessts-diplomas.com
 0.0.0.0 romeopirlanta.com
@@ -2164,6 +2173,7 @@
 0.0.0.0 tmcksa.com
 0.0.0.0 todenk.com.cn
 0.0.0.0 toolshare.com.tr
+0.0.0.0 toosilky.com
 0.0.0.0 top.mail.ru
 0.0.0.0 top8onlinegame.com
 0.0.0.0 toplistcity.com
@@ -2228,6 +2238,7 @@
 0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukmister.net
+0.0.0.0 ukrainian-queens.com
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
 0.0.0.0 undertone.com
@@ -2374,6 +2385,7 @@
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
 0.0.0.0 xertive.com
+0.0.0.0 xfer.micasoft.co
 0.0.0.0 xfmobile-mail.weebly.com
 0.0.0.0 xiaozzz.oss-me-east-1.aliyuncs.com
 0.0.0.0 xiti.com

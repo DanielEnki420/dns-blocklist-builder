@@ -4,12 +4,12 @@
 ; Categories: malware, phishing, tracking
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-14
-; Domains: 2407
+; Domains: 2419
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797257418 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797271298 86400 900 2592000 7200
 @ IN NS localhost.
 0-ilxrc-w285.p9bckp.sbs CNAME .
 *.0-ilxrc-w285.p9bckp.sbs CNAME .
@@ -909,6 +909,8 @@ acms.saleseos.com CNAME .
 *.acms.saleseos.com CNAME .
 activation-full.sbs CNAME .
 *.activation-full.sbs CNAME .
+activation-gate.sbs CNAME .
+*.activation-gate.sbs CNAME .
 activitydocfresh.firebaseapp.com CNAME .
 *.activitydocfresh.firebaseapp.com CNAME .
 ad.allboxing.ru CNAME .
@@ -1333,6 +1335,8 @@ api.affiliations.site CNAME .
 *.api.affiliations.site CNAME .
 api.wipmania.net CNAME .
 *.api.wipmania.net CNAME .
+apk.penpalapp.me CNAME .
+*.apk.penpalapp.me CNAME .
 app-analytics-v2.snapchat.com CNAME .
 *.app-analytics-v2.snapchat.com CNAME .
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev CNAME .
@@ -1831,6 +1835,8 @@ correctedcode.com CNAME .
 *.correctedcode.com CNAME .
 corvidventures.net CNAME .
 *.corvidventures.net CNAME .
+corzclient.cc CNAME .
+*.corzclient.cc CNAME .
 counter.rambler.ru CNAME .
 *.counter.rambler.ru CNAME .
 counter.snackly.co CNAME .
@@ -2517,6 +2523,8 @@ hamiltonuae.com CNAME .
 *.hamiltonuae.com CNAME .
 hammerhearing.com CNAME .
 *.hammerhearing.com CNAME .
+hana.by CNAME .
+*.hana.by CNAME .
 hanasrmt.ca CNAME .
 *.hanasrmt.ca CNAME .
 happynewyearhehe.com CNAME .
@@ -2853,6 +2861,8 @@ krenvuzo.shop CNAME .
 *.krenvuzo.shop CNAME .
 kreuz-halbmeil.de CNAME .
 *.kreuz-halbmeil.de CNAME .
+krungsriv1.com CNAME .
+*.krungsriv1.com CNAME .
 krxd.net CNAME .
 *.krxd.net CNAME .
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com CNAME .
@@ -2891,6 +2901,8 @@ ld-me.sbs CNAME .
 *.ld-me.sbs CNAME .
 leadclick.com CNAME .
 *.leadclick.com CNAME .
+leap-bronze.com CNAME .
+*.leap-bronze.com CNAME .
 ledgior-live.weebly.com CNAME .
 *.ledgior-live.weebly.com CNAME .
 leisureconnecting.com CNAME .
@@ -2911,6 +2923,8 @@ liftwhazelnut.gestiondemovil.com CNAME .
 *.liftwhazelnut.gestiondemovil.com CNAME .
 ligatus.com CNAME .
 *.ligatus.com CNAME .
+lightcord.net CNAME .
+*.lightcord.net CNAME .
 lightcord.one CNAME .
 *.lightcord.one CNAME .
 lijit.com CNAME .
@@ -3137,6 +3151,8 @@ motionspots.com CNAME .
 *.motionspots.com CNAME .
 mozzapanel-dpyr0r25hq1m.edgeone.dev CNAME .
 *.mozzapanel-dpyr0r25hq1m.edgeone.dev CNAME .
+mparivahannxtgen.org CNAME .
+*.mparivahannxtgen.org CNAME .
 mrkhalednasr.com CNAME .
 *.mrkhalednasr.com CNAME .
 mrsweaterltd.com CNAME .
@@ -3775,6 +3791,8 @@ robodashtron.site CNAME .
 *.robodashtron.site CNAME .
 robotrefinery.com CNAME .
 *.robotrefinery.com CNAME .
+robrunexp.pro CNAME .
+*.robrunexp.pro CNAME .
 rockstarwriter.com CNAME .
 *.rockstarwriter.com CNAME .
 rollhop.bessts-diplomas.com CNAME .
@@ -4323,6 +4341,8 @@ todenk.com.cn CNAME .
 *.todenk.com.cn CNAME .
 toolshare.com.tr CNAME .
 *.toolshare.com.tr CNAME .
+toosilky.com CNAME .
+*.toosilky.com CNAME .
 top.mail.ru CNAME .
 *.top.mail.ru CNAME .
 top8onlinegame.com CNAME .
@@ -4451,6 +4471,8 @@ uk-aldi.glimmerthicket.shop CNAME .
 *.uk-aldi.glimmerthicket.shop CNAME .
 ukmister.net CNAME .
 *.ukmister.net CNAME .
+ukrainian-queens.com CNAME .
+*.ukrainian-queens.com CNAME .
 ultracloses.space CNAME .
 *.ultracloses.space CNAME .
 umutlukoop.com CNAME .
@@ -4743,6 +4765,8 @@ xenonclient.com CNAME .
 *.xenonclient.com CNAME .
 xertive.com CNAME .
 *.xertive.com CNAME .
+xfer.micasoft.co CNAME .
+*.xfer.micasoft.co CNAME .
 xfmobile-mail.weebly.com CNAME .
 *.xfmobile-mail.weebly.com CNAME .
 xiaozzz.oss-me-east-1.aliyuncs.com CNAME .
