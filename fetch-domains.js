@@ -261,15 +261,24 @@ async function dnsCleanup(db, { policy, nowMs, resolveFn, log = console.log }) {
       if (r.dns.strikes >= cfg.strikes_to_remove) (r.origin === 'auto' ? removable : candidates).push(r.domain);
     } else if (!unknown.has(r.domain) && r.dns) delete r.dns; // it resolves again: start over
   }
-  const autoCount = recs.filter(r => r.origin === 'auto').length;
-  const limit = Math.max(5, Math.floor(autoCount * cfg.max_removed_fraction));
+  // limit per category: policy.categories.<id>.dns_max_removed_fraction, else dns_cleanup.max_removed_fraction.
+  // A category over its limit removes nothing (resolver trouble looks like mass death); the others go on.
   const result = { removed: [], candidates, unknown: unknown.size, nxdomainNow: nx.size, problems: [] };
-  if (removable.length > limit) {
-    result.problems.push(`dns cleanup: ${removable.length} automatic domains are dead, more than ${limit} (${Math.round(cfg.max_removed_fraction * 100)}%) — none removed; check the resolvers`);
-  } else if (removable.length) {
-    const gone = new Set(removable);
+  const byCat = {};
+  for (const r of recs) if (r.origin === 'auto') (byCat[r.category] ||= { count: 0, dead: [] }).count++;
+  for (const d of removable) byCat[recs.find(r => r.domain === d).category].dead.push(d);
+  const gone = new Set();
+  for (const [cat, { count, dead }] of Object.entries(byCat)) {
+    if (!dead.length) continue;
+    const fraction = policy.categories?.[cat]?.dns_max_removed_fraction ?? cfg.max_removed_fraction;
+    const limit = Math.max(5, Math.floor(count * fraction));
+    if (dead.length > limit) {
+      result.problems.push(`dns cleanup: ${dead.length} automatic ${cat} domains are dead, more than ${limit} (${Math.round(fraction * 100)}%) — none removed; check the resolvers`);
+    } else for (const d of dead) gone.add(d);
+  }
+  if (gone.size) {
     db.domains = recs.filter(r => !gone.has(r.domain));
-    result.removed = removable;
+    result.removed = removable.filter(d => gone.has(d));
   }
   console.log(`DNS: ${nx.size} NXDOMAIN now, ${unknown.size} unknown (not counted), removed ${result.removed.length}` +
     (candidates.length ? `, ${candidates.length} hand-curated look dead (for review: ${candidates.slice(0, 3).join(', ')}${candidates.length > 3 ? '…' : ''})` : ''));

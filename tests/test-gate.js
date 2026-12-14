@@ -319,7 +319,10 @@ test('delta: a mass exchange of domains with the same count is not published', (
 test('delta: the limits are configurable and the report lists added and removed per category', () => {
   const d = repo();
   try {
-    const n = exchange(d, 'tracking', 0.2);   // within max_new_per_run (100) and the removal limit
+    // a share that stays under max_new_per_run however large tracking grows, and above the stricter 10% below
+    const size = JSON.parse(fs.readFileSync(path.join(d, 'data', 'domains.json'), 'utf8')).domains.filter(r => r.category === 'tracking').length;
+    const share = Math.min(0.2, 90 / size);
+    const n = exchange(d, 'tracking', share);   // within max_new_per_run (100) and the removal limit
     const ok = nodeFail(d, 'scripts/publish.js', '--no-zone', '--run-report', path.join(d, 'run.json'));
     assert.equal(ok.status, 0, ok.stdout + ok.stderr);
     const rep = JSON.parse(fs.readFileSync(path.join(d, 'run.json'), 'utf8'));
@@ -330,7 +333,7 @@ test('delta: the limits are configurable and the report lists added and removed 
     const pf = path.join(d, 'config', 'policy.json');
     const p = JSON.parse(fs.readFileSync(pf, 'utf8')); p.gate.max_removed_fraction_per_category = 0.1;
     fs.writeFileSync(pf, JSON.stringify(p));
-    exchange(d, 'tracking', 0.2);
+    exchange(d, 'tracking', share);
     const no = nodeFail(d, 'scripts/publish.js', '--no-zone');
     assert.equal(no.status, 1, no.stdout);
     assert.match(no.stdout, /✗ delta .*tracking/);

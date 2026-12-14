@@ -541,7 +541,22 @@ test('dns cleanup: more than 5% of the automatic domains dead at once removes no
   let r;
   for (let i = 0; i < 4; i++) r = await cleanup(db, nx, T0 + i * 24 * HOUR);
   assert.equal(db.domains.length, 100);
-  assert.match(r.problems[0], /30 automatic domains are dead, more than 5/);
+  assert.match(r.problems[0], /30 automatic tracking domains are dead, more than 5/);
+});
+
+test('dns cleanup: a category may allow more dead domains (phishing dies fast); others keep the strict limit', async () => {
+  const ph = Array.from({ length: 100 }, (_, i) => [`p${i}.net`, 'auto', 'phishing']);
+  const tr = Array.from({ length: 100 }, (_, i) => [`t${i}.net`, 'auto', 'tracking']);
+  const db = { domains: [...ph, ...tr].map(([d, origin, category]) => ({ domain: d, category, origin })) };
+  const dead = [...ph.slice(0, 40), ...tr.slice(0, 30)];
+  const nx = Object.fromEntries(dead.map(([d]) => [d, ['ENOTFOUND', 'ENOTFOUND']]));
+  let r;
+  for (let i = 0; i < 4; i++) r = await cleanup(db, nx, T0 + i * 24 * HOUR);
+  assert.ok(policy.categories.phishing.dns_max_removed_fraction >= 0.4);
+  assert.equal(db.domains.filter(x => x.category === 'phishing').length, 60, '40% dead phishing is removed');
+  assert.equal(db.domains.filter(x => x.category === 'tracking').length, 100, '30% dead tracking stays');
+  assert.equal(r.problems.length, 1);
+  assert.match(r.problems[0], /30 automatic tracking domains are dead, more than 5/);
 });
 
 test('the default resolvers do not filter malware', () => {
