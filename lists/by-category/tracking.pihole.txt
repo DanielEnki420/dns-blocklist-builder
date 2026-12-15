@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-14
-# Domains: 561
+# Generated: 2026-12-15
+# Domains: 553
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -25,9 +25,7 @@ ad.infoseek.com
 ad.jetsoftware.com
 ad.musicmatch.com
 ad.nachtagenten.de
-ad.nwt.cz
 ad.usatoday.com
-ad.xiaomi.com
 ad.xrea.com
 ad1.kde.cz
 ad2.iinfo.cz
@@ -63,7 +61,6 @@ adnet.biz
 adnetworkperformance.com
 adnxs.com
 adotmob.com
-adrolays.de
 adrotate.de
 adrta.com
 ads.5ci.lt
@@ -84,16 +81,13 @@ ads.heartlight.org
 ads.horsehero.com
 ads.ipowerweb.com
 ads.kompass.com
-ads.mcafee.com
 ads.medienhaus.de
-ads.mgnetwork.com
 ads.newgrounds.com
 ads.nj.com
 ads.nordichardware.se
 ads.nzcity.co.nz
 ads.ole.com
 ads.recoletos.es
-ads.space.com
 ads.tmcs.net
 ads.townhall.com
 ads.virtual-nights.com
@@ -171,7 +165,6 @@ banners.czi.cz
 banners.freett.com
 banners.iq.pl
 banners.resultonline.com
-banners.thomsonlocal.com
 bdv.bidvertiser.com
 belstat.nl
 bidclix.com
@@ -242,7 +235,6 @@ customad.cnn.com
 dapper.net
 data.hailuo.ai
 dev.visualwebsiteoptimizer.com
-dicecandies.com
 discover-tech.io
 distillery.wistia.com
 distilltable.com

@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Ad Tracking & Data Brokers
 ; Category: tracking
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-14
-; Domains: 561
+; Generated: 2026-12-15
+; Domains: 553
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797271858 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797372685 86400 900 2592000 7200
 @ IN NS localhost.
 180searchassistant.com CNAME .
 *.180searchassistant.com CNAME .
@@ -46,12 +46,8 @@ ad.musicmatch.com CNAME .
 *.ad.musicmatch.com CNAME .
 ad.nachtagenten.de CNAME .
 *.ad.nachtagenten.de CNAME .
-ad.nwt.cz CNAME .
-*.ad.nwt.cz CNAME .
 ad.usatoday.com CNAME .
 *.ad.usatoday.com CNAME .
-ad.xiaomi.com CNAME .
-*.ad.xiaomi.com CNAME .
 ad.xrea.com CNAME .
 *.ad.xrea.com CNAME .
 ad1.kde.cz CNAME .
@@ -122,8 +118,6 @@ adnxs.com CNAME .
 *.adnxs.com CNAME .
 adotmob.com CNAME .
 *.adotmob.com CNAME .
-adrolays.de CNAME .
-*.adrolays.de CNAME .
 adrotate.de CNAME .
 *.adrotate.de CNAME .
 adrta.com CNAME .
@@ -164,12 +158,8 @@ ads.ipowerweb.com CNAME .
 *.ads.ipowerweb.com CNAME .
 ads.kompass.com CNAME .
 *.ads.kompass.com CNAME .
-ads.mcafee.com CNAME .
-*.ads.mcafee.com CNAME .
 ads.medienhaus.de CNAME .
 *.ads.medienhaus.de CNAME .
-ads.mgnetwork.com CNAME .
-*.ads.mgnetwork.com CNAME .
 ads.newgrounds.com CNAME .
 *.ads.newgrounds.com CNAME .
 ads.nj.com CNAME .
@@ -182,8 +172,6 @@ ads.ole.com CNAME .
 *.ads.ole.com CNAME .
 ads.recoletos.es CNAME .
 *.ads.recoletos.es CNAME .
-ads.space.com CNAME .
-*.ads.space.com CNAME .
 ads.tmcs.net CNAME .
 *.ads.tmcs.net CNAME .
 ads.townhall.com CNAME .
@@ -338,8 +326,6 @@ banners.iq.pl CNAME .
 *.banners.iq.pl CNAME .
 banners.resultonline.com CNAME .
 *.banners.resultonline.com CNAME .
-banners.thomsonlocal.com CNAME .
-*.banners.thomsonlocal.com CNAME .
 bdv.bidvertiser.com CNAME .
 *.bdv.bidvertiser.com CNAME .
 belstat.nl CNAME .
@@ -480,8 +466,6 @@ data.hailuo.ai CNAME .
 *.data.hailuo.ai CNAME .
 dev.visualwebsiteoptimizer.com CNAME .
 *.dev.visualwebsiteoptimizer.com CNAME .
-dicecandies.com CNAME .
-*.dicecandies.com CNAME .
 discover-tech.io CNAME .
 *.discover-tech.io CNAME .
 distillery.wistia.com CNAME .
