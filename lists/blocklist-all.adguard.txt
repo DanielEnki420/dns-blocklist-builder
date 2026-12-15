@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: AdGuard Home
-# Generated: 2026-12-14
+# Generated: 2026-12-15
 # Categories: 11
-# Domains: 2850
+# Domains: 2859
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -123,7 +123,6 @@
 ||0chlnkvip.shop^
 ||0e03e3eb99.nxcli.io^
 ||0e37e6ed-727f-469f-8fd4-4e262b9cdc59.s3.us-west-2.amazonaws.com^
-||0e86kc.atoms.world^
 ||0ferta08921.sbs^
 ||0ferta289761.cfd^
 ||0ferta8612313.sbs^
@@ -142,7 +141,6 @@
 ||0i1vct.turpayaliprime.com^
 ||0i1x-zs2f.y4cfcc.sbs^
 ||0i31xint-xo67.tg4eje.casa^
-||0i3n894u-dpwyvwoituy1.edgeone.dev^
 ||0i4lx-modbd4w.h4ctni.qpon^
 ||0iiox-app-4p85.il5zsw.top^
 ||0ilxmodka96.o4llzg.sbs^
@@ -425,7 +423,6 @@
 ||1945jkk.shop^
 ||1cftplatforma.digital^
 ||1earthliving.org^
-||1f2t2yty.rest^
 ||1wvfp73huh.ufs.sh^
 ||22lp1.784bcct.life^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
@@ -684,7 +681,9 @@
 ||allegrolokalnie.esmart-oferta.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
+||allegrolokalnie.id812dn23yf327239fbsd.sbs^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
+||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
 ||allegrolokalnie.lokalna-ofeta56438769712.shop^
 ||allegrolokalnie.oferta-21147874.cfd^
 ||allegrolokalnie.oferta0409394245332.cfd^
@@ -703,6 +702,7 @@
 ||allegrolokalnie.shttp.sbs^
 ||allendostmen.com^
 ||alles-schallundrauch.blogspot.com^
+||allmediasuppliesinc.com^
 ||allropeaccess.com^
 ||alphonso.tv^
 ||alright-rose-bzbejtix-dpmaxxv5ww84.edgeone.dev^
@@ -734,6 +734,7 @@
 ||app-analytics-v2.snapchat.com^
 ||app-i0dmmt6d-dpzmrzzkp716.edgeone.dev^
 ||app.appzcvb.com^
+||appfor88.org^
 ||applovin.com^
 ||appnexus.com^
 ||apps-ledgrr-live.wixstudio.com^
@@ -744,11 +745,9 @@
 ||aqianniao.com^
 ||arabedisfo.store^
 ||ardguisser.com^
-||aregicide.com^
 ||areyouready.co.za^
 ||argon-client.com^
 ||arvobrief.com^
-||as-2-pic-pro-dpdjpmnyy2r1.edgeone.dev^
 ||ascensionwithearth.com^
 ||asistenciabncr-cr.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -810,6 +809,7 @@
 ||becudgelledooecholalic.info^
 ||beforeitsnews.com^
 ||beinverontrade.com^
+||belloneparneve-ai.live^
 ||belstat.nl^
 ||benmeammin.store^
 ||benshamcentre.co.uk^
@@ -838,6 +838,7 @@
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
 ||bitnera-ai.com^
+||bittomorena.pro^
 ||bizographics.com^
 ||bizzclick.com^
 ||bkktech-thai.com^
@@ -871,6 +872,7 @@
 ||boramar.es^
 ||bostonrelocationcenter.com^
 ||bounceexchange.com^
+||bov-signin.web.app^
 ||bpu.samsungelectronics.com^
 ||bradesco.atualize-acesso.click^
 ||bratusferramentas.grupomoltz.com.br^
@@ -878,6 +880,7 @@
 ||breezeclient.org^
 ||breitbart.com^
 ||brelzunki.net^
+||bremasor.com^
 ||briannacorporation.com^
 ||bridge73.com^
 ||bridgeroad.maverickpreviews.com^
@@ -959,7 +962,6 @@
 ||chinanews.com.cn^
 ||chiptune.com^
 ||chivukuvuku.com^
-||chmiwgge.shop^
 ||chocolate-ilove.sbs^
 ||chromesex64.oss-cn-hongkong.aliyuncs.com^
 ||chuguadventures.co.tz^
@@ -973,7 +975,6 @@
 ||class1004.dothome.co.kr^
 ||classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev^
 ||cleanmypc.com^
-||cleartrackautoglass.net^
 ||clearwisdom.net^
 ||clickedyclick.com^
 ||clickfuse.com^
@@ -996,7 +997,6 @@
 ||cloudfare.agency^
 ||cloudflareinsights.com^
 ||clubdetiroelpicarcho.com^
-||cmd-autenticar-govpt.online^
 ||cmir.mx^
 ||cn.unionlever.com^
 ||co2coalition.org^
@@ -1329,6 +1329,7 @@
 ||fisio0-quis95.sbs^
 ||fisio1-velit24.sbs^
 ||fisio2-ea6.sbs^
+||fisio9-in8.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
@@ -1381,7 +1382,6 @@
 ||gabyagozetim.com^
 ||gaenterprises.in^
 ||gaia.com^
-||galaxplaza.com^
 ||galeri3.arkitera.com^
 ||galerisenimutiara.com^
 ||game-advertising-online.com^
@@ -1541,6 +1541,7 @@
 ||inforeactor.ru^
 ||infowars.com^
 ||infowars.net^
+||ingegdisgr.online^
 ||inmobi.com^
 ||inner-active.com^
 ||inotv.rt.com^
@@ -1694,6 +1695,7 @@
 ||linkrain.com^
 ||links-ranking.de^
 ||linktarget.com^
+||lish.li^
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||liveintent.com^
@@ -1772,7 +1774,6 @@
 ||melissajoymanning.mom^
 ||mercadolibre-capital.live^
 ||mercola.com^
-||mere-bronze-genmwrgj-dpwee14ud2qe.edgeone.dev^
 ||merequartz.com^
 ||mersped.mycpanel.rs^
 ||metafb-c7517ar.web.app^
@@ -1819,6 +1820,7 @@
 ||mrkhalednasr.com^
 ||mrsweaterltd.com^
 ||msgvpop.wixsite.com^
+||mt8743-53e1d.web.app^
 ||mtrtb.com^
 ||muledo.com^
 ||multipolar-magazin.de^
@@ -1859,6 +1861,7 @@
 ||neustrade.com^
 ||neuvefondvrac.digital^
 ||newkey.co.kr^
+||newly2-sequi23.cfd^
 ||newly6-dolore89.cfd^
 ||newnet.qsrch.com^
 ||news.cn^
@@ -1930,6 +1933,7 @@
 ||olx.payprzelew-core1.fun^
 ||olx.pi-577125.lat^
 ||olx.pi-off858158512.lat^
+||olx.pl-23467asdgyui.sbs^
 ||olx.pl-438392.sbs^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
@@ -1989,7 +1993,6 @@
 ||paretandassociates.screenconnect.com^
 ||patriotpulse.net^
 ||pay.aqiu6.com^
-||payemoda.com^
 ||pbterra.com^
 ||pcspeedcat.com^
 ||pcupd.com^
@@ -2008,6 +2011,7 @@
 ||perfectaudience.com^
 ||perfiliate.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
+||perluheumi.store^
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||pfatrivandrum.org^
@@ -2018,6 +2022,7 @@
 ||photonix-sigma.net^
 ||pi-news.net^
 ||pi-ofeta874231.sbs^
+||pi-zamowienie135135.cfd^
 ||pictureurl.com^
 ||pipedream.wistia.com^
 ||pippio.com^
@@ -2055,6 +2060,7 @@
 ||polyaris-beta.com^
 ||popupnation.com^
 ||popuptraffic.com^
+||portal-gerentepj.online^
 ||portbitsolution.com^
 ||porvootransitioncare.com^
 ||possecircu.store^
@@ -2125,6 +2131,7 @@
 ||quantserve.com^
 ||quantum-ai.app^
 ||quantum-capital.live^
+||quantum-rise.pro^
 ||querdenken-711.de^
 ||questioningcovid.com^
 ||quickrun31.cc^
@@ -2199,12 +2206,12 @@
 ||rheddh.com^
 ||rhythmone.com^
 ||ria.ru^
-||riadarfin-dpv9rk3ezc36.edgeone.dev^
 ||riafan.ru^
 ||riderspin.com^
 ||ridgevaultex.space^
 ||rightstats.com^
 ||ringrchitc.store^
+||riparano.com^
 ||ritualsonline.shop^
 ||riznacnik-hr.com^
 ||rlcdn.com^
@@ -2213,6 +2220,7 @@
 ||roblox-executor.net^
 ||roblox-executr.com^
 ||robodashtron.site^
+||robotechbsb-dpv6dhakxpnv.edgeone.dev^
 ||robotrefinery.com^
 ||robrunexp.pro^
 ||rockstarwriter.com^
@@ -2341,6 +2349,7 @@
 ||skyhanni.st^
 ||slavyangrad.org^
 ||slaynews.com^
+||slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev^
 ||smart-ai-pl.com^
 ||smart-data-systems.com^
 ||smart-futura-ai.live^
@@ -2384,6 +2393,7 @@
 ||speakol.com^
 ||specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev^
 ||specificmedia.co.uk^
+||spectertrades.net^
 ||speedupmypc.com^
 ||spellingthoughts.com^
 ||spezialreporte.de^
@@ -2448,7 +2458,6 @@
 ||superclix.de^
 ||supersonicads.com^
 ||supertop100.com^
-||supocemu.blog^
 ||support.clz.kr^
 ||surveygizmobeacon.s3.amazonaws.com^
 ||sutterpoint.com^
@@ -2591,7 +2600,6 @@
 ||traveqinorux.pro^
 ||trek40.com^
 ||trendcounter.com^
-||trendyolinc.com^
 ||trenqorforge.shop^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
@@ -2703,6 +2711,7 @@
 ||vine-linen.com^
 ||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
+||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
 ||vinted.pi-oferta8975127.lat^
@@ -2737,7 +2746,6 @@
 ||wattsupwiththat.com^
 ||webcounter.cz^
 ||webcounter.goweb.de^
-||webmagnetmarketing.com^
 ||websdwersfidufsdposfl.site^
 ||websenorllc.com^
 ||webseoanalytics.com^
@@ -2746,6 +2754,7 @@
 ||wegrowcoaching.com^
 ||wehrbedarf.de^
 ||wehrvergabe.de^
+||weird-sapphire-41bic7al-dpdig9iwrf2e.edgeone.dev^
 ||wenweipo.com^
 ||weps.org^
 ||wert-vision-gpt.click^
@@ -2792,6 +2801,7 @@
 ||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
 ||www.hekrondal.sbs^
+||www.loftbedexport.com^
 ||www.ly-facebook.blogspot.com^
 ||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
@@ -2810,7 +2820,6 @@
 ||xenonclient.com^
 ||xertive.com^
 ||xfer.micasoft.co^
-||xfmobile-mail.weebly.com^
 ||xiaozzz.oss-me-east-1.aliyuncs.com^
 ||xinhuanet.com^
 ||xiti.com^
