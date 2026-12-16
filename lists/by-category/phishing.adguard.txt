@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-15
-# Domains: 769
+# Generated: 2026-12-16
+# Domains: 788
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -116,7 +116,6 @@
 ||10ne1.square.site^
 ||10s1gy.lampyswiatlo.pl^
 ||10slotthailand.com^
-||111-dpglumwno1bn.edgeone.dev^
 ||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
 ||1130867761-doradztwo.storage.googleapis.com^
 ||1131998548-doradztwo.storage.googleapis.com^
@@ -246,6 +245,7 @@
 ||1cftplatforma.digital^
 ||1earthliving.org^
 ||511374.eu.cc^
+||56748438793.cfd^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
 ||74u4cv.veralefufepiro.info^
@@ -255,26 +255,37 @@
 ||activitydocfresh.firebaseapp.com^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||ahoystack.com^
+||aiutrassis.cyou^
 ||aktinafm.net^
+||alabamacu.dev^
 ||aldi.daminelite.shop^
 ||aldi.nailheadstud.shop^
 ||aldideals.emskor.shop^
 ||aldieu.celvionselect.shop^
+||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
+||aldiuk.ultimateaphid.shop^
+||alebilet.oferty.lol^
 ||alebilet.pl-dn0produkt7847621934.lol^
 ||alebilet.pl-oferta749929.shop^
+||alebilet.pl82629.cyou^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
 ||allegro.dl-tranzport8375inpost.cyou^
 ||allegro.dla-transptrinpost826572.cyou^
+||allegro.oferta8597.click^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
+||allegro.prywatne8329.lol^
 ||allegrolokainie.questextend.sbs^
 ||allegrolokalne.bih4837h4h93.shop^
+||allegrolokalnie.1209488ho4.xyz^
+||allegrolokalnie.2169137.lol^
+||allegrolokalnie.72362.click^
 ||allegrolokalnie.esmart-oferta.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
@@ -314,6 +325,7 @@
 ||becudgelledooecholalic.info^
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
+||benmeammin.store^
 ||binanceanzhuobanbenxiazai.com.cn^
 ||bisdank.cyou^
 ||bitcoin-buyer.app^
@@ -391,7 +403,6 @@
 ||eliteqai.org^
 ||eloreance.net^
 ||enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev^
-||enhancementsalmond.diplom-web.com^
 ||enovira.shop^
 ||epeirenbai.online^
 ||ethamg26system-com.pages.dev^
@@ -407,10 +418,10 @@
 ||extensionscoinbaisus.wixstudio.com^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
-||family-doehrer-racing-dp8eptutukkm.edgeone.dev^
 ||fd1c90.lovessparkle.com^
 ||finanzadigitale.pro^
 ||finlab3-voluptatem34.com^
+||finlab9-provident49.sbs^
 ||finmanage.live^
 ||finsy9-occaecati55.sbs^
 ||finvardo.net^
@@ -418,6 +429,7 @@
 ||fipoxoo.com^
 ||fisio2-ea6.sbs^
 ||fisio9-in8.sbs^
+||fisio9-nam14.sbs^
 ||formule-retractionprime.com^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
@@ -435,6 +447,7 @@
 ||glaum-totch.shop^
 ||globaltraderscorporation.net^
 ||gls.rvkkzp.cfd^
+||gokazar.shop^
 ||grandepargence.com^
 ||gsports.info^
 ||h1aa5m.dooropeneracademy.com^
@@ -473,6 +486,7 @@
 ||kelvaroqzindarel.com^
 ||kneyinvrd.study^
 ||konyakutuharf.net^
+||kowalewskaph.mom^
 ||krenvuzo.shop^
 ||kuldra.shop^
 ||kuvrothelx-ai.live^
@@ -498,6 +512,7 @@
 ||markelt2276.online^
 ||mavdari-zermuko-kavzelo.pages.dev^
 ||mebledfgesign.shop^
+||meligimpel.cyou^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
@@ -528,6 +543,7 @@
 ||nowdiario.click^
 ||obsidianmesa.com^
 ||ockmarket.shop^
+||oferta78926.cfd^
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||olx-82725800.gp47.com^
@@ -553,6 +569,7 @@
 ||penfed.at^
 ||penky.shop^
 ||pensiotrade.com^
+||perfumeria.vftewfsdfescdsanharen-nl.sbs^
 ||perluheumi.store^
 ||personalfinance-guard.live^
 ||personelsecme.com^
@@ -574,7 +591,6 @@
 ||prim-clients.com^
 ||print.syniexa.de^
 ||profit-edge.com^
-||proptwisters.org^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
@@ -619,6 +635,7 @@
 ||sale1.astuysep.shop^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
+||scuffers-uk.top^
 ||serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev^
 ||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
@@ -645,6 +662,7 @@
 ||spectertrades.net^
 ||stable-beige-puehizob-dphx2rj4hcji.edgeone.dev^
 ||staerkvaekstelse.net^
+||stakato.mom^
 ||standardsformentoring.com^
 ||stardexnexovumlydynamics.com^
 ||starkkapholm.com^
@@ -708,6 +726,7 @@
 ||u2m8vp.lat^
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
+||ugg-eur.com^
 ||uk-aldi.glimmerthicket.shop^
 ||ukmister.net^
 ||ultracloses.space^
@@ -728,6 +747,7 @@
 ||veritasorb.digital^
 ||veroflux.site^
 ||vgtwlrlx.shop^
+||vigierendoire.com^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.id-tbdh4kf9.rest^
 ||vinted.pl-oferta9482.sbs^
@@ -747,12 +767,11 @@
 ||windthistle.glazepro.info^
 ||wirespacep.site^
 ||wolphone.net^
-||wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev^
 ||worldpulseiq.pro^
 ||wpoprzekgdanskawbiegupoziemnym.top^
 ||wtsvzt.click^
-||www.885399.cc^
 ||www.brt-nau.eu.cc^
+||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
 ||www.ly-facebook.blogspot.com^

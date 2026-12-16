@@ -3,13 +3,13 @@
 ; Profile: complete
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-15
-; Domains: 2320
+; Generated: 2026-12-16
+; Domains: 2339
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797372685 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797410203 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -231,8 +231,6 @@ $TTL 3600
 *.10s1gy.lampyswiatlo.pl CNAME .
 10slotthailand.com CNAME .
 *.10slotthailand.com CNAME .
-111-dpglumwno1bn.edgeone.dev CNAME .
-*.111-dpglumwno1bn.edgeone.dev CNAME .
 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com CNAME .
 *.111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com CNAME .
 1130867761-doradztwo.storage.googleapis.com CNAME .
@@ -519,6 +517,8 @@ $TTL 3600
 *.50websads.com CNAME .
 511374.eu.cc CNAME .
 *.511374.eu.cc CNAME .
+56748438793.cfd CNAME .
+*.56748438793.cfd CNAME .
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app CNAME .
 *.5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app CNAME .
 6881221536-firmy.storage.googleapis.com CNAME .
@@ -835,8 +835,12 @@ aidlifempowerment.com CNAME .
 *.aidlifempowerment.com CNAME .
 airpush.com CNAME .
 *.airpush.com CNAME .
+aiutrassis.cyou CNAME .
+*.aiutrassis.cyou CNAME .
 aktinafm.net CNAME .
 *.aktinafm.net CNAME .
+alabamacu.dev CNAME .
+*.alabamacu.dev CNAME .
 alarmline.com.br CNAME .
 *.alarmline.com.br CNAME .
 alaseeldates.com CNAME .
@@ -849,12 +853,20 @@ aldideals.emskor.shop CNAME .
 *.aldideals.emskor.shop CNAME .
 aldieu.celvionselect.shop CNAME .
 *.aldieu.celvionselect.shop CNAME .
+aldieu.primemoon.shop CNAME .
+*.aldieu.primemoon.shop CNAME .
 aldiuk-market.cylentris.com CNAME .
 *.aldiuk-market.cylentris.com CNAME .
+aldiuk.ultimateaphid.shop CNAME .
+*.aldiuk.ultimateaphid.shop CNAME .
+alebilet.oferty.lol CNAME .
+*.alebilet.oferty.lol CNAME .
 alebilet.pl-dn0produkt7847621934.lol CNAME .
 *.alebilet.pl-dn0produkt7847621934.lol CNAME .
 alebilet.pl-oferta749929.shop CNAME .
 *.alebilet.pl-oferta749929.shop CNAME .
+alebilet.pl82629.cyou CNAME .
+*.alebilet.pl82629.cyou CNAME .
 alineeleuterio.com.br CNAME .
 *.alineeleuterio.com.br CNAME .
 allegro-interbank-facebookddhl.ph CNAME .
@@ -869,6 +881,8 @@ allegro.dl-tranzport8375inpost.cyou CNAME .
 *.allegro.dl-tranzport8375inpost.cyou CNAME .
 allegro.dla-transptrinpost826572.cyou CNAME .
 *.allegro.dla-transptrinpost826572.cyou CNAME .
+allegro.oferta8597.click CNAME .
+*.allegro.oferta8597.click CNAME .
 allegro.pl-4337382.sbs CNAME .
 *.allegro.pl-4337382.sbs CNAME .
 allegro.pl-oferta-lokalna54351364.live CNAME .
@@ -877,12 +891,20 @@ allegro.pl-oferta748294820.shop CNAME .
 *.allegro.pl-oferta748294820.shop CNAME .
 allegro.pl-ogloszezenie12489187.shop CNAME .
 *.allegro.pl-ogloszezenie12489187.shop CNAME .
+allegro.prywatne8329.lol CNAME .
+*.allegro.prywatne8329.lol CNAME .
 allegro.wicreset.pl CNAME .
 *.allegro.wicreset.pl CNAME .
 allegrolokainie.questextend.sbs CNAME .
 *.allegrolokainie.questextend.sbs CNAME .
 allegrolokalne.bih4837h4h93.shop CNAME .
 *.allegrolokalne.bih4837h4h93.shop CNAME .
+allegrolokalnie.1209488ho4.xyz CNAME .
+*.allegrolokalnie.1209488ho4.xyz CNAME .
+allegrolokalnie.2169137.lol CNAME .
+*.allegrolokalnie.2169137.lol CNAME .
+allegrolokalnie.72362.click CNAME .
+*.allegrolokalnie.72362.click CNAME .
 allegrolokalnie.esmart-oferta.sbs CNAME .
 *.allegrolokalnie.esmart-oferta.sbs CNAME .
 allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
@@ -1105,6 +1127,8 @@ belloneparneve-ai.live CNAME .
 *.belloneparneve-ai.live CNAME .
 belstat.nl CNAME .
 *.belstat.nl CNAME .
+benmeammin.store CNAME .
+*.benmeammin.store CNAME .
 benshamcentre.co.uk CNAME .
 *.benshamcentre.co.uk CNAME .
 beoauto.alexion.rs CNAME .
@@ -1835,8 +1859,6 @@ enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev CNAME .
 *.enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev CNAME .
 endthevax.com CNAME .
 *.endthevax.com CNAME .
-enhancementsalmond.diplom-web.com CNAME .
-*.enhancementsalmond.diplom-web.com CNAME .
 enovira.shop CNAME .
 *.enovira.shop CNAME .
 epanpano.com CNAME .
@@ -1949,8 +1971,6 @@ falsetry.com CNAME .
 *.falsetry.com CNAME .
 falundafa.org CNAME .
 *.falundafa.org CNAME .
-family-doehrer-racing-dp8eptutukkm.edgeone.dev CNAME .
-*.family-doehrer-racing-dp8eptutukkm.edgeone.dev CNAME .
 farmutils.com CNAME .
 *.farmutils.com CNAME .
 fcitantibot.pro CNAME .
@@ -1985,6 +2005,8 @@ findcommerce.com CNAME .
 *.findcommerce.com CNAME .
 finlab3-voluptatem34.com CNAME .
 *.finlab3-voluptatem34.com CNAME .
+finlab9-provident49.sbs CNAME .
+*.finlab9-provident49.sbs CNAME .
 finmanage.live CNAME .
 *.finmanage.live CNAME .
 finsy9-occaecati55.sbs CNAME .
@@ -2011,6 +2033,8 @@ fisio2-ea6.sbs CNAME .
 *.fisio2-ea6.sbs CNAME .
 fisio9-in8.sbs CNAME .
 *.fisio9-in8.sbs CNAME .
+fisio9-nam14.sbs CNAME .
+*.fisio9-nam14.sbs CNAME .
 fixerrorsnow.com CNAME .
 *.fixerrorsnow.com CNAME .
 fleshlightcash.com CNAME .
@@ -2151,6 +2175,8 @@ gml.email CNAME .
 *.gml.email CNAME .
 go-rank.de CNAME .
 *.go-rank.de CNAME .
+gokazar.shop CNAME .
+*.gokazar.shop CNAME .
 goldstats.com CNAME .
 *.goldstats.com CNAME .
 goodlandfp.com CNAME .
@@ -2521,6 +2547,8 @@ kopp-online.com CNAME .
 *.kopp-online.com CNAME .
 kopp-verlag.de CNAME .
 *.kopp-verlag.de CNAME .
+kowalewskaph.mom CNAME .
+*.kowalewskaph.mom CNAME .
 kplks.hypstok.info CNAME .
 *.kplks.hypstok.info CNAME .
 kplkss.hypstok.info CNAME .
@@ -2747,6 +2775,8 @@ medleyads.com CNAME .
 *.medleyads.com CNAME .
 meetrics.net CNAME .
 *.meetrics.net CNAME .
+meligimpel.cyou CNAME .
+*.meligimpel.cyou CNAME .
 mercola.com CNAME .
 *.mercola.com CNAME .
 merequartz.com CNAME .
@@ -2995,6 +3025,8 @@ odinclient.com CNAME .
 *.odinclient.com CNAME .
 odinclient.net CNAME .
 *.odinclient.net CNAME .
+oferta78926.cfd CNAME .
+*.oferta78926.cfd CNAME .
 oferta792341.shop CNAME .
 *.oferta792341.shop CNAME .
 offer-vinted.com CNAME .
@@ -3145,6 +3177,8 @@ perfectaudience.com CNAME .
 *.perfectaudience.com CNAME .
 perfiliate.com CNAME .
 *.perfiliate.com CNAME .
+perfumeria.vftewfsdfescdsanharen-nl.sbs CNAME .
+*.perfumeria.vftewfsdfescdsanharen-nl.sbs CNAME .
 perluheumi.store CNAME .
 *.perluheumi.store CNAME .
 personalfinance-guard.live CNAME .
@@ -3263,8 +3297,6 @@ programattik.com CNAME .
 *.programattik.com CNAME .
 projetodegente.com CNAME .
 *.projetodegente.com CNAME .
-proptwisters.org CNAME .
-*.proptwisters.org CNAME .
 proud-unit-48e5.orlandohoward834raj2.workers.dev CNAME .
 *.proud-unit-48e5.orlandohoward834raj2.workers.dev CNAME .
 provechfirme.net CNAME .
@@ -3625,6 +3657,8 @@ screenconnect.pro CNAME .
 *.screenconnect.pro CNAME .
 scrroeder.com CNAME .
 *.scrroeder.com CNAME .
+scuffers-uk.top CNAME .
+*.scuffers-uk.top CNAME .
 sdk.51.la CNAME .
 *.sdk.51.la CNAME .
 sec.dashabi.in CNAME .
@@ -3855,6 +3889,8 @@ stacysublett.com CNAME .
 *.stacysublett.com CNAME .
 staerkvaekstelse.net CNAME .
 *.staerkvaekstelse.net CNAME .
+stakato.mom CNAME .
+*.stakato.mom CNAME .
 stalkerzone.org CNAME .
 *.stalkerzone.org CNAME .
 standardsformentoring.com CNAME .
@@ -4255,6 +4291,8 @@ ufosightingsdaily.com CNAME .
 *.ufosightingsdaily.com CNAME .
 ugby1uh.eu.cc CNAME .
 *.ugby1uh.eu.cc CNAME .
+ugg-eur.com CNAME .
+*.ugg-eur.com CNAME .
 uk-aldi.glimmerthicket.shop CNAME .
 *.uk-aldi.glimmerthicket.shop CNAME .
 ukcolumn.org CNAME .
@@ -4377,6 +4415,8 @@ vgtwlrlx.shop CNAME .
 *.vgtwlrlx.shop CNAME .
 vidoomy.com CNAME .
 *.vidoomy.com CNAME .
+vigierendoire.com CNAME .
+*.vigierendoire.com CNAME .
 vinacomelectric.top CNAME .
 *.vinacomelectric.top CNAME .
 vine-linen.com CNAME .
@@ -4505,8 +4545,6 @@ wochenblick.at CNAME .
 *.wochenblick.at CNAME .
 wolphone.net CNAME .
 *.wolphone.net CNAME .
-wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev CNAME .
-*.wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev CNAME .
 worlddoctorsalliance.com CNAME .
 *.worlddoctorsalliance.com CNAME .
 worldpulseiq.pro CNAME .
@@ -4525,10 +4563,10 @@ www-banner.chat.ru CNAME .
 *.www-banner.chat.ru CNAME .
 www-connect-secure-wellcfargo.sekolahkejarpaket.com CNAME .
 *.www-connect-secure-wellcfargo.sekolahkejarpaket.com CNAME .
-www.885399.cc CNAME .
-*.www.885399.cc CNAME .
 www.brt-nau.eu.cc CNAME .
 *.www.brt-nau.eu.cc CNAME .
+www.ershoujian.com CNAME .
+*.www.ershoujian.com CNAME .
 www.hauteelegasnce.shop CNAME .
 *.www.hauteelegasnce.shop CNAME .
 www.loftbedexport.com CNAME .

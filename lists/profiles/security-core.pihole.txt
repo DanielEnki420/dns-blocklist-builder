@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-15
-# Domains: 1459
+# Generated: 2026-12-16
+# Domains: 1478
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -117,7 +117,6 @@
 10ne1.square.site
 10s1gy.lampyswiatlo.pl
 10slotthailand.com
-111-dpglumwno1bn.edgeone.dev
 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
 1130867761-doradztwo.storage.googleapis.com
 1131998548-doradztwo.storage.googleapis.com
@@ -258,6 +257,7 @@
 3byy0j.oss-cn-beijing.aliyuncs.com
 4eclient.com
 511374.eu.cc
+56748438793.cfd
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 6881221536-firmy.storage.googleapis.com
 6ae7d77987027fb6113ab10c.imgix.net
@@ -282,16 +282,22 @@ aetherius.live
 aftelecom.com.br
 ahoystack.com
 aidlifempowerment.com
+aiutrassis.cyou
 aktinafm.net
+alabamacu.dev
 alarmline.com.br
 alaseeldates.com
 aldi.daminelite.shop
 aldi.nailheadstud.shop
 aldideals.emskor.shop
 aldieu.celvionselect.shop
+aldieu.primemoon.shop
 aldiuk-market.cylentris.com
+aldiuk.ultimateaphid.shop
+alebilet.oferty.lol
 alebilet.pl-dn0produkt7847621934.lol
 alebilet.pl-oferta749929.shop
+alebilet.pl82629.cyou
 alineeleuterio.com.br
 allegro-interbank-facebookddhl.ph
 allegro.120102g4o.beer
@@ -299,13 +305,18 @@ allegro.252352352hh.click
 allegro.85818521.click
 allegro.dl-tranzport8375inpost.cyou
 allegro.dla-transptrinpost826572.cyou
+allegro.oferta8597.click
 allegro.pl-4337382.sbs
 allegro.pl-oferta-lokalna54351364.live
 allegro.pl-oferta748294820.shop
 allegro.pl-ogloszezenie12489187.shop
+allegro.prywatne8329.lol
 allegro.wicreset.pl
 allegrolokainie.questextend.sbs
 allegrolokalne.bih4837h4h93.shop
+allegrolokalnie.1209488ho4.xyz
+allegrolokalnie.2169137.lol
+allegrolokalnie.72362.click
 allegrolokalnie.esmart-oferta.sbs
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
@@ -375,6 +386,7 @@ beanpulse.shop
 becudgelledooecholalic.info
 beinverontrade.com
 belloneparneve-ai.live
+benmeammin.store
 benshamcentre.co.uk
 beoauto.alexion.rs
 best.obs.cn-sz1.ctyun.cn
@@ -602,7 +614,6 @@ embalageral.hospedagemdesites.ws
 embedone.com
 en.taichuan.com
 enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
-enhancementsalmond.diplom-web.com
 enovira.shop
 epanpano.com
 epeirenbai.online
@@ -625,7 +636,6 @@ f8.binance-web.com
 fable-shine.com
 fakers.co.jp
 falsetry.com
-family-doehrer-racing-dp8eptutukkm.edgeone.dev
 farmutils.com
 fcitantibot.pro
 fd.v2downf.shop
@@ -641,6 +651,7 @@ files.kaiten.ru
 files.trade4rex.com
 finanzadigitale.pro
 finlab3-voluptatem34.com
+finlab9-provident49.sbs
 finmanage.live
 finsy9-occaecati55.sbs
 finvardo.net
@@ -653,6 +664,7 @@ first-security-verden.de
 fishydial.paibakskamir.com
 fisio2-ea6.sbs
 fisio9-in8.sbs
+fisio9-nam14.sbs
 fixerrorsnow.com
 flexsportpools.com
 fluidfilm.bg
@@ -698,6 +710,7 @@ globalbank.us
 globaloneassist.com
 globaltraderscorporation.net
 gls.rvkkzp.cfd
+gokazar.shop
 goodlandfp.com
 goto.stnts.com
 grandepargence.com
@@ -802,6 +815,7 @@ kneyinvrd.study
 kommunal-vergabe.de
 konsor.ru
 konyakutuharf.net
+kowalewskaph.mom
 kplks.hypstok.info
 kplkss.hypstok.info
 krenvuzo.shop
@@ -874,6 +888,7 @@ meadow-onyx.com
 mebel-leningradka.ru
 mebledfgesign.shop
 medises.co.kr
+meligimpel.cyou
 mersped.mycpanel.rs
 metafb-c7517ar.web.app
 metafb-jhyeins.firebaseapp.com
@@ -948,6 +963,7 @@ obsidianmesa.com
 ockmarket.shop
 odinclient.com
 odinclient.net
+oferta78926.cfd
 oferta792341.shop
 offer-vinted.com
 ojang.pe.kr
@@ -995,6 +1011,7 @@ penfed.at
 penky.shop
 pensiotrade.com
 pentest-pages.six-two.dev
+perfumeria.vftewfsdfescdsanharen-nl.sbs
 perluheumi.store
 personalfinance-guard.live
 personelsecme.com
@@ -1032,7 +1049,6 @@ profit-edge.com
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 programandojuntos.us.tempcloudsite.com
 projetodegente.com
-proptwisters.org
 proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
 proximusai.live
@@ -1141,6 +1157,7 @@ scoala1gherla.ro
 scope68.com
 screenconnect.pro
 scrroeder.com
+scuffers-uk.top
 sec.dashabi.in
 sec.xiaojiji.nl
 sec.xiaoshabi.nl
@@ -1217,6 +1234,7 @@ srsorvete.com.br
 stable-beige-puehizob-dphx2rj4hcji.edgeone.dev
 stacysublett.com
 staerkvaekstelse.net
+stakato.mom
 standardsformentoring.com
 star.zcnet.net
 starcountry.net
@@ -1334,6 +1352,7 @@ twu-hwt.org
 u2m8vp.lat
 udarvenek.com
 ugby1uh.eu.cc
+ugg-eur.com
 uk-aldi.glimmerthicket.shop
 ukmister.net
 ukrainian-queens.com
@@ -1372,6 +1391,7 @@ veroflux.site
 veryboys.com
 vexonmods.shop
 vgtwlrlx.shop
+vigierendoire.com
 vinacomelectric.top
 vine-linen.com
 vinted.etnie-okazje6271392.shop
@@ -1417,14 +1437,13 @@ wintweakers.com
 wirespacep.site
 wittenhorst.eu
 wolphone.net
-wooden-purple-eyoylkmi-dphs65p432qm.edgeone.dev
 worldpulseiq.pro
 wpoprzekgdanskawbiegupoziemnym.top
 wtsvzt.click
 wurstclient.org
 www-connect-secure-wellcfargo.sekolahkejarpaket.com
-www.885399.cc
 www.brt-nau.eu.cc
+www.ershoujian.com
 www.hauteelegasnce.shop
 www.loftbedexport.com
 www.ly-facebook.blogspot.com
