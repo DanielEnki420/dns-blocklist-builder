@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-16
-# Domains: 788
+# Domains: 764
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -77,7 +77,6 @@
 ||0lxm0ney.today^
 ||0m0iyt.lookgoodathletics.com^
 ||0nedrive.dropcloud.it^
-||0nlinetasks.info^
 ||0nllnec0mm0nbiank.weebly.com^
 ||0nllnesecu.weebly.com^
 ||0pcskr.renwenshuyuan.com^
@@ -91,7 +90,6 @@
 ||0todomkyc.my.id^
 ||0uflbn.dobrewyniki.pl^
 ||0urjj4j.sbs^
-||0vsnbv.info^
 ||0whw23nd-dpb9te1dacqs.edgeone.dev^
 ||0y2fhqi25k.valleyhiddenpaths.de^
 ||0yox-qau8bq4.wr8mhs.cfd^
@@ -258,35 +256,27 @@
 ||aiutrassis.cyou^
 ||aktinafm.net^
 ||alabamacu.dev^
-||aldi.daminelite.shop^
-||aldi.nailheadstud.shop^
 ||aldideals.emskor.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.oferty.lol^
-||alebilet.pl-dn0produkt7847621934.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
-||allegro.dl-tranzport8375inpost.cyou^
-||allegro.dla-transptrinpost826572.cyou^
 ||allegro.oferta8597.click^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
-||allegrolokainie.questextend.sbs^
-||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.72362.click^
-||allegrolokalnie.esmart-oferta.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.id812dn23yf327239fbsd.sbs^
@@ -295,7 +285,6 @@
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
-||allegrolokalnie.pl-283427.lol^
 ||allegrolokalnie.pl-830293242.shop^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl01.rest^
@@ -355,7 +344,6 @@
 ||calyptra.pro^
 ||carmine-sandals.shop^
 ||carpuswealth.com^
-||cerzisubal.cyou^
 ||cethub.com^
 ||cf99a7.yl029.com^
 ||chengyu-esports-dp6ghnlno1rv.edgeone.dev^
@@ -423,7 +411,6 @@
 ||finlab3-voluptatem34.com^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
-||finsy9-occaecati55.sbs^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||fipoxoo.com^
@@ -460,7 +447,6 @@
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||id-review-case-10004285.firebaseapp.com^
 ||immediate-edge.co^
-||inadmevagi.cyou^
 ||ingegdisgr.online^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
@@ -542,12 +528,10 @@
 ||notoires-fr.com^
 ||nowdiario.click^
 ||obsidianmesa.com^
-||ockmarket.shop^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||olx-82725800.gp47.com^
-||olx.com-oferta3491293912.sbs^
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
 ||olx.pl-23467asdgyui.sbs^
@@ -555,7 +539,6 @@
 ||omaegat.com^
 ||openprojecto.store^
 ||orbistack.site^
-||orenthiovector.digital^
 ||ornavkastlund.net^
 ||outlook4-de.weebly.com^
 ||oxcssscomm.weebly.com^
@@ -632,7 +615,6 @@
 ||rovemarketing-de.com^
 ||runfun-dpqcqd8yj82z.edgeone.dev^
 ||ruvnari.cc^
-||sale1.astuysep.shop^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
 ||scuffers-uk.top^
@@ -674,7 +656,6 @@
 ||suitapp-ensite.wixstudio.com^
 ||supenshophot.shop^
 ||swapavoirance-fr.live^
-||swiat-whisky.online^
 ||switchhubapp.net^
 ||tacticalabsx.shop^
 ||tampaslope.store^
@@ -703,13 +684,11 @@
 ||thrivecapitalbase.com^
 ||tickets-sprawnymarketing.com^
 ||tiptayatirimlar.net^
-||topperformancetc.info^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townlifejournal.live^
 ||tpaohisseleri.pro^
 ||tpaoyatirimplatformu-pro.pages.dev^
-||track-akpro-100.net^
 ||tradegpt-es.live^
 ||tradova.live^
 ||traleinds.com^
@@ -727,7 +706,6 @@
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^
-||uk-aldi.glimmerthicket.shop^
 ||ukmister.net^
 ||ultracloses.space^
 ||unionapprenticeship.com^
@@ -738,7 +716,6 @@
 ||urbnfarm.com^
 ||uyotrasel.click^
 ||valenzaalpha-aiv.org^
-||valerande.online^
 ||valimoreza-ai.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
@@ -750,7 +727,6 @@
 ||vigierendoire.com^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.id-tbdh4kf9.rest^
-||vinted.pl-oferta9482.sbs^
 ||virgin-ai.click^
 ||vlamwaardiek.net^
 ||vreloprinosin.net^

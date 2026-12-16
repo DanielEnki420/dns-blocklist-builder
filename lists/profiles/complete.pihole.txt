@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2026-12-16
-# Domains: 2339
+# Domains: 2309
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -78,7 +78,6 @@
 0lxm0ney.today
 0m0iyt.lookgoodathletics.com
 0nedrive.dropcloud.it
-0nlinetasks.info
 0nllnec0mm0nbiank.weebly.com
 0nllnesecu.weebly.com
 0pcskr.renwenshuyuan.com
@@ -92,7 +91,6 @@
 0todomkyc.my.id
 0uflbn.dobrewyniki.pl
 0urjj4j.sbs
-0vsnbv.info
 0whw23nd-dpb9te1dacqs.edgeone.dev
 0y2fhqi25k.valleyhiddenpaths.de
 0yox-qau8bq4.wr8mhs.cfd
@@ -271,7 +269,6 @@
 8862768766-miejsca.storage.googleapis.com
 8kun.top
 9ubzya.info
-a.asdwq8.top
 a.gdfsnt.com
 a.sakh.com
 a.xanga.com
@@ -283,7 +280,6 @@ acc.jiangsujiaxue.com
 acd.munber.life
 achgut.com
 acms.saleseos.com
-activation-gate.sbs
 activistpost.com
 activitydocfresh.firebaseapp.com
 ad-server.gulasidorna.se
@@ -425,15 +421,12 @@ aktinafm.net
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
-aldi.daminelite.shop
-aldi.nailheadstud.shop
 aldideals.emskor.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk-market.cylentris.com
 aldiuk.ultimateaphid.shop
 alebilet.oferty.lol
-alebilet.pl-dn0produkt7847621934.lol
 alebilet.pl-oferta749929.shop
 alebilet.pl82629.cyou
 alineeleuterio.com.br
@@ -441,8 +434,6 @@ allegro-interbank-facebookddhl.ph
 allegro.120102g4o.beer
 allegro.252352352hh.click
 allegro.85818521.click
-allegro.dl-tranzport8375inpost.cyou
-allegro.dla-transptrinpost826572.cyou
 allegro.oferta8597.click
 allegro.pl-4337382.sbs
 allegro.pl-oferta-lokalna54351364.live
@@ -450,12 +441,9 @@ allegro.pl-oferta748294820.shop
 allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
 allegro.wicreset.pl
-allegrolokainie.questextend.sbs
-allegrolokalne.bih4837h4h93.shop
 allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.72362.click
-allegrolokalnie.esmart-oferta.sbs
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.id812dn23yf327239fbsd.sbs
@@ -464,7 +452,6 @@ allegrolokalnie.lokalna-ofeta56438769712.shop
 allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
-allegrolokalnie.pl-283427.lol
 allegrolokalnie.pl-830293242.shop
 allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl01.rest
@@ -648,7 +635,6 @@ buysellads.com
 buzzonclick.com
 bvmatqnam.com.vn
 c.trkn.it
-c.tvbox2.org
 c2.hostcon.st
 c31kcg.quantumfuturedev.buzz
 c3headlines.com
@@ -678,7 +664,6 @@ cdn.xiaoduoai.com
 cedih.com
 celebratingseniors.net
 ceramicasaosebastiao.com.br
-cerzisubal.cyou
 cethub.com
 cf99a7.yl029.com
 cfact.org
@@ -737,6 +722,7 @@ cloud-quick.link
 cloudfare.agency
 cloudflareinsights.com
 clubdetiroelpicarcho.com
+cmcfd.cfd
 cn.unionlever.com
 co2coalition.org
 co2is.life
@@ -893,7 +879,6 @@ driverupdate.net
 drpbxlgn92q.alert-notifications.app
 drrobertyoung.com
 drroyspencer.com
-dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
 dsp.io
 du-pa-co-online.weebly.com
 dubapkg.cmcmcdn.com
@@ -1007,7 +992,6 @@ findcommerce.com
 finlab3-voluptatem34.com
 finlab9-provident49.sbs
 finmanage.live
-finsy9-occaecati55.sbs
 finvardo.net
 finzy8-ut19.sbs
 fipoxoo.com
@@ -1131,9 +1115,7 @@ heimatkurier.at
 hellobar.com
 henrymakow.com
 hewadexchange.com
-hgftuhfugefrkypkpadj.supabase.co
 hhautoinvestment.co.tz
-highon.top
 hightrafficads.com
 higreens.co.in
 hintergrund.de
@@ -1188,7 +1170,6 @@ imperia243.com
 imperiya.by
 impfen-nein-danke.de
 impfkritik.de
-inadmevagi.cyou
 indexexchange.com
 infokrieg.tv
 infolinks.com
@@ -1261,6 +1242,7 @@ keenledgeriment.net
 keepuexternal.maxxecom.com
 kelvaroqzindarel.com
 kenfm.de
+keyhole-tunnel.sbs
 khavar.com
 kickoffo.site
 kimyen.net
@@ -1308,7 +1290,6 @@ lesoirwarldyq.pro
 liadm.com
 libraryfacts.com
 librecreditance.live
-license-gateway.sbs
 life.ru
 lifesitenews.com
 lifezette.com
@@ -1335,7 +1316,6 @@ log.btopenworld.com
 lol.businesstour.net
 lomejordesalamanca.es
 londonairportstransfer.co.uk
-longshotrecomp.com
 lotame.com
 ltzxsfr.bond
 lucidmedia.com
@@ -1434,6 +1414,7 @@ motionspots.com
 motufondura.pro
 mozzapanel-dpyr0r25hq1m.edgeone.dev
 mparivahan-nxtgen10.org
+mparivahannextgenm.org
 mparivahannxtgen.org
 mrkhalednasr.com
 mrsweaterltd.com
@@ -1485,7 +1466,9 @@ newspunch.com
 nexellenergy.com
 nexiabitreich.digital
 nexorksystem.digital
+nextgebmparivahan-m8.net
 nextgenmparivahan.online
+nextgenmparivahan.qpon
 nextlevelagency.com
 nft-profit.app
 nimbus-loft.com
@@ -1512,7 +1495,6 @@ nzcpr.com
 oann.com
 obsidianmesa.com
 occidentaldissent.com
-ockmarket.shop
 odinclient.com
 odinclient.net
 oferta78926.cfd
@@ -1527,7 +1509,6 @@ oknoplastik.sk
 old.bullydog.com
 old.umcl.us
 olx-82725800.gp47.com
-olx.com-oferta3491293912.sbs
 olx.ofep23891.shop
 olx.pay-u495328.cc
 olx.pl-23467asdgyui.sbs
@@ -1546,7 +1527,6 @@ operationdisclosureofficial.com
 opoxv.com
 opposition24.com
 orbistack.site
-orenthiovector.digital
 orgfeeds.co.zw
 oringo-client.com
 ornavkastlund.net
@@ -1717,7 +1697,6 @@ rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 ravennaguadagivonai-it.live
 rayjump.com
 razao.pt
-rbxmulti.pro
 rbxnexus.pro
 rbxshade.com
 rbxtool.me
@@ -1750,7 +1729,6 @@ reportnowdump.info
 res.stackra.io
 reserve-night-here.com
 reserve.xingchuanxiang.com
-reshade.lol
 reshow35.com
 resistthemainstream.com
 responsiveads.com
@@ -1776,8 +1754,10 @@ robrunexp.pro
 rockstarwriter.com
 roguephilosopher.com
 romeopirlanta.com
+rominvestitor.com
 romulti.me
 roriverwoodlane.com
+roshadedownloader.icu
 rovemarketing-de.com
 royalindiancurryclub.com
 rt.com
@@ -1811,7 +1791,6 @@ saf-oil.ru
 safeifm.com
 safewatertech.com
 sail71.com
-sale1.astuysep.shop
 sales.ifree.page
 samiksha.com.sg
 samrathalcabs.com
@@ -1829,14 +1808,12 @@ schweizerzeit.ch
 scoala1gherla.ro
 scope68.com
 scorecardresearch.com
-screenconnect.pro
 scrroeder.com
 scuffers-uk.top
 sdk.51.la
 sec.dashabi.in
 sec.xiaojiji.nl
 sec.xiaoshabi.nl
-securefileproof.date
 selectivesummer.com
 semasio.net
 semencepourlavie.org
@@ -1997,13 +1974,11 @@ sutterpoint.com
 svirtual.sanviatorperu.edu.pe
 svpressa.ru
 swapavoirance-fr.live
-swiat-whisky.online
 swiftfusion.tech
 swiftonyx16.com
 switchhubapp.net
 syncpopcorn.com
 synergyconsulting.us
-syscore.sbs
 t.appsflyer.com
 t.pubmatic.com
 t.visit.disneydestinations.com
@@ -2087,7 +2062,6 @@ toosilky.com
 top.mail.ru
 top8onlinegame.com
 toplistcity.com
-topperformancetc.info
 topwar.ru
 touesquestiondossier.web.app
 tourvaloria.store
@@ -2097,7 +2071,6 @@ tpaohisseleri.pro
 tpaoyatirimplatformu-pro.pages.dev
 tpp.om-stock.com
 tpusa.com
-track-akpro-100.net
 track.anchorfree.com
 track.contently.com
 track.dws.com
@@ -2124,7 +2097,6 @@ trevlico.cyou
 trezor-design-studio-shares.pages.dev
 trialfire.com
 tribalfusion.com
-tribot.co.uk
 triplelift.com
 trkweb.clinch.co
 trtmyanmar.com
@@ -2137,7 +2109,7 @@ truvantamarnoxispulse.com
 truvantamarnoxisventure.com
 tsargrad.tv
 tsyndicate.com
-tunnel-release.lol
+tunnel-enable.sbs
 turn.com
 tuzkohozamvar.net
 tw.epochtimes.com
@@ -2149,7 +2121,6 @@ udarvenek.com
 ufosightingsdaily.com
 ugby1uh.eu.cc
 ugg-eur.com
-uk-aldi.glimmerthicket.shop
 ukcolumn.org
 ukmister.net
 ukraina.ru
@@ -2171,6 +2142,7 @@ unz.com
 unzensuriert.de
 upaicdn.xinmei365.com
 upchemicals.co.in
+update-services.top
 update.cg100iii.com
 uphold-en.zapier.app
 upu.samsungelectronics.com
@@ -2187,7 +2159,6 @@ vaccinedamage.news
 vaccineimpact.com
 vaibhavtripathi.in
 valenzaalpha-aiv.org
-valerande.online
 valimoreza-ai.com
 valutorretrade.com
 vasterendesse.com
@@ -2215,7 +2186,6 @@ vinacomelectric.top
 vine-linen.com
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
-vinted.pl-oferta9482.sbs
 virgin-ai.click
 visam.info
 visiontimes.com

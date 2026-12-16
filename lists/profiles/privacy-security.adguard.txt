@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-16
-# Domains: 2031
+# Domains: 2001
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -78,7 +78,6 @@
 ||0lxm0ney.today^
 ||0m0iyt.lookgoodathletics.com^
 ||0nedrive.dropcloud.it^
-||0nlinetasks.info^
 ||0nllnec0mm0nbiank.weebly.com^
 ||0nllnesecu.weebly.com^
 ||0pcskr.renwenshuyuan.com^
@@ -92,7 +91,6 @@
 ||0todomkyc.my.id^
 ||0uflbn.dobrewyniki.pl^
 ||0urjj4j.sbs^
-||0vsnbv.info^
 ||0whw23nd-dpb9te1dacqs.edgeone.dev^
 ||0y2fhqi25k.valleyhiddenpaths.de^
 ||0yox-qau8bq4.wr8mhs.cfd^
@@ -268,7 +266,6 @@
 ||74u4cv.veralefufepiro.info^
 ||8862768766-miejsca.storage.googleapis.com^
 ||9ubzya.info^
-||a.asdwq8.top^
 ||a.gdfsnt.com^
 ||a.sakh.com^
 ||a.xanga.com^
@@ -278,7 +275,6 @@
 ||acc.jiangsujiaxue.com^
 ||acd.munber.life^
 ||acms.saleseos.com^
-||activation-gate.sbs^
 ||activitydocfresh.firebaseapp.com^
 ||ad-server.gulasidorna.se^
 ||ad.abum.com^
@@ -417,15 +413,12 @@
 ||alabamacu.dev^
 ||alarmline.com.br^
 ||alaseeldates.com^
-||aldi.daminelite.shop^
-||aldi.nailheadstud.shop^
 ||aldideals.emskor.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.oferty.lol^
-||alebilet.pl-dn0produkt7847621934.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
 ||alineeleuterio.com.br^
@@ -433,8 +426,6 @@
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
-||allegro.dl-tranzport8375inpost.cyou^
-||allegro.dla-transptrinpost826572.cyou^
 ||allegro.oferta8597.click^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
@@ -442,12 +433,9 @@
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
 ||allegro.wicreset.pl^
-||allegrolokainie.questextend.sbs^
-||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.72362.click^
-||allegrolokalnie.esmart-oferta.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.id812dn23yf327239fbsd.sbs^
@@ -456,7 +444,6 @@
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
-||allegrolokalnie.pl-283427.lol^
 ||allegrolokalnie.pl-830293242.shop^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl01.rest^
@@ -625,7 +612,6 @@
 ||buzzonclick.com^
 ||bvmatqnam.com.vn^
 ||c.trkn.it^
-||c.tvbox2.org^
 ||c2.hostcon.st^
 ||c31kcg.quantumfuturedev.buzz^
 ||cachedview.com^
@@ -652,7 +638,6 @@
 ||cedih.com^
 ||celebratingseniors.net^
 ||ceramicasaosebastiao.com.br^
-||cerzisubal.cyou^
 ||cethub.com^
 ||cf99a7.yl029.com^
 ||cfs10.blog.daum.net^
@@ -694,6 +679,7 @@
 ||cloudfare.agency^
 ||cloudflareinsights.com^
 ||clubdetiroelpicarcho.com^
+||cmcfd.cfd^
 ||cn.unionlever.com^
 ||coalmerchants.com^
 ||coassistingvaxxnadates.info^
@@ -823,7 +809,6 @@
 ||drgenov.com^
 ||driverupdate.net^
 ||drpbxlgn92q.alert-notifications.app^
-||dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com^
 ||dsp.io^
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
@@ -910,7 +895,6 @@
 ||finlab3-voluptatem34.com^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
-||finsy9-occaecati55.sbs^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||fipoxoo.com^
@@ -1016,9 +1000,7 @@
 ||havenleaf3.com^
 ||hellobar.com^
 ||hewadexchange.com^
-||hgftuhfugefrkypkpadj.supabase.co^
 ||hhautoinvestment.co.tz^
-||highon.top^
 ||hightrafficads.com^
 ||higreens.co.in^
 ||hit-parade.com^
@@ -1063,7 +1045,6 @@
 ||immediate-edge.co^
 ||impectorinternational.com^
 ||imperia243.com^
-||inadmevagi.cyou^
 ||indexexchange.com^
 ||infolinks.com^
 ||ingegdisgr.online^
@@ -1124,6 +1105,7 @@
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
 ||kelvaroqzindarel.com^
+||keyhole-tunnel.sbs^
 ||khavar.com^
 ||kickoffo.site^
 ||kimyen.net^
@@ -1166,7 +1148,6 @@
 ||liadm.com^
 ||libraryfacts.com^
 ||librecreditance.live^
-||license-gateway.sbs^
 ||ligatus.com^
 ||lightcord.net^
 ||lightcord.one^
@@ -1190,7 +1171,6 @@
 ||lol.businesstour.net^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
-||longshotrecomp.com^
 ||lotame.com^
 ||ltzxsfr.bond^
 ||lucidmedia.com^
@@ -1283,6 +1263,7 @@
 ||motufondura.pro^
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
 ||mparivahan-nxtgen10.org^
+||mparivahannextgenm.org^
 ||mparivahannxtgen.org^
 ||mrkhalednasr.com^
 ||mrsweaterltd.com^
@@ -1321,7 +1302,9 @@
 ||nexellenergy.com^
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
+||nextgebmparivahan-m8.net^
 ||nextgenmparivahan.online^
+||nextgenmparivahan.qpon^
 ||nextlevelagency.com^
 ||nft-profit.app^
 ||nimbus-loft.com^
@@ -1339,7 +1322,6 @@
 ||nowdiario.click^
 ||ntvk1.ru^
 ||obsidianmesa.com^
-||ockmarket.shop^
 ||odinclient.com^
 ||odinclient.net^
 ||oferta78926.cfd^
@@ -1354,7 +1336,6 @@
 ||old.bullydog.com^
 ||old.umcl.us^
 ||olx-82725800.gp47.com^
-||olx.com-oferta3491293912.sbs^
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
 ||olx.pl-23467asdgyui.sbs^
@@ -1371,7 +1352,6 @@
 ||openx.net^
 ||opoxv.com^
 ||orbistack.site^
-||orenthiovector.digital^
 ||orgfeeds.co.zw^
 ||oringo-client.com^
 ||ornavkastlund.net^
@@ -1516,7 +1496,6 @@
 ||ravennaguadagivonai-it.live^
 ||rayjump.com^
 ||razao.pt^
-||rbxmulti.pro^
 ||rbxnexus.pro^
 ||rbxshade.com^
 ||rbxtool.me^
@@ -1537,7 +1516,6 @@
 ||res.stackra.io^
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
-||reshade.lol^
 ||reshow35.com^
 ||responsiveads.com^
 ||reutilizemais.co.mz^
@@ -1559,8 +1537,10 @@
 ||rockstarwriter.com^
 ||roguephilosopher.com^
 ||romeopirlanta.com^
+||rominvestitor.com^
 ||romulti.me^
 ||roriverwoodlane.com^
+||roshadedownloader.icu^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
 ||rtb.gumgum.com^
@@ -1581,7 +1561,6 @@
 ||safeifm.com^
 ||safewatertech.com^
 ||sail71.com^
-||sale1.astuysep.shop^
 ||sales.ifree.page^
 ||samiksha.com.sg^
 ||samrathalcabs.com^
@@ -1598,14 +1577,12 @@
 ||scoala1gherla.ro^
 ||scope68.com^
 ||scorecardresearch.com^
-||screenconnect.pro^
 ||scrroeder.com^
 ||scuffers-uk.top^
 ||sdk.51.la^
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
-||securefileproof.date^
 ||selectivesummer.com^
 ||semasio.net^
 ||semencepourlavie.org^
@@ -1749,13 +1726,11 @@
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
 ||swapavoirance-fr.live^
-||swiat-whisky.online^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
 ||switchhubapp.net^
 ||syncpopcorn.com^
 ||synergyconsulting.us^
-||syscore.sbs^
 ||t.appsflyer.com^
 ||t.pubmatic.com^
 ||t.visit.disneydestinations.com^
@@ -1820,14 +1795,12 @@
 ||top.mail.ru^
 ||top8onlinegame.com^
 ||toplistcity.com^
-||topperformancetc.info^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townlifejournal.live^
 ||tpaohisseleri.pro^
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tpp.om-stock.com^
-||track-akpro-100.net^
 ||track.anchorfree.com^
 ||track.contently.com^
 ||track.dws.com^
@@ -1853,7 +1826,6 @@
 ||trezor-design-studio-shares.pages.dev^
 ||trialfire.com^
 ||tribalfusion.com^
-||tribot.co.uk^
 ||triplelift.com^
 ||trkweb.clinch.co^
 ||trtmyanmar.com^
@@ -1864,7 +1836,7 @@
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
 ||tsyndicate.com^
-||tunnel-release.lol^
+||tunnel-enable.sbs^
 ||turn.com^
 ||tuzkohozamvar.net^
 ||twitch.tj^
@@ -1874,7 +1846,6 @@
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^
-||uk-aldi.glimmerthicket.shop^
 ||ukmister.net^
 ||ukrainian-queens.com^
 ||ultracloses.space^
@@ -1890,6 +1861,7 @@
 ||unsplashcom.pages.dev^
 ||upaicdn.xinmei365.com^
 ||upchemicals.co.in^
+||update-services.top^
 ||update.cg100iii.com^
 ||uphold-en.zapier.app^
 ||upu.samsungelectronics.com^
@@ -1902,7 +1874,6 @@
 ||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
-||valerande.online^
 ||valimoreza-ai.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
@@ -1925,7 +1896,6 @@
 ||vine-linen.com^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.id-tbdh4kf9.rest^
-||vinted.pl-oferta9482.sbs^
 ||virgin-ai.click^
 ||visam.info^
 ||vivads.net^

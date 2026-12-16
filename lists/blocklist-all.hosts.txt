@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-16
 # Categories: 11
-# Domains: 2339
+# Domains: 2309
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -78,7 +78,6 @@
 0.0.0.0 0lxm0ney.today
 0.0.0.0 0m0iyt.lookgoodathletics.com
 0.0.0.0 0nedrive.dropcloud.it
-0.0.0.0 0nlinetasks.info
 0.0.0.0 0nllnec0mm0nbiank.weebly.com
 0.0.0.0 0nllnesecu.weebly.com
 0.0.0.0 0pcskr.renwenshuyuan.com
@@ -92,7 +91,6 @@
 0.0.0.0 0todomkyc.my.id
 0.0.0.0 0uflbn.dobrewyniki.pl
 0.0.0.0 0urjj4j.sbs
-0.0.0.0 0vsnbv.info
 0.0.0.0 0whw23nd-dpb9te1dacqs.edgeone.dev
 0.0.0.0 0y2fhqi25k.valleyhiddenpaths.de
 0.0.0.0 0yox-qau8bq4.wr8mhs.cfd
@@ -271,7 +269,6 @@
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 8kun.top
 0.0.0.0 9ubzya.info
-0.0.0.0 a.asdwq8.top
 0.0.0.0 a.gdfsnt.com
 0.0.0.0 a.sakh.com
 0.0.0.0 a.xanga.com
@@ -283,7 +280,6 @@
 0.0.0.0 acd.munber.life
 0.0.0.0 achgut.com
 0.0.0.0 acms.saleseos.com
-0.0.0.0 activation-gate.sbs
 0.0.0.0 activistpost.com
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 ad-server.gulasidorna.se
@@ -425,15 +421,12 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
-0.0.0.0 aldi.daminelite.shop
-0.0.0.0 aldi.nailheadstud.shop
 0.0.0.0 aldideals.emskor.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.oferty.lol
-0.0.0.0 alebilet.pl-dn0produkt7847621934.lol
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alineeleuterio.com.br
@@ -441,8 +434,6 @@
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.85818521.click
-0.0.0.0 allegro.dl-tranzport8375inpost.cyou
-0.0.0.0 allegro.dla-transptrinpost826572.cyou
 0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
@@ -450,12 +441,9 @@
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
 0.0.0.0 allegro.wicreset.pl
-0.0.0.0 allegrolokainie.questextend.sbs
-0.0.0.0 allegrolokalne.bih4837h4h93.shop
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.72362.click
-0.0.0.0 allegrolokalnie.esmart-oferta.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.id812dn23yf327239fbsd.sbs
@@ -464,7 +452,6 @@
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
-0.0.0.0 allegrolokalnie.pl-283427.lol
 0.0.0.0 allegrolokalnie.pl-830293242.shop
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl01.rest
@@ -648,7 +635,6 @@
 0.0.0.0 buzzonclick.com
 0.0.0.0 bvmatqnam.com.vn
 0.0.0.0 c.trkn.it
-0.0.0.0 c.tvbox2.org
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 c3headlines.com
@@ -678,7 +664,6 @@
 0.0.0.0 cedih.com
 0.0.0.0 celebratingseniors.net
 0.0.0.0 ceramicasaosebastiao.com.br
-0.0.0.0 cerzisubal.cyou
 0.0.0.0 cethub.com
 0.0.0.0 cf99a7.yl029.com
 0.0.0.0 cfact.org
@@ -737,6 +722,7 @@
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 clubdetiroelpicarcho.com
+0.0.0.0 cmcfd.cfd
 0.0.0.0 cn.unionlever.com
 0.0.0.0 co2coalition.org
 0.0.0.0 co2is.life
@@ -893,7 +879,6 @@
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 drrobertyoung.com
 0.0.0.0 drroyspencer.com
-0.0.0.0 dsfojsofsdofijdsofjisdofjisdofijsdfijsdiojsdo.com
 0.0.0.0 dsp.io
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
@@ -1007,7 +992,6 @@
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
-0.0.0.0 finsy9-occaecati55.sbs
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 fipoxoo.com
@@ -1131,9 +1115,7 @@
 0.0.0.0 hellobar.com
 0.0.0.0 henrymakow.com
 0.0.0.0 hewadexchange.com
-0.0.0.0 hgftuhfugefrkypkpadj.supabase.co
 0.0.0.0 hhautoinvestment.co.tz
-0.0.0.0 highon.top
 0.0.0.0 hightrafficads.com
 0.0.0.0 higreens.co.in
 0.0.0.0 hintergrund.de
@@ -1188,7 +1170,6 @@
 0.0.0.0 imperiya.by
 0.0.0.0 impfen-nein-danke.de
 0.0.0.0 impfkritik.de
-0.0.0.0 inadmevagi.cyou
 0.0.0.0 indexexchange.com
 0.0.0.0 infokrieg.tv
 0.0.0.0 infolinks.com
@@ -1261,6 +1242,7 @@
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 kenfm.de
+0.0.0.0 keyhole-tunnel.sbs
 0.0.0.0 khavar.com
 0.0.0.0 kickoffo.site
 0.0.0.0 kimyen.net
@@ -1308,7 +1290,6 @@
 0.0.0.0 liadm.com
 0.0.0.0 libraryfacts.com
 0.0.0.0 librecreditance.live
-0.0.0.0 license-gateway.sbs
 0.0.0.0 life.ru
 0.0.0.0 lifesitenews.com
 0.0.0.0 lifezette.com
@@ -1335,7 +1316,6 @@
 0.0.0.0 lol.businesstour.net
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
-0.0.0.0 longshotrecomp.com
 0.0.0.0 lotame.com
 0.0.0.0 ltzxsfr.bond
 0.0.0.0 lucidmedia.com
@@ -1434,6 +1414,7 @@
 0.0.0.0 motufondura.pro
 0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
 0.0.0.0 mparivahan-nxtgen10.org
+0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen.org
 0.0.0.0 mrkhalednasr.com
 0.0.0.0 mrsweaterltd.com
@@ -1485,7 +1466,9 @@
 0.0.0.0 nexellenergy.com
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
+0.0.0.0 nextgebmparivahan-m8.net
 0.0.0.0 nextgenmparivahan.online
+0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nft-profit.app
 0.0.0.0 nimbus-loft.com
@@ -1512,7 +1495,6 @@
 0.0.0.0 oann.com
 0.0.0.0 obsidianmesa.com
 0.0.0.0 occidentaldissent.com
-0.0.0.0 ockmarket.shop
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
 0.0.0.0 oferta78926.cfd
@@ -1527,7 +1509,6 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx-82725800.gp47.com
-0.0.0.0 olx.com-oferta3491293912.sbs
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-23467asdgyui.sbs
@@ -1546,7 +1527,6 @@
 0.0.0.0 opoxv.com
 0.0.0.0 opposition24.com
 0.0.0.0 orbistack.site
-0.0.0.0 orenthiovector.digital
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oringo-client.com
 0.0.0.0 ornavkastlund.net
@@ -1717,7 +1697,6 @@
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rayjump.com
 0.0.0.0 razao.pt
-0.0.0.0 rbxmulti.pro
 0.0.0.0 rbxnexus.pro
 0.0.0.0 rbxshade.com
 0.0.0.0 rbxtool.me
@@ -1750,7 +1729,6 @@
 0.0.0.0 res.stackra.io
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
-0.0.0.0 reshade.lol
 0.0.0.0 reshow35.com
 0.0.0.0 resistthemainstream.com
 0.0.0.0 responsiveads.com
@@ -1776,8 +1754,10 @@
 0.0.0.0 rockstarwriter.com
 0.0.0.0 roguephilosopher.com
 0.0.0.0 romeopirlanta.com
+0.0.0.0 rominvestitor.com
 0.0.0.0 romulti.me
 0.0.0.0 roriverwoodlane.com
+0.0.0.0 roshadedownloader.icu
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
 0.0.0.0 rt.com
@@ -1811,7 +1791,6 @@
 0.0.0.0 safeifm.com
 0.0.0.0 safewatertech.com
 0.0.0.0 sail71.com
-0.0.0.0 sale1.astuysep.shop
 0.0.0.0 sales.ifree.page
 0.0.0.0 samiksha.com.sg
 0.0.0.0 samrathalcabs.com
@@ -1829,14 +1808,12 @@
 0.0.0.0 scoala1gherla.ro
 0.0.0.0 scope68.com
 0.0.0.0 scorecardresearch.com
-0.0.0.0 screenconnect.pro
 0.0.0.0 scrroeder.com
 0.0.0.0 scuffers-uk.top
 0.0.0.0 sdk.51.la
 0.0.0.0 sec.dashabi.in
 0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
-0.0.0.0 securefileproof.date
 0.0.0.0 selectivesummer.com
 0.0.0.0 semasio.net
 0.0.0.0 semencepourlavie.org
@@ -1997,13 +1974,11 @@
 0.0.0.0 svirtual.sanviatorperu.edu.pe
 0.0.0.0 svpressa.ru
 0.0.0.0 swapavoirance-fr.live
-0.0.0.0 swiat-whisky.online
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
 0.0.0.0 switchhubapp.net
 0.0.0.0 syncpopcorn.com
 0.0.0.0 synergyconsulting.us
-0.0.0.0 syscore.sbs
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.pubmatic.com
 0.0.0.0 t.visit.disneydestinations.com
@@ -2087,7 +2062,6 @@
 0.0.0.0 top.mail.ru
 0.0.0.0 top8onlinegame.com
 0.0.0.0 toplistcity.com
-0.0.0.0 topperformancetc.info
 0.0.0.0 topwar.ru
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
@@ -2097,7 +2071,6 @@
 0.0.0.0 tpaoyatirimplatformu-pro.pages.dev
 0.0.0.0 tpp.om-stock.com
 0.0.0.0 tpusa.com
-0.0.0.0 track-akpro-100.net
 0.0.0.0 track.anchorfree.com
 0.0.0.0 track.contently.com
 0.0.0.0 track.dws.com
@@ -2124,7 +2097,6 @@
 0.0.0.0 trezor-design-studio-shares.pages.dev
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
-0.0.0.0 tribot.co.uk
 0.0.0.0 triplelift.com
 0.0.0.0 trkweb.clinch.co
 0.0.0.0 trtmyanmar.com
@@ -2137,7 +2109,7 @@
 0.0.0.0 truvantamarnoxisventure.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 tsyndicate.com
-0.0.0.0 tunnel-release.lol
+0.0.0.0 tunnel-enable.sbs
 0.0.0.0 turn.com
 0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tw.epochtimes.com
@@ -2149,7 +2121,6 @@
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
-0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukmister.net
 0.0.0.0 ukraina.ru
@@ -2171,6 +2142,7 @@
 0.0.0.0 unzensuriert.de
 0.0.0.0 upaicdn.xinmei365.com
 0.0.0.0 upchemicals.co.in
+0.0.0.0 update-services.top
 0.0.0.0 update.cg100iii.com
 0.0.0.0 uphold-en.zapier.app
 0.0.0.0 upu.samsungelectronics.com
@@ -2187,7 +2159,6 @@
 0.0.0.0 vaccineimpact.com
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
-0.0.0.0 valerande.online
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
@@ -2215,7 +2186,6 @@
 0.0.0.0 vine-linen.com
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.id-tbdh4kf9.rest
-0.0.0.0 vinted.pl-oferta9482.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 visiontimes.com
