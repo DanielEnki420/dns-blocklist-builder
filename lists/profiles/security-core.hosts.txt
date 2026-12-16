@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-16
-# Domains: 1448
+# Domains: 1473
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -254,6 +254,7 @@
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
 0.0.0.0 4eclient.com
+0.0.0.0 4fonlinesalepl.shop
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
@@ -270,6 +271,7 @@
 0.0.0.0 acms.saleseos.com
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 adcentral.com.mx
+0.0.0.0 addizbusca.store
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 admin.byte.in.ua
 0.0.0.0 adnanrahim.co
@@ -288,23 +290,30 @@
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 aldiuk.ultimateaphid.shop
+0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
+0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
+0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
+0.0.0.0 allegro.pl-oferta729122.sbs
 0.0.0.0 allegro.pl-oferta748294820.shop
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
+0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
+0.0.0.0 allegrolokalne.bih4837h4h93.shop
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
+0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.72362.click
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
@@ -419,6 +428,7 @@
 0.0.0.0 briannacorporation.com
 0.0.0.0 bridge73.com
 0.0.0.0 bridgeroad.maverickpreviews.com
+0.0.0.0 bright-dividenward.co.uk
 0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brinvora.pro
 0.0.0.0 browser-update.org
@@ -636,8 +646,10 @@
 0.0.0.0 files.trade4rex.com
 0.0.0.0 finanzadigitale.pro
 0.0.0.0 finlab3-voluptatem34.com
+0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
+0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 fipoxoo.com
@@ -646,6 +658,7 @@
 0.0.0.0 firo.to
 0.0.0.0 first-security-verden.de
 0.0.0.0 fishydial.paibakskamir.com
+0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio2-ea6.sbs
 0.0.0.0 fisio9-in8.sbs
 0.0.0.0 fisio9-nam14.sbs
@@ -702,6 +715,7 @@
 0.0.0.0 groverudder12.com
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gsports.info
+0.0.0.0 guaitcimer.online
 0.0.0.0 h1aa5m.dooropeneracademy.com
 0.0.0.0 hadescheats.cc
 0.0.0.0 haeum.nfile.net
@@ -761,6 +775,7 @@
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
+0.0.0.0 irresasnor.store
 0.0.0.0 isiore.com.co
 0.0.0.0 isostradio.store
 0.0.0.0 itco.pe
@@ -832,6 +847,7 @@
 0.0.0.0 livinginpurpose.co.za
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
+0.0.0.0 logromandatoro.com
 0.0.0.0 lol.businesstour.net
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
@@ -906,6 +922,7 @@
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
 0.0.0.0 mysura.it
+0.0.0.0 myswissinfo.com
 0.0.0.0 myvcart.com
 0.0.0.0 n.vs108.com
 0.0.0.0 namuvpn.com
@@ -958,12 +975,14 @@
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-23467asdgyui.sbs
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
+0.0.0.0 olx.smar3465.shop
 0.0.0.0 omaegat.com
 0.0.0.0 omnirbx.cc
 0.0.0.0 onfiltre.com.tr
 0.0.0.0 onmobile.co.za
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
+0.0.0.0 orderfinalize.icu
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oringo-client.com
 0.0.0.0 ornavkastlund.net
@@ -1000,6 +1019,7 @@
 0.0.0.0 pi-zamowienie135135.cfd
 0.0.0.0 pictureurl.com
 0.0.0.0 pjsn.hi2.ro
+0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-5v0d-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-payu-paczka.eu.cc
@@ -1253,6 +1273,7 @@
 0.0.0.0 tanscarattorneys.co.tz
 0.0.0.0 tapestryoftruth.com
 0.0.0.0 tapruno.shop
+0.0.0.0 tariralodevaden.sbs
 0.0.0.0 tarnfundvane.online
 0.0.0.0 tartaklegnica.pl
 0.0.0.0 tatto-travel.com
@@ -1295,6 +1316,8 @@
 0.0.0.0 toolshare.com.tr
 0.0.0.0 toosilky.com
 0.0.0.0 top8onlinegame.com
+0.0.0.0 topperformancetc.info
+0.0.0.0 totallybrazenmassage.com
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townlifejournal.live
@@ -1367,6 +1390,7 @@
 0.0.0.0 vine-linen.com
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.id-tbdh4kf9.rest
+0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 vizyonuniversitesi.com.tr
@@ -1422,6 +1446,7 @@
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wyxbf.com
+0.0.0.0 x-com.help
 0.0.0.0 xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 0.0.0.0 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 0.0.0.0 xenon.studio
