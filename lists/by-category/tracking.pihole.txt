@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-15
-# Domains: 553
+# Generated: 2026-12-17
+# Domains: 552
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -83,7 +83,6 @@ ads.ipowerweb.com
 ads.kompass.com
 ads.medienhaus.de
 ads.newgrounds.com
-ads.nj.com
 ads.nordichardware.se
 ads.nzcity.co.nz
 ads.ole.com

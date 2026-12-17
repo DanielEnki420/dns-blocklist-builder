@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-17
-# Domains: 804
+# Domains: 786
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -38,7 +38,6 @@
 ||03nlvk-3xo43-lut5i-lu9-n95ug.pages.dev^
 ||041lx-lixo2.f8wvpb.sbs^
 ||0435363wwe6237.weebly.com^
-||0439230j05.shop^
 ||0465kk.com^
 ||0512yd.com^
 ||0534w.com^
@@ -258,7 +257,6 @@
 ||aiutrassis.cyou^
 ||aktinafm.net^
 ||alabamacu.dev^
-||aldideals.emskor.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
@@ -292,7 +290,6 @@
 ||allegrolokalnie.72362.click^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
-||allegrolokalnie.id812dn23yf327239fbsd.sbs^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
 ||allegrolokalnie.lokalna-ofeta56438769712.shop^
 ||allegrolokalnie.oferta109238129038.cfd^
@@ -307,7 +304,6 @@
 ||annlivesley.wixsite.com^
 ||apartsbook.pl^
 ||app-i0dmmt6d-dpzmrzzkp716.edgeone.dev^
-||appfor88.org^
 ||apps-ledgrr-live.wixstudio.com^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
@@ -343,7 +339,6 @@
 ||bitnera-ai.com^
 ||bittomorena.pro^
 ||blockhcair.github.io^
-||bocageeks.com^
 ||bostonrelocationcenter.com^
 ||bov-signin.web.app^
 ||bradesco.atualize-acesso.click^
@@ -373,7 +368,6 @@
 ||comizcepha.store^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
-||consonanceanddissonance.com^
 ||coralinvertia.net^
 ||corvidventures.net^
 ||courierguyzarr.weebly.com^
@@ -434,8 +428,6 @@
 ||finzy8-ut19.sbs^
 ||fipoxoo.com^
 ||fisio0-quis95.sbs^
-||fisio2-ea6.sbs^
-||fisio9-in8.sbs^
 ||fisio9-nam14.sbs^
 ||formule-retractionprime.com^
 ||forterichvere-fr.com^
@@ -465,12 +457,10 @@
 ||hamiltonuae.com^
 ||haveningry-au.pro^
 ||hregafitep.lovable.app^
-||i4k1z6n.pics^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||id-review-case-10004285.firebaseapp.com^
 ||id2199785904.sbs^
 ||immediate-edge.co^
-||ingegdisgr.online^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
@@ -484,7 +474,6 @@
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jbentr.captionedapp.com^
-||jejalgolabs.site^
 ||jevuwim.ddnss.org^
 ||jmqctu.vn-88aa.net^
 ||johnmatthewalden.com^
@@ -541,7 +530,6 @@
 ||neuralprofit.net^
 ||neustrade.com^
 ||neuvefondvrac.digital^
-||newly2-sequi23.cfd^
 ||newly6-dolore89.cfd^
 ||nexellenergy.com^
 ||nexiabitreich.digital^
@@ -584,7 +572,6 @@
 ||penky.shop^
 ||pensiotrade.com^
 ||perfumeria.vftewfsdfescdsanharen-nl.sbs^
-||perluheumi.store^
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||phaslevel.site^
@@ -592,7 +579,6 @@
 ||photonix-sigma.net^
 ||pi-zamowienie135135.cfd^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
-||pl-5v0d-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
 ||pl-payu-paczka.eu.cc^
 ||playffarena.vercel.app^
@@ -601,7 +587,6 @@
 ||plurisaipl.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
-||portal-gerentepj.online^
 ||portbitsolution.com^
 ||possecircu.store^
 ||postap.qpon^
@@ -663,7 +648,6 @@
 ||simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev^
 ||skellig-capithorn.net^
 ||slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev^
-||smart-ai-pl.com^
 ||smart-futura-ai.live^
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
@@ -738,7 +722,6 @@
 ||truvantamarnoxisventure.com^
 ||tuzkohozamvar.net^
 ||tworzymy.site^
-||u2m8vp.lat^
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^
@@ -763,7 +746,6 @@
 ||vgtwlrlx.shop^
 ||vigierendoire.com^
 ||vinted.etnie-okazje6271392.shop^
-||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pl-ofeta321291.sbs^
 ||virgin-ai.click^

@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-17
-# Domains: 1488
+# Domains: 1487
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -39,7 +39,6 @@
 03nlvk-3xo43-lut5i-lu9-n95ug.pages.dev
 041lx-lixo2.f8wvpb.sbs
 0435363wwe6237.weebly.com
-0439230j05.shop
 0465kk.com
 0512yd.com
 0534w.com
@@ -285,7 +284,6 @@ aktinafm.net
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
-aldideals.emskor.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk-market.cylentris.com
@@ -321,7 +319,6 @@ allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
-allegrolokalnie.id812dn23yf327239fbsd.sbs
 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 allegrolokalnie.lokalna-ofeta56438769712.shop
 allegrolokalnie.oferta109238129038.cfd
@@ -343,10 +340,11 @@ anvil13.com
 apartsbook.pl
 api.wipmania.net
 apk.penpalapp.me
+apka1.mewin.cc
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 app.appzcvb.com
-appfor88.org
 apps-ledgrr-live.wixstudio.com
+apptool63.cc
 aqianniao.com
 ardguisser.com
 areyouready.co.za
@@ -381,7 +379,6 @@ baolongwes.oss-ap-southeast-1.aliyuncs.com
 baritoneclient.net
 baxleri.shop
 bd-digital.store
-bd.0fykj.com
 bd1lnn.top
 beak.in
 beanpulse.shop
@@ -417,7 +414,6 @@ bloombertrading.com
 bmdcompany.com
 bnet-api.playm8ru.win
 bnet.playm8ru.win
-bocageeks.com
 bonboncraft.com
 book.rollingvideogames.com
 bookchins.com
@@ -450,6 +446,8 @@ cachedview.com
 caishouyadoru.com
 calyptra.pro
 cambodiatouristservice.com
+captcha.trip-79.at
+captcha.trip81co.co
 carmine-sandals.shop
 carpuswealth.com
 casapepepuertosherry.es
@@ -501,7 +499,6 @@ comizcepha.store
 compuserviceonline.com.br
 conexionfuturo.com
 conjecturerttozonization.info
-consonanceanddissonance.com
 continentalgroup.net.in
 controliumbt.com
 coolairesgroup.com
@@ -666,8 +663,6 @@ firo.to
 first-security-verden.de
 fishydial.paibakskamir.com
 fisio0-quis95.sbs
-fisio2-ea6.sbs
-fisio9-in8.sbs
 fisio9-nam14.sbs
 fixerrorsnow.com
 flexsportpools.com
@@ -723,6 +718,7 @@ groverudder12.com
 growthpoint.co.tz
 gsports.info
 guaitcimer.online
+gwtunnel.sbs
 h1aa5m.dooropeneracademy.com
 hadescheats.cc
 haeum.nfile.net
@@ -759,7 +755,6 @@ hskstrading.com
 htdentshop.com
 humaneanimalpartner.screenconnect.com
 huzz-client.com
-i4k1z6n.pics
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 icoffeecloud.com
 id-review-case-10004285.firebaseapp.com
@@ -770,7 +765,6 @@ imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 immediate-edge.co
 impectorinternational.com
 imperia243.com
-ingegdisgr.online
 inpolst.2j1ka2d.click
 instagram-five-gamma.vercel.app
 instantcapextech.com
@@ -795,7 +789,6 @@ java-update.org
 jawaratekno.com
 jbentr.captionedapp.com
 jd-forever.com
-jejalgolabs.site
 jenniferloeffler.com
 jessespridecharters.com
 jevuwim.ddnss.org
@@ -945,7 +938,6 @@ neuralprofit.net
 neustrade.com
 neuvefondvrac.digital
 newkey.co.kr
-newly2-sequi23.cfd
 newly6-dolore89.cfd
 nexellenergy.com
 nexiabitreich.digital
@@ -1023,7 +1015,6 @@ penky.shop
 pensiotrade.com
 pentest-pages.six-two.dev
 perfumeria.vftewfsdfescdsanharen-nl.sbs
-perluheumi.store
 personalfinance-guard.live
 personelsecme.com
 pfatrivandrum.org
@@ -1034,7 +1025,6 @@ pi-zamowienie135135.cfd
 pictureurl.com
 pjsn.hi2.ro
 pl-2p6d-pkobiznes-firma.mozesz.net
-pl-5v0d-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
 pl-payu-paczka.eu.cc
 plain-wnam-prod-public.komododecks.com
@@ -1047,7 +1037,6 @@ pointtohealth.com
 poland-corepay4.eu.cc
 polinex.org
 polyaris-beta.com
-portal-gerentepj.online
 portbitsolution.com
 possecircu.store
 post-49.com
@@ -1062,6 +1051,7 @@ procuratio.nu
 profit-edge.com
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 programandojuntos.us.tempcloudsite.com
+programloader.click
 projetodegente.com
 proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
@@ -1134,11 +1124,13 @@ riznacnik-hr.com
 robertrowe.com
 roblox-executor.net
 robotechbsb-dpv6dhakxpnv.edgeone.dev
+robrun.cloud
 robrunexp.pro
 romeopirlanta.com
 rominvestitor.com
 romulti.me
 roriverwoodlane.com
+roshade.app
 roshadedownloader.icu
 rovemarketing-de.com
 royalindiancurryclub.com
@@ -1186,6 +1178,7 @@ sgeseducation.com
 sgivertise.xyz
 sgraturedi.casa
 shaderzone.org
+shiksharatna.com
 shipminttracking.net
 shqdown.ggzuhao.com
 shwe5.com
@@ -1195,7 +1188,6 @@ silvermapleunion.digital
 simoningag.store
 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 site.hfgjjkrewjk.com
-site.jiancai008.com
 sk-comtel.com
 skellig-capithorn.net
 skyblock-addons.com
@@ -1210,7 +1202,6 @@ skyblockrpc.com
 skyhanni.me
 skyhanni.st
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
-smart-ai-pl.com
 smart-futura-ai.live
 smartermail.host
 smartpcfixer.com
@@ -1316,6 +1307,7 @@ tewznvqlka.shop
 texebzplav.shop
 texedlzxrs.help
 texemxxoxs.click
+tfip87.at
 the-news-spy.com
 thegeneralipsscanner.co
 theholidayroads.com
@@ -1323,9 +1315,16 @@ thementordirectory.com
 thrivecapitalbase.com
 tiacreation.club
 tickets-sprawnymarketing.com
+tip83.at
+tip85.at
+tip87.at
+tip89.at
+tip90.at
+tip90.co
 tiptayatirimlar.net
 tm-women.ca
 tmcksa.com
+toolix.me
 toolshare.com.tr
 toosilky.com
 top8onlinegame.com
@@ -1347,6 +1346,7 @@ trek40.com
 treuzinsorplatform.com
 trevlico.cyou
 trezor-design-studio-shares.pages.dev
+trip98.at
 trtmyanmar.com
 truly2-odit29.cfd
 trust-wallet-support.com
@@ -1357,7 +1357,6 @@ tuzkohozamvar.net
 twitch.tj
 tworzymy.site
 twu-hwt.org
-u2m8vp.lat
 udarvenek.com
 ugby1uh.eu.cc
 ugg-eur.com
@@ -1403,7 +1402,6 @@ vigierendoire.com
 vinacomelectric.top
 vine-linen.com
 vinted.etnie-okazje6271392.shop
-vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
 vinted.pl-ofeta321291.sbs
 virgin-ai.click
@@ -1421,6 +1419,7 @@ w5q.eu
 wagabonpolar.base44.app
 walstenmarkets.com
 warsawexpo.smarttechempower.de
+wearsilent.com
 websenorllc.com
 website.mypetapp.co.za
 weco2.oss-me-east-1.aliyuncs.com

@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-17
-# Domains: 2041
+# Domains: 2039
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -39,7 +39,6 @@
 03nlvk-3xo43-lut5i-lu9-n95ug.pages.dev
 041lx-lixo2.f8wvpb.sbs
 0435363wwe6237.weebly.com
-0439230j05.shop
 0465kk.com
 0512yd.com
 0534w.com
@@ -350,7 +349,6 @@ ads.ipowerweb.com
 ads.kompass.com
 ads.medienhaus.de
 ads.newgrounds.com
-ads.nj.com
 ads.nordichardware.se
 ads.nzcity.co.nz
 ads.ole.com
@@ -415,7 +413,6 @@ aktinafm.net
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
-aldideals.emskor.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk-market.cylentris.com
@@ -451,7 +448,6 @@ allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
-allegrolokalnie.id812dn23yf327239fbsd.sbs
 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 allegrolokalnie.lokalna-ofeta56438769712.shop
 allegrolokalnie.oferta109238129038.cfd
@@ -480,14 +476,15 @@ apartsbook.pl
 api.affiliations.site
 api.wipmania.net
 apk.penpalapp.me
+apka1.mewin.cc
 app-analytics-v2.snapchat.com
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 app.appzcvb.com
-appfor88.org
 applovin.com
 appnexus.com
 apps-ledgrr-live.wixstudio.com
 appsflyer.com
+apptool63.cc
 apsalar.com
 aptabase.com
 aqianniao.com
@@ -539,7 +536,6 @@ baolongwes.oss-ap-southeast-1.aliyuncs.com
 baritoneclient.net
 baxleri.shop
 bd-digital.store
-bd.0fykj.com
 bd1lnn.top
 bdv.bidvertiser.com
 beak.in
@@ -594,7 +590,6 @@ blushingbeast.com
 bmdcompany.com
 bnet-api.playm8ru.win
 bnet.playm8ru.win
-bocageeks.com
 bonboncraft.com
 book.rollingvideogames.com
 bookchins.com
@@ -634,6 +629,8 @@ cachedview.com
 caishouyadoru.com
 calyptra.pro
 cambodiatouristservice.com
+captcha.trip-79.at
+captcha.trip81co.co
 carmine-sandals.shop
 carpuswealth.com
 carvecakes.com
@@ -709,7 +706,6 @@ compuserviceonline.com.br
 conexionfuturo.com
 confiant-integrations.net
 conjecturerttozonization.info
-consonanceanddissonance.com
 contextweb.com
 continentalgroup.net.in
 controliumbt.com
@@ -924,8 +920,6 @@ firo.to
 first-security-verden.de
 fishydial.paibakskamir.com
 fisio0-quis95.sbs
-fisio2-ea6.sbs
-fisio9-in8.sbs
 fisio9-nam14.sbs
 fixerrorsnow.com
 fleshlightcash.com
@@ -1003,6 +997,7 @@ groverudder12.com
 growthpoint.co.tz
 gsports.info
 guaitcimer.online
+gwtunnel.sbs
 h1aa5m.dooropeneracademy.com
 hadescheats.cc
 haeum.nfile.net
@@ -1053,7 +1048,6 @@ humaneanimalpartner.screenconnect.com
 huzz-client.com
 hyperbanner.net
 hypertracker.com
-i4k1z6n.pics
 iad.anm.co.uk
 iadnet.com
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
@@ -1070,7 +1064,6 @@ impectorinternational.com
 imperia243.com
 indexexchange.com
 infolinks.com
-ingegdisgr.online
 inmobi.com
 inner-active.com
 inpolst.2j1ka2d.click
@@ -1106,7 +1099,6 @@ java-update.org
 jawaratekno.com
 jbentr.captionedapp.com
 jd-forever.com
-jejalgolabs.site
 jenniferloeffler.com
 jessespridecharters.com
 jevuwim.ddnss.org
@@ -1321,7 +1313,6 @@ neuralprofit.net
 neustrade.com
 neuvefondvrac.digital
 newkey.co.kr
-newly2-sequi23.cfd
 newly6-dolore89.cfd
 newnet.qsrch.com
 nexellenergy.com
@@ -1424,7 +1415,6 @@ percentmobile.com
 perfectaudience.com
 perfiliate.com
 perfumeria.vftewfsdfescdsanharen-nl.sbs
-perluheumi.store
 personalfinance-guard.live
 personelsecme.com
 pfatrivandrum.org
@@ -1437,7 +1427,6 @@ pipedream.wistia.com
 pippio.com
 pjsn.hi2.ro
 pl-2p6d-pkobiznes-firma.mozesz.net
-pl-5v0d-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
 pl-payu-paczka.eu.cc
 plain-wnam-prod-public.komododecks.com
@@ -1454,7 +1443,6 @@ polinex.org
 polyaris-beta.com
 popupnation.com
 popuptraffic.com
-portal-gerentepj.online
 portbitsolution.com
 possecircu.store
 post-49.com
@@ -1475,6 +1463,7 @@ profit-edge.com
 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 programandojuntos.us.tempcloudsite.com
 programattik.com
+programloader.click
 projetodegente.com
 proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
@@ -1567,6 +1556,7 @@ robertrowe.com
 roblox-executor.net
 robotechbsb-dpv6dhakxpnv.edgeone.dev
 robotrefinery.com
+robrun.cloud
 robrunexp.pro
 rockstarwriter.com
 roguephilosopher.com
@@ -1574,6 +1564,7 @@ romeopirlanta.com
 rominvestitor.com
 romulti.me
 roriverwoodlane.com
+roshade.app
 roshadedownloader.icu
 rovemarketing-de.com
 royalindiancurryclub.com
@@ -1638,6 +1629,7 @@ sgivertise.xyz
 sgraturedi.casa
 shaderzone.org
 sharethrough.com
+shiksharatna.com
 shipminttracking.net
 shqdown.ggzuhao.com
 shrillspoon.com
@@ -1648,7 +1640,6 @@ silvermapleunion.digital
 simoningag.store
 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 site.hfgjjkrewjk.com
-site.jiancai008.com
 sizmek.com
 sk-comtel.com
 skellig-capithorn.net
@@ -1664,7 +1655,6 @@ skyblockrpc.com
 skyhanni.me
 skyhanni.st
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
-smart-ai-pl.com
 smart-data-systems.com
 smart-futura-ai.live
 smartadserver.com
@@ -1809,6 +1799,7 @@ tewznvqlka.shop
 texebzplav.shop
 texedlzxrs.help
 texemxxoxs.click
+tfip87.at
 the-news-spy.com
 theadex.com
 thebicyclehut.com
@@ -1821,9 +1812,16 @@ thewavebeats.com
 thrivecapitalbase.com
 tiacreation.club
 tickets-sprawnymarketing.com
+tip83.at
+tip85.at
+tip87.at
+tip89.at
+tip90.at
+tip90.co
 tiptayatirimlar.net
 tm-women.ca
 tmcksa.com
+toolix.me
 toolshare.com.tr
 toosilky.com
 top.mail.ru
@@ -1862,6 +1860,7 @@ trevlico.cyou
 trezor-design-studio-shares.pages.dev
 trialfire.com
 tribalfusion.com
+trip98.at
 triplelift.com
 trkweb.clinch.co
 trtmyanmar.com
@@ -1878,7 +1877,6 @@ tuzkohozamvar.net
 twitch.tj
 tworzymy.site
 twu-hwt.org
-u2m8vp.lat
 udarvenek.com
 ugby1uh.eu.cc
 ugg-eur.com
@@ -1932,7 +1930,6 @@ vigierendoire.com
 vinacomelectric.top
 vine-linen.com
 vinted.etnie-okazje6271392.shop
-vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
 vinted.pl-ofeta321291.sbs
 virgin-ai.click
@@ -1953,6 +1950,7 @@ w5q.eu
 wagabonpolar.base44.app
 walstenmarkets.com
 warsawexpo.smarttechempower.de
+wearsilent.com
 webcounter.cz
 webcounter.goweb.de
 websenorllc.com

@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-17
-; Domains: 804
+; Domains: 786
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797486902 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797497688 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -72,8 +72,6 @@ $TTL 3600
 *.041lx-lixo2.f8wvpb.sbs CNAME .
 0435363wwe6237.weebly.com CNAME .
 *.0435363wwe6237.weebly.com CNAME .
-0439230j05.shop CNAME .
-*.0439230j05.shop CNAME .
 0465kk.com CNAME .
 *.0465kk.com CNAME .
 0512yd.com CNAME .
@@ -512,8 +510,6 @@ aktinafm.net CNAME .
 *.aktinafm.net CNAME .
 alabamacu.dev CNAME .
 *.alabamacu.dev CNAME .
-aldideals.emskor.shop CNAME .
-*.aldideals.emskor.shop CNAME .
 aldieu.celvionselect.shop CNAME .
 *.aldieu.celvionselect.shop CNAME .
 aldieu.primemoon.shop CNAME .
@@ -580,8 +576,6 @@ allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
 *.allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
 allegrolokalnie.id-jkf8fgh3ib.rest CNAME .
 *.allegrolokalnie.id-jkf8fgh3ib.rest CNAME .
-allegrolokalnie.id812dn23yf327239fbsd.sbs CNAME .
-*.allegrolokalnie.id812dn23yf327239fbsd.sbs CNAME .
 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop CNAME .
 *.allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop CNAME .
 allegrolokalnie.lokalna-ofeta56438769712.shop CNAME .
@@ -610,8 +604,6 @@ apartsbook.pl CNAME .
 *.apartsbook.pl CNAME .
 app-i0dmmt6d-dpzmrzzkp716.edgeone.dev CNAME .
 *.app-i0dmmt6d-dpzmrzzkp716.edgeone.dev CNAME .
-appfor88.org CNAME .
-*.appfor88.org CNAME .
 apps-ledgrr-live.wixstudio.com CNAME .
 *.apps-ledgrr-live.wixstudio.com CNAME .
 arvobrief.com CNAME .
@@ -682,8 +674,6 @@ bittomorena.pro CNAME .
 *.bittomorena.pro CNAME .
 blockhcair.github.io CNAME .
 *.blockhcair.github.io CNAME .
-bocageeks.com CNAME .
-*.bocageeks.com CNAME .
 bostonrelocationcenter.com CNAME .
 *.bostonrelocationcenter.com CNAME .
 bov-signin.web.app CNAME .
@@ -742,8 +732,6 @@ conexionfuturo.com CNAME .
 *.conexionfuturo.com CNAME .
 conjecturerttozonization.info CNAME .
 *.conjecturerttozonization.info CNAME .
-consonanceanddissonance.com CNAME .
-*.consonanceanddissonance.com CNAME .
 coralinvertia.net CNAME .
 *.coralinvertia.net CNAME .
 corvidventures.net CNAME .
@@ -864,10 +852,6 @@ fipoxoo.com CNAME .
 *.fipoxoo.com CNAME .
 fisio0-quis95.sbs CNAME .
 *.fisio0-quis95.sbs CNAME .
-fisio2-ea6.sbs CNAME .
-*.fisio2-ea6.sbs CNAME .
-fisio9-in8.sbs CNAME .
-*.fisio9-in8.sbs CNAME .
 fisio9-nam14.sbs CNAME .
 *.fisio9-nam14.sbs CNAME .
 formule-retractionprime.com CNAME .
@@ -926,8 +910,6 @@ haveningry-au.pro CNAME .
 *.haveningry-au.pro CNAME .
 hregafitep.lovable.app CNAME .
 *.hregafitep.lovable.app CNAME .
-i4k1z6n.pics CNAME .
-*.i4k1z6n.pics CNAME .
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app CNAME .
 *.ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app CNAME .
 id-review-case-10004285.firebaseapp.com CNAME .
@@ -936,8 +918,6 @@ id2199785904.sbs CNAME .
 *.id2199785904.sbs CNAME .
 immediate-edge.co CNAME .
 *.immediate-edge.co CNAME .
-ingegdisgr.online CNAME .
-*.ingegdisgr.online CNAME .
 inpolst.2j1ka2d.click CNAME .
 *.inpolst.2j1ka2d.click CNAME .
 instagram-five-gamma.vercel.app CNAME .
@@ -964,8 +944,6 @@ jarmeli.shop CNAME .
 *.jarmeli.shop CNAME .
 jbentr.captionedapp.com CNAME .
 *.jbentr.captionedapp.com CNAME .
-jejalgolabs.site CNAME .
-*.jejalgolabs.site CNAME .
 jevuwim.ddnss.org CNAME .
 *.jevuwim.ddnss.org CNAME .
 jmqctu.vn-88aa.net CNAME .
@@ -1078,8 +1056,6 @@ neustrade.com CNAME .
 *.neustrade.com CNAME .
 neuvefondvrac.digital CNAME .
 *.neuvefondvrac.digital CNAME .
-newly2-sequi23.cfd CNAME .
-*.newly2-sequi23.cfd CNAME .
 newly6-dolore89.cfd CNAME .
 *.newly6-dolore89.cfd CNAME .
 nexellenergy.com CNAME .
@@ -1164,8 +1140,6 @@ pensiotrade.com CNAME .
 *.pensiotrade.com CNAME .
 perfumeria.vftewfsdfescdsanharen-nl.sbs CNAME .
 *.perfumeria.vftewfsdfescdsanharen-nl.sbs CNAME .
-perluheumi.store CNAME .
-*.perluheumi.store CNAME .
 personalfinance-guard.live CNAME .
 *.personalfinance-guard.live CNAME .
 personelsecme.com CNAME .
@@ -1180,8 +1154,6 @@ pi-zamowienie135135.cfd CNAME .
 *.pi-zamowienie135135.cfd CNAME .
 pl-2p6d-pkobiznes-firma.mozesz.net CNAME .
 *.pl-2p6d-pkobiznes-firma.mozesz.net CNAME .
-pl-5v0d-pkobiznes.bankowosc-elektroniczna.net CNAME .
-*.pl-5v0d-pkobiznes.bankowosc-elektroniczna.net CNAME .
 pl-glurvextopinai.net CNAME .
 *.pl-glurvextopinai.net CNAME .
 pl-payu-paczka.eu.cc CNAME .
@@ -1198,8 +1170,6 @@ podslyszanezparapetuobokpiekarninowej.pro CNAME .
 *.podslyszanezparapetuobokpiekarninowej.pro CNAME .
 poland-corepay4.eu.cc CNAME .
 *.poland-corepay4.eu.cc CNAME .
-portal-gerentepj.online CNAME .
-*.portal-gerentepj.online CNAME .
 portbitsolution.com CNAME .
 *.portbitsolution.com CNAME .
 possecircu.store CNAME .
@@ -1322,8 +1292,6 @@ skellig-capithorn.net CNAME .
 *.skellig-capithorn.net CNAME .
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev CNAME .
 *.slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev CNAME .
-smart-ai-pl.com CNAME .
-*.smart-ai-pl.com CNAME .
 smart-futura-ai.live CNAME .
 *.smart-futura-ai.live CNAME .
 smilingdead.com CNAME .
@@ -1472,8 +1440,6 @@ tuzkohozamvar.net CNAME .
 *.tuzkohozamvar.net CNAME .
 tworzymy.site CNAME .
 *.tworzymy.site CNAME .
-u2m8vp.lat CNAME .
-*.u2m8vp.lat CNAME .
 udarvenek.com CNAME .
 *.udarvenek.com CNAME .
 ugby1uh.eu.cc CNAME .
@@ -1522,8 +1488,6 @@ vigierendoire.com CNAME .
 *.vigierendoire.com CNAME .
 vinted.etnie-okazje6271392.shop CNAME .
 *.vinted.etnie-okazje6271392.shop CNAME .
-vinted.id-tbdh4kf9.rest CNAME .
-*.vinted.id-tbdh4kf9.rest CNAME .
 vinted.innofertanumer212432342.sbs CNAME .
 *.vinted.innofertanumer212432342.sbs CNAME .
 vinted.pl-ofeta321291.sbs CNAME .
