@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-17
-# Domains: 1487
+# Domains: 1512
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -301,6 +301,7 @@
 ||allegro.309238h75.shop^
 ||allegro.85818521.click^
 ||allegro.irqkategoria32342341.sbs^
+||allegro.lokalna-ofeta21382173940112221.sbs^
 ||allegro.oferta8597.click^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-garminfenix9165361571.sbs^
@@ -326,6 +327,7 @@
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-830293242.shop^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
+||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl01.rest^
 ||allendostmen.com^
 ||allmediasuppliesinc.com^
@@ -333,6 +335,7 @@
 ||alternativas.ru^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
+||anglesmachine.coldcodesoftware.com^
 ||annlivesley.wixsite.com^
 ||antibotchecker.pro^
 ||anubisclient.net^
@@ -380,6 +383,7 @@
 ||baxleri.shop^
 ||bd-digital.store^
 ||bd1lnn.top^
+||be7bnq.cfd^
 ||beak.in^
 ||beanpulse.shop^
 ||becudgelledooecholalic.info^
@@ -389,6 +393,7 @@
 ||benshamcentre.co.uk^
 ||beoauto.alexion.rs^
 ||best.obs.cn-sz1.ctyun.cn^
+||bestoffers.it.com^
 ||bigs.bikershop.biz^
 ||binanceanzhuobanbenxiazai.com.cn^
 ||bisdank.cyou^
@@ -417,6 +422,7 @@
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
 ||bookchins.com^
+||booking.prearrival-guest-reg.com^
 ||boost-19.com^
 ||boowellness.screenconnect.com^
 ||boramar.es^
@@ -588,6 +594,7 @@
 ||drgenov.com^
 ||driverupdate.net^
 ||drpbxlgn92q.alert-notifications.app^
+||drshare.online^
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
 ||duelvalenza.it^
@@ -622,6 +629,7 @@
 ||euywhq.mkaffiliateinc.com^
 ||everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev^
 ||everydayvista.com^
+||evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev^
 ||ew-uniswap.vercel.app^
 ||exazmcs.com^
 ||exchange-pairs.live^
@@ -670,6 +678,7 @@
 ||fluxtrion.info^
 ||flyingmutts.com^
 ||fmrio.com^
+||fonq-nl.top^
 ||forge-copper.com^
 ||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
@@ -783,6 +792,7 @@
 ||isostradio.store^
 ||itco.pe^
 ||itssprout.com^
+||ivanhoemines-engine.com^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||java-update.org^
@@ -798,6 +808,7 @@
 ||jozefinskiatelje.si^
 ||jufrali.shop^
 ||jumalputty.com^
+||jysk.outlook-mediagalaxy.shop^
 ||kailywoodl.casa^
 ||kalvexi.shop^
 ||kavacanada.ca^
@@ -846,6 +857,7 @@
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||livinginpurpose.co.za^
+||lnp05tpo15ka-yavi8.nc9pel.sbs^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
 ||logromandatoro.com^
@@ -973,9 +985,11 @@
 ||olx-82725800.gp47.com^
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
+||olx.payprzelew-core1.fun^
 ||olx.pi-577125.lat^
 ||olx.pi-off858158512.lat^
 ||olx.pl-23467asdgyui.sbs^
+||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||olx.pl522we712.cyou^
 ||olx.ps-transport603.top^
@@ -1026,6 +1040,7 @@
 ||pjsn.hi2.ro^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-glurvextopinai.net^
+||pl-oferta9182837428923712673281.lat^
 ||pl-payu-paczka.eu.cc^
 ||plain-wnam-prod-public.komododecks.com^
 ||playffarena.vercel.app^
@@ -1037,6 +1052,7 @@
 ||poland-corepay4.eu.cc^
 ||polinex.org^
 ||polyaris-beta.com^
+||portal-gerentepj.online^
 ||portbitsolution.com^
 ||possecircu.store^
 ||post-49.com^
@@ -1076,6 +1092,7 @@
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
 ||quantezorio.live^
+||quantgptv5-click.pages.dev^
 ||quantum-ai.app^
 ||quantum-capital.live^
 ||quantum-rise.pro^
@@ -1109,6 +1126,7 @@
 ||reimage.com^
 ||remote.apcsolutions.tech^
 ||render-96.com^
+||rentixai-updates.org^
 ||reportnowdump.info^
 ||res.stackra.io^
 ||reserve-night-here.com^
@@ -1117,6 +1135,7 @@
 ||reutilizemais.co.mz^
 ||rheddh.com^
 ||riderspin.com^
+||ridgevaultex.space^
 ||ringrchitc.store^
 ||riparano.com^
 ||ritualsonline.shop^
@@ -1166,6 +1185,7 @@
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
 ||semencepourlavie.org^
+||senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev^
 ||seputartuban.com^
 ||serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev^
 ||sermazade-app.shop^
@@ -1349,6 +1369,7 @@
 ||trip98.at^
 ||trtmyanmar.com^
 ||truly2-odit29.cfd^
+||truly3-quos16.cfd^
 ||trust-wallet-support.com^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
@@ -1401,7 +1422,9 @@
 ||vigierendoire.com^
 ||vinacomelectric.top^
 ||vine-linen.com^
+||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
+||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pl-ofeta321291.sbs^
 ||virgin-ai.click^
@@ -1456,12 +1479,14 @@
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
 ||www.ly-facebook.blogspot.com^
+||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.stussy-polska.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wyxbf.com^
 ||x-com.help^
+||x4v9nb.lat^
 ||xavqeni-mpt-zelmuro-k6x7pe88.pages.dev^
 ||xelzunmorquanthium-bravplavendral-qeldrix.pages.dev^
 ||xenon.studio^
