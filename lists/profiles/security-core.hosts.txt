@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-16
-# Domains: 1473
+# Generated: 2026-12-17
+# Domains: 1488
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -109,7 +109,6 @@
 0.0.0.0 104-237-130-180.cprapid.com
 0.0.0.0 104-237-141-143.cprapid.com
 0.0.0.0 105419.cc
-0.0.0.0 109tyesy.vercel.app
 0.0.0.0 10killawm-awm.digital
 0.0.0.0 10killawmawm.live
 0.0.0.0 10ne1.square.site
@@ -279,6 +278,7 @@
 0.0.0.0 aetherius.live
 0.0.0.0 aftelecom.com.br
 0.0.0.0 ahoystack.com
+0.0.0.0 ai-bot-iplex.com
 0.0.0.0 aidlifempowerment.com
 0.0.0.0 aiutrassis.cyou
 0.0.0.0 aktinafm.net
@@ -294,6 +294,7 @@
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
+0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
 0.0.0.0 allegro.1200h8h.click
@@ -301,13 +302,16 @@
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.85818521.click
+0.0.0.0 allegro.irqkategoria32342341.sbs
 0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pl-4337382.sbs
+0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
 0.0.0.0 allegro.pl-oferta729122.sbs
 0.0.0.0 allegro.pl-oferta748294820.shop
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
+0.0.0.0 allegro.rezerwacja281049.pl
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
@@ -354,6 +358,7 @@
 0.0.0.0 astenterprises.com.pk
 0.0.0.0 astmata.info
 0.0.0.0 atasapka.com.tr
+0.0.0.0 atendimentosenioraqui.online
 0.0.0.0 atomicplanets.cc
 0.0.0.0 attach.66rpg.com
 0.0.0.0 auctisfin.com
@@ -377,6 +382,7 @@
 0.0.0.0 baxleri.shop
 0.0.0.0 bd-digital.store
 0.0.0.0 bd.0fykj.com
+0.0.0.0 bd1lnn.top
 0.0.0.0 beak.in
 0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
@@ -521,6 +527,7 @@
 0.0.0.0 d.kpzip.com
 0.0.0.0 d.wanyouxi7.com
 0.0.0.0 d3cciiowg5l3jx.cloudfront.net
+0.0.0.0 daggiricre.cyou
 0.0.0.0 damiancollier.com
 0.0.0.0 dashijie2026.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 data.yhydl.com
@@ -544,6 +551,7 @@
 0.0.0.0 disk.accord1key.cn
 0.0.0.0 displsfrom.casa
 0.0.0.0 distrdisch.store
+0.0.0.0 dk790weq183txz.cyou
 0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.2345.com
 0.0.0.0 dl.dzqzd.com
@@ -562,7 +570,6 @@
 0.0.0.0 donutsmpclient.net
 0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
-0.0.0.0 dorkelo-mavzuko-rulvani-dpr.pages.dev
 0.0.0.0 down.fwqlt.com
 0.0.0.0 down.pcclear.com
 0.0.0.0 down.qqfarmer.com.cn
@@ -598,10 +605,10 @@
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
+0.0.0.0 ehrhfgbed.sbs
 0.0.0.0 eidoss.mx
 0.0.0.0 electri.billregulator.com
 0.0.0.0 elegant-frock.shop
-0.0.0.0 elenatopal.com
 0.0.0.0 elisans.novayonetim.com
 0.0.0.0 eliteqai.org
 0.0.0.0 eloreance.net
@@ -618,7 +625,6 @@
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev
 0.0.0.0 everydayvista.com
-0.0.0.0 evittghign.cyou
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exazmcs.com
 0.0.0.0 exchange-pairs.live
@@ -628,6 +634,7 @@
 0.0.0.0 f24-zfcloud.zdn.vn
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 f8.binance-web.com
+0.0.0.0 faamwinstiek.net
 0.0.0.0 fable-shine.com
 0.0.0.0 fakers.co.jp
 0.0.0.0 falsetry.com
@@ -730,6 +737,7 @@
 0.0.0.0 happynewyearhehe.com
 0.0.0.0 hasalltalent.com
 0.0.0.0 haven-post.com
+0.0.0.0 haveningry-au.pro
 0.0.0.0 havenleaf3.com
 0.0.0.0 hewadexchange.com
 0.0.0.0 hhautoinvestment.co.tz
@@ -755,6 +763,7 @@
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 icoffeecloud.com
 0.0.0.0 id-review-case-10004285.firebaseapp.com
+0.0.0.0 id2199785904.sbs
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
@@ -823,7 +832,6 @@
 0.0.0.0 kuphela.com.mx
 0.0.0.0 kurocat.net
 0.0.0.0 kuvrothelx-ai.live
-0.0.0.0 kyramelindaphotography.com
 0.0.0.0 kzcixk.com
 0.0.0.0 lahoreshoes.com
 0.0.0.0 lake-90.com
@@ -852,7 +860,6 @@
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 ltzxsfr.bond
-0.0.0.0 ludorija.com
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
 0.0.0.0 lumen-ivory.com
@@ -863,6 +870,7 @@
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
 0.0.0.0 m5trce.mkaffiliateinc.com
+0.0.0.0 m6qx5pt.skin
 0.0.0.0 maccy.at
 0.0.0.0 mackeeper.com
 0.0.0.0 mahlazkikadyalo.blogspot.com
@@ -876,7 +884,6 @@
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 mandarin.net.au
 0.0.0.0 maple30.com
-0.0.0.0 markelt2276.online
 0.0.0.0 mavdari-zermuko-kavzelo.pages.dev
 0.0.0.0 mccl.com.vn
 0.0.0.0 meadow-facet.com
@@ -906,6 +913,7 @@
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moganstvo-rastic.live
 0.0.0.0 mogimall.com
+0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 moniquejhingon.com
 0.0.0.0 motufondura.pro
 0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
@@ -973,8 +981,12 @@
 0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
+0.0.0.0 olx.pi-577125.lat
+0.0.0.0 olx.pi-off858158512.lat
 0.0.0.0 olx.pl-23467asdgyui.sbs
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
+0.0.0.0 olx.pl522we712.cyou
+0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.smar3465.shop
 0.0.0.0 omaegat.com
 0.0.0.0 omnirbx.cc
@@ -1015,6 +1027,8 @@
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
 0.0.0.0 pfatrivandrum.org
+0.0.0.0 phaslevel.site
+0.0.0.0 photehtoguys.vu
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pi-zamowienie135135.cfd
 0.0.0.0 pictureurl.com
@@ -1264,6 +1278,7 @@
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
+0.0.0.0 switchhubapp.click
 0.0.0.0 switchhubapp.net
 0.0.0.0 syncpopcorn.com
 0.0.0.0 synergyconsulting.us
@@ -1300,13 +1315,11 @@
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
 0.0.0.0 texedlzxrs.help
-0.0.0.0 texefplnrh.help
 0.0.0.0 texemxxoxs.click
 0.0.0.0 the-news-spy.com
 0.0.0.0 thegeneralipsscanner.co
 0.0.0.0 theholidayroads.com
 0.0.0.0 thementordirectory.com
-0.0.0.0 therushfund.com
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tiacreation.club
 0.0.0.0 tickets-sprawnymarketing.com
@@ -1380,6 +1393,7 @@
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
 0.0.0.0 vergabe-zentral.de
+0.0.0.0 verif.notiificationrep.com
 0.0.0.0 veritasorb.digital
 0.0.0.0 veroflux.site
 0.0.0.0 veryboys.com
@@ -1391,6 +1405,7 @@
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.id-tbdh4kf9.rest
 0.0.0.0 vinted.innofertanumer212432342.sbs
+0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 vizyonuniversitesi.com.tr
@@ -1436,6 +1451,7 @@
 0.0.0.0 wtsvzt.click
 0.0.0.0 wurstclient.org
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
+0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.ershoujian.com
 0.0.0.0 www.hauteelegasnce.shop
@@ -1473,7 +1489,6 @@
 0.0.0.0 zagpz.icu
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zamilgroups.com
-0.0.0.0 zavkelo-mavdari-rulzumo.pages.dev
 0.0.0.0 zenquri.pro
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhigao5191.com

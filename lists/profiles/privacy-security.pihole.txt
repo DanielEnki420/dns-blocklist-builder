@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-16
-# Domains: 2026
+# Generated: 2026-12-17
+# Domains: 2041
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -109,7 +109,6 @@
 104-237-130-180.cprapid.com
 104-237-141-143.cprapid.com
 105419.cc
-109tyesy.vercel.app
 10killawm-awm.digital
 10killawmawm.live
 10ne1.square.site
@@ -408,6 +407,7 @@ affiliates.thrixxx.com
 aftelecom.com.br
 agt.p.360.cn
 ahoystack.com
+ai-bot-iplex.com
 aidlifempowerment.com
 airpush.com
 aiutrassis.cyou
@@ -424,6 +424,7 @@ alebilet.com-numerbiletu9328131231.sbs
 alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
 alebilet.pl82629.cyou
+alebilet.pl91zx726nu.cyou
 alineeleuterio.com.br
 allegro-interbank-facebookddhl.ph
 allegro.1200h8h.click
@@ -431,13 +432,16 @@ allegro.120102g4o.beer
 allegro.252352352hh.click
 allegro.309238h75.shop
 allegro.85818521.click
+allegro.irqkategoria32342341.sbs
 allegro.oferta8597.click
 allegro.pl-4337382.sbs
+allegro.pl-garminfenix9165361571.sbs
 allegro.pl-oferta-lokalna54351364.live
 allegro.pl-oferta729122.sbs
 allegro.pl-oferta748294820.shop
 allegro.pl-ogloszezenie12489187.shop
 allegro.prywatne8329.lol
+allegro.rezerwacja281049.pl
 allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
@@ -499,6 +503,7 @@ astenterprises.com.pk
 astmata.info
 aswpsdkus.com
 atasapka.com.tr
+atendimentosenioraqui.online
 athena-ads.wikia.com
 atomicplanets.cc
 attach.66rpg.com
@@ -535,6 +540,7 @@ baritoneclient.net
 baxleri.shop
 bd-digital.store
 bd.0fykj.com
+bd1lnn.top
 bdv.bidvertiser.com
 beak.in
 beanpulse.shop
@@ -746,6 +752,7 @@ d.14yaa.com
 d.kpzip.com
 d.wanyouxi7.com
 d3cciiowg5l3jx.cloudfront.net
+daggiricre.cyou
 damiancollier.com
 dapper.net
 dashijie2026.oss-ap-southeast-7.aliyuncs.com
@@ -775,6 +782,7 @@ displsfrom.casa
 distillery.wistia.com
 distilltable.com
 distrdisch.store
+dk790weq183txz.cyou
 dl.1003b.56a.com
 dl.2345.com
 dl.dzqzd.com
@@ -794,7 +802,6 @@ donutclient.de
 donutsmpclient.net
 doralumind.shop
 doriomavuel.info
-dorkelo-mavzuko-rulvani-dpr.pages.dev
 doubleclick.com
 doubleclick.net
 doubleverify.com
@@ -837,10 +844,10 @@ eclicks.deliveroo.com
 ecvk5p.odcinek86.forum
 edge-official.com
 edgearbit-romania.com
+ehrhfgbed.sbs
 eidoss.mx
 electri.billregulator.com
 elegant-frock.shop
-elenatopal.com
 elisans.novayonetim.com
 eliteqai.org
 eloreance.net
@@ -867,7 +874,6 @@ evencoating.com
 everesttech.net
 everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev
 everydayvista.com
-evittghign.cyou
 ew-uniswap.vercel.app
 exazmcs.com
 exchange-it.com
@@ -882,6 +888,7 @@ ezula.com
 f24-zfcloud.zdn.vn
 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 f8.binance-web.com
+faamwinstiek.net
 fable-shine.com
 fabric.io
 fakers.co.jp
@@ -1011,6 +1018,7 @@ hanasrmt.ca
 happynewyearhehe.com
 hasalltalent.com
 haven-post.com
+haveningry-au.pro
 havenleaf3.com
 hellobar.com
 hewadexchange.com
@@ -1051,6 +1059,7 @@ iadnet.com
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 icoffeecloud.com
 id-review-case-10004285.firebaseapp.com
+id2199785904.sbs
 idealadvertising.net
 idevaffiliate.com
 ihmmkvkaiwnilneauhfn.supabase.co
@@ -1145,7 +1154,6 @@ kuldra.shop
 kuphela.com.mx
 kurocat.net
 kuvrothelx-ai.live
-kyramelindaphotography.com
 kzcixk.com
 lahoreshoes.com
 lake-90.com
@@ -1191,7 +1199,6 @@ lotame.com
 ltzxsfr.bond
 lucidmedia.com
 luckyorange.com
-ludorija.com
 luizmatoso.com.br
 lumacrea.com
 lumen-ivory.com
@@ -1202,6 +1209,7 @@ lymmfyjd.com
 m.jkoa.co.kr
 m.meta-dm.com
 m5trce.mkaffiliateinc.com
+m6qx5pt.skin
 maccy.at
 mackeeper.com
 madinad.com
@@ -1219,7 +1227,6 @@ mamabearcoffee.com
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 mandarin.net.au
 maple30.com
-markelt2276.online
 marketing.nyi.net
 marketingsolutions.yahoo.com
 mathtag.com
@@ -1272,6 +1279,7 @@ mobileanalytics.us-east-1.amazonaws.com
 mof-gov.web.app
 moganstvo-rastic.live
 mogimall.com
+moja-paczka.fieoia.icu
 monetizer101.com
 moniquejhingon.com
 monkeyapes.com
@@ -1355,8 +1363,12 @@ old.umcl.us
 olx-82725800.gp47.com
 olx.ofep23891.shop
 olx.pay-u495328.cc
+olx.pi-577125.lat
+olx.pi-off858158512.lat
 olx.pl-23467asdgyui.sbs
 olx.pl-oqloszenie3843577879234523764.com
+olx.pl522we712.cyou
+olx.ps-transport603.top
 olx.smar3465.shop
 omaegat.com
 omnirbx.cc
@@ -1416,6 +1428,8 @@ perluheumi.store
 personalfinance-guard.live
 personelsecme.com
 pfatrivandrum.org
+phaslevel.site
+photehtoguys.vu
 photonix-sigma.net
 pi-zamowienie135135.cfd
 pictureurl.com
@@ -1748,6 +1762,7 @@ svirtual.sanviatorperu.edu.pe
 swapavoirance-fr.live
 swiftfusion.tech
 swiftonyx16.com
+switchhubapp.click
 switchhubapp.net
 syncpopcorn.com
 synergyconsulting.us
@@ -1793,7 +1808,6 @@ test.peperoncinochepassione.it
 tewznvqlka.shop
 texebzplav.shop
 texedlzxrs.help
-texefplnrh.help
 texemxxoxs.click
 the-news-spy.com
 theadex.com
@@ -1803,7 +1817,6 @@ theholidayroads.com
 thementordirectory.com
 themoneytizer.com
 therapistla.com
-therushfund.com
 thewavebeats.com
 thrivecapitalbase.com
 tiacreation.club
@@ -1906,6 +1919,7 @@ velalucratura.org
 veldluxaris.live
 vergabe-zentral.de
 vericlick.com
+verif.notiificationrep.com
 veritasorb.digital
 veroflux.site
 verticalmass.com
@@ -1920,6 +1934,7 @@ vine-linen.com
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
+vinted.pl-ofeta321291.sbs
 virgin-ai.click
 visam.info
 vivads.net
@@ -1975,6 +1990,7 @@ wtsvzt.click
 wurstclient.org
 www-banner.chat.ru
 www-connect-secure-wellcfargo.sekolahkejarpaket.com
+www.bosepolska.pl
 www.brt-nau.eu.cc
 www.ershoujian.com
 www.hauteelegasnce.shop
@@ -2024,7 +2040,6 @@ zagran423.eu.cc
 zamilgroups.com
 zangocash.com
 zanox.com
-zavkelo-mavdari-rulzumo.pages.dev
 zemanta.com
 zenquri.pro
 zhbmusical.com
