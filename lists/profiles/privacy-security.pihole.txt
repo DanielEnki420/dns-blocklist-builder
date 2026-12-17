@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-17
-# Domains: 2064
+# Domains: 2089
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -66,6 +66,7 @@
 0fsbwh.buzz
 0hk02-tatu78-bnitmg-5ajpc6.pages.dev
 0i1vct.turpayaliprime.com
+0i31xint-xo67.tg4eje.casa
 0io71lx-p1-simka51.k9jmmt.qpon
 0iox-82cyk.v1resx.qpon
 0ix.69284715.shop
@@ -424,14 +425,17 @@ alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
 alineeleuterio.com.br
 allegro-interbank-facebookddhl.ph
+allegro.01201290.beauty
 allegro.1200h8h.click
 allegro.120102g4o.beer
 allegro.252352352hh.click
 allegro.309238h75.shop
 allegro.85818521.click
+allegro.click-aukcja1832.lol
 allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofeta21382173940112221.sbs
 allegro.oferta8597.click
+allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
 allegro.pl-oferta-lokalna54351364.live
@@ -553,6 +557,7 @@ benshamcentre.co.uk
 beoauto.alexion.rs
 best.obs.cn-sz1.ctyun.cn
 bestoffers.it.com
+bgxai.app
 bidclix.com
 bidpapers.com
 bidswitch.net
@@ -749,6 +754,7 @@ cube-60.com
 curiousmetal.com
 curiumreborn.phantomstealer.st
 customad.cnn.com
+cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev
 cutting-edge.in
 d.14yaa.com
 d.kpzip.com
@@ -823,6 +829,7 @@ download.pdf00.cn
 download.pdf00.com
 download.tg1101.com
 download2.huduntech.com
+dpdlocali-njw.bond
 draft-loop.com
 dreamwatchevent.com
 drgenov.com
@@ -920,6 +927,7 @@ finmanage.live
 finsy6-quidem51.sbs
 finvardo.net
 finzy8-ut19.sbs
+finzy9-sunt93.sbs
 fipoxoo.com
 fireads.org
 firefox-update.org
@@ -940,6 +948,7 @@ fmrio.com
 fonq-nl.top
 forex-affiliate.net
 forge-copper.com
+form.2341sm.com
 formule-retractionprime.com
 forspeed.onlinedown.net
 forterichvere-fr.com
@@ -981,6 +990,7 @@ get.activiated.win
 getmyads.com
 gewinnekta.live
 gintfondovas.live
+gl3snh.top
 glaum-totch.shop
 globalbank.us
 globalismedia.com
@@ -1071,10 +1081,12 @@ imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 immediate-edge.co
 impectorinternational.com
 imperia243.com
+incocphene.cyou
 indexexchange.com
 infolinks.com
 inmobi.com
 inner-active.com
+inowacjapl.site
 inpolst.2j1ka2d.click
 instagram-five-gamma.vercel.app
 instantcapextech.com
@@ -1088,6 +1100,7 @@ io-simplswep-apps.wixstudio.com
 iolo.com
 ios.qnios.cn
 iperceptions.com
+ipglfsq.top
 ipredictive.com
 ircftp.net
 ironcredmere.org
@@ -1226,6 +1239,7 @@ mail1.mycollege.com.my
 main.dlajisqvhequt.amplifyapp.com
 maisonettea.vip
 makemewin.club
+malceramika.mom
 malupieng.com.br
 mamabearcoffee.com
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
@@ -1337,6 +1351,7 @@ nextlevelagency.com
 nft-profit.app
 nimbus-loft.com
 nj-vanwardheater.com
+nobrefortunivo.com
 noithaticon.vn
 norevanto.com
 norvenvault.live
@@ -1364,12 +1379,14 @@ oknoplastik.sk
 old.bullydog.com
 old.umcl.us
 olx-82725800.gp47.com
+olx.o30304031.sbs
 olx.ofep23891.shop
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
 olx.pi-577125.lat
 olx.pi-off858158512.lat
 olx.pl-23467asdgyui.sbs
+olx.pl-oferta-3283-8415-3821.sbs
 olx.pl-oferta295938.shop
 olx.pl-oqloszenie3843577879234523764.com
 olx.pl522we712.cyou
@@ -1441,6 +1458,7 @@ pipedream.wistia.com
 pippio.com
 pjsn.hi2.ro
 pl-2p6d-pkobiznes-firma.mozesz.net
+pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
 pl-oferta9182837428923712673281.lat
 pl-payu-paczka.eu.cc
@@ -1573,6 +1591,7 @@ riznacnik-hr.com
 rlcdn.com
 robertrowe.com
 roblox-executor.net
+robodashtron.site
 robotechbsb-dpv6dhakxpnv.edgeone.dev
 robotrefinery.com
 robrun.cloud
@@ -1632,6 +1651,7 @@ semasio.net
 semencepourlavie.org
 sendmepixel.com
 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
+sensacijapolsk.site
 seputartuban.com
 serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev
 sermazade-app.shop
@@ -1659,6 +1679,7 @@ silver-hubdachwohnwagen.de
 silvermapleunion.digital
 simoningag.store
 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
+sinoper-pantoufle.shop
 site.hfgjjkrewjk.com
 sizmek.com
 sk-comtel.com
@@ -1755,6 +1776,7 @@ streammobs.com
 structuressplash.favornet.com
 studiogioeli.it
 studiologosstp.it
+studioswit.live
 sudariocontabilidade.com.br
 sugarfreedcup.co.za
 sugarfreedcupcake.co.za
@@ -1871,6 +1893,7 @@ trafficstrategies.com
 trafficz.com
 trail-99.com
 traleinds.com
+translones.cyou
 transparenciacanaa.com.br
 traveqinorux.pro
 trek40.com
@@ -1932,6 +1955,7 @@ valenzaalpha-aiv.org
 valimoreza-ai.com
 valutorretrade.com
 vasterendesse.com
+vastruilaardschap.net
 veille-referencement.com
 vektorex.com
 velalucratura.org
@@ -2021,6 +2045,7 @@ www.myproteinpolska.pl
 www.ope-143109.pro
 www.pasaz.shop
 www.stussy-polska.pl
+www.tanasi.shop
 wwxhajudjgwjklckvzgs3.web.app
 wyxbf.com
 x-com.help

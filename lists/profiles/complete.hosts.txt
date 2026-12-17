@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-17
-# Domains: 2372
+# Domains: 2397
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -66,6 +66,7 @@
 0.0.0.0 0fsbwh.buzz
 0.0.0.0 0hk02-tatu78-bnitmg-5ajpc6.pages.dev
 0.0.0.0 0i1vct.turpayaliprime.com
+0.0.0.0 0i31xint-xo67.tg4eje.casa
 0.0.0.0 0io71lx-p1-simka51.k9jmmt.qpon
 0.0.0.0 0iox-82cyk.v1resx.qpon
 0.0.0.0 0ix.69284715.shop
@@ -432,14 +433,17 @@
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
+0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.85818521.click
+0.0.0.0 allegro.click-aukcja1832.lol
 0.0.0.0 allegro.irqkategoria32342341.sbs
 0.0.0.0 allegro.lokalna-ofeta21382173940112221.sbs
 0.0.0.0 allegro.oferta8597.click
+0.0.0.0 allegro.pi-ofeta7934.sbs
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
@@ -573,6 +577,7 @@
 0.0.0.0 beoauto.alexion.rs
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
 0.0.0.0 bestoffers.it.com
+0.0.0.0 bgxai.app
 0.0.0.0 bidclix.com
 0.0.0.0 bidpapers.com
 0.0.0.0 bidswitch.net
@@ -805,6 +810,7 @@
 0.0.0.0 curiousmetal.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 customad.cnn.com
+0.0.0.0 cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev
 0.0.0.0 cutting-edge.in
 0.0.0.0 d.14yaa.com
 0.0.0.0 d.kpzip.com
@@ -891,6 +897,7 @@
 0.0.0.0 download.pdf00.com
 0.0.0.0 download.tg1101.com
 0.0.0.0 download2.huduntech.com
+0.0.0.0 dpdlocali-njw.bond
 0.0.0.0 draft-loop.com
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
@@ -1017,6 +1024,7 @@
 0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
+0.0.0.0 finzy9-sunt93.sbs
 0.0.0.0 fipoxoo.com
 0.0.0.0 fireads.org
 0.0.0.0 firefox-update.org
@@ -1039,6 +1047,7 @@
 0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 forex-affiliate.net
 0.0.0.0 forge-copper.com
+0.0.0.0 form.2341sm.com
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forspeed.onlinedown.net
 0.0.0.0 forterichvere-fr.com
@@ -1087,6 +1096,7 @@
 0.0.0.0 getmyads.com
 0.0.0.0 gewinnekta.live
 0.0.0.0 gintfondovas.live
+0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
 0.0.0.0 globalbank.us
 0.0.0.0 globalismedia.com
@@ -1196,6 +1206,7 @@
 0.0.0.0 imperiya.by
 0.0.0.0 impfen-nein-danke.de
 0.0.0.0 impfkritik.de
+0.0.0.0 incocphene.cyou
 0.0.0.0 indexexchange.com
 0.0.0.0 infokrieg.tv
 0.0.0.0 infolinks.com
@@ -1205,6 +1216,7 @@
 0.0.0.0 inmobi.com
 0.0.0.0 inner-active.com
 0.0.0.0 inotv.rt.com
+0.0.0.0 inowacjapl.site
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
@@ -1220,6 +1232,7 @@
 0.0.0.0 iolo.com
 0.0.0.0 ios.qnios.cn
 0.0.0.0 iperceptions.com
+0.0.0.0 ipglfsq.top
 0.0.0.0 ipredictive.com
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
@@ -1372,6 +1385,7 @@
 0.0.0.0 main.dlajisqvhequt.amplifyapp.com
 0.0.0.0 maisonettea.vip
 0.0.0.0 makemewin.club
+0.0.0.0 malceramika.mom
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
@@ -1501,6 +1515,7 @@
 0.0.0.0 nft-profit.app
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
+0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
 0.0.0.0 norevanto.com
 0.0.0.0 norvenvault.live
@@ -1537,12 +1552,14 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx-82725800.gp47.com
+0.0.0.0 olx.o30304031.sbs
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-577125.lat
 0.0.0.0 olx.pi-off858158512.lat
 0.0.0.0 olx.pl-23467asdgyui.sbs
+0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 olx.pl522we712.cyou
@@ -1623,6 +1640,7 @@
 0.0.0.0 pjmedia.com
 0.0.0.0 pjsn.hi2.ro
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
+0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pl-payu-paczka.eu.cc
@@ -1790,6 +1808,7 @@
 0.0.0.0 rlcdn.com
 0.0.0.0 robertrowe.com
 0.0.0.0 roblox-executor.net
+0.0.0.0 robodashtron.site
 0.0.0.0 robotechbsb-dpv6dhakxpnv.edgeone.dev
 0.0.0.0 robotrefinery.com
 0.0.0.0 robrun.cloud
@@ -1863,6 +1882,7 @@
 0.0.0.0 semencepourlavie.org
 0.0.0.0 sendmepixel.com
 0.0.0.0 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
+0.0.0.0 sensacijapolsk.site
 0.0.0.0 seputartuban.com
 0.0.0.0 serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev
 0.0.0.0 sermazade-app.shop
@@ -1892,6 +1912,7 @@
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
 0.0.0.0 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
+0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 sixthtone.com
 0.0.0.0 sizmek.com
@@ -2002,6 +2023,7 @@
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 studiogioeli.it
 0.0.0.0 studiologosstp.it
+0.0.0.0 studioswit.live
 0.0.0.0 sudariocontabilidade.com.br
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
@@ -2142,6 +2164,7 @@
 0.0.0.0 trail-99.com
 0.0.0.0 traleinds.com
 0.0.0.0 transition-news.org
+0.0.0.0 translones.cyou
 0.0.0.0 transparenciacanaa.com.br
 0.0.0.0 traveqinorux.pro
 0.0.0.0 trek40.com
@@ -2217,6 +2240,7 @@
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
+0.0.0.0 vastruilaardschap.net
 0.0.0.0 vaxtruth.org
 0.0.0.0 vaxxed.com
 0.0.0.0 vdare.com
@@ -2324,6 +2348,7 @@
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.stussy-polska.pl
+0.0.0.0 www.tanasi.shop
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
