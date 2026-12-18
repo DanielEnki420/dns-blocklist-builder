@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-18
 # Categories: 11
-# Domains: 2416
+# Domains: 2397
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -257,7 +257,6 @@
 ||4fonlinesalepl.shop^
 ||50websads.com^
 ||511374.eu.cc^
-||56748438793.cfd^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||623466fa.top^
 ||6881221536-firmy.storage.googleapis.com^
@@ -417,19 +416,14 @@
 ||ai-bot-iplex.com^
 ||aidlifempowerment.com^
 ||airpush.com^
-||aiutrassis.cyou^
 ||aktinafm.net^
-||alabamacu.dev^
 ||alarmline.com.br^
 ||alaseeldates.com^
 ||aldieu.celvionselect.shop^
-||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
-||alebilet.oferty.lol^
 ||alebilet.pl-oferta749929.shop^
-||alebilet.pl82629.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
@@ -443,7 +437,6 @@
 ||allegro.click-aukcja1832.lol^
 ||allegro.irqkategoria32342341.sbs^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
-||allegro.oferta8597.click^
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-garminfenix9165361571.sbs^
@@ -451,15 +444,11 @@
 ||allegro.pl-oferta729122.sbs^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
-||allegro.prywatne8329.lol^
 ||allegro.rezerwacja281049.pl^
 ||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
-||allegrolokalnie.1209488ho4.xyz^
-||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
-||allegrolokalnie.72362.click^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
@@ -575,7 +564,6 @@
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
 ||belstat.nl^
-||benmeammin.store^
 ||benshamcentre.co.uk^
 ||beoauto.alexion.rs^
 ||best.obs.cn-sz1.ctyun.cn^
@@ -805,6 +793,7 @@
 ||criteo.com^
 ||criteo.net^
 ||crm.lanhsin.eu^
+||crmocv.ru^
 ||crowngpt.digital^
 ||crypto-bank.io^
 ||crypto-genius.app^
@@ -1024,7 +1013,6 @@
 ||findcommerce.com^
 ||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
-||finlab9-provident49.sbs^
 ||finmanage.live^
 ||finsy1-et20.cfd^
 ||finsy6-quidem51.sbs^
@@ -1039,7 +1027,6 @@
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
 ||fisio0-quis95.sbs^
-||fisio9-nam14.sbs^
 ||fixerrorsnow.com^
 ||fleshlightcash.com^
 ||flexsportpools.com^
@@ -1103,6 +1090,7 @@
 ||getmyads.com^
 ||gewinnekta.live^
 ||gintfondovas.live^
+||gistgithub.live^
 ||gl3snh.top^
 ||glaum-totch.shop^
 ||globalbank.us^
@@ -1114,7 +1102,6 @@
 ||gls.rvkkzp.cfd^
 ||gml.email^
 ||go-rank.de^
-||gokazar.shop^
 ||goldstats.com^
 ||goodlandfp.com^
 ||google-analytics.com^
@@ -1141,7 +1128,6 @@
 ||halkiaslaw.screenconnect.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
-||hallwaytray.shop^
 ||hamiltonuae.com^
 ||hammerhearing.com^
 ||hana.by^
@@ -1305,7 +1291,6 @@
 ||konyakutuharf.net^
 ||kopp-online.com^
 ||kopp-verlag.de^
-||kowalewskaph.mom^
 ||kplks.hypstok.info^
 ||kplkss.hypstok.info^
 ||krenvuzo.shop^
@@ -1366,7 +1351,6 @@
 ||londonairportstransfer.co.uk^
 ||lotame.com^
 ||loyalvestwardship.net^
-||ltzxsfr.bond^
 ||lucidmedia.com^
 ||luckyorange.com^
 ||luizmatoso.com.br^
@@ -1382,7 +1366,6 @@
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
-||maccy.at^
 ||mackeeper.com^
 ||madinad.com^
 ||madvertise.de^
@@ -1420,7 +1403,6 @@
 ||medises.co.kr^
 ||medleyads.com^
 ||meetrics.net^
-||meligimpel.cyou^
 ||mercola.com^
 ||merequartz.com^
 ||mersped.mycpanel.rs^
@@ -1464,6 +1446,7 @@
 ||motionspots.com^
 ||motufondura.pro^
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
+||mparivahan-challanlink.org^
 ||mparivahan-nxtgen10.org^
 ||mparivahannextgenm.org^
 ||mparivahannxtgen.org^
@@ -1474,6 +1457,7 @@
 ||mtrtb.com^
 ||muledo.com^
 ||multipolar-magazin.de^
+||multiroblx.com^
 ||munihuacho.gob.pe^
 ||muteknife.com^
 ||mwgfd.org^
@@ -1548,7 +1532,6 @@
 ||occidentaldissent.com^
 ||odinclient.com^
 ||odinclient.net^
-||oferta78926.cfd^
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||offerforge.com^
@@ -1633,7 +1616,6 @@
 ||percentmobile.com^
 ||perfectaudience.com^
 ||perfiliate.com^
-||perfumeria.vftewfsdfescdsanharen-nl.sbs^
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||pfatrivandrum.org^
@@ -1741,7 +1723,6 @@
 ||quantserve.com^
 ||quantum-ai.app^
 ||quantum-capital.live^
-||quantum-rise.pro^
 ||querdenken-711.de^
 ||questioningcovid.com^
 ||quiclkq.com^
@@ -1767,7 +1748,9 @@
 ||ravennaguadagivonai-it.live^
 ||rayjump.com^
 ||razao.pt^
+||rbxmulti.at^
 ||rbxnexus.pro^
+||rbxo.net^
 ||rbxshade.com^
 ||rbxtool.me^
 ||rbxtools.to^
@@ -1885,7 +1868,6 @@
 ||scope68.com^
 ||scorecardresearch.com^
 ||scrroeder.com^
-||scuffers-uk.top^
 ||sdk.51.la^
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
@@ -1931,6 +1913,7 @@
 ||sizmek.com^
 ||sk-comtel.com^
 ||skellig-capithorn.net^
+||skx47.link^
 ||skyblock-addons.com^
 ||skyblock-addons.org^
 ||skyblock-extras.org^
@@ -2003,7 +1986,6 @@
 ||stable-beige-puehizob-dphx2rj4hcji.edgeone.dev^
 ||stacysublett.com^
 ||staerkvaekstelse.net^
-||stakato.mom^
 ||stalkerzone.org^
 ||standardsformentoring.com^
 ||star.zcnet.net^
@@ -2123,6 +2105,7 @@
 ||thegwpf.com^
 ||theholidayroads.com^
 ||thementordirectory.com^
+||themiamicarwash.com^
 ||themoneytizer.com^
 ||thenationalpulse.com^
 ||thenewamerican.com^
@@ -2213,7 +2196,6 @@
 ||udarvenek.com^
 ||ufosightingsdaily.com^
 ||ugby1uh.eu.cc^
-||ugg-eur.com^
 ||uk-aldi.glimmerthicket.shop^
 ||ukcolumn.org^
 ||ukmister.net^
@@ -2279,7 +2261,6 @@
 ||vexonmods.shop^
 ||vgtwlrlx.shop^
 ||vidoomy.com^
-||vigierendoire.com^
 ||vinacomelectric.top^
 ||vine-linen.com^
 ||vinted.120029hdf.xyz^
@@ -2360,7 +2341,6 @@
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
 ||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
-||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
 ||www.myproteinpolska.pl^
@@ -2381,6 +2361,7 @@
 ||xfer.micasoft.co^
 ||xiaozzz.oss-me-east-1.aliyuncs.com^
 ||xinhuanet.com^
+||xinwenlook.com^
 ||xiti.com^
 ||xn--albilet-b9a.pl-oferta57423598.shop^
 ||xn--on3b15m2lco2u.com^
