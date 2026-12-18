@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-18
-# Domains: 2114
+# Domains: 2139
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -414,6 +414,7 @@ aktinafm.net
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
+aldi.daminelite.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk-market.cylentris.com
@@ -423,6 +424,7 @@ alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
 alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
+alebilet.pl92838282.shop
 alineeleuterio.com.br
 allegro-interbank-facebookddhl.ph
 allegro.01201290.beauty
@@ -452,6 +454,7 @@ allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
+allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
@@ -494,6 +497,7 @@ appnexus.com
 apps-ledgrr-live.wixstudio.com
 appsflyer.com
 apptool63.cc
+apricotquaycorner.shop
 apsalar.com
 aptabase.com
 aqianniao.com
@@ -785,6 +789,7 @@ deltaoutline8.com
 dentasave.biz
 dev.visualwebsiteoptimizer.com
 dezcom.com
+dfynelifeus.shop
 dh.1121103.xyz
 dhl-paketstatus.de
 dhlcyoa.eu.cc
@@ -926,6 +931,7 @@ files.kaiten.ru
 files.trade4rex.com
 finanzadigitale.pro
 findcommerce.com
+finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
@@ -1025,6 +1031,7 @@ groverudder12.com
 growthpoint.co.tz
 gsports.info
 guaitcimer.online
+gufouaccor.cyou
 gwtunnel.sbs
 h1aa5m.dooropeneracademy.com
 hadescheats.cc
@@ -1033,6 +1040,7 @@ haiwnagsapp.com
 halkiaslaw.screenconnect.com
 halkidiki-realestate.gr
 hallaremarkets.com
+hallwaytray.shop
 hamiltonuae.com
 hammerhearing.com
 hana.by
@@ -1145,9 +1153,11 @@ jumalputty.com
 jumptap.com
 jysk.outlook-mediagalaxy.shop
 k.iinfo.cz
+k1cq8b.cfd
 kailywoodl.casa
 kalvexi.shop
 kameleoon.eu
+kategoria56543334.pl
 kavacanada.ca
 kavyasourcing.com
 keenledgeriment.net
@@ -1179,6 +1189,7 @@ kuphela.com.mx
 kurocat.net
 kuvrothelx-ai.live
 kzcixk.com
+l8v2ke.lat
 lahoreshoes.com
 lake-90.com
 landonirwin.com
@@ -1213,6 +1224,7 @@ little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 liveintent.com
 livinginpurpose.co.za
 lnp05tpo15ka-yavi8.nc9pel.sbs
+lnpoct.d9vfhy.top
 lnpostpols2ka-web-kavo7.v8lpvx.casa
 local-update.com
 log.btopenworld.com
@@ -1222,6 +1234,7 @@ lomejordesalamanca.es
 londonairportstransfer.co.uk
 lotame.com
 loyalvestwardship.net
+ltzxsfr.bond
 lucidmedia.com
 luckyorange.com
 luizmatoso.com.br
@@ -1378,6 +1391,7 @@ odinclient.com
 odinclient.net
 oferta78926.cfd
 oferta792341.shop
+oferta94281.cfd
 offer-vinted.com
 offerforge.com
 offshoregeology.com
@@ -1388,6 +1402,7 @@ oknoplastik.sk
 old.bullydog.com
 old.umcl.us
 olx-82725800.gp47.com
+olx.53498893423.xyz
 olx.o30304031.sbs
 olx.ofep23891.shop
 olx.pay-u495328.cc
@@ -1453,6 +1468,7 @@ penky.shop
 pennyweb.com
 pensiotrade.com
 pentest-pages.six-two.dev
+pepcortexatom-app.digital
 percentmobile.com
 perfectaudience.com
 perfiliate.com
@@ -1471,6 +1487,7 @@ pjsn.hi2.ro
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
+pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pl-payu-paczka.eu.cc
 plain-wnam-prod-public.komododecks.com
@@ -1517,6 +1534,7 @@ proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
 proximusai.live
 prpops.com
+psiodrip.site
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1546,6 +1564,7 @@ quantgptv5-click.pages.dev
 quantserve.com
 quantum-ai.app
 quantum-capital.live
+quantum-rise.pro
 quiclkq.com
 quiglyai.net
 quill-95.com
@@ -1636,6 +1655,7 @@ s.onlinharshmadia.com
 s53.eu
 s6k.hypstock.info
 saf-oil.ru
+safe-lkgdc.top
 safeifm.com
 safewatertech.com
 sail71.com
@@ -1645,6 +1665,7 @@ samiksha.com.sg
 samrathalcabs.com
 samsungads.com
 sanghyun.nfile.net
+sashumohan.com
 satinmaple4.com
 sawmumkis.firebaseapp.com
 sbird.xyz
@@ -1715,6 +1736,7 @@ skyhanni.st
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 smart-data-systems.com
 smart-futura-ai.live
+smart-oferta.sbs
 smartadserver.com
 smartermail.host
 smartpcfixer.com
@@ -1845,6 +1867,7 @@ tehnomag.rs
 telecisxsu.love
 telecorexo.help
 teleevatex.club
+telefonlakazan.com
 telephoexs.help
 teleshadoi.help
 teletlnexs.beer
@@ -2001,6 +2024,7 @@ vinted.120029hdf.xyz
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
+vinted.pi-4615125.lat
 vinted.pl-ofeta321291.sbs
 virgin-ai.click
 visam.info
@@ -2122,3 +2146,4 @@ zinnianame.com
 zion-telemetry.api.cnn.io
 zlatnariznavana.net
 zuawjtuceszhrdvkgsrd.supabase.co
+zvirugdoko-austria.sbs

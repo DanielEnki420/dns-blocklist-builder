@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-18
-# Domains: 853
+# Domains: 878
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -258,6 +258,7 @@ ai-bot-iplex.com
 aiutrassis.cyou
 aktinafm.net
 alabamacu.dev
+aldi.daminelite.shop
 aldieu.celvionselect.shop
 aldieu.primemoon.shop
 aldiuk-market.cylentris.com
@@ -267,6 +268,7 @@ alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
 alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
+alebilet.pl92838282.shop
 allegro-interbank-facebookddhl.ph
 allegro.01201290.beauty
 allegro.1200h8h.click
@@ -294,6 +296,7 @@ allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
+allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
@@ -314,6 +317,7 @@ anglesmachine.coldcodesoftware.com
 annlivesley.wixsite.com
 apartsbook.pl
 apps-ledgrr-live.wixstudio.com
+apricotquaycorner.shop
 arvobrief.com
 asistenciabncr-cr.com
 assault-fire-free-weapons-giveaway.weebly.com
@@ -396,6 +400,7 @@ de.9hdxhairs.com
 dekyrie-entry-gate.base44.app
 delivery-dhlswitzerland.web.app
 dentasave.biz
+dfynelifeus.shop
 dhlcyoa.eu.cc
 displsfrom.casa
 distrdisch.store
@@ -439,6 +444,7 @@ f8.binance-web.com
 faamwinstiek.net
 fd1c90.lovessparkle.com
 finanzadigitale.pro
+finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
@@ -476,9 +482,11 @@ gokazar.shop
 grandepargence.com
 gsports.info
 guaitcimer.online
+gufouaccor.cyou
 h1aa5m.dooropeneracademy.com
 halkidiki-realestate.gr
 hallaremarkets.com
+hallwaytray.shop
 hamiltonuae.com
 haveningry-au.pro
 hregafitep.lovable.app
@@ -508,8 +516,10 @@ jmqctu.vn-88aa.net
 johnmatthewalden.com
 jufrali.shop
 jysk.outlook-mediagalaxy.shop
+k1cq8b.cfd
 kailywoodl.casa
 kalvexi.shop
+kategoria56543334.pl
 keenledgeriment.net
 keepuexternal.maxxecom.com
 kelvaroqzindarel.com
@@ -520,6 +530,7 @@ krenvuzo.shop
 kuldra.shop
 kuvrothelx-ai.live
 kzcixk.com
+l8v2ke.lat
 larg-profitarian.pro
 lb1vso.sbs
 ledgior-live.weebly.com
@@ -529,9 +540,11 @@ lish.li
 lit-software-services.firebaseapp.com
 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 lnp05tpo15ka-yavi8.nc9pel.sbs
+lnpoct.d9vfhy.top
 lnpostpols2ka-web-kavo7.v8lpvx.casa
 logromandatoro.com
 loyalvestwardship.net
+ltzxsfr.bond
 lumperaigto.xyz
 lymmfyjd.com
 m5trce.mkaffiliateinc.com
@@ -576,8 +589,10 @@ nowdiario.click
 obsidianmesa.com
 oferta78926.cfd
 oferta792341.shop
+oferta94281.cfd
 offer-vinted.com
 olx-82725800.gp47.com
+olx.53498893423.xyz
 olx.o30304031.sbs
 olx.ofep23891.shop
 olx.pay-u495328.cc
@@ -610,6 +625,7 @@ pelletgroup48.com
 penfed.at
 penky.shop
 pensiotrade.com
+pepcortexatom-app.digital
 perfumeria.vftewfsdfescdsanharen-nl.sbs
 personalfinance-guard.live
 personelsecme.com
@@ -620,6 +636,7 @@ pi-zamowienie135135.cfd
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
+pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
 pl-payu-paczka.eu.cc
 playffarena.vercel.app
@@ -641,6 +658,7 @@ profit-edge.com
 proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
 proximusai.live
+psiodrip.site
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -656,6 +674,7 @@ quantezorio.live
 quantgptv5-click.pages.dev
 quantum-ai.app
 quantum-capital.live
+quantum-rise.pro
 quiglyai.net
 qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
@@ -682,7 +701,9 @@ roriverwoodlane.com
 rovemarketing-de.com
 runfun-dpqcqd8yj82z.edgeone.dev
 ruvnari.cc
+safe-lkgdc.top
 sale1.astuysep.shop
+sashumohan.com
 sawmumkis.firebaseapp.com
 scandalinen.live
 scuffers-uk.top
@@ -701,6 +722,7 @@ sinoper-pantoufle.shop
 skellig-capithorn.net
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 smart-futura-ai.live
+smart-oferta.sbs
 smilingdead.com
 smoulknhyztra.web.app
 snerventos.casa
@@ -741,6 +763,7 @@ tebyatirim.org
 telecisxsu.love
 telecorexo.help
 teleevatex.club
+telefonlakazan.com
 telephoexs.help
 teleshadoi.help
 teletlnexs.beer
@@ -810,6 +833,7 @@ vinted.120029hdf.xyz
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
+vinted.pi-4615125.lat
 vinted.pl-ofeta321291.sbs
 virgin-ai.click
 vlamwaardiek.net
@@ -860,3 +884,4 @@ zenquri.pro
 zhbmusical.com
 zinnianame.com
 zlatnariznavana.net
+zvirugdoko-austria.sbs

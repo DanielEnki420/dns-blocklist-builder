@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-18
-# Domains: 1562
+# Domains: 1587
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -285,6 +285,7 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
+0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk-market.cylentris.com
@@ -294,6 +295,7 @@
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
+0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
 0.0.0.0 allegro.01201290.beauty
@@ -323,6 +325,7 @@
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.72362.click
+0.0.0.0 allegrolokalnie.7494921.mom
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
@@ -354,6 +357,7 @@
 0.0.0.0 app.appzcvb.com
 0.0.0.0 apps-ledgrr-live.wixstudio.com
 0.0.0.0 apptool63.cc
+0.0.0.0 apricotquaycorner.shop
 0.0.0.0 aqianniao.com
 0.0.0.0 ardguisser.com
 0.0.0.0 areyouready.co.za
@@ -558,6 +562,7 @@
 0.0.0.0 deltaoutline8.com
 0.0.0.0 dentasave.biz
 0.0.0.0 dezcom.com
+0.0.0.0 dfynelifeus.shop
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
@@ -670,6 +675,7 @@
 0.0.0.0 files.kaiten.ru
 0.0.0.0 files.trade4rex.com
 0.0.0.0 finanzadigitale.pro
+0.0.0.0 finlab0-culpa69.sbs
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
@@ -746,6 +752,7 @@
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gsports.info
 0.0.0.0 guaitcimer.online
+0.0.0.0 gufouaccor.cyou
 0.0.0.0 gwtunnel.sbs
 0.0.0.0 h1aa5m.dooropeneracademy.com
 0.0.0.0 hadescheats.cc
@@ -754,6 +761,7 @@
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
+0.0.0.0 hallwaytray.shop
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hana.by
 0.0.0.0 hanasrmt.ca
@@ -830,8 +838,10 @@
 0.0.0.0 jufrali.shop
 0.0.0.0 jumalputty.com
 0.0.0.0 jysk.outlook-mediagalaxy.shop
+0.0.0.0 k1cq8b.cfd
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kalvexi.shop
+0.0.0.0 kategoria56543334.pl
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
 0.0.0.0 keenledgeriment.net
@@ -858,6 +868,7 @@
 0.0.0.0 kurocat.net
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kzcixk.com
+0.0.0.0 l8v2ke.lat
 0.0.0.0 lahoreshoes.com
 0.0.0.0 lake-90.com
 0.0.0.0 landonirwin.com
@@ -879,6 +890,7 @@
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 livinginpurpose.co.za
 0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
+0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
 0.0.0.0 logromandatoro.com
@@ -886,6 +898,7 @@
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 loyalvestwardship.net
+0.0.0.0 ltzxsfr.bond
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
 0.0.0.0 lumen-ivory.com
@@ -1000,6 +1013,7 @@
 0.0.0.0 odinclient.net
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
+0.0.0.0 oferta94281.cfd
 0.0.0.0 offer-vinted.com
 0.0.0.0 ojang.pe.kr
 0.0.0.0 okhan.net
@@ -1007,6 +1021,7 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx-82725800.gp47.com
+0.0.0.0 olx.53498893423.xyz
 0.0.0.0 olx.o30304031.sbs
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
@@ -1056,6 +1071,7 @@
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
 0.0.0.0 pentest-pages.six-two.dev
+0.0.0.0 pepcortexatom-app.digital
 0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
@@ -1069,6 +1085,7 @@
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
+0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
@@ -1104,6 +1121,7 @@
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
+0.0.0.0 psiodrip.site
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1127,6 +1145,7 @@
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
+0.0.0.0 quantum-rise.pro
 0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
 0.0.0.0 quill-95.com
@@ -1198,6 +1217,7 @@
 0.0.0.0 s53.eu
 0.0.0.0 s6k.hypstock.info
 0.0.0.0 saf-oil.ru
+0.0.0.0 safe-lkgdc.top
 0.0.0.0 safeifm.com
 0.0.0.0 safewatertech.com
 0.0.0.0 sail71.com
@@ -1206,6 +1226,7 @@
 0.0.0.0 samiksha.com.sg
 0.0.0.0 samrathalcabs.com
 0.0.0.0 sanghyun.nfile.net
+0.0.0.0 sashumohan.com
 0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 sblock.top
@@ -1261,6 +1282,7 @@
 0.0.0.0 skyhanni.st
 0.0.0.0 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 0.0.0.0 smart-futura-ai.live
+0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartermail.host
 0.0.0.0 smartpcfixer.com
 0.0.0.0 smilingdead.com
@@ -1353,6 +1375,7 @@
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
+0.0.0.0 telefonlakazan.com
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
@@ -1473,6 +1496,7 @@
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.id-tbdh4kf9.rest
 0.0.0.0 vinted.innofertanumer212432342.sbs
+0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
@@ -1570,3 +1594,4 @@
 0.0.0.0 zinnianame.com
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zvirugdoko-austria.sbs
