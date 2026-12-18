@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-18
-# Domains: 2089
+# Domains: 2114
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -256,6 +256,7 @@
 0.0.0.0 4fonlinesalepl.shop
 0.0.0.0 50websads.com
 0.0.0.0 511374.eu.cc
+0.0.0.0 56748438793.cfd
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 623466fa.top
 0.0.0.0 6881221536-firmy.storage.googleapis.com
@@ -408,14 +409,19 @@
 0.0.0.0 ai-bot-iplex.com
 0.0.0.0 aidlifempowerment.com
 0.0.0.0 airpush.com
+0.0.0.0 aiutrassis.cyou
 0.0.0.0 aktinafm.net
+0.0.0.0 alabamacu.dev
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
 0.0.0.0 aldieu.celvionselect.shop
+0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
+0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl-oferta749929.shop
+0.0.0.0 alebilet.pl82629.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
@@ -429,6 +435,7 @@
 0.0.0.0 allegro.click-aukcja1832.lol
 0.0.0.0 allegro.irqkategoria32342341.sbs
 0.0.0.0 allegro.lokalna-ofeta21382173940112221.sbs
+0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pi-ofeta7934.sbs
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
@@ -436,11 +443,15 @@
 0.0.0.0 allegro.pl-oferta729122.sbs
 0.0.0.0 allegro.pl-oferta748294820.shop
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
+0.0.0.0 allegro.prywatne8329.lol
 0.0.0.0 allegro.rezerwacja281049.pl
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
+0.0.0.0 allegrolokalnie.1209488ho4.xyz
+0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
+0.0.0.0 allegrolokalnie.72362.click
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
@@ -544,6 +555,7 @@
 0.0.0.0 beinverontrade.com
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 belstat.nl
+0.0.0.0 benmeammin.store
 0.0.0.0 benshamcentre.co.uk
 0.0.0.0 beoauto.alexion.rs
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
@@ -916,6 +928,7 @@
 0.0.0.0 findcommerce.com
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
+0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
 0.0.0.0 finsy1-et20.cfd
 0.0.0.0 finsy6-quidem51.sbs
@@ -930,6 +943,7 @@
 0.0.0.0 first-security-verden.de
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
+0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fixerrorsnow.com
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
@@ -994,6 +1008,7 @@
 0.0.0.0 gls.rvkkzp.cfd
 0.0.0.0 gml.email
 0.0.0.0 go-rank.de
+0.0.0.0 gokazar.shop
 0.0.0.0 goldstats.com
 0.0.0.0 goodlandfp.com
 0.0.0.0 google-analytics.com
@@ -1151,6 +1166,7 @@
 0.0.0.0 komoona.com
 0.0.0.0 konsor.ru
 0.0.0.0 konyakutuharf.net
+0.0.0.0 kowalewskaph.mom
 0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 krenvuzo.shop
@@ -1257,6 +1273,7 @@
 0.0.0.0 medises.co.kr
 0.0.0.0 medleyads.com
 0.0.0.0 meetrics.net
+0.0.0.0 meligimpel.cyou
 0.0.0.0 merequartz.com
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 metafb-c7517ar.web.app
@@ -1359,6 +1376,7 @@
 0.0.0.0 obsidianmesa.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
+0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
 0.0.0.0 offerforge.com
@@ -1406,6 +1424,7 @@
 0.0.0.0 outline-willow.com
 0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 outpost.co.ke
+0.0.0.0 overall-azure-l9dhrfal-dpsy9jp08ssd.edgeone.dev
 0.0.0.0 overture.com
 0.0.0.0 owebmoney.ru
 0.0.0.0 oxcash.com
@@ -1437,6 +1456,7 @@
 0.0.0.0 percentmobile.com
 0.0.0.0 perfectaudience.com
 0.0.0.0 perfiliate.com
+0.0.0.0 perfumeria.vftewfsdfescdsanharen-nl.sbs
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
 0.0.0.0 pfatrivandrum.org
@@ -1637,6 +1657,7 @@
 0.0.0.0 scope68.com
 0.0.0.0 scorecardresearch.com
 0.0.0.0 scrroeder.com
+0.0.0.0 scuffers-uk.top
 0.0.0.0 sdk.51.la
 0.0.0.0 sec.dashabi.in
 0.0.0.0 sec.xiaojiji.nl
@@ -1744,6 +1765,7 @@
 0.0.0.0 stable-beige-puehizob-dphx2rj4hcji.edgeone.dev
 0.0.0.0 stacysublett.com
 0.0.0.0 staerkvaekstelse.net
+0.0.0.0 stakato.mom
 0.0.0.0 standardsformentoring.com
 0.0.0.0 star.zcnet.net
 0.0.0.0 starcountry.net
@@ -1921,6 +1943,7 @@
 0.0.0.0 twu-hwt.org
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
+0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukmister.net
 0.0.0.0 ukrainian-queens.com
@@ -1971,6 +1994,7 @@
 0.0.0.0 vexonmods.shop
 0.0.0.0 vgtwlrlx.shop
 0.0.0.0 vidoomy.com
+0.0.0.0 vigierendoire.com
 0.0.0.0 vinacomelectric.top
 0.0.0.0 vine-linen.com
 0.0.0.0 vinted.120029hdf.xyz
@@ -2038,6 +2062,7 @@
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.brt-nau.eu.cc
+0.0.0.0 www.ershoujian.com
 0.0.0.0 www.hauteelegasnce.shop
 0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.myproteinpolska.pl
