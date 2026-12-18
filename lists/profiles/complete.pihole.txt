@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
-# Generated: 2026-12-17
-# Domains: 2397
+# Generated: 2026-12-18
+# Domains: 2416
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -61,7 +61,6 @@
 0chinkpl.shop
 0chinkvippl.shop
 0chlnkvip.shop
-0e37e6ed-727f-469f-8fd4-4e262b9cdc59.s3.us-west-2.amazonaws.com
 0fikot.maributik.com
 0fsbwh.buzz
 0hk02-tatu78-bnitmg-5ajpc6.pages.dev
@@ -172,7 +171,6 @@
 130tyesy.vercel.app
 132tyesy.vercel.app
 133tyesy.vercel.app
-134-112-56-85.cprapid.com
 1342796343837374.6583349354412048645696401555924s2nnms90n.workers.dev
 134tyesy.vercel.app
 135tyesy.vercel.app
@@ -261,6 +259,7 @@
 511374.eu.cc
 56748438793.cfd
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
+623466fa.top
 6881221536-firmy.storage.googleapis.com
 6ae7d77987027fb6113ab10c.imgix.net
 6sim.vip
@@ -320,6 +319,7 @@ adimages.been.com
 adimages.homestore.com
 adimages.omroepzeeland.nl
 adingo.jp
+adishitech.pages.dev
 adjug.com
 adk2.com
 adlegend.com
@@ -436,6 +436,7 @@ allegro-interbank-facebookddhl.ph
 allegro.01201290.beauty
 allegro.1200h8h.click
 allegro.120102g4o.beer
+allegro.123990h45-45.casa
 allegro.252352352hh.click
 allegro.309238h75.shop
 allegro.85818521.click
@@ -469,6 +470,8 @@ allegrolokalnie.pk-dosataw24inpost.rest
 allegrolokalnie.pl-830293242.shop
 allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
+allegrolokalnie.pl-oferta99267993.top
+allegrolokalnie.pl-officialdesirepage78394.sbs
 allegrolokalnie.pl01.rest
 allendostmen.com
 alles-schallundrauch.blogspot.com
@@ -500,7 +503,6 @@ apk.penpalapp.me
 apka1.mewin.cc
 apolut.net
 app-analytics-v2.snapchat.com
-app-i0dmmt6d-dpzmrzzkp716.edgeone.dev
 app.appzcvb.com
 applovin.com
 appnexus.com
@@ -521,6 +523,7 @@ assentfund.click
 assets1.exgfnetwork.com
 astenterprises.com.pk
 astmata.info
+astral-studios.com
 aswpsdkus.com
 atasapka.com.tr
 atendimentosenioraqui.online
@@ -577,6 +580,7 @@ benshamcentre.co.uk
 beoauto.alexion.rs
 best.obs.cn-sz1.ctyun.cn
 bestoffers.it.com
+better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev
 bgxai.app
 bidclix.com
 bidpapers.com
@@ -926,6 +930,7 @@ ecns.cn
 ecvk5p.odcinek86.forum
 edge-official.com
 edgearbit-romania.com
+edgemshesmu.store
 ef-magazin.de
 ehrhfgbed.sbs
 eidoss.mx
@@ -1021,6 +1026,7 @@ finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
 finmanage.live
+finsy1-et20.cfd
 finsy6-quidem51.sbs
 finvardo.net
 finzy8-ut19.sbs
@@ -1078,6 +1084,7 @@ furniupliving.com
 fusionquest.com
 fz.tiansys.cn
 g2.gumgum.com
+gabinetlexis.pl
 gabyagozetim.com
 gaia.com
 galeri3.arkitera.com
@@ -1358,6 +1365,7 @@ lol.businesstour.net
 lomejordesalamanca.es
 londonairportstransfer.co.uk
 lotame.com
+loyalvestwardship.net
 ltzxsfr.bond
 lucidmedia.com
 luckyorange.com
@@ -1365,6 +1373,7 @@ luizmatoso.com.br
 lumacrea.com
 lumen-ivory.com
 luminouspower.com.pk
+lumperaigto.xyz
 lvr-system.de
 lvz-system.de
 lymmfyjd.com
@@ -1467,7 +1476,6 @@ muledo.com
 multipolar-magazin.de
 munihuacho.gob.pe
 muteknife.com
-mutual-lavender-ed8oejor-dpv2osxofvy6.edgeone.dev
 mwgfd.org
 mx-flow.de
 mx9x.com
@@ -1559,6 +1567,7 @@ olx.payprzelew-core1.fun
 olx.pi-577125.lat
 olx.pi-off858158512.lat
 olx.pl-23467asdgyui.sbs
+olx.pl-numerbiletu92930.sbs
 olx.pl-oferta-3283-8415-3821.sbs
 olx.pl-oferta295938.shop
 olx.pl-oqloszenie3843577879234523764.com
@@ -1648,10 +1657,12 @@ pladaily.com.cn
 plain-wnam-prod-public.komododecks.com
 playffarena.vercel.app
 plendrik.com
+plissumap.site
 plpertto.com
 plurisaipl.com
 pocketfaucet.com
 pocustrack.com
+podatki-htm.poldsr.com
 podslyszanezparapetuobokpiekarninowej.pro
 pointtohealth.com
 poland-corepay4.eu.cc
@@ -1674,6 +1685,7 @@ prepareforchange.net
 prepperwebsite.com
 prepstarcenter.com
 press98.com
+previo-app.com
 pricklydebt.com
 prim-clients.com
 primetime.net
@@ -1701,7 +1713,6 @@ pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 pub.realmedia.fr
 public.demo.securecloudsandbox.com
-publication-gazette-5aa6.s3227.workers.dev
 publicidad.elmundo.es
 publiempresa.es
 pubmatic.com
@@ -1724,6 +1735,7 @@ qpress.de
 qqqwww2222222.tos-cn-shanghai.volces.com
 qqwwaa.tos-cn-hongkong.volces.com
 qstheory.cn
+quaniumai.pro
 quantezorio.live
 quantgptv5-click.pages.dev
 quantserve.com
@@ -1854,6 +1866,7 @@ saf-oil.ru
 safeifm.com
 safewatertech.com
 sail71.com
+sale1.astuysep.shop
 sales.ifree.page
 samiksha.com.sg
 samrathalcabs.com
@@ -1943,6 +1956,7 @@ smilingdead.com
 smoulknhyztra.web.app
 smrtb.com
 smthemebazar.com
+snerventos.casa
 socialspark.com
 soft.110route.com
 soft.wsyhn.com
@@ -2093,6 +2107,7 @@ test.peperoncinochepassione.it
 tewznvqlka.shop
 texebzplav.shop
 texedlzxrs.help
+texedxqvnp.icu
 texemxxoxs.click
 tfip87.at
 the-news-spy.com
@@ -2199,6 +2214,7 @@ udarvenek.com
 ufosightingsdaily.com
 ugby1uh.eu.cc
 ugg-eur.com
+uk-aldi.glimmerthicket.shop
 ukcolumn.org
 ukmister.net
 ukraina.ru
@@ -2224,6 +2240,7 @@ update-services.top
 update.cg100iii.com
 uphold-en.zapier.app
 upu.samsungelectronics.com
+urachattic.casa
 urbancityoutlet.shop
 urbanpro.mycpanel.rs
 urbnfarm.com
@@ -2248,6 +2265,7 @@ veille-referencement.com
 vektorex.com
 velalucratura.org
 veldluxaris.live
+veloa.z9f6q3n.pics
 verdensalt.dk
 vergabe-zentral.de
 vericlick.com
@@ -2301,6 +2319,7 @@ website.mypetapp.co.za
 weco2.oss-me-east-1.aliyuncs.com
 wegrowcoaching.com
 weird-sapphire-41bic7al-dpdig9iwrf2e.edgeone.dev
+welcome-global-fvqepoj2-dpn77ls446c9.edgeone.dev
 wenweipo.com
 weps.org
 wert-vision-gpt.click
@@ -2329,6 +2348,7 @@ wittenhorst.eu
 wnd.com
 wochenblick.at
 wolphone.net
+wonderland-dpumd0w6vr5q.edgeone.dev
 worlddoctorsalliance.com
 worldpulseiq.pro
 worldrealize.com
@@ -2343,7 +2363,6 @@ www.brt-nau.eu.cc
 www.ershoujian.com
 www.hauteelegasnce.shop
 www.loftbedexport.com
-www.ly-facebook.blogspot.com
 www.myproteinpolska.pl
 www.ope-143109.pro
 www.pasaz.shop
