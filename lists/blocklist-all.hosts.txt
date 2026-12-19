@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-18
+# Generated: 2026-12-19
 # Categories: 11
-# Domains: 2447
+# Domains: 2461
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -66,7 +66,6 @@
 0.0.0.0 0hk02-tatu78-bnitmg-5ajpc6.pages.dev
 0.0.0.0 0i1vct.turpayaliprime.com
 0.0.0.0 0i31xint-xo67.tg4eje.casa
-0.0.0.0 0io71lx-p1-simka51.k9jmmt.qpon
 0.0.0.0 0iox-82cyk.v1resx.qpon
 0.0.0.0 0ix.69284715.shop
 0.0.0.0 0k-1x-sxpuh.at9jyn.qpon
@@ -169,12 +168,8 @@
 0.0.0.0 12uheudh8.buzz
 0.0.0.0 13.accessbenefitscenter.com
 0.0.0.0 130tyesy.vercel.app
-0.0.0.0 132tyesy.vercel.app
-0.0.0.0 133tyesy.vercel.app
 0.0.0.0 1342796343837374.6583349354412048645696401555924s2nnms90n.workers.dev
-0.0.0.0 134tyesy.vercel.app
 0.0.0.0 135tyesy.vercel.app
-0.0.0.0 136tyesy.vercel.app
 0.0.0.0 137tyesy.vercel.app
 0.0.0.0 138-124-182-120.cprapid.com
 0.0.0.0 13d1fewbm0vsl-pages-dev.translate.goog
@@ -423,6 +418,7 @@
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
 0.0.0.0 aldi.daminelite.shop
+0.0.0.0 aldi.gemsetter.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk-market.cylentris.com
@@ -441,6 +437,8 @@
 0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
+0.0.0.0 allegro.34590340795834.lol
+0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
 0.0.0.0 allegro.irqkategoria32342341.sbs
@@ -476,6 +474,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
 0.0.0.0 allegrolokalnie.pl-officialdesirepage78394.sbs
 0.0.0.0 allegrolokalnie.pl01.rest
+0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allendostmen.com
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 allmediasuppliesinc.com
@@ -490,6 +489,7 @@
 0.0.0.0 americanthinker.com
 0.0.0.0 amren.com
 0.0.0.0 analytics.algoepico.net
+0.0.0.0 andromacheverra.shop
 0.0.0.0 anglesmachine.coldcodesoftware.com
 0.0.0.0 anna-news.info
 0.0.0.0 annlivesley.wixsite.com
@@ -536,7 +536,6 @@
 0.0.0.0 attach.66rpg.com
 0.0.0.0 auctisfin.com
 0.0.0.0 audicontadores.com
-0.0.0.0 audiocleaner-dppgz1s37cd4.edgeone.dev
 0.0.0.0 auf1.info
 0.0.0.0 auf1.tv
 0.0.0.0 auntieschaikhana.co.uk
@@ -643,6 +642,7 @@
 0.0.0.0 bpu.samsungelectronics.com
 0.0.0.0 bradesco.atualize-acesso.click
 0.0.0.0 bratusferramentas.grupomoltz.com.br
+0.0.0.0 braviqueno.net
 0.0.0.0 breezeclient.org
 0.0.0.0 breitbart.com
 0.0.0.0 brelzunki.net
@@ -854,6 +854,7 @@
 0.0.0.0 deswegen.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
+0.0.0.0 dfghfgd.sbs
 0.0.0.0 dfynelifeus.shop
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
@@ -869,6 +870,7 @@
 0.0.0.0 distilltable.com
 0.0.0.0 distrdisch.store
 0.0.0.0 dk790weq183txz.cyou
+0.0.0.0 dkupteraz.shop
 0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.2345.com
 0.0.0.0 dl.dzqzd.com
@@ -986,6 +988,7 @@
 0.0.0.0 eurekster.com
 0.0.0.0 euros4click.de
 0.0.0.0 euywhq.mkaffiliateinc.com
+0.0.0.0 evadidispi.cyou
 0.0.0.0 evencoating.com
 0.0.0.0 everesttech.net
 0.0.0.0 everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev
@@ -1002,6 +1005,7 @@
 0.0.0.0 exponential.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 exxpress.at
+0.0.0.0 ezi-koapteka.pl
 0.0.0.0 ezula.com
 0.0.0.0 f24-zfcloud.zdn.vn
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
@@ -1021,6 +1025,7 @@
 0.0.0.0 feedbackresearch.com
 0.0.0.0 feedweave14.com
 0.0.0.0 fern46.com
+0.0.0.0 fgtc0o5k.cyou
 0.0.0.0 file.blackint3.com
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
@@ -1047,6 +1052,7 @@
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio9-nam14.sbs
+0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fixerrorsnow.com
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
@@ -1066,6 +1072,7 @@
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortirendovanz.pro
+0.0.0.0 fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
 0.0.0.0 fourwinds10.com
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
@@ -1143,6 +1150,7 @@
 0.0.0.0 guancha.cn
 0.0.0.0 gufouaccor.cyou
 0.0.0.0 gwtunnel.sbs
+0.0.0.0 gyromsmode.casa
 0.0.0.0 h1aa5m.dooropeneracademy.com
 0.0.0.0 hadescheats.cc
 0.0.0.0 haeum.nfile.net
@@ -1259,6 +1267,7 @@
 0.0.0.0 itco.pe
 0.0.0.0 itop.cz
 0.0.0.0 itrackly.com
+0.0.0.0 itrjn.beauty
 0.0.0.0 itssprout.com
 0.0.0.0 ivanhoemines-engine.com
 0.0.0.0 iyfbodn.com
@@ -1500,6 +1509,7 @@
 0.0.0.0 mytop-in.net
 0.0.0.0 myvcart.com
 0.0.0.0 n.vs108.com
+0.0.0.0 n7j3kf.lat
 0.0.0.0 nachdenkseiten.de
 0.0.0.0 nahnews.org
 0.0.0.0 namuvpn.com
@@ -1535,12 +1545,14 @@
 0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nft-profit.app
+0.0.0.0 nicarausan.store
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
 0.0.0.0 norevanto.com
 0.0.0.0 norvenvault.live
+0.0.0.0 nosohhighl.store
 0.0.0.0 nossl.segfault.net
 0.0.0.0 notalotofpeopleknowthat.wordpress.com
 0.0.0.0 notbak.com
@@ -1590,7 +1602,6 @@
 0.0.0.0 olx.pl522we712.cyou
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.smar3465.shop
-0.0.0.0 omaegat.com
 0.0.0.0 omnirbx.cc
 0.0.0.0 onaudience.com
 0.0.0.0 onegg.site
@@ -1605,6 +1616,7 @@
 0.0.0.0 opposition24.com
 0.0.0.0 orbistack.site
 0.0.0.0 orderfinalize.icu
+0.0.0.0 orenthiovector.digital
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oringo-client.com
 0.0.0.0 ornavkastlund.net
@@ -1664,6 +1676,7 @@
 0.0.0.0 pictureurl.com
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pippio.com
+0.0.0.0 pizzaserviceeuropa-schwabischhall.de
 0.0.0.0 pjmedia.com
 0.0.0.0 pjsn.hi2.ro
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
@@ -1671,6 +1684,7 @@
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
+0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 pladaily.com.cn
 0.0.0.0 plain-wnam-prod-public.komododecks.com
@@ -1748,6 +1762,7 @@
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub
+0.0.0.0 qarfina.online
 0.0.0.0 qelvadriktech.click
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qmap.pub
@@ -2133,7 +2148,6 @@
 0.0.0.0 test.peperoncinochepassione.it
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
-0.0.0.0 texedlzxrs.help
 0.0.0.0 texedxqvnp.icu
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfip87.at
@@ -2205,7 +2219,6 @@
 0.0.0.0 trafficstrategies.com
 0.0.0.0 trafficz.com
 0.0.0.0 trail-99.com
-0.0.0.0 traleinds.com
 0.0.0.0 transition-news.org
 0.0.0.0 translones.cyou
 0.0.0.0 transparenciacanaa.com.br
@@ -2259,7 +2272,6 @@
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unojoin.com
-0.0.0.0 unsplashcom.pages.dev
 0.0.0.0 unz.com
 0.0.0.0 unzensuriert.de
 0.0.0.0 upaicdn.xinmei365.com
@@ -2316,6 +2328,7 @@
 0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
+0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 visiontimes.com
@@ -2356,6 +2369,7 @@
 0.0.0.0 westernjournal.com
 0.0.0.0 whale.to
 0.0.0.0 whatdoesitmean.com
+0.0.0.0 whatsappz-5tn.pages.dev
 0.0.0.0 wickedreports.com
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
@@ -2403,7 +2417,6 @@
 0.0.0.0 x4v9nb.lat
 0.0.0.0 xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 0.0.0.0 xdrig.com
-0.0.0.0 xelzunmorquanthium-bravplavendral-qeldrix.pages.dev
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
 0.0.0.0 xertive.com
@@ -2445,6 +2458,7 @@
 0.0.0.0 zanox.com
 0.0.0.0 zemanta.com
 0.0.0.0 zenquri.pro
+0.0.0.0 zermelo-mavdani-velzuko.pages.dev
 0.0.0.0 zerohedge.com
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhengjian.org

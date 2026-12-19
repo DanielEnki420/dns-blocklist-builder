@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-18
-# Domains: 878
+# Generated: 2026-12-19
+# Domains: 892
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -65,7 +65,6 @@
 ||0hk02-tatu78-bnitmg-5ajpc6.pages.dev^
 ||0i1vct.turpayaliprime.com^
 ||0i31xint-xo67.tg4eje.casa^
-||0io71lx-p1-simka51.k9jmmt.qpon^
 ||0iox-82cyk.v1resx.qpon^
 ||0ix.69284715.shop^
 ||0k-1x-sxpuh.at9jyn.qpon^
@@ -166,12 +165,8 @@
 ||12uheudh8.buzz^
 ||13.accessbenefitscenter.com^
 ||130tyesy.vercel.app^
-||132tyesy.vercel.app^
-||133tyesy.vercel.app^
 ||1342796343837374.6583349354412048645696401555924s2nnms90n.workers.dev^
-||134tyesy.vercel.app^
 ||135tyesy.vercel.app^
-||136tyesy.vercel.app^
 ||137tyesy.vercel.app^
 ||138-124-182-120.cprapid.com^
 ||13d1fewbm0vsl-pages-dev.translate.goog^
@@ -259,6 +254,7 @@
 ||aktinafm.net^
 ||alabamacu.dev^
 ||aldi.daminelite.shop^
+||aldi.gemsetter.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
@@ -276,6 +272,8 @@
 ||allegro.123990h45-45.casa^
 ||allegro.252352352hh.click^
 ||allegro.309238h75.shop^
+||allegro.34590340795834.lol^
+||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
 ||allegro.irqkategoria32342341.sbs^
@@ -310,9 +308,11 @@
 ||allegrolokalnie.pl-oferta99267993.top^
 ||allegrolokalnie.pl-officialdesirepage78394.sbs^
 ||allegrolokalnie.pl01.rest^
+||allegrolokalnie.shttp.sbs^
 ||allmediasuppliesinc.com^
 ||alright-rose-bzbejtix-dpmaxxv5ww84.edgeone.dev^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
+||andromacheverra.shop^
 ||anglesmachine.coldcodesoftware.com^
 ||annlivesley.wixsite.com^
 ||apartsbook.pl^
@@ -326,7 +326,6 @@
 ||astral-studios.com^
 ||atendimentosenioraqui.online^
 ||auctisfin.com^
-||audiocleaner-dppgz1s37cd4.edgeone.dev^
 ||aurilinebtc82trade.com^
 ||auroralinkplatform.com^
 ||bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link^
@@ -361,6 +360,7 @@
 ||bostonrelocationcenter.com^
 ||bov-signin.web.app^
 ||bradesco.atualize-acesso.click^
+||braviqueno.net^
 ||brelzunki.net^
 ||bremasor.com^
 ||bright-dividenward.co.uk^
@@ -400,11 +400,13 @@
 ||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||dentasave.biz^
+||dfghfgd.sbs^
 ||dfynelifeus.shop^
 ||dhlcyoa.eu.cc^
 ||displsfrom.casa^
 ||distrdisch.store^
 ||dk790weq183txz.cyou^
+||dkupteraz.shop^
 ||dlairevoi.net^
 ||dnlstic.eu.cc^
 ||domachetendi3.web.app^
@@ -430,6 +432,7 @@
 ||epeirenbai.online^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
+||evadidispi.cyou^
 ||everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev^
 ||everydayvista.com^
 ||evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev^
@@ -439,10 +442,12 @@
 ||exegestion77-dpbflu1czlvs.edgeone.dev^
 ||exelonplatformaia.net^
 ||extensionscoinbaisus.wixstudio.com^
+||ezi-koapteka.pl^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
 ||faamwinstiek.net^
 ||fd1c90.lovessparkle.com^
+||fgtc0o5k.cyou^
 ||finanzadigitale.pro^
 ||finlab0-culpa69.sbs^
 ||finlab3-voluptatem34.com^
@@ -457,12 +462,14 @@
 ||fipoxoo.com^
 ||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
+||fisios4-molestiae29.sbs^
 ||fonq-nl.top^
 ||form.2341sm.com^
 ||formule-retractionprime.com^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
+||fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev^
 ||fpv6dk.elceego.pl^
 ||friendsmeal.cyou^
 ||friumectam.lovable.app^
@@ -483,6 +490,7 @@
 ||gsports.info^
 ||guaitcimer.online^
 ||gufouaccor.cyou^
+||gyromsmode.casa^
 ||h1aa5m.dooropeneracademy.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
@@ -507,6 +515,7 @@
 ||irpo812029.help^
 ||irresasnor.store^
 ||isostradio.store^
+||itrjn.beauty^
 ||ivanhoemines-engine.com^
 ||jamesdanthony.com^
 ||jarmeli.shop^
@@ -570,6 +579,7 @@
 ||mt8743-53e1d.web.app^
 ||mx-flow.de^
 ||myswissinfo.com^
+||n7j3kf.lat^
 ||nest-trad.com^
 ||netflix.gr.com^
 ||neuralprofit.net^
@@ -580,10 +590,12 @@
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
 ||nft-profit.app^
+||nicarausan.store^
 ||nj-vanwardheater.com^
 ||nobrefortunivo.com^
 ||norevanto.com^
 ||norvenvault.live^
+||nosohhighl.store^
 ||notoires-fr.com^
 ||nowdiario.click^
 ||obsidianmesa.com^
@@ -607,10 +619,10 @@
 ||olx.pl522we712.cyou^
 ||olx.ps-transport603.top^
 ||olx.smar3465.shop^
-||omaegat.com^
 ||openprojecto.store^
 ||orbistack.site^
 ||orderfinalize.icu^
+||orenthiovector.digital^
 ||ornavkastlund.net^
 ||outlook4-de.weebly.com^
 ||overall-azure-l9dhrfal-dpsy9jp08ssd.edgeone.dev^
@@ -633,11 +645,13 @@
 ||photehtoguys.vu^
 ||photonix-sigma.net^
 ||pi-zamowienie135135.cfd^
+||pizzaserviceeuropa-schwabischhall.de^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
+||pl-ogloszenia-firmowe-83445.click^
 ||pl-payu-paczka.eu.cc^
 ||playffarena.vercel.app^
 ||plendrik.com^
@@ -668,6 +682,7 @@
 ||pulsarvexline.click^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
+||qarfina.online^
 ||qelvadriktech.click^
 ||quaniumai.pro^
 ||quantezorio.live^
@@ -773,7 +788,6 @@
 ||tessboost.info^
 ||tewznvqlka.shop^
 ||texebzplav.shop^
-||texedlzxrs.help^
 ||texedxqvnp.icu^
 ||texemxxoxs.click^
 ||the-news-spy.com^
@@ -789,7 +803,6 @@
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tradegpt-es.live^
 ||tradova.live^
-||traleinds.com^
 ||translones.cyou^
 ||traveqinorux.pro^
 ||treuzinsorplatform.com^
@@ -810,7 +823,6 @@
 ||ultracloses.space^
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
-||unsplashcom.pages.dev^
 ||uphold-en.zapier.app^
 ||urachattic.casa^
 ||urbancityoutlet.shop^
@@ -835,6 +847,7 @@
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
+||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
 ||vlamwaardiek.net^
 ||vreloprinosin.net^
@@ -848,6 +861,7 @@
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
+||whatsappz-5tn.pages.dev^
 ||williamhomespace.com^
 ||windthistle.glazepro.info^
 ||wirespacep.site^
@@ -871,7 +885,6 @@
 ||x-com.help^
 ||x4v9nb.lat^
 ||xavqeni-mpt-zelmuro-k6x7pe88.pages.dev^
-||xelzunmorquanthium-bravplavendral-qeldrix.pages.dev^
 ||xn--albilet-b9a.pl-oferta57423598.shop^
 ||xoveniq.org^
 ||xuvrel.click^
@@ -881,6 +894,7 @@
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zenquri.pro^
+||zermelo-mavdani-velzuko.pages.dev^
 ||zhbmusical.com^
 ||zinnianame.com^
 ||zlatnariznavana.net^
