@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-19
-# Domains: 2461
+# Domains: 2420
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -300,7 +300,6 @@
 ||adcomplete.com^
 ||adconion.com^
 ||addfreestats.com^
-||addizbusca.store^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addthis.com^
 ||adexchangegate.com^
@@ -409,7 +408,6 @@
 ||ageofautism.com^
 ||agt.p.360.cn^
 ||ahoystack.com^
-||ai-bot-iplex.com^
 ||aidlifempowerment.com^
 ||airpush.com^
 ||aiutrassis.cyou^
@@ -422,43 +420,32 @@
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
-||aldiuk.ultimateaphid.shop^
-||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.oferty.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
-||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.01201290.beauty^
-||allegro.1200h8h.click^
 ||allegro.120102g4o.beer^
 ||allegro.123990h45-45.casa^
 ||allegro.252352352hh.click^
-||allegro.309238h75.shop^
 ||allegro.34590340795834.lol^
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
-||allegro.irqkategoria32342341.sbs^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
 ||allegro.oferta8597.click^
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
-||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
-||allegro.pl-oferta729122.sbs^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
-||allegro.rezerwacja281049.pl^
-||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
-||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
 ||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
@@ -530,7 +517,6 @@
 ||astral-studios.com^
 ||aswpsdkus.com^
 ||atasapka.com.tr^
-||atendimentosenioraqui.online^
 ||athena-ads.wikia.com^
 ||atomicplanets.cc^
 ||attach.66rpg.com^
@@ -568,7 +554,6 @@
 ||baritoneclient.net^
 ||baxleri.shop^
 ||bd-digital.store^
-||bd1lnn.top^
 ||bdv.bidvertiser.com^
 ||be7bnq.cfd^
 ||beak.in^
@@ -629,6 +614,7 @@
 ||bmdcompany.com^
 ||bnet-api.playm8ru.win^
 ||bnet.playm8ru.win^
+||bobcard.icu^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
 ||bookchins.com^
@@ -643,6 +629,7 @@
 ||bradesco.atualize-acesso.click^
 ||bratusferramentas.grupomoltz.com.br^
 ||braviqueno.net^
+||breezeclient.com^
 ||breezeclient.org^
 ||breitbart.com^
 ||brelzunki.net^
@@ -825,7 +812,6 @@
 ||d.kpzip.com^
 ||d.wanyouxi7.com^
 ||d3cciiowg5l3jx.cloudfront.net^
-||daggiricre.cyou^
 ||dailyexpose.uk^
 ||dailystormer.name^
 ||dailystormer.su^
@@ -869,7 +855,6 @@
 ||distillery.wistia.com^
 ||distilltable.com^
 ||distrdisch.store^
-||dk790weq183txz.cyou^
 ||dkupteraz.shop^
 ||dl.1003b.56a.com^
 ||dl.2345.com^
@@ -940,7 +925,6 @@
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
 ||ef-magazin.de^
-||ehrhfgbed.sbs^
 ||eidoss.mx^
 ||eike-klima-energie.eu^
 ||eingeschenkt.tv^
@@ -1010,7 +994,6 @@
 ||f24-zfcloud.zdn.vn^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
-||faamwinstiek.net^
 ||fable-shine.com^
 ||fabric.io^
 ||fakers.co.jp^
@@ -1035,11 +1018,9 @@
 ||findcommerce.com^
 ||finlab0-culpa69.sbs^
 ||finlab3-voluptatem34.com^
-||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
 ||finsy1-et20.cfd^
-||finsy6-quidem51.sbs^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||finzy9-sunt93.sbs^
@@ -1050,7 +1031,6 @@
 ||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
-||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
@@ -1116,7 +1096,6 @@
 ||get.activiated.win^
 ||getmyads.com^
 ||gewinnekta.live^
-||gintfondovas.live^
 ||gistgithub.live^
 ||gl3snh.top^
 ||glaum-totch.shop^
@@ -1146,10 +1125,8 @@
 ||groverudder12.com^
 ||growthpoint.co.tz^
 ||gsports.info^
-||guaitcimer.online^
 ||guancha.cn^
 ||gufouaccor.cyou^
-||gwtunnel.sbs^
 ||gyromsmode.casa^
 ||h1aa5m.dooropeneracademy.com^
 ||hadescheats.cc^
@@ -1167,7 +1144,6 @@
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
-||haveningry-au.pro^
 ||havenleaf3.com^
 ||healthimpactnews.com^
 ||heartland.org^
@@ -1217,7 +1193,6 @@
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||icoffeecloud.com^
 ||id-review-case-10004285.firebaseapp.com^
-||id2199785904.sbs^
 ||idealadvertising.net^
 ||identitaere.at^
 ||idevaffiliate.com^
@@ -1261,7 +1236,6 @@
 ||ircftp.net^
 ||ironcredmere.org^
 ||irpo812029.help^
-||irresasnor.store^
 ||isiore.com.co^
 ||isostradio.store^
 ||itco.pe^
@@ -1382,7 +1356,6 @@
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
 ||log.btopenworld.com^
-||logromandatoro.com^
 ||lol.businesstour.net^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
@@ -1403,7 +1376,6 @@
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
-||m6qx5pt.skin^
 ||mackeeper.com^
 ||madinad.com^
 ||madvertise.de^
@@ -1478,7 +1450,6 @@
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
 ||mogimall.com^
-||moja-paczka.fieoia.icu^
 ||monetizer101.com^
 ||moniquejhingon.com^
 ||monkeyapes.com^
@@ -1487,6 +1458,7 @@
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
 ||mparivahan-challanlink.org^
 ||mparivahan-nxtgen10.org^
+||mparivahangovt.org^
 ||mparivahannextgenm.org^
 ||mparivahannxtgen.org^
 ||mrkhalednasr.com^
@@ -1495,6 +1467,8 @@
 ||mt8743-53e1d.web.app^
 ||mtrtb.com^
 ||muledo.com^
+||multi-roblox.cc^
+||multiblox.cc^
 ||multipolar-magazin.de^
 ||multiroblx.com^
 ||munihuacho.gob.pe^
@@ -1505,7 +1479,6 @@
 ||mybuys.com^
 ||mystat.pl^
 ||mysura.it^
-||myswissinfo.com^
 ||mytop-in.net^
 ||myvcart.com^
 ||n.vs108.com^
@@ -1592,16 +1565,11 @@
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
-||olx.pi-577125.lat^
-||olx.pi-off858158512.lat^
 ||olx.pl-23467asdgyui.sbs^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
-||olx.pl522we712.cyou^
-||olx.ps-transport603.top^
-||olx.smar3465.shop^
 ||omnirbx.cc^
 ||onaudience.com^
 ||onegg.site^
@@ -1615,7 +1583,6 @@
 ||opoxv.com^
 ||opposition24.com^
 ||orbistack.site^
-||orderfinalize.icu^
 ||orenthiovector.digital^
 ||orgfeeds.co.zw^
 ||oringo-client.com^
@@ -1667,9 +1634,7 @@
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||pfatrivandrum.org^
-||phaslevel.site^
 ||philosophia-perennis.com^
-||photehtoguys.vu^
 ||photonix-sigma.net^
 ||pi-news.net^
 ||pi-zamowienie135135.cfd^
@@ -1679,7 +1644,6 @@
 ||pizzaserviceeuropa-schwabischhall.de^
 ||pjmedia.com^
 ||pjsn.hi2.ro^
-||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
@@ -1947,6 +1911,7 @@
 ||setesdalmonitor.info^
 ||sextracker.com^
 ||sg123.net^
+||sg2-maimai.com^
 ||sgeseducation.com^
 ||sgivertise.xyz^
 ||sgraturedi.casa^
@@ -2097,7 +2062,6 @@
 ||swapavoirance-fr.live^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
-||switchhubapp.click^
 ||switchhubapp.net^
 ||syncpopcorn.com^
 ||synergyconsulting.us^
@@ -2122,6 +2086,7 @@
 ||tass.com^
 ||tass.ru^
 ||tatto-travel.com^
+||taunahi.sbs^
 ||taunahi.st^
 ||taxonepath.digital^
 ||teads.tv^
@@ -2193,9 +2158,7 @@
 ||top.mail.ru^
 ||top8onlinegame.com^
 ||toplistcity.com^
-||topperformancetc.info^
 ||topwar.ru^
-||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townhall.com^
@@ -2218,7 +2181,6 @@
 ||trafficshop.com^
 ||trafficstrategies.com^
 ||trafficz.com^
-||trail-99.com^
 ||transition-news.org^
 ||translones.cyou^
 ||transparenciacanaa.com.br^
@@ -2245,6 +2207,7 @@
 ||tsargrad.tv^
 ||tsyndicate.com^
 ||tunnel-enable.sbs^
+||tunnelfiles.sbs^
 ||turn.com^
 ||tuzkohozamvar.net^
 ||tw.epochtimes.com^
@@ -2309,7 +2272,6 @@
 ||verdensalt.dk^
 ||vergabe-zentral.de^
 ||vericlick.com^
-||verif.notiificationrep.com^
 ||veritasorb.digital^
 ||veroflux.site^
 ||verticalmass.com^
@@ -2325,9 +2287,7 @@
 ||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.id-tbdh4kf9.rest^
-||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
-||vinted.pl-ofeta321291.sbs^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
 ||visam.info^
@@ -2401,7 +2361,6 @@
 ||wurstclient.org^
 ||www-banner.chat.ru^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
-||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
 ||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
@@ -2413,7 +2372,6 @@
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wyxbf.com^
-||x-com.help^
 ||x4v9nb.lat^
 ||xavqeni-mpt-zelmuro-k6x7pe88.pages.dev^
 ||xdrig.com^
@@ -2456,6 +2414,7 @@
 ||zamilgroups.com^
 ||zangocash.com^
 ||zanox.com^
+||zbvision.com^
 ||zemanta.com^
 ||zenquri.pro^
 ||zermelo-mavdani-velzuko.pages.dev^
