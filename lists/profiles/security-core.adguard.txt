@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-19
-# Domains: 1585
+# Domains: 1610
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -273,6 +273,7 @@
 ||aetherius.live^
 ||aftelecom.com.br^
 ||ahoystack.com^
+||ai-bot-iplex.com^
 ||aidlifempowerment.com^
 ||aiutrassis.cyou^
 ||aktinafm.net^
@@ -289,6 +290,7 @@
 ||alebilet.oferty.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
+||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
@@ -302,15 +304,18 @@
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
+||allegro.irqkategoria32342341.sbs^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
 ||allegro.oferta8597.click^
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
+||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-oferta729122.sbs^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
+||allegro.rezerwacja281049.pl^
 ||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
@@ -387,6 +392,7 @@
 ||baritoneclient.net^
 ||baxleri.shop^
 ||bd-digital.store^
+||bd1lnn.top^
 ||be7bnq.cfd^
 ||beak.in^
 ||beanpulse.shop^
@@ -541,6 +547,7 @@
 ||d.kpzip.com^
 ||d.wanyouxi7.com^
 ||d3cciiowg5l3jx.cloudfront.net^
+||daggiricre.cyou^
 ||damiancollier.com^
 ||dashijie2026.oss-ap-southeast-7.aliyuncs.com^
 ||data.yhydl.com^
@@ -566,6 +573,7 @@
 ||disk.accord1key.cn^
 ||displsfrom.casa^
 ||distrdisch.store^
+||dk790weq183txz.cyou^
 ||dkupteraz.shop^
 ||dl.1003b.56a.com^
 ||dl.2345.com^
@@ -623,6 +631,7 @@
 ||edge-official.com^
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
+||ehrhfgbed.sbs^
 ||eidoss.mx^
 ||electri.billregulator.com^
 ||elegant-frock.shop^
@@ -654,6 +663,7 @@
 ||f24-zfcloud.zdn.vn^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
+||faamwinstiek.net^
 ||fable-shine.com^
 ||fakers.co.jp^
 ||falsetry.com^
@@ -766,6 +776,7 @@
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
+||haveningry-au.pro^
 ||havenleaf3.com^
 ||hewadexchange.com^
 ||hhautoinvestment.co.tz^
@@ -790,6 +801,7 @@
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||icoffeecloud.com^
 ||id-review-case-10004285.firebaseapp.com^
+||id2199785904.sbs^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
@@ -950,6 +962,7 @@
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
 ||mogimall.com^
+||moja-paczka.fieoia.icu^
 ||moniquejhingon.com^
 ||motufondura.pro^
 ||mozzapanel-dpyr0r25hq1m.edgeone.dev^
@@ -1009,6 +1022,7 @@
 ||nova-client.com^
 ||novasms.com.mx^
 ||nowdiario.click^
+||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
 ||obsidianmesa.com^
 ||odinclient.com^
 ||odinclient.net^
@@ -1028,11 +1042,14 @@
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
 ||olx.pi-577125.lat^
+||olx.pi-off858158512.lat^
 ||olx.pl-23467asdgyui.sbs^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
+||olx.pl522we712.cyou^
+||olx.ps-transport603.top^
 ||olx.smar3465.shop^
 ||omnirbx.cc^
 ||onfiltre.com.tr^
@@ -1074,6 +1091,8 @@
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||pfatrivandrum.org^
+||phaslevel.site^
+||photehtoguys.vu^
 ||photonix-sigma.net^
 ||pi-zamowienie135135.cfd^
 ||pictureurl.com^
@@ -1240,6 +1259,7 @@
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
 ||selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev^
+||selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev^
 ||semencepourlavie.org^
 ||senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev^
 ||sensacijapolsk.site^
@@ -1352,6 +1372,7 @@
 ||swapavoirance-fr.live^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
+||switchhubapp.click^
 ||switchhubapp.net^
 ||syncpopcorn.com^
 ||synergyconsulting.us^
@@ -1387,6 +1408,7 @@
 ||tenutaaurelia.live^
 ||tessboost.info^
 ||test.peperoncinochepassione.it^
+||test4-dpxwhpzsosk2.edgeone.dev^
 ||tewznvqlka.shop^
 ||texebzplav.shop^
 ||texedxqvnp.icu^
@@ -1481,6 +1503,7 @@
 ||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
 ||vergabe-zentral.de^
+||verif.notiificationrep.com^
 ||veritasorb.digital^
 ||veroflux.site^
 ||veryboys.com^
@@ -1494,6 +1517,7 @@
 ||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
+||vinted.pl-ofeta321291.sbs^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
 ||visam.info^
@@ -1544,6 +1568,7 @@
 ||wtsvzt.click^
 ||wurstclient.org^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
+||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
 ||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
