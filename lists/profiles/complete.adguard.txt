@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-19
-# Domains: 2420
+# Domains: 2445
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -300,6 +300,7 @@
 ||adcomplete.com^
 ||adconion.com^
 ||addfreestats.com^
+||addizbusca.store^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addthis.com^
 ||adexchangegate.com^
@@ -420,6 +421,8 @@
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
+||aldiuk.ultimateaphid.shop^
+||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.oferty.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
@@ -427,9 +430,11 @@
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.01201290.beauty^
+||allegro.1200h8h.click^
 ||allegro.120102g4o.beer^
 ||allegro.123990h45-45.casa^
 ||allegro.252352352hh.click^
+||allegro.309238h75.shop^
 ||allegro.34590340795834.lol^
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
@@ -439,13 +444,16 @@
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
+||allegro.pl-oferta729122.sbs^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
+||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
+||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
 ||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
@@ -517,6 +525,7 @@
 ||astral-studios.com^
 ||aswpsdkus.com^
 ||atasapka.com.tr^
+||atendimentosenioraqui.online^
 ||athena-ads.wikia.com^
 ||atomicplanets.cc^
 ||attach.66rpg.com^
@@ -1018,9 +1027,11 @@
 ||findcommerce.com^
 ||finlab0-culpa69.sbs^
 ||finlab3-voluptatem34.com^
+||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
 ||finsy1-et20.cfd^
+||finsy6-quidem51.sbs^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||finzy9-sunt93.sbs^
@@ -1031,6 +1042,7 @@
 ||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
+||fisio0-quis95.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
@@ -1125,6 +1137,7 @@
 ||groverudder12.com^
 ||growthpoint.co.tz^
 ||gsports.info^
+||guaitcimer.online^
 ||guancha.cn^
 ||gufouaccor.cyou^
 ||gyromsmode.casa^
@@ -1236,6 +1249,7 @@
 ||ircftp.net^
 ||ironcredmere.org^
 ||irpo812029.help^
+||irresasnor.store^
 ||isiore.com.co^
 ||isostradio.store^
 ||itco.pe^
@@ -1356,6 +1370,7 @@
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
 ||log.btopenworld.com^
+||logromandatoro.com^
 ||lol.businesstour.net^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
@@ -1376,6 +1391,7 @@
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
+||m6qx5pt.skin^
 ||mackeeper.com^
 ||madinad.com^
 ||madvertise.de^
@@ -1565,11 +1581,13 @@
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
+||olx.pi-577125.lat^
 ||olx.pl-23467asdgyui.sbs^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
+||olx.smar3465.shop^
 ||omnirbx.cc^
 ||onaudience.com^
 ||onegg.site^
@@ -1583,6 +1601,7 @@
 ||opoxv.com^
 ||opposition24.com^
 ||orbistack.site^
+||orderfinalize.icu^
 ||orenthiovector.digital^
 ||orgfeeds.co.zw^
 ||oringo-client.com^
@@ -1644,6 +1663,7 @@
 ||pizzaserviceeuropa-schwabischhall.de^
 ||pjmedia.com^
 ||pjsn.hi2.ro^
+||pl-2p6d-pkobiznes-firma.mozesz.net^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
@@ -1893,6 +1913,7 @@
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
+||selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev^
 ||selectivesummer.com^
 ||semasio.net^
 ||semencepourlavie.org^
@@ -2158,7 +2179,9 @@
 ||top.mail.ru^
 ||top8onlinegame.com^
 ||toplistcity.com^
+||topperformancetc.info^
 ||topwar.ru^
+||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townhall.com^
@@ -2287,6 +2310,7 @@
 ||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.id-tbdh4kf9.rest^
+||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||virgin-ai.click^
@@ -2372,6 +2396,7 @@
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wyxbf.com^
+||x-com.help^
 ||x4v9nb.lat^
 ||xavqeni-mpt-zelmuro-k6x7pe88.pages.dev^
 ||xdrig.com^
