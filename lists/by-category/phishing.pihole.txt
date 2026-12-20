@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-20
-# Domains: 892
+# Domains: 917
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -232,6 +232,8 @@
 190tyesy.vercel.app
 1cftplatforma.digital
 1earthliving.org
+247official-dpm6981z0k0c.edgeone.dev
+33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 4fonlinesalepl.shop
 511374.eu.cc
 56748438793.cfd
@@ -269,6 +271,7 @@ alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
 alebilet.pl92838282.shop
 allegro-interbank-facebookddhl.ph
+allegro.01201290.beauty
 allegro.1200h8h.click
 allegro.120102g4o.beer
 allegro.252352352hh.click
@@ -277,9 +280,11 @@ allegro.34590340795834.lol
 allegro.48tg34s1269h.beer
 allegro.5909f2s8rezerwacja.top
 allegro.85818521.click
+allegro.click-aukcja1832.lol
 allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofeta21382173940112221.sbs
 allegro.oferta8597.click
+allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
 allegro.pl-oferta-lokalna54351364.live
@@ -326,6 +331,7 @@ assault-fire-free-weapons-giveaway.weebly.com
 assaygradepeptides.shop
 assentfund.click
 astmata.info
+astral-studios.com
 atendimentosenioraqui.online
 auctisfin.com
 aukcja-7496254.cfd
@@ -345,6 +351,7 @@ belloneparneve-ai.live
 benmeammin.store
 bestoffers.it.com
 better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev
+bgxai.app
 binanceanzhuobanbenxiazai.com.cn
 bisdank.cyou
 bitcoin-buyer.app
@@ -422,6 +429,7 @@ domachetendi3.web.app
 doralumind.shop
 doriomavuel.info
 dpd.jstctcl.com
+dpdlocali-njw.bond
 drpbxlgn92q.alert-notifications.app
 drshare.online
 du-pa-co-online.weebly.com
@@ -467,12 +475,14 @@ finsy6-quidem51.sbs
 finvardo.net
 finzy8-ut19.sbs
 finzy9-nemo80.sbs
+finzy9-sunt93.sbs
 fipoxoo.com
 fisio0-quis95.sbs
 fisio1-velit24.sbs
 fisio9-nam14.sbs
 fisios4-molestiae29.sbs
 fonq-nl.top
+form.2341sm.com
 formularz-weryfikacji.top
 formule-retractionprime.com
 forterichvere-fr.com
@@ -489,8 +499,10 @@ furniupliving.com
 gealpha.shop
 gewinnekta.live
 gintfondovas.live
+gl3snh.top
 glaum-totch.shop
 globaltraderscorporation.net
+gls.rvkkzp.cfd
 gokazar.shop
 grandepargence.com
 greekdispatch.digital
@@ -510,6 +522,7 @@ id-review-case-10004285.firebaseapp.com
 id2199785904.sbs
 immediate-edge.co
 incocphene.cyou
+inowacjapl.site
 inpolst.2j1ka2d.click
 instagram-five-gamma.vercel.app
 instantcapextech.com
@@ -567,6 +580,7 @@ m5trce.mkaffiliateinc.com
 m6qx5pt.skin
 mahlazkikadyalo.blogspot.com
 maisonettea.vip
+malceramika.mom
 maltorexiovalux.shop
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 mavdari-zermuko-kavzelo.pages.dev
@@ -600,6 +614,7 @@ nexorksystem.digital
 nft-profit.app
 nicarausan.store
 nj-vanwardheater.com
+nobrefortunivo.com
 norevanto.com
 norvenvault.live
 nosohhighl.store
@@ -616,11 +631,13 @@ offer-vinted.com
 olx-82725800.gp47.com
 olx.53498893423.xyz
 olx.dk-fk8128gc.sbs
+olx.o30304031.sbs
 olx.ofep23891.shop
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
 olx.pi-577125.lat
 olx.pi-off858158512.lat
+olx.pl-oferta-3283-8415-3821.sbs
 olx.pl-oferta295938.shop
 olx.pl-oqloszenie3843577879234523764.com
 olx.pl522we712.cyou
@@ -658,6 +675,7 @@ pizzaserviceeuropa-schwabischhall.de
 pl-0i4w-pkobiznes-firma.mozesz.net
 pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6728618.shop
+pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
 pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
@@ -715,6 +733,7 @@ ringrchitc.store
 riparano.com
 ritualsonline.shop
 riznacnik-hr.com
+robodashtron.site
 robotechbsb-dpv6dhakxpnv.edgeone.dev
 roriverwoodlane.com
 rovemarketing-de.com
@@ -729,6 +748,7 @@ scuffers-uk.top
 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
+sensacijapolsk.site
 sermazade-app.shop
 sesja-0y4s-pkobiznes-firma.lapaxe.com
 sesja-9f7l-pkobiznes-firma.lapaxe.com
@@ -763,6 +783,7 @@ startingiotrexio.wixstudio.com
 stellar-cannoli-26c75a.netlify.app
 sterkebetalholm-nl.live
 structuressplash.favornet.com
+studioswit.live
 sugsynosuite.site
 suitapp-ensite.wixstudio.com
 supenshophot.shop
@@ -807,6 +828,7 @@ tpaohisseleri.pro
 tpaoyatirimplatformu-pro.pages.dev
 tradegpt-es.live
 tradova.live
+translones.cyou
 traveqinorux.pro
 treuzinsorplatform.com
 trevlico.cyou
@@ -835,8 +857,10 @@ valenzaalpha-aiv.org
 valimoreza-ai.com
 valutorretrade.com
 vasterendesse.com
+vastruilaardschap.net
 velalucratura.org
 veldluxaris.live
+veloa.z9f6q3n.pics
 ventueremi.cyou
 verif.notiificationrep.com
 veritasorb.digital
@@ -881,6 +905,7 @@ www.myproteinpolska.pl
 www.ope-143109.pro
 www.pasaz.shop
 www.stussy-polska.pl
+www.tanasi.shop
 wwxhajudjgwjklckvzgs3.web.app
 wyxbf.com
 x-com.help
