@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-17
-# Domains: 552
+# Generated: 2026-12-20
+# Domains: 551
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -47,7 +47,6 @@ adhese.be
 adhub.media
 adimages.been.com
 adimages.homestore.com
-adimages.omroepzeeland.nl
 adingo.jp
 adjug.com
 adk2.com
