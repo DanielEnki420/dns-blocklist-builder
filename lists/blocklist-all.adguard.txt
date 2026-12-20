@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: AdGuard Home
-# Generated: 2026-12-19
+# Generated: 2026-12-20
 # Categories: 11
-# Domains: 2495
+# Domains: 2510
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -46,7 +46,6 @@
 ||05gdfi007-dpm2gawaoxpl.edgeone.dev^
 ||06996.eu.cc^
 ||07096.eu.cc^
-||071i8d.jpbrazs.com^
 ||087472147.weebly.com^
 ||09.2026x02find.shop^
 ||090675.weebly.com^
@@ -272,6 +271,7 @@
 ||ac.rnm.ca^
 ||acc.jiangsujiaxue.com^
 ||accettelem.store^
+||accogporti.store^
 ||acd.munber.life^
 ||achgut.com^
 ||acms.saleseos.com^
@@ -443,6 +443,7 @@
 ||allegro.252352352hh.click^
 ||allegro.309238h75.shop^
 ||allegro.34590340795834.lol^
+||allegro.48tg34s1269h.beer^
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
@@ -461,6 +462,7 @@
 ||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
+||allegrolokalne.o45ih452.lol^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
@@ -471,12 +473,14 @@
 ||allegrolokalnie.letnie-okazje97432761.cyou^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
 ||allegrolokalnie.lokalna-ofeta56438769712.shop^
+||allegrolokalnie.oferta0409394245332.cfd^
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-830293242.shop^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl-oferta54343.cfd^
+||allegrolokalnie.pl-oferta908212346.shop^
 ||allegrolokalnie.pl-oferta99267993.top^
 ||allegrolokalnie.pl-officialdesirepage78394.sbs^
 ||allegrolokalnie.pl01.rest^
@@ -545,6 +549,7 @@
 ||audicontadores.com^
 ||auf1.info^
 ||auf1.tv^
+||aukcja-7496254.cfd^
 ||auntieschaikhana.co.uk^
 ||aurilinebtc82trade.com^
 ||auroralinkplatform.com^
@@ -704,6 +709,7 @@
 ||cdn.xiaoduoai.com^
 ||cedih.com^
 ||celebratingseniors.net^
+||cendorvale.net^
 ||ceramicasaosebastiao.com.br^
 ||cethub.com^
 ||cf99a7.yl029.com^
@@ -721,7 +727,6 @@
 ||chat-server.maverickpreviews.com^
 ||checkfivem.com^
 ||checkinidadd.com^
-||chengyu-esports-dp6ghnlno1rv.edgeone.dev^
 ||chenwangqiao.com^
 ||cherriescare.com^
 ||childrenshealthdefense.org^
@@ -737,6 +742,7 @@
 ||churchmilitant.com^
 ||cjlog.com^
 ||cl.ssouy.com^
+||clara-contalia.online^
 ||claracontalia-br.com^
 ||clarfondavia.pro^
 ||class1004.dothome.co.kr^
@@ -760,6 +766,7 @@
 ||climatesciencenews.com^
 ||clkrev.com^
 ||cloud-quick.link^
+||clouddlumen.top^
 ||cloudfare.agency^
 ||cloudflareinsights.com^
 ||clubdetiroelpicarcho.com^
@@ -781,6 +788,7 @@
 ||conexionfuturo.com^
 ||confiant-integrations.net^
 ||conjecturerttozonization.info^
+||conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev^
 ||conservativetreehouse.com^
 ||cont.ws^
 ||contextweb.com^
@@ -815,6 +823,7 @@
 ||crazywickedaddiction.com^
 ||creatopy.net^
 ||cri.cn^
+||cristalpatrimao.store^
 ||criteo.com^
 ||criteo.net^
 ||crm.lanhsin.eu^
@@ -921,6 +930,7 @@
 ||download.pdf00.com^
 ||download.tg1101.com^
 ||download2.huduntech.com^
+||dpd.jstctcl.com^
 ||dpdlocali-njw.bond^
 ||draft-loop.com^
 ||dreamwatchevent.com^
@@ -968,7 +978,6 @@
 ||emxdigital.com^
 ||en.minghui.org^
 ||en.taichuan.com^
-||enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev^
 ||endthevax.com^
 ||enovira.shop^
 ||epanpano.com^
@@ -1000,6 +1009,7 @@
 ||eurasia.expert^
 ||eurekster.com^
 ||euros4click.de^
+||eurosystem.tech^
 ||euywhq.mkaffiliateinc.com^
 ||evadidispi.cyou^
 ||evencoating.com^
@@ -1010,8 +1020,6 @@
 ||ew-uniswap.vercel.app^
 ||exazmcs.com^
 ||exchange-it.com^
-||exchange-pairs.live^
-||exegestion77-dpbflu1czlvs.edgeone.dev^
 ||exelator.com^
 ||exelonplatformaia.net^
 ||exitfuel.com^
@@ -1045,6 +1053,7 @@
 ||filerit.com^
 ||files.kaiten.ru^
 ||files.trade4rex.com^
+||finance95-dolores22.sbs^
 ||finanzadigitale.pro^
 ||findcommerce.com^
 ||finlab0-culpa69.sbs^
@@ -1133,6 +1142,7 @@
 ||get.activiated.win^
 ||getmyads.com^
 ||gewinnekta.live^
+||gintfondovas.live^
 ||gistgithub.live^
 ||gl3snh.top^
 ||glaum-totch.shop^
@@ -1298,6 +1308,7 @@
 ||jenniferloeffler.com^
 ||jessespridecharters.com^
 ||jevuwim.ddnss.org^
+||jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev^
 ||jinxclothing.com^
 ||jmqctu.vn-88aa.net^
 ||joannenova.com.au^
@@ -1314,6 +1325,7 @@
 ||jysk.outlook-mediagalaxy.shop^
 ||k.iinfo.cz^
 ||k1cq8b.cfd^
+||k2r9x4b.lat^
 ||kailywoodl.casa^
 ||kalvexi.shop^
 ||kameleoon.eu^
@@ -1433,6 +1445,7 @@
 ||maisonettea.vip^
 ||makemewin.club^
 ||malceramika.mom^
+||maltorexiovalux.shop^
 ||malupieng.com.br^
 ||mamabearcoffee.com^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
@@ -1460,6 +1473,7 @@
 ||medleyads.com^
 ||meetrics.net^
 ||meligimpel.cyou^
+||melissajoymanning.mom^
 ||mercola.com^
 ||merequartz.com^
 ||mersped.mycpanel.rs^
@@ -1519,6 +1533,7 @@
 ||multipolar-magazin.de^
 ||multiroblx.com^
 ||munihuacho.gob.pe^
+||muse-rakuten-zoom-slides.pages.dev^
 ||muteknife.com^
 ||mwgfd.org^
 ||mx-flow.de^
@@ -1593,8 +1608,10 @@
 ||oann.com^
 ||obsidianmesa.com^
 ||occidentaldissent.com^
+||ockmarket.shop^
 ||odinclient.com^
 ||odinclient.net^
+||ofert88902.sbs^
 ||oferta78926.cfd^
 ||oferta792341.shop^
 ||oferta94281.cfd^
@@ -1625,6 +1642,7 @@
 ||olx.ps-transport603.top^
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
+||olx.zakupy-ioo24hc.top^
 ||omnirbx.cc^
 ||onaudience.com^
 ||onegg.site^
@@ -1705,6 +1723,7 @@
 ||pjsn.hi2.ro^
 ||pl-0i4w-pkobiznes-firma.mozesz.net^
 ||pl-2p6d-pkobiznes-firma.mozesz.net^
+||pl-6728618.shop^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
@@ -1823,7 +1842,6 @@
 ||ranking-hits.de^
 ||rapidcounter.com^
 ||raster15.com^
-||rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev^
 ||ravennaguadagivonai-it.live^
 ||rayjump.com^
 ||razao.pt^
@@ -1963,7 +1981,6 @@
 ||senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev^
 ||sensacijapolsk.site^
 ||seputartuban.com^
-||serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev^
 ||sermazade-app.shop^
 ||servedbyadbutler.com^
 ||server.toeicswt.co.kr^
@@ -1991,7 +2008,6 @@
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
-||simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev^
 ||sinoper-pantoufle.shop^
 ||site.hfgjjkrewjk.com^
 ||sixthtone.com^
@@ -2156,6 +2172,7 @@
 ||teads.tv^
 ||tealeaf.com^
 ||tealium.cbsnews.com^
+||tealovers.mom^
 ||teambounder.com^
 ||teamfreightdk.com^
 ||tebyatirim.org^
@@ -2257,7 +2274,6 @@
 ||trendcounter.com^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
-||trezor-design-studio-shares.pages.dev^
 ||trialfire.com^
 ||tribalfusion.com^
 ||trip98.at^
@@ -2448,7 +2464,6 @@
 ||wyxbf.com^
 ||x-com.help^
 ||x4v9nb.lat^
-||xavqeni-mpt-zelmuro-k6x7pe88.pages.dev^
 ||xdrig.com^
 ||xenon.studio^
 ||xenonclient.com^

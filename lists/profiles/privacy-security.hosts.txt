@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-19
-# Domains: 2187
+# Generated: 2026-12-20
+# Domains: 2202
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -46,7 +46,6 @@
 0.0.0.0 05gdfi007-dpm2gawaoxpl.edgeone.dev
 0.0.0.0 06996.eu.cc
 0.0.0.0 07096.eu.cc
-0.0.0.0 071i8d.jpbrazs.com
 0.0.0.0 087472147.weebly.com
 0.0.0.0 09.2026x02find.shop
 0.0.0.0 090675.weebly.com
@@ -268,6 +267,7 @@
 0.0.0.0 ac.rnm.ca
 0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 accettelem.store
+0.0.0.0 accogporti.store
 0.0.0.0 acd.munber.life
 0.0.0.0 acms.saleseos.com
 0.0.0.0 activitydocfresh.firebaseapp.com
@@ -435,6 +435,7 @@
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.34590340795834.lol
+0.0.0.0 allegro.48tg34s1269h.beer
 0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
@@ -453,6 +454,7 @@
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
+0.0.0.0 allegrolokalne.o45ih452.lol
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
@@ -463,12 +465,14 @@
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 0.0.0.0 allegrolokalnie.lokalna-ofeta56438769712.shop
+0.0.0.0 allegrolokalnie.oferta0409394245332.cfd
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-830293242.shop
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
+0.0.0.0 allegrolokalnie.pl-oferta908212346.shop
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
 0.0.0.0 allegrolokalnie.pl-officialdesirepage78394.sbs
 0.0.0.0 allegrolokalnie.pl01.rest
@@ -527,6 +531,7 @@
 0.0.0.0 attach.66rpg.com
 0.0.0.0 auctisfin.com
 0.0.0.0 audicontadores.com
+0.0.0.0 aukcja-7496254.cfd
 0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 auroralinkplatform.com
@@ -678,6 +683,7 @@
 0.0.0.0 cdn.xiaoduoai.com
 0.0.0.0 cedih.com
 0.0.0.0 celebratingseniors.net
+0.0.0.0 cendorvale.net
 0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 cethub.com
 0.0.0.0 cf99a7.yl029.com
@@ -692,7 +698,6 @@
 0.0.0.0 chat-server.maverickpreviews.com
 0.0.0.0 checkfivem.com
 0.0.0.0 checkinidadd.com
-0.0.0.0 chengyu-esports-dp6ghnlno1rv.edgeone.dev
 0.0.0.0 chenwangqiao.com
 0.0.0.0 cherriescare.com
 0.0.0.0 chiptune.com
@@ -702,6 +707,7 @@
 0.0.0.0 churchinmanila.org
 0.0.0.0 cjlog.com
 0.0.0.0 cl.ssouy.com
+0.0.0.0 clara-contalia.online
 0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
@@ -717,6 +723,7 @@
 0.0.0.0 cliffg.me
 0.0.0.0 clkrev.com
 0.0.0.0 cloud-quick.link
+0.0.0.0 clouddlumen.top
 0.0.0.0 cloudfare.agency
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 clubdetiroelpicarcho.com
@@ -734,6 +741,7 @@
 0.0.0.0 conexionfuturo.com
 0.0.0.0 confiant-integrations.net
 0.0.0.0 conjecturerttozonization.info
+0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
 0.0.0.0 controliumbt.com
@@ -759,6 +767,7 @@
 0.0.0.0 crazypopups.com
 0.0.0.0 crazywickedaddiction.com
 0.0.0.0 creatopy.net
+0.0.0.0 cristalpatrimao.store
 0.0.0.0 criteo.com
 0.0.0.0 criteo.net
 0.0.0.0 crm.lanhsin.eu
@@ -853,6 +862,7 @@
 0.0.0.0 download.pdf00.com
 0.0.0.0 download.tg1101.com
 0.0.0.0 download2.huduntech.com
+0.0.0.0 dpd.jstctcl.com
 0.0.0.0 dpdlocali-njw.bond
 0.0.0.0 draft-loop.com
 0.0.0.0 dreamwatchevent.com
@@ -892,7 +902,6 @@
 0.0.0.0 emltrk.com
 0.0.0.0 emxdigital.com
 0.0.0.0 en.taichuan.com
-0.0.0.0 enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
 0.0.0.0 enovira.shop
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
@@ -905,6 +914,7 @@
 0.0.0.0 eu-adcenter.net
 0.0.0.0 eurekster.com
 0.0.0.0 euros4click.de
+0.0.0.0 eurosystem.tech
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 evadidispi.cyou
 0.0.0.0 evencoating.com
@@ -915,8 +925,6 @@
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exazmcs.com
 0.0.0.0 exchange-it.com
-0.0.0.0 exchange-pairs.live
-0.0.0.0 exegestion77-dpbflu1czlvs.edgeone.dev
 0.0.0.0 exelator.com
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
@@ -948,6 +956,7 @@
 0.0.0.0 filerit.com
 0.0.0.0 files.kaiten.ru
 0.0.0.0 files.trade4rex.com
+0.0.0.0 finance95-dolores22.sbs
 0.0.0.0 finanzadigitale.pro
 0.0.0.0 findcommerce.com
 0.0.0.0 finlab0-culpa69.sbs
@@ -1027,6 +1036,7 @@
 0.0.0.0 get.activiated.win
 0.0.0.0 getmyads.com
 0.0.0.0 gewinnekta.live
+0.0.0.0 gintfondovas.live
 0.0.0.0 gistgithub.live
 0.0.0.0 gl3snh.top
 0.0.0.0 glaum-totch.shop
@@ -1166,6 +1176,7 @@
 0.0.0.0 jenniferloeffler.com
 0.0.0.0 jessespridecharters.com
 0.0.0.0 jevuwim.ddnss.org
+0.0.0.0 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 0.0.0.0 jinxclothing.com
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 joetec.net
@@ -1179,6 +1190,7 @@
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd
+0.0.0.0 k2r9x4b.lat
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kalvexi.shop
 0.0.0.0 kameleoon.eu
@@ -1287,6 +1299,7 @@
 0.0.0.0 maisonettea.vip
 0.0.0.0 makemewin.club
 0.0.0.0 malceramika.mom
+0.0.0.0 maltorexiovalux.shop
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
@@ -1314,6 +1327,7 @@
 0.0.0.0 medleyads.com
 0.0.0.0 meetrics.net
 0.0.0.0 meligimpel.cyou
+0.0.0.0 melissajoymanning.mom
 0.0.0.0 merequartz.com
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 metafb-c7517ar.web.app
@@ -1367,6 +1381,7 @@
 0.0.0.0 multiblox.cc
 0.0.0.0 multiroblx.com
 0.0.0.0 munihuacho.gob.pe
+0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 muteknife.com
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
@@ -1420,8 +1435,10 @@
 0.0.0.0 ntvk1.ru
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 obsidianmesa.com
+0.0.0.0 ockmarket.shop
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
+0.0.0.0 ofert88902.sbs
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
 0.0.0.0 oferta94281.cfd
@@ -1452,6 +1469,7 @@
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smar3465.shop
+0.0.0.0 olx.zakupy-ioo24hc.top
 0.0.0.0 omnirbx.cc
 0.0.0.0 onaudience.com
 0.0.0.0 onegg.site
@@ -1523,6 +1541,7 @@
 0.0.0.0 pjsn.hi2.ro
 0.0.0.0 pl-0i4w-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
+0.0.0.0 pl-6728618.shop
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-ofert372973share.lol
@@ -1622,7 +1641,6 @@
 0.0.0.0 ranking-hits.de
 0.0.0.0 rapidcounter.com
 0.0.0.0 raster15.com
-0.0.0.0 rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rayjump.com
 0.0.0.0 razao.pt
@@ -1732,7 +1750,6 @@
 0.0.0.0 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
 0.0.0.0 sensacijapolsk.site
 0.0.0.0 seputartuban.com
-0.0.0.0 serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev
 0.0.0.0 sermazade-app.shop
 0.0.0.0 servedbyadbutler.com
 0.0.0.0 server.toeicswt.co.kr
@@ -1758,7 +1775,6 @@
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
-0.0.0.0 simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 site.hfgjjkrewjk.com
 0.0.0.0 sizmek.com
@@ -1903,6 +1919,7 @@
 0.0.0.0 teads.tv
 0.0.0.0 tealeaf.com
 0.0.0.0 tealium.cbsnews.com
+0.0.0.0 tealovers.mom
 0.0.0.0 teambounder.com
 0.0.0.0 teamfreightdk.com
 0.0.0.0 tebyatirim.org
@@ -1986,7 +2003,6 @@
 0.0.0.0 trendcounter.com
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
-0.0.0.0 trezor-design-studio-shares.pages.dev
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
 0.0.0.0 trip98.at
@@ -2145,7 +2161,6 @@
 0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
 0.0.0.0 x4v9nb.lat
-0.0.0.0 xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 0.0.0.0 xdrig.com
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com

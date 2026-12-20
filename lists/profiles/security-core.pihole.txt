@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-19
-# Domains: 1635
+# Generated: 2026-12-20
+# Domains: 1650
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -46,7 +46,6 @@
 05gdfi007-dpm2gawaoxpl.edgeone.dev
 06996.eu.cc
 07096.eu.cc
-071i8d.jpbrazs.com
 087472147.weebly.com
 09.2026x02find.shop
 090675.weebly.com
@@ -261,6 +260,7 @@ a6sa5k.renacermujerhoy.com
 abudhabiwinch.com
 acc.jiangsujiaxue.com
 accettelem.store
+accogporti.store
 acd.munber.life
 acms.saleseos.com
 activitydocfresh.firebaseapp.com
@@ -306,6 +306,7 @@ allegro.123990h45-45.casa
 allegro.252352352hh.click
 allegro.309238h75.shop
 allegro.34590340795834.lol
+allegro.48tg34s1269h.beer
 allegro.5909f2s8rezerwacja.top
 allegro.85818521.click
 allegro.click-aukcja1832.lol
@@ -324,6 +325,7 @@ allegro.rezerwacja281049.pl
 allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
+allegrolokalne.o45ih452.lol
 allegrolokalnie.1209488ho4.xyz
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
@@ -334,12 +336,14 @@ allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.letnie-okazje97432761.cyou
 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 allegrolokalnie.lokalna-ofeta56438769712.shop
+allegrolokalnie.oferta0409394245332.cfd
 allegrolokalnie.oferta109238129038.cfd
 allegrolokalnie.ogloszenie7417624561.shop
 allegrolokalnie.pk-dosataw24inpost.rest
 allegrolokalnie.pl-830293242.shop
 allegrolokalnie.pl-oferta018272938000173718.shop
 allegrolokalnie.pl-oferta54343.cfd
+allegrolokalnie.pl-oferta908212346.shop
 allegrolokalnie.pl-oferta99267993.top
 allegrolokalnie.pl-officialdesirepage78394.sbs
 allegrolokalnie.pl01.rest
@@ -382,6 +386,7 @@ atomicplanets.cc
 attach.66rpg.com
 auctisfin.com
 audicontadores.com
+aukcja-7496254.cfd
 auntieschaikhana.co.uk
 aurilinebtc82trade.com
 auroralinkplatform.com
@@ -490,6 +495,7 @@ cdn.gomlab.com
 cdn.xiaoduoai.com
 cedih.com
 celebratingseniors.net
+cendorvale.net
 ceramicasaosebastiao.com.br
 cethub.com
 cf99a7.yl029.com
@@ -502,7 +508,6 @@ chant98.com
 chat-server.maverickpreviews.com
 checkfivem.com
 checkinidadd.com
-chengyu-esports-dp6ghnlno1rv.edgeone.dev
 chenwangqiao.com
 chiptune.com
 chivukuvuku.com
@@ -510,6 +515,7 @@ chocolate-ilove.sbs
 chromesex64.oss-cn-hongkong.aliyuncs.com
 churchinmanila.org
 cl.ssouy.com
+clara-contalia.online
 claracontalia-br.com
 clarfondavia.pro
 class1004.dothome.co.kr
@@ -517,6 +523,7 @@ classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev
 cleanmypc.com
 cliffg.me
 cloud-quick.link
+clouddlumen.top
 cloudfare.agency
 clubdetiroelpicarcho.com
 cmcfd.cfd
@@ -527,6 +534,7 @@ comizcepha.store
 compuserviceonline.com.br
 conexionfuturo.com
 conjecturerttozonization.info
+conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
 continentalgroup.net.in
 controliumbt.com
 coolairesgroup.com
@@ -539,6 +547,7 @@ cpc188.day
 cpofficial.com
 cqintzfep6rw6jc9.public.blob.vercel-storage.com
 crazywickedaddiction.com
+cristalpatrimao.store
 crm.lanhsin.eu
 crmocv.ru
 crowngpt.digital
@@ -619,6 +628,7 @@ download.pdf00.cn
 download.pdf00.com
 download.tg1101.com
 download2.huduntech.com
+dpd.jstctcl.com
 dpdlocali-njw.bond
 draft-loop.com
 dreamwatchevent.com
@@ -652,13 +662,13 @@ eloreance.net
 embalageral.hospedagemdesites.ws
 embedone.com
 en.taichuan.com
-enchanting-magenta-c573lwgq-dp19gd2jfljd.edgeone.dev
 enovira.shop
 epanpano.com
 epeirenbai.online
 ern-register.de
 ern-system.de
 ethamg26system-com.pages.dev
+eurosystem.tech
 euywhq.mkaffiliateinc.com
 evadidispi.cyou
 everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev
@@ -666,8 +676,6 @@ everydayvista.com
 evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev
 ew-uniswap.vercel.app
 exazmcs.com
-exchange-pairs.live
-exegestion77-dpbflu1czlvs.edgeone.dev
 exelonplatformaia.net
 extensionscoinbaisus.wixstudio.com
 ezi-koapteka.pl
@@ -693,6 +701,7 @@ file.uhsea.com
 filerit.com
 files.kaiten.ru
 files.trade4rex.com
+finance95-dolores22.sbs
 finanzadigitale.pro
 finlab0-culpa69.sbs
 finlab3-voluptatem34.com
@@ -759,6 +768,7 @@ gestordeconfort.com
 gestroom.it
 get.activiated.win
 gewinnekta.live
+gintfondovas.live
 gistgithub.live
 gl3snh.top
 glaum-totch.shop
@@ -856,6 +866,7 @@ jd-forever.com
 jenniferloeffler.com
 jessespridecharters.com
 jevuwim.ddnss.org
+jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 jinxclothing.com
 jmqctu.vn-88aa.net
 johnmatthewalden.com
@@ -864,6 +875,7 @@ jufrali.shop
 jumalputty.com
 jysk.outlook-mediagalaxy.shop
 k1cq8b.cfd
+k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
 kategoria56543334.pl
@@ -945,6 +957,7 @@ main.dlajisqvhequt.amplifyapp.com
 maisonettea.vip
 makemewin.club
 malceramika.mom
+maltorexiovalux.shop
 malupieng.com.br
 mamabearcoffee.com
 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
@@ -959,6 +972,7 @@ mebledfgesign.shop
 medicine-archive.pl
 medises.co.kr
 meligimpel.cyou
+melissajoymanning.mom
 mersped.mycpanel.rs
 metafb-c7517ar.web.app
 metafb-jhyeins.firebaseapp.com
@@ -998,6 +1012,7 @@ multi-roblox.cc
 multiblox.cc
 multiroblx.com
 munihuacho.gob.pe
+muse-rakuten-zoom-slides.pages.dev
 mx-flow.de
 mx9x.com
 mysura.it
@@ -1042,8 +1057,10 @@ novasms.com.mx
 nowdiario.click
 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 obsidianmesa.com
+ockmarket.shop
 odinclient.com
 odinclient.net
+ofert88902.sbs
 oferta78926.cfd
 oferta792341.shop
 oferta94281.cfd
@@ -1071,6 +1088,7 @@ olx.pl522we712.cyou
 olx.ps-transport603.top
 olx.pt-zapakowane83641.cyou
 olx.smar3465.shop
+olx.zakupy-ioo24hc.top
 omnirbx.cc
 onfiltre.com.tr
 onmobile.co.za
@@ -1121,6 +1139,7 @@ pizzaserviceeuropa-schwabischhall.de
 pjsn.hi2.ro
 pl-0i4w-pkobiznes-firma.mozesz.net
 pl-2p6d-pkobiznes-firma.mozesz.net
+pl-6728618.shop
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
 pl-ofert372973share.lol
@@ -1199,7 +1218,6 @@ ramiadison.cyou
 ramirex.ro
 randamira-ro.com
 raster15.com
-rational-magenta-epc6307n-dpmiodavrlwn.edgeone.dev
 ravennaguadagivonai-it.live
 razao.pt
 rbxmulti.at
@@ -1286,7 +1304,6 @@ semencepourlavie.org
 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
 sensacijapolsk.site
 seputartuban.com
-serious-amaranth-a1dejuqb-dp80m8zf3nn9.edgeone.dev
 sermazade-app.shop
 server.toeicswt.co.kr
 sesja-0y4s-pkobiznes-firma.lapaxe.com
@@ -1306,7 +1323,6 @@ siedle-balkan.com
 silver-hubdachwohnwagen.de
 silvermapleunion.digital
 simoningag.store
-simple-yellow-gzbjua3h-dp5r7kqp46j4.edgeone.dev
 sinoper-pantoufle.shop
 site.hfgjjkrewjk.com
 sk-comtel.com
@@ -1411,6 +1427,7 @@ tatto-travel.com
 taunahi.sbs
 taunahi.st
 taxonepath.digital
+tealovers.mom
 teambounder.com
 teamfreightdk.com
 tebyatirim.org
@@ -1474,7 +1491,6 @@ traveqinorux.pro
 trek40.com
 treuzinsorplatform.com
 trevlico.cyou
-trezor-design-studio-shares.pages.dev
 trip98.at
 trtmyanmar.com
 truly2-odit29.cfd
@@ -1607,7 +1623,6 @@ wwxhajudjgwjklckvzgs3.web.app
 wyxbf.com
 x-com.help
 x4v9nb.lat
-xavqeni-mpt-zelmuro-k6x7pe88.pages.dev
 xenon.studio
 xenonclient.com
 xfer.micasoft.co
