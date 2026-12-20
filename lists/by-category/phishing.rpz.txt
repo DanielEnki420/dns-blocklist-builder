@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-20
-; Domains: 867
+; Domains: 892
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797756402 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797769245 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -122,6 +122,8 @@ $TTL 3600
 *.0hk02-tatu78-bnitmg-5ajpc6.pages.dev CNAME .
 0i1vct.turpayaliprime.com CNAME .
 *.0i1vct.turpayaliprime.com CNAME .
+0i31xint-xo67.tg4eje.casa CNAME .
+*.0i31xint-xo67.tg4eje.casa CNAME .
 0iox-82cyk.v1resx.qpon CNAME .
 *.0iox-82cyk.v1resx.qpon CNAME .
 0ix.69284715.shop CNAME .
@@ -458,6 +460,8 @@ $TTL 3600
 *.1cftplatforma.digital CNAME .
 1earthliving.org CNAME .
 *.1earthliving.org CNAME .
+4fonlinesalepl.shop CNAME .
+*.4fonlinesalepl.shop CNAME .
 511374.eu.cc CNAME .
 *.511374.eu.cc CNAME .
 56748438793.cfd CNAME .
@@ -548,6 +552,8 @@ allegro.85818521.click CNAME .
 *.allegro.85818521.click CNAME .
 allegro.irqkategoria32342341.sbs CNAME .
 *.allegro.irqkategoria32342341.sbs CNAME .
+allegro.lokalna-ofeta21382173940112221.sbs CNAME .
+*.allegro.lokalna-ofeta21382173940112221.sbs CNAME .
 allegro.oferta8597.click CNAME .
 *.allegro.oferta8597.click CNAME .
 allegro.pl-4337382.sbs CNAME .
@@ -558,6 +564,8 @@ allegro.pl-oferta-lokalna54351364.live CNAME .
 *.allegro.pl-oferta-lokalna54351364.live CNAME .
 allegro.pl-oferta729122.sbs CNAME .
 *.allegro.pl-oferta729122.sbs CNAME .
+allegro.pl-oferta748294820.shop CNAME .
+*.allegro.pl-oferta748294820.shop CNAME .
 allegro.pl-ogloszezenie12489187.shop CNAME .
 *.allegro.pl-ogloszezenie12489187.shop CNAME .
 allegro.prywatne8329.lol CNAME .
@@ -566,6 +574,8 @@ allegro.rezerwacja281049.pl CNAME .
 *.allegro.rezerwacja281049.pl CNAME .
 allegro.swsws.skin CNAME .
 *.allegro.swsws.skin CNAME .
+allegrolokalne.bih4837h4h93.shop CNAME .
+*.allegrolokalne.bih4837h4h93.shop CNAME .
 allegrolokalne.o45ih452.lol CNAME .
 *.allegrolokalne.o45ih452.lol CNAME .
 allegrolokalnie.1209488ho4.xyz CNAME .
@@ -600,6 +610,8 @@ allegrolokalnie.pl-830293242.shop CNAME .
 *.allegrolokalnie.pl-830293242.shop CNAME .
 allegrolokalnie.pl-oferta018272938000173718.shop CNAME .
 *.allegrolokalnie.pl-oferta018272938000173718.shop CNAME .
+allegrolokalnie.pl-oferta54343.cfd CNAME .
+*.allegrolokalnie.pl-oferta54343.cfd CNAME .
 allegrolokalnie.pl-oferta908212346.shop CNAME .
 *.allegrolokalnie.pl-oferta908212346.shop CNAME .
 allegrolokalnie.pl01.rest CNAME .
@@ -614,6 +626,8 @@ amazonwebmailhosting.s3.us-east-1.amazonaws.com CNAME .
 *.amazonwebmailhosting.s3.us-east-1.amazonaws.com CNAME .
 andromacheverra.shop CNAME .
 *.andromacheverra.shop CNAME .
+anglesmachine.coldcodesoftware.com CNAME .
+*.anglesmachine.coldcodesoftware.com CNAME .
 annlivesley.wixsite.com CNAME .
 *.annlivesley.wixsite.com CNAME .
 apartsbook.pl CNAME .
@@ -656,6 +670,8 @@ bd-digital.store CNAME .
 *.bd-digital.store CNAME .
 bd1lnn.top CNAME .
 *.bd1lnn.top CNAME .
+be7bnq.cfd CNAME .
+*.be7bnq.cfd CNAME .
 beanpulse.shop CNAME .
 *.beanpulse.shop CNAME .
 becudgelledooecholalic.info CNAME .
@@ -666,6 +682,8 @@ belloneparneve-ai.live CNAME .
 *.belloneparneve-ai.live CNAME .
 benmeammin.store CNAME .
 *.benmeammin.store CNAME .
+bestoffers.it.com CNAME .
+*.bestoffers.it.com CNAME .
 better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev CNAME .
 *.better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev CNAME .
 binanceanzhuobanbenxiazai.com.cn CNAME .
@@ -694,6 +712,8 @@ bittomorena.pro CNAME .
 *.bittomorena.pro CNAME .
 blockhcair.github.io CNAME .
 *.blockhcair.github.io CNAME .
+booking.prearrival-guest-reg.com CNAME .
+*.booking.prearrival-guest-reg.com CNAME .
 bostonrelocationcenter.com CNAME .
 *.bostonrelocationcenter.com CNAME .
 bov-signin.web.app CNAME .
@@ -822,6 +842,8 @@ dpd.jstctcl.com CNAME .
 *.dpd.jstctcl.com CNAME .
 drpbxlgn92q.alert-notifications.app CNAME .
 *.drpbxlgn92q.alert-notifications.app CNAME .
+drshare.online CNAME .
+*.drshare.online CNAME .
 du-pa-co-online.weebly.com CNAME .
 *.du-pa-co-online.weebly.com CNAME .
 duranepoli.pro CNAME .
@@ -918,6 +940,8 @@ fisio9-nam14.sbs CNAME .
 *.fisio9-nam14.sbs CNAME .
 fisios4-molestiae29.sbs CNAME .
 *.fisios4-molestiae29.sbs CNAME .
+fonq-nl.top CNAME .
+*.fonq-nl.top CNAME .
 formularz-weryfikacji.top CNAME .
 *.formularz-weryfikacji.top CNAME .
 formule-retractionprime.com CNAME .
@@ -990,6 +1014,8 @@ id2199785904.sbs CNAME .
 *.id2199785904.sbs CNAME .
 immediate-edge.co CNAME .
 *.immediate-edge.co CNAME .
+incocphene.cyou CNAME .
+*.incocphene.cyou CNAME .
 inpolst.2j1ka2d.click CNAME .
 *.inpolst.2j1ka2d.click CNAME .
 instagram-five-gamma.vercel.app CNAME .
@@ -1014,6 +1040,8 @@ isostradio.store CNAME .
 *.isostradio.store CNAME .
 itrjn.beauty CNAME .
 *.itrjn.beauty CNAME .
+ivanhoemines-engine.com CNAME .
+*.ivanhoemines-engine.com CNAME .
 jamesdanthony.com CNAME .
 *.jamesdanthony.com CNAME .
 jarmeli.shop CNAME .
@@ -1082,6 +1110,8 @@ lit-software-services.firebaseapp.com CNAME .
 *.lit-software-services.firebaseapp.com CNAME .
 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev CNAME .
 *.little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev CNAME .
+lnp05tpo15ka-yavi8.nc9pel.sbs CNAME .
+*.lnp05tpo15ka-yavi8.nc9pel.sbs CNAME .
 lnpoct.d9vfhy.top CNAME .
 *.lnpoct.d9vfhy.top CNAME .
 lnpostpols2ka-web-kavo7.v8lpvx.casa CNAME .
@@ -1202,10 +1232,14 @@ olx.ofep23891.shop CNAME .
 *.olx.ofep23891.shop CNAME .
 olx.pay-u495328.cc CNAME .
 *.olx.pay-u495328.cc CNAME .
+olx.payprzelew-core1.fun CNAME .
+*.olx.payprzelew-core1.fun CNAME .
 olx.pi-577125.lat CNAME .
 *.olx.pi-577125.lat CNAME .
 olx.pi-off858158512.lat CNAME .
 *.olx.pi-off858158512.lat CNAME .
+olx.pl-oferta295938.shop CNAME .
+*.olx.pl-oferta295938.shop CNAME .
 olx.pl-oqloszenie3843577879234523764.com CNAME .
 *.olx.pl-oqloszenie3843577879234523764.com CNAME .
 olx.pl522we712.cyou CNAME .
@@ -1282,6 +1316,8 @@ pl-glurvextopinai.net CNAME .
 *.pl-glurvextopinai.net CNAME .
 pl-ofert372973share.lol CNAME .
 *.pl-ofert372973share.lol CNAME .
+pl-oferta9182837428923712673281.lat CNAME .
+*.pl-oferta9182837428923712673281.lat CNAME .
 pl-ogloszenia-firmowe-83445.click CNAME .
 *.pl-ogloszenia-firmowe-83445.click CNAME .
 pl-payu-paczka.eu.cc CNAME .
@@ -1298,6 +1334,8 @@ podslyszanezparapetuobokpiekarninowej.pro CNAME .
 *.podslyszanezparapetuobokpiekarninowej.pro CNAME .
 poland-corepay4.eu.cc CNAME .
 *.poland-corepay4.eu.cc CNAME .
+portal-gerentepj.online CNAME .
+*.portal-gerentepj.online CNAME .
 portbitsolution.com CNAME .
 *.portbitsolution.com CNAME .
 possecircu.store CNAME .
@@ -1378,6 +1416,8 @@ reserve-night-here.com CNAME .
 *.reserve-night-here.com CNAME .
 reserve.xingchuanxiang.com CNAME .
 *.reserve.xingchuanxiang.com CNAME .
+ridgevaultex.space CNAME .
+*.ridgevaultex.space CNAME .
 ringrchitc.store CNAME .
 *.ringrchitc.store CNAME .
 riparano.com CNAME .
@@ -1578,6 +1618,8 @@ trevlico.cyou CNAME .
 *.trevlico.cyou CNAME .
 truly2-odit29.cfd CNAME .
 *.truly2-odit29.cfd CNAME .
+truly3-quos16.cfd CNAME .
+*.truly3-quos16.cfd CNAME .
 trust-wallet-support.com CNAME .
 *.trust-wallet-support.com CNAME .
 truvantamarnoxispulse.com CNAME .
@@ -1640,8 +1682,12 @@ vgtwlrlx.shop CNAME .
 *.vgtwlrlx.shop CNAME .
 vigierendoire.com CNAME .
 *.vigierendoire.com CNAME .
+vinted.120029hdf.xyz CNAME .
+*.vinted.120029hdf.xyz CNAME .
 vinted.etnie-okazje6271392.shop CNAME .
 *.vinted.etnie-okazje6271392.shop CNAME .
+vinted.id-tbdh4kf9.rest CNAME .
+*.vinted.id-tbdh4kf9.rest CNAME .
 vinted.innofertanumer212432342.sbs CNAME .
 *.vinted.innofertanumer212432342.sbs CNAME .
 vinted.pi-4615125.lat CNAME .
@@ -1704,6 +1750,8 @@ www.hauteelegasnce.shop CNAME .
 *.www.hauteelegasnce.shop CNAME .
 www.loftbedexport.com CNAME .
 *.www.loftbedexport.com CNAME .
+www.myproteinpolska.pl CNAME .
+*.www.myproteinpolska.pl CNAME .
 www.ope-143109.pro CNAME .
 *.www.ope-143109.pro CNAME .
 www.pasaz.shop CNAME .
@@ -1716,6 +1764,8 @@ wyxbf.com CNAME .
 *.wyxbf.com CNAME .
 x-com.help CNAME .
 *.x-com.help CNAME .
+x4v9nb.lat CNAME .
+*.x4v9nb.lat CNAME .
 xn--albilet-b9a.pl-oferta57423598.shop CNAME .
 *.xn--albilet-b9a.pl-oferta57423598.shop CNAME .
 xoveniq.org CNAME .

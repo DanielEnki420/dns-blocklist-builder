@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-20
-# Domains: 2139
+# Domains: 2164
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -64,6 +64,7 @@
 0.0.0.0 0fsbwh.buzz
 0.0.0.0 0hk02-tatu78-bnitmg-5ajpc6.pages.dev
 0.0.0.0 0i1vct.turpayaliprime.com
+0.0.0.0 0i31xint-xo67.tg4eje.casa
 0.0.0.0 0iox-82cyk.v1resx.qpon
 0.0.0.0 0ix.69284715.shop
 0.0.0.0 0k-1x-sxpuh.at9jyn.qpon
@@ -245,6 +246,7 @@
 0.0.0.0 33across.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
 0.0.0.0 4eclient.com
+0.0.0.0 4fonlinesalepl.shop
 0.0.0.0 50websads.com
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
@@ -432,16 +434,19 @@
 0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.irqkategoria32342341.sbs
+0.0.0.0 allegro.lokalna-ofeta21382173940112221.sbs
 0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-garminfenix9165361571.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
 0.0.0.0 allegro.pl-oferta729122.sbs
+0.0.0.0 allegro.pl-oferta748294820.shop
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.prywatne8329.lol
 0.0.0.0 allegro.rezerwacja281049.pl
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
+0.0.0.0 allegrolokalne.bih4837h4h93.shop
 0.0.0.0 allegrolokalne.o45ih452.lol
 0.0.0.0 allegrolokalnie.1209488ho4.xyz
 0.0.0.0 allegrolokalnie.2169137.lol
@@ -459,6 +464,7 @@
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-830293242.shop
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
+0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta908212346.shop
 0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allegrolokalnie.shttp.sbs
@@ -473,6 +479,7 @@
 0.0.0.0 amcchina.com
 0.0.0.0 analytics.algoepico.net
 0.0.0.0 andromacheverra.shop
+0.0.0.0 anglesmachine.coldcodesoftware.com
 0.0.0.0 annlivesley.wixsite.com
 0.0.0.0 annonser.dagbladet.no
 0.0.0.0 annoyedairport.com
@@ -546,6 +553,7 @@
 0.0.0.0 bd-digital.store
 0.0.0.0 bd1lnn.top
 0.0.0.0 bdv.bidvertiser.com
+0.0.0.0 be7bnq.cfd
 0.0.0.0 beak.in
 0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
@@ -556,6 +564,7 @@
 0.0.0.0 benshamcentre.co.uk
 0.0.0.0 beoauto.alexion.rs
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
+0.0.0.0 bestoffers.it.com
 0.0.0.0 better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev
 0.0.0.0 bidclix.com
 0.0.0.0 bidpapers.com
@@ -603,6 +612,7 @@
 0.0.0.0 bonboncraft.com
 0.0.0.0 book.rollingvideogames.com
 0.0.0.0 bookchins.com
+0.0.0.0 booking.prearrival-guest-reg.com
 0.0.0.0 boost-19.com
 0.0.0.0 boowellness.screenconnect.com
 0.0.0.0 boramar.es
@@ -847,6 +857,7 @@
 0.0.0.0 drgenov.com
 0.0.0.0 driverupdate.net
 0.0.0.0 drpbxlgn92q.alert-notifications.app
+0.0.0.0 drshare.online
 0.0.0.0 dsp.io
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
@@ -962,6 +973,7 @@
 0.0.0.0 fluxtrion.info
 0.0.0.0 flyingmutts.com
 0.0.0.0 fmrio.com
+0.0.0.0 fonq-nl.top
 0.0.0.0 forex-affiliate.net
 0.0.0.0 forge-copper.com
 0.0.0.0 formularz-weryfikacji.top
@@ -1100,6 +1112,7 @@
 0.0.0.0 immediate-edge.co
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
+0.0.0.0 incocphene.cyou
 0.0.0.0 indexexchange.com
 0.0.0.0 infolinks.com
 0.0.0.0 inmobi.com
@@ -1130,6 +1143,7 @@
 0.0.0.0 itrackly.com
 0.0.0.0 itrjn.beauty
 0.0.0.0 itssprout.com
+0.0.0.0 ivanhoemines-engine.com
 0.0.0.0 iyfbodn.com
 0.0.0.0 izcle.com
 0.0.0.0 jads.co
@@ -1227,6 +1241,7 @@
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 liveintent.com
 0.0.0.0 livinginpurpose.co.za
+0.0.0.0 lnp05tpo15ka-yavi8.nc9pel.sbs
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
@@ -1414,8 +1429,10 @@
 0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
+0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-577125.lat
 0.0.0.0 olx.pi-off858158512.lat
+0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 olx.pl522we712.cyou
 0.0.0.0 olx.ps-transport603.top
@@ -1498,6 +1515,7 @@
 0.0.0.0 pl-6728618.shop
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-ofert372973share.lol
+0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
@@ -1516,6 +1534,7 @@
 0.0.0.0 polyaris-beta.com
 0.0.0.0 popupnation.com
 0.0.0.0 popuptraffic.com
+0.0.0.0 portal-gerentepj.online
 0.0.0.0 portbitsolution.com
 0.0.0.0 possecircu.store
 0.0.0.0 post-49.com
@@ -1622,6 +1641,7 @@
 0.0.0.0 rheddh.com
 0.0.0.0 rhythmone.com
 0.0.0.0 riderspin.com
+0.0.0.0 ridgevaultex.space
 0.0.0.0 rightstats.com
 0.0.0.0 ringrchitc.store
 0.0.0.0 riparano.com
@@ -1960,6 +1980,7 @@
 0.0.0.0 truckstomatoes.com
 0.0.0.0 truehits.net
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly3-quos16.cfd
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
@@ -2024,7 +2045,9 @@
 0.0.0.0 vigierendoire.com
 0.0.0.0 vinacomelectric.top
 0.0.0.0 vine-linen.com
+0.0.0.0 vinted.120029hdf.xyz
 0.0.0.0 vinted.etnie-okazje6271392.shop
+0.0.0.0 vinted.id-tbdh4kf9.rest
 0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
@@ -2093,12 +2116,14 @@
 0.0.0.0 www.ershoujian.com
 0.0.0.0 www.hauteelegasnce.shop
 0.0.0.0 www.loftbedexport.com
+0.0.0.0 www.myproteinpolska.pl
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
+0.0.0.0 x4v9nb.lat
 0.0.0.0 xdrig.com
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com

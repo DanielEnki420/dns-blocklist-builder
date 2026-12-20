@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-20
-# Domains: 2447
+# Domains: 2472
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -64,6 +64,7 @@
 ||0fsbwh.buzz^
 ||0hk02-tatu78-bnitmg-5ajpc6.pages.dev^
 ||0i1vct.turpayaliprime.com^
+||0i31xint-xo67.tg4eje.casa^
 ||0iox-82cyk.v1resx.qpon^
 ||0ix.69284715.shop^
 ||0k-1x-sxpuh.at9jyn.qpon^
@@ -246,6 +247,7 @@
 ||33across.com^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
 ||4eclient.com^
+||4fonlinesalepl.shop^
 ||50websads.com^
 ||511374.eu.cc^
 ||56748438793.cfd^
@@ -440,16 +442,19 @@
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.irqkategoria32342341.sbs^
+||allegro.lokalna-ofeta21382173940112221.sbs^
 ||allegro.oferta8597.click^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-oferta729122.sbs^
+||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.prywatne8329.lol^
 ||allegro.rezerwacja281049.pl^
 ||allegro.swsws.skin^
 ||allegro.wicreset.pl^
+||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalne.o45ih452.lol^
 ||allegrolokalnie.1209488ho4.xyz^
 ||allegrolokalnie.2169137.lol^
@@ -467,6 +472,7 @@
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-830293242.shop^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
+||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta908212346.shop^
 ||allegrolokalnie.pl01.rest^
 ||allegrolokalnie.shttp.sbs^
@@ -485,6 +491,7 @@
 ||amren.com^
 ||analytics.algoepico.net^
 ||andromacheverra.shop^
+||anglesmachine.coldcodesoftware.com^
 ||anna-news.info^
 ||annlivesley.wixsite.com^
 ||annonser.dagbladet.no^
@@ -565,6 +572,7 @@
 ||bd-digital.store^
 ||bd1lnn.top^
 ||bdv.bidvertiser.com^
+||be7bnq.cfd^
 ||beak.in^
 ||beanpulse.shop^
 ||becudgelledooecholalic.info^
@@ -576,6 +584,7 @@
 ||benshamcentre.co.uk^
 ||beoauto.alexion.rs^
 ||best.obs.cn-sz1.ctyun.cn^
+||bestoffers.it.com^
 ||better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev^
 ||bidclix.com^
 ||bidpapers.com^
@@ -625,6 +634,7 @@
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
 ||bookchins.com^
+||booking.prearrival-guest-reg.com^
 ||boost-19.com^
 ||boowellness.screenconnect.com^
 ||boramar.es^
@@ -917,6 +927,7 @@
 ||drpbxlgn92q.alert-notifications.app^
 ||drrobertyoung.com^
 ||drroyspencer.com^
+||drshare.online^
 ||dsp.io^
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
@@ -1060,6 +1071,7 @@
 ||flyingmutts.com^
 ||fmrio.com^
 ||fondsk.ru^
+||fonq-nl.top^
 ||forbiddenknowledgetv.net^
 ||forex-affiliate.net^
 ||forge-copper.com^
@@ -1225,6 +1237,7 @@
 ||imperiya.by^
 ||impfen-nein-danke.de^
 ||impfkritik.de^
+||incocphene.cyou^
 ||indexexchange.com^
 ||infokrieg.tv^
 ||infolinks.com^
@@ -1262,6 +1275,7 @@
 ||itrackly.com^
 ||itrjn.beauty^
 ||itssprout.com^
+||ivanhoemines-engine.com^
 ||iyfbodn.com^
 ||izcle.com^
 ||jads.co^
@@ -1372,6 +1386,7 @@
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||liveintent.com^
 ||livinginpurpose.co.za^
+||lnp05tpo15ka-yavi8.nc9pel.sbs^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
@@ -1587,8 +1602,10 @@
 ||olx.dk-fk8128gc.sbs^
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
+||olx.payprzelew-core1.fun^
 ||olx.pi-577125.lat^
 ||olx.pi-off858158512.lat^
+||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||olx.pl522we712.cyou^
 ||olx.ps-transport603.top^
@@ -1680,6 +1697,7 @@
 ||pl-6728618.shop^
 ||pl-glurvextopinai.net^
 ||pl-ofert372973share.lol^
+||pl-oferta9182837428923712673281.lat^
 ||pl-ogloszenia-firmowe-83445.click^
 ||pl-payu-paczka.eu.cc^
 ||pladaily.com.cn^
@@ -1702,6 +1720,7 @@
 ||polyaris-beta.com^
 ||popupnation.com^
 ||popuptraffic.com^
+||portal-gerentepj.online^
 ||portbitsolution.com^
 ||possecircu.store^
 ||post-49.com^
@@ -1839,6 +1858,7 @@
 ||ria.ru^
 ||riafan.ru^
 ||riderspin.com^
+||ridgevaultex.space^
 ||rightstats.com^
 ||ringrchitc.store^
 ||riparano.com^
@@ -2231,6 +2251,7 @@
 ||truckstomatoes.com^
 ||truehits.net^
 ||truly2-odit29.cfd^
+||truly3-quos16.cfd^
 ||trumpist.com^
 ||trust-wallet-support.com^
 ||truvantamarnoxispulse.com^
@@ -2314,7 +2335,9 @@
 ||vigierendoire.com^
 ||vinacomelectric.top^
 ||vine-linen.com^
+||vinted.120029hdf.xyz^
 ||vinted.etnie-okazje6271392.shop^
+||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
@@ -2396,12 +2419,14 @@
 ||www.ershoujian.com^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
+||www.myproteinpolska.pl^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.stussy-polska.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wyxbf.com^
 ||x-com.help^
+||x4v9nb.lat^
 ||xdrig.com^
 ||xenon.studio^
 ||xenonclient.com^
