@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-21
-# Domains: 1635
+# Domains: 1660
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -237,6 +237,7 @@
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
 0.0.0.0 1wvfp73huh.ufs.sh
+0.0.0.0 20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 22qq-client.com
 0.0.0.0 247official-dpm6981z0k0c.edgeone.dev
@@ -282,6 +283,7 @@
 0.0.0.0 alabamacu.dev
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
+0.0.0.0 aldi.daminelite.shop
 0.0.0.0 aldi.gemsetter.shop
 0.0.0.0 aldi.nailheadstud.shop
 0.0.0.0 aldi.snowspark.shop
@@ -328,6 +330,7 @@
 0.0.0.0 allegrolokalnie.2169137.lol
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.72362.click
+0.0.0.0 allegrolokalnie.7494921.mom
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
@@ -573,6 +576,7 @@
 0.0.0.0 deltaoutline8.com
 0.0.0.0 dentasave.biz
 0.0.0.0 dezcom.com
+0.0.0.0 dfynelifeus.shop
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
@@ -691,6 +695,7 @@
 0.0.0.0 files.trade4rex.com
 0.0.0.0 finance95-dolores22.sbs
 0.0.0.0 finanzadigitale.pro
+0.0.0.0 finlab0-culpa69.sbs
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
@@ -710,6 +715,7 @@
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio9-nam14.sbs
+0.0.0.0 fisios4-molestiae29.sbs
 0.0.0.0 fixerrorsnow.com
 0.0.0.0 flexsportpools.com
 0.0.0.0 floppaclient.com
@@ -774,6 +780,7 @@
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gsports.info
 0.0.0.0 guaitcimer.online
+0.0.0.0 gufouaccor.cyou
 0.0.0.0 gxd.bgplay.cn
 0.0.0.0 gyromsmode.casa
 0.0.0.0 h1aa5m.dooropeneracademy.com
@@ -783,6 +790,7 @@
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
+0.0.0.0 hallwaytray.shop
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hana.by
 0.0.0.0 hanasrmt.ca
@@ -862,9 +870,11 @@
 0.0.0.0 jufrali.shop
 0.0.0.0 jumalputty.com
 0.0.0.0 jysk.outlook-mediagalaxy.shop
+0.0.0.0 k1cq8b.cfd
 0.0.0.0 k2r9x4b.lat
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kalvexi.shop
+0.0.0.0 kategoria56543334.pl
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
 0.0.0.0 keenledgeriment.net
@@ -892,6 +902,7 @@
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 kysonisagoon-dpqybt0tn5c5.edgeone.dev
 0.0.0.0 kzcixk.com
+0.0.0.0 l8v2ke.lat
 0.0.0.0 lahoreshoes.com
 0.0.0.0 lake-90.com
 0.0.0.0 landonirwin.com
@@ -1055,6 +1066,7 @@
 0.0.0.0 ofert88902.sbs
 0.0.0.0 oferta78926.cfd
 0.0.0.0 oferta792341.shop
+0.0.0.0 oferta94281.cfd
 0.0.0.0 offer-vinted.com
 0.0.0.0 ojang.pe.kr
 0.0.0.0 okhan.net
@@ -1134,7 +1146,9 @@
 0.0.0.0 pl-6728618.shop
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
+0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
+0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 playffarena.vercel.app
@@ -1172,6 +1186,7 @@
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
+0.0.0.0 psiodrip.site
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1225,6 +1240,7 @@
 0.0.0.0 reimage.com
 0.0.0.0 remote.apcsolutions.tech
 0.0.0.0 render-96.com
+0.0.0.0 rentixai-updates.org
 0.0.0.0 reportnowdump.info
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
@@ -1260,14 +1276,17 @@
 0.0.0.0 s53.eu
 0.0.0.0 s6k.hypstock.info
 0.0.0.0 saf-oil.ru
+0.0.0.0 safe-lkgdc.top
 0.0.0.0 safeifm.com
 0.0.0.0 safewatertech.com
 0.0.0.0 sail71.com
 0.0.0.0 sales.ifree.page
+0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev
 0.0.0.0 samiksha.com.sg
 0.0.0.0 samrathalcabs.com
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sarah2442.github.io
+0.0.0.0 sashumohan.com
 0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 sblock.top
@@ -1332,6 +1351,7 @@
 0.0.0.0 skyoceanmod.com
 0.0.0.0 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 0.0.0.0 smart-futura-ai.live
+0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartermail.host
 0.0.0.0 smartpcfixer.com
 0.0.0.0 smilingdead.com
@@ -1354,6 +1374,7 @@
 0.0.0.0 sourcemirrors.org
 0.0.0.0 southernalarm.screenconnect.com
 0.0.0.0 southwindsfineart.com
+0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 spaceware.to
 0.0.0.0 speaknoevilsnl2.blogspot.com
@@ -1428,6 +1449,7 @@
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
+0.0.0.0 telefonlakazan.com
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
@@ -1497,6 +1519,7 @@
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
+0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukmister.net
 0.0.0.0 ukrainian-queens.com
 0.0.0.0 ultracloses.space
@@ -1545,6 +1568,7 @@
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.id-tbdh4kf9.rest
 0.0.0.0 vinted.innofertanumer212432342.sbs
+0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
@@ -1643,3 +1667,4 @@
 0.0.0.0 zinnianame.com
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zvirugdoko-austria.sbs

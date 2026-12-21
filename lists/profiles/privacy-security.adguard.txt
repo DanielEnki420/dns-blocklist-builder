@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-21
-# Domains: 2285
+# Domains: 2310
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -238,6 +238,7 @@
 ||1cftplatforma.digital^
 ||1earthliving.org^
 ||1wvfp73huh.ufs.sh^
+||20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev^
 ||22lp1.784bcct.life^
 ||22qq-client.com^
 ||247official-dpm6981z0k0c.edgeone.dev^
@@ -439,6 +440,7 @@
 ||alabamacu.dev^
 ||alarmline.com.br^
 ||alaseeldates.com^
+||aldi.daminelite.shop^
 ||aldi.gemsetter.shop^
 ||aldi.nailheadstud.shop^
 ||aldi.snowspark.shop^
@@ -485,6 +487,7 @@
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
+||allegrolokalnie.7494921.mom^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
@@ -834,6 +837,7 @@
 ||dentasave.biz^
 ||dev.visualwebsiteoptimizer.com^
 ||dezcom.com^
+||dfynelifeus.shop^
 ||dh.1121103.xyz^
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
@@ -987,6 +991,7 @@
 ||finance95-dolores22.sbs^
 ||finanzadigitale.pro^
 ||findcommerce.com^
+||finlab0-culpa69.sbs^
 ||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
@@ -1007,6 +1012,7 @@
 ||fisio0-quis95.sbs^
 ||fisio1-velit24.sbs^
 ||fisio9-nam14.sbs^
+||fisios4-molestiae29.sbs^
 ||fixerrorsnow.com^
 ||fjordsand.com^
 ||fleshlightcash.com^
@@ -1099,6 +1105,7 @@
 ||growthpoint.co.tz^
 ||gsports.info^
 ||guaitcimer.online^
+||gufouaccor.cyou^
 ||gxd.bgplay.cn^
 ||gyromsmode.casa^
 ||h-bid.com^
@@ -1109,6 +1116,7 @@
 ||halkiaslaw.screenconnect.com^
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
+||hallwaytray.shop^
 ||hamiltonuae.com^
 ||hammerhearing.com^
 ||hana.by^
@@ -1230,10 +1238,12 @@
 ||jumptap.com^
 ||jysk.outlook-mediagalaxy.shop^
 ||k.iinfo.cz^
+||k1cq8b.cfd^
 ||k2r9x4b.lat^
 ||kailywoodl.casa^
 ||kalvexi.shop^
 ||kameleoon.eu^
+||kategoria56543334.pl^
 ||kavacanada.ca^
 ||kavyasourcing.com^
 ||keenledgeriment.net^
@@ -1267,6 +1277,7 @@
 ||kuvrothelx-ai.live^
 ||kysonisagoon-dpqybt0tn5c5.edgeone.dev^
 ||kzcixk.com^
+||l8v2ke.lat^
 ||lahoreshoes.com^
 ||lake-90.com^
 ||landonirwin.com^
@@ -1498,6 +1509,7 @@
 ||ofert88902.sbs^
 ||oferta78926.cfd^
 ||oferta792341.shop^
+||oferta94281.cfd^
 ||offer-vinted.com^
 ||offerforge.com^
 ||offshoregeology.com^
@@ -1606,7 +1618,9 @@
 ||pl-6728618.shop^
 ||pl-6k1c-pkobiznes.bankowosc-elektroniczna.net^
 ||pl-glurvextopinai.net^
+||pl-ofert372973share.lol^
 ||pl-oferta9182837428923712673281.lat^
+||pl-ogloszenia-firmowe-83445.click^
 ||pl-payu-paczka.eu.cc^
 ||plain-wnam-prod-public.komododecks.com^
 ||playffarena.vercel.app^
@@ -1658,6 +1672,7 @@
 ||provechfirme.net^
 ||proximusai.live^
 ||prpops.com^
+||psiodrip.site^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
@@ -1725,6 +1740,7 @@
 ||reklama.mironet.cz^
 ||remote.apcsolutions.tech^
 ||render-96.com^
+||rentixai-updates.org^
 ||reportnowdump.info^
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
@@ -1775,15 +1791,18 @@
 ||s6k.hypstock.info^
 ||sabio.us^
 ||saf-oil.ru^
+||safe-lkgdc.top^
 ||safeifm.com^
 ||safewatertech.com^
 ||sail71.com^
 ||sales.ifree.page^
+||sales12-dpeqjcayfrry.edgeone.dev^
 ||samiksha.com.sg^
 ||samrathalcabs.com^
 ||samsungads.com^
 ||sanghyun.nfile.net^
 ||sarah2442.github.io^
+||sashumohan.com^
 ||satinmaple4.com^
 ||sawmumkis.firebaseapp.com^
 ||sbird.xyz^
@@ -1866,6 +1885,7 @@
 ||slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev^
 ||smart-data-systems.com^
 ||smart-futura-ai.live^
+||smart-oferta.sbs^
 ||smartadserver.com^
 ||smartermail.host^
 ||smartpcfixer.com^
@@ -1896,6 +1916,7 @@
 ||southernalarm.screenconnect.com^
 ||southwindsfineart.com^
 ||sovrn.com^
+||sp29ct-fenun-biz-ravti-kelro.pages.dev^
 ||sp5108.craftum.io^
 ||spaceware.to^
 ||sparkstudios.com^
@@ -2008,6 +2029,7 @@
 ||telecisxsu.love^
 ||telecorexo.help^
 ||teleevatex.club^
+||telefonlakazan.com^
 ||telephoexs.help^
 ||teleshadoi.help^
 ||teletlnexs.beer^
@@ -2110,6 +2132,7 @@
 ||udarvenek.com^
 ||ugby1uh.eu.cc^
 ||ugg-eur.com^
+||uk-aldi.glimmerthicket.shop^
 ||ukmister.net^
 ||ukrainian-queens.com^
 ||ultracloses.space^
@@ -2168,6 +2191,7 @@
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
+||vinted.pi-4615125.lat^
 ||vinted.pl-ofeta321291.sbs^
 ||virgin-ai.click^
 ||visam.info^
@@ -2293,3 +2317,4 @@
 ||zion-telemetry.api.cnn.io^
 ||zlatnariznavana.net^
 ||zuawjtuceszhrdvkgsrd.supabase.co^
+||zvirugdoko-austria.sbs^

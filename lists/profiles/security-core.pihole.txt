@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-21
-# Domains: 1635
+# Domains: 1660
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -237,6 +237,7 @@
 1cftplatforma.digital
 1earthliving.org
 1wvfp73huh.ufs.sh
+20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev
 22lp1.784bcct.life
 22qq-client.com
 247official-dpm6981z0k0c.edgeone.dev
@@ -282,6 +283,7 @@ aktinafm.net
 alabamacu.dev
 alarmline.com.br
 alaseeldates.com
+aldi.daminelite.shop
 aldi.gemsetter.shop
 aldi.nailheadstud.shop
 aldi.snowspark.shop
@@ -328,6 +330,7 @@ allegrolokalne.o45ih452.lol
 allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
 allegrolokalnie.72362.click
+allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.letnie-okazje97432761.cyou
@@ -573,6 +576,7 @@ delta-canvas.com
 deltaoutline8.com
 dentasave.biz
 dezcom.com
+dfynelifeus.shop
 dh.1121103.xyz
 dhl-paketstatus.de
 dhlcyoa.eu.cc
@@ -691,6 +695,7 @@ files.kaiten.ru
 files.trade4rex.com
 finance95-dolores22.sbs
 finanzadigitale.pro
+finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
 finlab9-provident49.sbs
@@ -710,6 +715,7 @@ fishydial.paibakskamir.com
 fisio0-quis95.sbs
 fisio1-velit24.sbs
 fisio9-nam14.sbs
+fisios4-molestiae29.sbs
 fixerrorsnow.com
 flexsportpools.com
 floppaclient.com
@@ -774,6 +780,7 @@ groverudder12.com
 growthpoint.co.tz
 gsports.info
 guaitcimer.online
+gufouaccor.cyou
 gxd.bgplay.cn
 gyromsmode.casa
 h1aa5m.dooropeneracademy.com
@@ -783,6 +790,7 @@ haiwnagsapp.com
 halkiaslaw.screenconnect.com
 halkidiki-realestate.gr
 hallaremarkets.com
+hallwaytray.shop
 hamiltonuae.com
 hana.by
 hanasrmt.ca
@@ -862,9 +870,11 @@ jozefinskiatelje.si
 jufrali.shop
 jumalputty.com
 jysk.outlook-mediagalaxy.shop
+k1cq8b.cfd
 k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
+kategoria56543334.pl
 kavacanada.ca
 kavyasourcing.com
 keenledgeriment.net
@@ -892,6 +902,7 @@ kurocat.net
 kuvrothelx-ai.live
 kysonisagoon-dpqybt0tn5c5.edgeone.dev
 kzcixk.com
+l8v2ke.lat
 lahoreshoes.com
 lake-90.com
 landonirwin.com
@@ -1055,6 +1066,7 @@ odinmod.net
 ofert88902.sbs
 oferta78926.cfd
 oferta792341.shop
+oferta94281.cfd
 offer-vinted.com
 ojang.pe.kr
 okhan.net
@@ -1134,7 +1146,9 @@ pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6728618.shop
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
+pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
+pl-ogloszenia-firmowe-83445.click
 pl-payu-paczka.eu.cc
 plain-wnam-prod-public.komododecks.com
 playffarena.vercel.app
@@ -1172,6 +1186,7 @@ projetodegente.com
 proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
 proximusai.live
+psiodrip.site
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1225,6 +1240,7 @@ reifenquick.de
 reimage.com
 remote.apcsolutions.tech
 render-96.com
+rentixai-updates.org
 reportnowdump.info
 reserve-night-here.com
 reserve.xingchuanxiang.com
@@ -1260,14 +1276,17 @@ ruvnari.cc
 s53.eu
 s6k.hypstock.info
 saf-oil.ru
+safe-lkgdc.top
 safeifm.com
 safewatertech.com
 sail71.com
 sales.ifree.page
+sales12-dpeqjcayfrry.edgeone.dev
 samiksha.com.sg
 samrathalcabs.com
 sanghyun.nfile.net
 sarah2442.github.io
+sashumohan.com
 satinmaple4.com
 sawmumkis.firebaseapp.com
 sblock.top
@@ -1332,6 +1351,7 @@ skyhanni.st
 skyoceanmod.com
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 smart-futura-ai.live
+smart-oferta.sbs
 smartermail.host
 smartpcfixer.com
 smilingdead.com
@@ -1354,6 +1374,7 @@ sorvelutic-nl.live
 sourcemirrors.org
 southernalarm.screenconnect.com
 southwindsfineart.com
+sp29ct-fenun-biz-ravti-kelro.pages.dev
 sp5108.craftum.io
 spaceware.to
 speaknoevilsnl2.blogspot.com
@@ -1428,6 +1449,7 @@ tehnomag.rs
 telecisxsu.love
 telecorexo.help
 teleevatex.club
+telefonlakazan.com
 telephoexs.help
 teleshadoi.help
 teletlnexs.beer
@@ -1497,6 +1519,7 @@ twu-hwt.org
 udarvenek.com
 ugby1uh.eu.cc
 ugg-eur.com
+uk-aldi.glimmerthicket.shop
 ukmister.net
 ukrainian-queens.com
 ultracloses.space
@@ -1545,6 +1568,7 @@ vinted.120029hdf.xyz
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
+vinted.pi-4615125.lat
 vinted.pl-ofeta321291.sbs
 virgin-ai.click
 visam.info
@@ -1643,3 +1667,4 @@ zhikey.com
 zinnianame.com
 zlatnariznavana.net
 zuawjtuceszhrdvkgsrd.supabase.co
+zvirugdoko-austria.sbs
