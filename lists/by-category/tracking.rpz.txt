@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Ad Tracking & Data Brokers
 ; Category: tracking
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-20
-; Domains: 551
+; Generated: 2026-12-21
+; Domains: 550
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797756402 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1797846083 86400 900 2592000 7200
 @ IN NS localhost.
 180searchassistant.com CNAME .
 *.180searchassistant.com CNAME .
@@ -914,8 +914,6 @@ shrillspoon.com CNAME .
 *.shrillspoon.com CNAME .
 sizmek.com CNAME .
 *.sizmek.com CNAME .
-smart-data-systems.com CNAME .
-*.smart-data-systems.com CNAME .
 smartadserver.com CNAME .
 *.smartadserver.com CNAME .
 smetrics.foxnews.com CNAME .

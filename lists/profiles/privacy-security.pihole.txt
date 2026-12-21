@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-21
-# Domains: 2201
+# Domains: 2160
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -234,13 +234,14 @@
 1906ttttttt.com
 1907453.my.id
 190tyesy.vercel.app
+198-macros.com
 1cftplatforma.digital
 1earthliving.org
 1wvfp73huh.ufs.sh
 22lp1.784bcct.life
+22qq-client.com
 247official-dpm6981z0k0c.edgeone.dev
 26usdm.oss-cn-beijing.aliyuncs.com
-2glossy.com
 2goelectricity.cloud
 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 33across.com
@@ -249,7 +250,6 @@
 4fonlinesalepl.shop
 50websads.com
 511374.eu.cc
-56748438793.cfd
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 623466fa.top
 6881221536-firmy.storage.googleapis.com
@@ -377,6 +377,7 @@ adspirit.de
 adspredictiv.com
 adsrvr.org
 adstub.net
+adsvertcheckcl.com
 adsys.townnews.com
 adt598.com
 adtimizer.co
@@ -403,27 +404,21 @@ ahoystack.com
 ai-bot-iplex.com
 aidlifempowerment.com
 airpush.com
-aiutrassis.cyou
 aktinafm.net
-alabamacu.dev
 alarmline.com.br
 alaseeldates.com
-aldi.daminelite.shop
 aldi.gemsetter.shop
 aldi.nailheadstud.shop
 aldi.snowspark.shop
 aldideals.alderstonepantry.shop
 aldieu.celvionselect.shop
-aldieu.primemoon.shop
 aldimart.northmeadowgrocer.shop
 aldiuk-market.cylentris.com
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.dk-oferta98234912.cyou
 alebilet.dk1213zazs3224.cyou
-alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
-alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
 alebilet.pl92838282.shop
 alineeleuterio.com.br
@@ -434,14 +429,11 @@ allegro.120102g4o.beer
 allegro.123990h45-45.casa
 allegro.252352352hh.click
 allegro.309238h75.shop
-allegro.34590340795834.lol
 allegro.48tg34s1269h.beer
-allegro.5909f2s8rezerwacja.top
 allegro.85818521.click
 allegro.click-aukcja1832.lol
 allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofeta21382173940112221.sbs
-allegro.oferta8597.click
 allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
@@ -449,17 +441,12 @@ allegro.pl-oferta-lokalna54351364.live
 allegro.pl-oferta729122.sbs
 allegro.pl-oferta748294820.shop
 allegro.pl-ogloszezenie12489187.shop
-allegro.prywatne8329.lol
 allegro.rezerwacja281049.pl
 allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
 allegrolokalne.o45ih452.lol
-allegrolokalnie.1209488ho4.xyz
-allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
-allegrolokalnie.72362.click
-allegrolokalnie.7494921.mom
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.letnie-okazje97432761.cyou
@@ -476,7 +463,6 @@ allegrolokalnie.pl-oferta908212346.shop
 allegrolokalnie.pl-oferta99267993.top
 allegrolokalnie.pl-officialdesirepage78394.sbs
 allegrolokalnie.pl01.rest
-allegrolokalnie.shttp.sbs
 allendostmen.com
 allmediasuppliesinc.com
 alphonso.tv
@@ -487,7 +473,6 @@ amazon-adsystem.com
 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 amcchina.com
 analytics.algoepico.net
-andromacheverra.shop
 anglesmachine.coldcodesoftware.com
 annlivesley.wixsite.com
 annonser.dagbladet.no
@@ -570,7 +555,6 @@ becudgelledooecholalic.info
 beinverontrade.com
 belloneparneve-ai.live
 belstat.nl
-benmeammin.store
 benshamcentre.co.uk
 beoauto.alexion.rs
 best.obs.cn-sz1.ctyun.cn
@@ -632,7 +616,7 @@ bov-signin.web.app
 bpu.samsungelectronics.com
 bradesco.atualize-acesso.click
 bratusferramentas.grupomoltz.com.br
-braviqueno.net
+breeze-client.com
 breezeclient.com
 breezeclient.org
 brelzunki.net
@@ -680,6 +664,7 @@ cdn.branch.io
 cdn.file6.goodid.com
 cdn.gomlab.com
 cdn.xiaoduoai.com
+cdn.xz-jmf.cfd
 cedih.com
 celebratingseniors.net
 cendorvale.net
@@ -804,8 +789,6 @@ deltaoutline8.com
 dentasave.biz
 dev.visualwebsiteoptimizer.com
 dezcom.com
-dfghfgd.sbs
-dfynelifeus.shop
 dh.1121103.xyz
 dhl-paketstatus.de
 dhlcyoa.eu.cc
@@ -837,6 +820,7 @@ domdex.com
 dongyu.us
 donkeytourscroatia.com
 donutclient.de
+donutclients.st
 donutsmpclient.net
 doralumind.shop
 doriomavuel.info
@@ -911,7 +895,6 @@ eurekster.com
 euros4click.de
 eurosystem.tech
 euywhq.mkaffiliateinc.com
-evadidispi.cyou
 evencoating.com
 everesttech.net
 everydayvista.com
@@ -924,7 +907,6 @@ exelonplatformaia.net
 exitfuel.com
 exponential.com
 extensionscoinbaisus.wixstudio.com
-ezi-koapteka.pl
 ezula.com
 f24-zfcloud.zdn.vn
 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
@@ -954,10 +936,8 @@ files.trade4rex.com
 finance95-dolores22.sbs
 finanzadigitale.pro
 findcommerce.com
-finlab0-culpa69.sbs
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
-finlab9-provident49.sbs
 finmanage.live
 finsy1-et20.cfd
 finsy6-quidem51.sbs
@@ -974,11 +954,10 @@ first-security-verden.de
 fishydial.paibakskamir.com
 fisio0-quis95.sbs
 fisio1-velit24.sbs
-fisio9-nam14.sbs
-fisios4-molestiae29.sbs
 fixerrorsnow.com
 fleshlightcash.com
 flexsportpools.com
+floppaclient.com
 fluidfilm.bg
 flurry.com
 fluxtrion.info
@@ -1061,7 +1040,7 @@ groverudder12.com
 growthpoint.co.tz
 gsports.info
 guaitcimer.online
-gufouaccor.cyou
+gxd.bgplay.cn
 gyromsmode.casa
 h1aa5m.dooropeneracademy.com
 hadescheats.cc
@@ -1070,7 +1049,6 @@ haiwnagsapp.com
 halkiaslaw.screenconnect.com
 halkidiki-realestate.gr
 hallaremarkets.com
-hallwaytray.shop
 hamiltonuae.com
 hammerhearing.com
 hana.by
@@ -1159,7 +1137,6 @@ isostradio.store
 itco.pe
 itop.cz
 itrackly.com
-itrjn.beauty
 itssprout.com
 ivanhoemines-engine.com
 iyfbodn.com
@@ -1168,7 +1145,6 @@ jads.co
 jamesdanthony.com
 jarmeli.shop
 java-update.org
-jawaratekno.com
 jbentr.captionedapp.com
 jd-forever.com
 jenniferloeffler.com
@@ -1185,14 +1161,11 @@ jufrali.shop
 juicyads.me
 jumalputty.com
 jumptap.com
-jysk.outlook-mediagalaxy.shop
 k.iinfo.cz
-k1cq8b.cfd
 k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
 kameleoon.eu
-kategoria56543334.pl
 kavacanada.ca
 kavyasourcing.com
 keenledgeriment.net
@@ -1210,7 +1183,6 @@ knorex.com
 komoona.com
 konsor.ru
 konyakutuharf.net
-kowalewskaph.mom
 kplks.hypstok.info
 kplkss.hypstok.info
 kramersmarionnettes.com
@@ -1225,12 +1197,12 @@ kurocat.net
 kuvrothelx-ai.live
 kysonisagoon-dpqybt0tn5c5.edgeone.dev
 kzcixk.com
-l8v2ke.lat
 lahoreshoes.com
 lake-90.com
 landonirwin.com
 larg-profitarian.pro
 large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev
+larpcity-download.com
 lawfirm.paperbirdtech.com
 lb1vso.sbs
 lbn.ru
@@ -1271,12 +1243,12 @@ lomejordesalamanca.es
 londonairportstransfer.co.uk
 lotame.com
 loyalvestwardship.net
-ltzxsfr.bond
 lucidmedia.com
 luckyorange.com
 luizmatoso.com.br
 lumacrea.com
 lumen-ivory.com
+luminexclient.net
 luminouspower.com.pk
 lumperaigto.xyz
 lymmfyjd.com
@@ -1303,6 +1275,8 @@ mandarin.net.au
 maple30.com
 marketing.nyi.net
 marketingsolutions.yahoo.com
+marlowclient.com
+marlowclient.net
 mathtag.com
 matomo.crossiety.app
 mavdari-zermuko-kavzelo.pages.dev
@@ -1322,7 +1296,6 @@ medicine-archive.pl
 medises.co.kr
 medleyads.com
 meetrics.net
-meligimpel.cyou
 melissajoymanning.mom
 mercadolibre-capital.live
 merequartz.com
@@ -1366,6 +1339,8 @@ mparivahan-challanlink.org
 mparivahan-nxtgen10.org
 mparivahangovt.org
 mparivahannextgenm.org
+mparivahannxtgen-m.org
+mparivahannxtgen-mm.net
 mparivahannxtgen.org
 mrkhalednasr.com
 mrsweaterltd.com
@@ -1374,7 +1349,6 @@ mt8743-53e1d.web.app
 mtrtb.com
 muledo.com
 multi-roblox.cc
-multiblox.cc
 multiroblx.com
 munihuacho.gob.pe
 muse-rakuten-zoom-slides.pages.dev
@@ -1387,10 +1361,11 @@ mysura.it
 mytop-in.net
 myvcart.com
 n.vs108.com
-n7j3kf.lat
+namagil.com
 namuvpn.com
 nb1d5v.com
 ncxps.com
+nebulaclient.co
 nerve.untergrund.net
 nest-52.com
 nest-trad.com
@@ -1412,20 +1387,20 @@ nextgenmparivahan.online
 nextgenmparivahan.qpon
 nextlevelagency.com
 nft-profit.app
-nicarausan.store
 nimbus-loft.com
 nj-vanwardheater.com
+noamskyblock.com
 nobrefortunivo.com
 noithaticon.vn
 nomos-finorix.net
 norevanto.com
 norvenvault.live
-nosohhighl.store
 nossl.segfault.net
 notbak.com
 notoires-fr.com
 nova-75.com
 nova-client.com
+nova-client.st
 novasms.com.mx
 nowaymail.com
 nowdiario.click
@@ -1435,10 +1410,10 @@ obsidianmesa.com
 ockmarket.shop
 odinclient.com
 odinclient.net
+odinclient.st
+odinmod.net
 ofert88902.sbs
-oferta78926.cfd
 oferta792341.shop
-oferta94281.cfd
 offer-vinted.com
 offerforge.com
 offshoregeology.com
@@ -1449,7 +1424,6 @@ oknoplastik.sk
 old.bullydog.com
 old.umcl.us
 olx-82725800.gp47.com
-olx.53498893423.xyz
 olx.dk-fk8128gc.sbs
 olx.o30304031.sbs
 olx.ofep23891.shop
@@ -1477,10 +1451,10 @@ open.oneplus.net
 openprojecto.store
 openx.net
 opoxv.com
+opsecmod.st
 orbistack.site
 orbyloop.site
 orderfinalize.icu
-orenthiovector.digital
 orgfeeds.co.zw
 oringo-client.com
 ornavkastlund.net
@@ -1525,7 +1499,6 @@ pepcortexatom-app.digital
 percentmobile.com
 perfectaudience.com
 perfiliate.com
-perfumeria.vftewfsdfescdsanharen-nl.sbs
 personalfinance-guard.live
 personelsecme.com
 pfatrivandrum.org
@@ -1543,9 +1516,7 @@ pl-2p6d-pkobiznes-firma.mozesz.net
 pl-6728618.shop
 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 pl-glurvextopinai.net
-pl-ofert372973share.lol
 pl-oferta9182837428923712673281.lat
-pl-ogloszenia-firmowe-83445.click
 pl-payu-paczka.eu.cc
 plain-wnam-prod-public.komododecks.com
 playffarena.vercel.app
@@ -1575,6 +1546,7 @@ prchecker.info
 preciosasjoyitas.com.mx
 prepstarcenter.com
 press98.com
+prestigeclient.net
 previo-app.com
 pricklydebt.com
 prim-clients.com
@@ -1593,7 +1565,6 @@ proud-unit-48e5.orlandohoward834raj2.workers.dev
 provechfirme.net
 proximusai.live
 prpops.com
-psiodrip.site
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1613,7 +1584,6 @@ purelypulse.media
 pvsa.gxfugy.cn
 pyygis.ppma.pl
 q3qtyo.qpon
-qarfina.online
 qelvadriktech.click
 qiniuyunxz.yxflzs.com
 qqqwww2222222.tos-cn-shanghai.volces.com
@@ -1624,7 +1594,6 @@ quantgptv5-click.pages.dev
 quantserve.com
 quantum-ai.app
 quantum-capital.live
-quantum-rise.pro
 quiclkq.com
 quiglyai.net
 quill-95.com
@@ -1649,7 +1618,6 @@ rbxmulti.at
 rbxnexus.pro
 rbxo.net
 rbxshade.com
-rbxtool.me
 rbxtools.to
 rcf.co.mz
 rconinatpon.lovable.app
@@ -1662,7 +1630,6 @@ reimage.com
 reklama.mironet.cz
 remote.apcsolutions.tech
 render-96.com
-rentixai-updates.org
 reportnowdump.info
 reserve-night-here.com
 reserve.xingchuanxiang.com
@@ -1691,15 +1658,16 @@ roguephilosopher.com
 romeopirlanta.com
 rominvestitor.com
 romulti.me
+romulti.net
 roriverwoodlane.com
 roshade.app
+roshade.to
 rovemarketing-de.com
 royalindiancurryclub.com
 rtb.gumgum.com
 rubiconproject.com
 runelight.net
 runelite.cc
-runelitepluginhub.net
 runeliteplus.net
 runewild.org
 ruthaiv.com
@@ -1709,18 +1677,15 @@ s.onlinharshmadia.com
 s53.eu
 s6k.hypstock.info
 saf-oil.ru
-safe-lkgdc.top
 safeifm.com
 safewatertech.com
 sail71.com
-sale1.astuysep.shop
 sales.ifree.page
 samiksha.com.sg
 samrathalcabs.com
 samsungads.com
 sanghyun.nfile.net
 sarah2442.github.io
-sashumohan.com
 satinmaple4.com
 sawmumkis.firebaseapp.com
 sbird.xyz
@@ -1733,7 +1698,6 @@ scoala1gherla.ro
 scope68.com
 scorecardresearch.com
 scrroeder.com
-scuffers-uk.top
 sdk.51.la
 sdnau254.com
 sec.dashabi.in
@@ -1789,6 +1753,7 @@ skyblocker.me
 skyblocker.st
 skyblockermod.net
 skyblockextras.org
+skyblockop.site
 skyblockoverhaul.org
 skyblockprofileviewer.com
 skyblockriftmod.com
@@ -1797,9 +1762,7 @@ skyhanni.me
 skyhanni.st
 skyoceanmod.com
 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
-smart-data-systems.com
 smart-futura-ai.live
-smart-oferta.sbs
 smartadserver.com
 smartermail.host
 smartpcfixer.com
@@ -1841,14 +1804,15 @@ spellingthoughts.com
 spezialreporte.de
 spgint.com
 spinnaker-js.com
+splice.wtf
 spotx.tv
+sprucewillow17.com
 spywords.com
 src1.minibai.com
 srsorvete.com.br
 sskzlabs.com
 stacysublett.com
 staerkvaekstelse.net
-stakato.mom
 standardsformentoring.com
 star.zcnet.net
 starcountry.net
@@ -1932,7 +1896,6 @@ tehnomag.rs
 telecisxsu.love
 telecorexo.help
 teleevatex.club
-telefonlakazan.com
 telephoexs.help
 teleshadoi.help
 teletlnexs.beer
@@ -1942,6 +1905,7 @@ tengfeidn.cn
 tenis-team-km.com
 tenutaaurelia.live
 tessboost.info
+test.lbcdelivery.com
 test.peperoncinochepassione.it
 test4-dpxwhpzsosk2.edgeone.dev
 tewznvqlka.shop
@@ -2028,8 +1992,6 @@ tworzymy.site
 twu-hwt.org
 udarvenek.com
 ugby1uh.eu.cc
-ugg-eur.com
-uk-aldi.glimmerthicket.shop
 ukmister.net
 ukrainian-queens.com
 ultracloses.space
@@ -2079,22 +2041,20 @@ veryboys.com
 vexonmods.shop
 vgtwlrlx.shop
 vidoomy.com
-vigierendoire.com
 vinacomelectric.top
 vine-linen.com
 vinted.120029hdf.xyz
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
-vinted.pi-4615125.lat
 vinted.pl-ofeta321291.sbs
-vinted.pl-ogloszenie-prywatne75634534.click
 virgin-ai.click
 visam.info
 vivads.net
 vizyonuniversitesi.com.tr
 vizyonuniversitesi.web.tr
 vlamwaardiek.net
+vodkalauncher.com
 vpn-online-free.click
 vrajras.com
 vreloprinosin.net
@@ -2125,6 +2085,7 @@ wickedreports.com
 wicreset.online
 wicresetconnect.com
 widexenmexico.com.mx
+wielixclient.com
 wielixclient.net
 williamhomespace.com
 win-download.org
@@ -2149,7 +2110,6 @@ www-banner.chat.ru
 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 www.bosepolska.pl
 www.brt-nau.eu.cc
-www.ershoujian.com
 www.hauteelegasnce.shop
 www.loftbedexport.com
 www.myproteinpolska.pl
@@ -2208,4 +2168,3 @@ zinnianame.com
 zion-telemetry.api.cnn.io
 zlatnariznavana.net
 zuawjtuceszhrdvkgsrd.supabase.co
-zvirugdoko-austria.sbs

@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-20
-# Domains: 551
+# Generated: 2026-12-21
+# Domains: 550
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -459,7 +459,6 @@ sextracker.com
 sharethrough.com
 shrillspoon.com
 sizmek.com
-smart-data-systems.com
 smartadserver.com
 smetrics.foxnews.com
 smilewanted.com

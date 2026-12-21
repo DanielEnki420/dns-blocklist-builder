@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-20
-# Domains: 551
+# Generated: 2026-12-21
+# Domains: 550
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -459,7 +459,6 @@
 0.0.0.0 sharethrough.com
 0.0.0.0 shrillspoon.com
 0.0.0.0 sizmek.com
-0.0.0.0 smart-data-systems.com
 0.0.0.0 smartadserver.com
 0.0.0.0 smetrics.foxnews.com
 0.0.0.0 smilewanted.com
