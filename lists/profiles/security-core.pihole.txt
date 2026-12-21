@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-21
-# Domains: 1610
+# Domains: 1635
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -247,6 +247,7 @@
 4eclient.com
 4fonlinesalepl.shop
 511374.eu.cc
+56748438793.cfd
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 623466fa.top
 6881221536-firmy.storage.googleapis.com
@@ -276,7 +277,9 @@ aftelecom.com.br
 ahoystack.com
 ai-bot-iplex.com
 aidlifempowerment.com
+aiutrassis.cyou
 aktinafm.net
+alabamacu.dev
 alarmline.com.br
 alaseeldates.com
 aldi.gemsetter.shop
@@ -284,13 +287,16 @@ aldi.nailheadstud.shop
 aldi.snowspark.shop
 aldideals.alderstonepantry.shop
 aldieu.celvionselect.shop
+aldieu.primemoon.shop
 aldimart.northmeadowgrocer.shop
 aldiuk-market.cylentris.com
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.dk-oferta98234912.cyou
 alebilet.dk1213zazs3224.cyou
+alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
+alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
 alebilet.pl92838282.shop
 alineeleuterio.com.br
@@ -306,6 +312,7 @@ allegro.85818521.click
 allegro.click-aukcja1832.lol
 allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofeta21382173940112221.sbs
+allegro.oferta8597.click
 allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
@@ -318,7 +325,9 @@ allegro.swsws.skin
 allegro.wicreset.pl
 allegrolokalne.bih4837h4h93.shop
 allegrolokalne.o45ih452.lol
+allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
+allegrolokalnie.72362.click
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.letnie-okazje97432761.cyou
@@ -397,6 +406,7 @@ beanpulse.shop
 becudgelledooecholalic.info
 beinverontrade.com
 belloneparneve-ai.live
+benmeammin.store
 benshamcentre.co.uk
 beoauto.alexion.rs
 best.obs.cn-sz1.ctyun.cn
@@ -683,6 +693,7 @@ finance95-dolores22.sbs
 finanzadigitale.pro
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
+finlab9-provident49.sbs
 finmanage.live
 finsy1-et20.cfd
 finsy6-quidem51.sbs
@@ -698,6 +709,7 @@ first-security-verden.de
 fishydial.paibakskamir.com
 fisio0-quis95.sbs
 fisio1-velit24.sbs
+fisio9-nam14.sbs
 fixerrorsnow.com
 flexsportpools.com
 floppaclient.com
@@ -839,6 +851,7 @@ java-update.org
 jbentr.captionedapp.com
 jd-forever.com
 jenniferloeffler.com
+jeremiah-dpa00rlpvrh7.edgeone.dev
 jessespridecharters.com
 jevuwim.ddnss.org
 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
@@ -848,6 +861,7 @@ johnmatthewalden.com
 jozefinskiatelje.si
 jufrali.shop
 jumalputty.com
+jysk.outlook-mediagalaxy.shop
 k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
@@ -864,6 +878,7 @@ kittycraftplugins.net
 kneyinvrd.study
 konsor.ru
 konyakutuharf.net
+kowalewskaph.mom
 kplks.hypstok.info
 kplkss.hypstok.info
 kramersmarionnettes.com
@@ -908,6 +923,7 @@ lol.businesstour.net
 lomejordesalamanca.es
 londonairportstransfer.co.uk
 loyalvestwardship.net
+ltzxsfr.bond
 luizmatoso.com.br
 lumacrea.com
 lumen-ivory.com
@@ -942,6 +958,7 @@ mebel-leningradka.ru
 mebledfgesign.shop
 medicine-archive.pl
 medises.co.kr
+meligimpel.cyou
 melissajoymanning.mom
 mercadolibre-capital.live
 mersped.mycpanel.rs
@@ -1036,6 +1053,7 @@ odinclient.net
 odinclient.st
 odinmod.net
 ofert88902.sbs
+oferta78926.cfd
 oferta792341.shop
 offer-vinted.com
 ojang.pe.kr
@@ -1100,6 +1118,7 @@ penky.shop
 pensiotrade.com
 pentest-pages.six-two.dev
 pepcortexatom-app.digital
+perfumeria.vftewfsdfescdsanharen-nl.sbs
 personalfinance-guard.live
 personelsecme.com
 pfatrivandrum.org
@@ -1176,6 +1195,7 @@ quantezorio.live
 quantgptv5-click.pages.dev
 quantum-ai.app
 quantum-capital.live
+quantum-rise.pro
 quiclkq.com
 quiglyai.net
 quill-95.com
@@ -1257,6 +1277,7 @@ schemaleap1.com
 scoala1gherla.ro
 scope68.com
 scrroeder.com
+scuffers-uk.top
 sdnau254.com
 sec.dashabi.in
 sec.xiaojiji.nl
@@ -1345,6 +1366,7 @@ src1.minibai.com
 srsorvete.com.br
 stacysublett.com
 staerkvaekstelse.net
+stakato.mom
 standardsformentoring.com
 star.zcnet.net
 starcountry.net
@@ -1474,6 +1496,7 @@ tworzymy.site
 twu-hwt.org
 udarvenek.com
 ugby1uh.eu.cc
+ugg-eur.com
 ukmister.net
 ukrainian-queens.com
 ultracloses.space
@@ -1515,6 +1538,7 @@ veroflux.site
 veryboys.com
 vexonmods.shop
 vgtwlrlx.shop
+vigierendoire.com
 vinacomelectric.top
 vine-linen.com
 vinted.120029hdf.xyz
@@ -1574,6 +1598,7 @@ wurstclient.org
 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 www.bosepolska.pl
 www.brt-nau.eu.cc
+www.ershoujian.com
 www.hauteelegasnce.shop
 www.loftbedexport.com
 www.myproteinpolska.pl

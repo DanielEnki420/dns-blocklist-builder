@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-21
-# Domains: 864
+# Domains: 889
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -234,6 +234,7 @@
 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 4fonlinesalepl.shop
 511374.eu.cc
+56748438793.cfd
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 623466fa.top
 6881221536-firmy.storage.googleapis.com
@@ -249,19 +250,24 @@ addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 adishitech.pages.dev
 ahoystack.com
 ai-bot-iplex.com
+aiutrassis.cyou
 aktinafm.net
+alabamacu.dev
 aldi.gemsetter.shop
 aldi.nailheadstud.shop
 aldi.snowspark.shop
 aldideals.alderstonepantry.shop
 aldieu.celvionselect.shop
+aldieu.primemoon.shop
 aldimart.northmeadowgrocer.shop
 aldiuk-market.cylentris.com
 aldiuk.ultimateaphid.shop
 alebilet.com-numerbiletu9328131231.sbs
 alebilet.dk-oferta98234912.cyou
 alebilet.dk1213zazs3224.cyou
+alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
+alebilet.pl82629.cyou
 alebilet.pl91zx726nu.cyou
 alebilet.pl92838282.shop
 allegro-interbank-facebookddhl.ph
@@ -276,6 +282,7 @@ allegro.85818521.click
 allegro.click-aukcja1832.lol
 allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofeta21382173940112221.sbs
+allegro.oferta8597.click
 allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
 allegro.pl-garminfenix9165361571.sbs
@@ -287,7 +294,9 @@ allegro.rezerwacja281049.pl
 allegro.swsws.skin
 allegrolokalne.bih4837h4h93.shop
 allegrolokalne.o45ih452.lol
+allegrolokalnie.2169137.lol
 allegrolokalnie.555455ip.top
+allegrolokalnie.72362.click
 allegrolokalnie.id-7543n283sjd4lk2.club
 allegrolokalnie.id-jkf8fgh3ib.rest
 allegrolokalnie.letnie-okazje97432761.cyou
@@ -335,6 +344,7 @@ beanpulse.shop
 becudgelledooecholalic.info
 beinverontrade.com
 belloneparneve-ai.live
+benmeammin.store
 bestoffers.it.com
 better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev
 bgxai.app
@@ -446,6 +456,7 @@ finance95-dolores22.sbs
 finanzadigitale.pro
 finlab3-voluptatem34.com
 finlab4-eligendi70.sbs
+finlab9-provident49.sbs
 finmanage.live
 finsy1-et20.cfd
 finsy6-quidem51.sbs
@@ -456,6 +467,7 @@ finzy9-sunt93.sbs
 fipoxoo.com
 fisio0-quis95.sbs
 fisio1-velit24.sbs
+fisio9-nam14.sbs
 fonq-nl.top
 form.2341sm.com
 formularz-weryfikacji.top
@@ -514,11 +526,13 @@ ivanhoemines-engine.com
 jamesdanthony.com
 jarmeli.shop
 jbentr.captionedapp.com
+jeremiah-dpa00rlpvrh7.edgeone.dev
 jevuwim.ddnss.org
 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 jmqctu.vn-88aa.net
 johnmatthewalden.com
 jufrali.shop
+jysk.outlook-mediagalaxy.shop
 k2r9x4b.lat
 kailywoodl.casa
 kalvexi.shop
@@ -527,6 +541,7 @@ keepuexternal.maxxecom.com
 kelvaroqzindarel.com
 kneyinvrd.study
 konyakutuharf.net
+kowalewskaph.mom
 krenvuzo.shop
 kuldra.shop
 kuvrothelx-ai.live
@@ -546,6 +561,7 @@ lnpoct.d9vfhy.top
 lnpostpols2ka-web-kavo7.v8lpvx.casa
 logromandatoro.com
 loyalvestwardship.net
+ltzxsfr.bond
 lumperaigto.xyz
 lymmfyjd.com
 m5trce.mkaffiliateinc.com
@@ -558,6 +574,7 @@ managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 mavdari-zermuko-kavzelo.pages.dev
 mebledfgesign.shop
 medicine-archive.pl
+meligimpel.cyou
 melissajoymanning.mom
 mercadolibre-capital.live
 metafb-c7517ar.web.app
@@ -593,6 +610,7 @@ nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 obsidianmesa.com
 ockmarket.shop
 ofert88902.sbs
+oferta78926.cfd
 oferta792341.shop
 offer-vinted.com
 olx-82725800.gp47.com
@@ -632,6 +650,7 @@ penfed.at
 penky.shop
 pensiotrade.com
 pepcortexatom-app.digital
+perfumeria.vftewfsdfescdsanharen-nl.sbs
 personalfinance-guard.live
 personelsecme.com
 phaslevel.site
@@ -679,6 +698,7 @@ quantezorio.live
 quantgptv5-click.pages.dev
 quantum-ai.app
 quantum-capital.live
+quantum-rise.pro
 quiglyai.net
 qvantaro-digital.pages.dev
 qwyg9j.gans-law.com
@@ -704,6 +724,7 @@ ruvnari.cc
 sarah2442.github.io
 sawmumkis.firebaseapp.com
 scandalinen.live
+scuffers-uk.top
 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
@@ -732,6 +753,7 @@ sp5108.craftum.io
 speaknoevilsnl2.blogspot.com
 spectertrades.net
 staerkvaekstelse.net
+stakato.mom
 standardsformentoring.com
 stardexnexovumlydynamics.com
 starkkapholm.com
@@ -796,6 +818,7 @@ tuzkohozamvar.net
 tworzymy.site
 udarvenek.com
 ugby1uh.eu.cc
+ugg-eur.com
 ukmister.net
 ultracloses.space
 unionapprenticeship.com
@@ -819,6 +842,7 @@ verif.notiificationrep.com
 veritasorb.digital
 veroflux.site
 vgtwlrlx.shop
+vigierendoire.com
 vinted.120029hdf.xyz
 vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
@@ -847,6 +871,7 @@ worldpulseiq.pro
 wtsvzt.click
 www.bosepolska.pl
 www.brt-nau.eu.cc
+www.ershoujian.com
 www.hauteelegasnce.shop
 www.loftbedexport.com
 www.myproteinpolska.pl
