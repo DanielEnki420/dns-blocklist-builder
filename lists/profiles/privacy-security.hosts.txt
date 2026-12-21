@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-20
-# Domains: 2189
+# Generated: 2026-12-21
+# Domains: 2201
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -172,7 +172,6 @@
 0.0.0.0 13d1fewbm0vsl-pages-dev.translate.goog
 0.0.0.0 1436ad25.pinme.dev
 0.0.0.0 150.co.il
-0.0.0.0 158-158-1-61.cprapid.com
 0.0.0.0 158-158-105-168.cprapid.com
 0.0.0.0 158-158-37-159.cprapid.com
 0.0.0.0 158-158-47-200.cprapid.com
@@ -216,7 +215,6 @@
 0.0.0.0 178wz.net
 0.0.0.0 179tyesy.vercel.app
 0.0.0.0 17gu4l.minhaparapsi.com
-0.0.0.0 180k-citi-anthropic-20261214.pages.dev
 0.0.0.0 180searchassistant.com
 0.0.0.0 180tyesy.vercel.app
 0.0.0.0 181tyesy.vercel.app
@@ -253,6 +251,7 @@
 0.0.0.0 511374.eu.cc
 0.0.0.0 56748438793.cfd
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
+0.0.0.0 623466fa.top
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
 0.0.0.0 6sim.vip
@@ -416,10 +415,12 @@
 0.0.0.0 aldideals.alderstonepantry.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
+0.0.0.0 aldimart.northmeadowgrocer.shop
 0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
+0.0.0.0 alebilet.dk1213zazs3224.cyou
 0.0.0.0 alebilet.oferty.lol
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl82629.cyou
@@ -430,6 +431,7 @@
 0.0.0.0 allegro.01201290.beauty
 0.0.0.0 allegro.1200h8h.click
 0.0.0.0 allegro.120102g4o.beer
+0.0.0.0 allegro.123990h45-45.casa
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.34590340795834.lol
@@ -471,13 +473,15 @@
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl-oferta54343.cfd
 0.0.0.0 allegrolokalnie.pl-oferta908212346.shop
+0.0.0.0 allegrolokalnie.pl-oferta99267993.top
+0.0.0.0 allegrolokalnie.pl-officialdesirepage78394.sbs
 0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allendostmen.com
 0.0.0.0 allmediasuppliesinc.com
 0.0.0.0 alphonso.tv
-0.0.0.0 alright-rose-bzbejtix-dpmaxxv5ww84.edgeone.dev
 0.0.0.0 alternativas.ru
+0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amazingcounters.com
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
@@ -580,7 +584,6 @@
 0.0.0.0 bigbangmedia.com
 0.0.0.0 bigclicks.com
 0.0.0.0 bigs.bikershop.biz
-0.0.0.0 binanceanzhuobanbenxiazai.com.cn
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 bitcoin-buyer.app
@@ -708,7 +711,6 @@
 0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
-0.0.0.0 classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev
 0.0.0.0 cleanmypc.com
 0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
@@ -728,7 +730,6 @@
 0.0.0.0 coalmerchants.com
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 cointraffic.io
-0.0.0.0 cokcekiciyiz.net
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
 0.0.0.0 comizcepha.store
@@ -885,6 +886,7 @@
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
+0.0.0.0 edgemshesmu.store
 0.0.0.0 ehrhfgbed.sbs
 0.0.0.0 eidoss.mx
 0.0.0.0 electri.billregulator.com
@@ -912,7 +914,6 @@
 0.0.0.0 evadidispi.cyou
 0.0.0.0 evencoating.com
 0.0.0.0 everesttech.net
-0.0.0.0 everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev
 0.0.0.0 everydayvista.com
 0.0.0.0 evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev
 0.0.0.0 ew-uniswap.vercel.app
@@ -958,6 +959,7 @@
 0.0.0.0 finlab4-eligendi70.sbs
 0.0.0.0 finlab9-provident49.sbs
 0.0.0.0 finmanage.live
+0.0.0.0 finsy1-et20.cfd
 0.0.0.0 finsy6-quidem51.sbs
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
@@ -1014,6 +1016,7 @@
 0.0.0.0 fusionquest.com
 0.0.0.0 fz.tiansys.cn
 0.0.0.0 g2.gumgum.com
+0.0.0.0 gabinetlexis.pl
 0.0.0.0 gabyagozetim.com
 0.0.0.0 galeri3.arkitera.com
 0.0.0.0 galerisenimutiara.com
@@ -1124,6 +1127,7 @@
 0.0.0.0 immediate-edge.co
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
+0.0.0.0 impunatten.cyou
 0.0.0.0 incocphene.cyou
 0.0.0.0 indexexchange.com
 0.0.0.0 infolinks.com
@@ -1131,6 +1135,7 @@
 0.0.0.0 inner-active.com
 0.0.0.0 inowacjapl.site
 0.0.0.0 inpolst.2j1ka2d.click
+0.0.0.0 inpost.paypay-pl6.my.id
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
 0.0.0.0 intelli-sys.co.zw
@@ -1225,6 +1230,7 @@
 0.0.0.0 lake-90.com
 0.0.0.0 landonirwin.com
 0.0.0.0 larg-profitarian.pro
+0.0.0.0 large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev
 0.0.0.0 lawfirm.paperbirdtech.com
 0.0.0.0 lb1vso.sbs
 0.0.0.0 lbn.ru
@@ -1264,6 +1270,7 @@
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 lotame.com
+0.0.0.0 loyalvestwardship.net
 0.0.0.0 ltzxsfr.bond
 0.0.0.0 lucidmedia.com
 0.0.0.0 luckyorange.com
@@ -1271,6 +1278,7 @@
 0.0.0.0 lumacrea.com
 0.0.0.0 lumen-ivory.com
 0.0.0.0 luminouspower.com.pk
+0.0.0.0 lumperaigto.xyz
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
@@ -1316,6 +1324,7 @@
 0.0.0.0 meetrics.net
 0.0.0.0 meligimpel.cyou
 0.0.0.0 melissajoymanning.mom
+0.0.0.0 mercadolibre-capital.live
 0.0.0.0 merequartz.com
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 metafb-c7517ar.web.app
@@ -1353,7 +1362,6 @@
 0.0.0.0 monkeyapes.com
 0.0.0.0 motionspots.com
 0.0.0.0 motufondura.pro
-0.0.0.0 mozzapanel-dpyr0r25hq1m.edgeone.dev
 0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-nxtgen10.org
 0.0.0.0 mparivahangovt.org
@@ -1409,6 +1417,7 @@
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 noithaticon.vn
+0.0.0.0 nomos-finorix.net
 0.0.0.0 norevanto.com
 0.0.0.0 norvenvault.live
 0.0.0.0 nosohhighl.store
@@ -1448,6 +1457,7 @@
 0.0.0.0 olx.payprzelew-core1.fun
 0.0.0.0 olx.pi-577125.lat
 0.0.0.0 olx.pi-off858158512.lat
+0.0.0.0 olx.pl-numerbiletu92930.sbs
 0.0.0.0 olx.pl-oferta-3283-8415-3821.sbs
 0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
@@ -1455,6 +1465,7 @@
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smar3465.shop
+0.0.0.0 olx.smartzakupy-24.sbs
 0.0.0.0 olx.zakupy-ioo24hc.top
 0.0.0.0 omnirbx.cc
 0.0.0.0 onaudience.com
@@ -1539,10 +1550,12 @@
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
+0.0.0.0 plissumap.site
 0.0.0.0 plpertto.com
 0.0.0.0 plurisaipl.com
 0.0.0.0 pocketfaucet.com
 0.0.0.0 pocustrack.com
+0.0.0.0 podatki-htm.poldsr.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
 0.0.0.0 poland-corepay4.eu.cc
@@ -1562,6 +1575,7 @@
 0.0.0.0 preciosasjoyitas.com.mx
 0.0.0.0 prepstarcenter.com
 0.0.0.0 press98.com
+0.0.0.0 previo-app.com
 0.0.0.0 pricklydebt.com
 0.0.0.0 prim-clients.com
 0.0.0.0 primetime.net
@@ -1604,6 +1618,7 @@
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 qqwwaa.tos-cn-hongkong.volces.com
+0.0.0.0 quaniumai.pro
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantserve.com
@@ -1642,7 +1657,6 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
-0.0.0.0 recv-proj-fkbbtbcv-dp4j1y3daal4.edgeone.dev
 0.0.0.0 reifenquick.de
 0.0.0.0 reimage.com
 0.0.0.0 reklama.mironet.cz
@@ -1688,7 +1702,6 @@
 0.0.0.0 runelitepluginhub.net
 0.0.0.0 runeliteplus.net
 0.0.0.0 runewild.org
-0.0.0.0 runfun-dpqcqd8yj82z.edgeone.dev
 0.0.0.0 ruthaiv.com
 0.0.0.0 ruvnari.cc
 0.0.0.0 s.adroll.com
@@ -1706,6 +1719,7 @@
 0.0.0.0 samrathalcabs.com
 0.0.0.0 samsungads.com
 0.0.0.0 sanghyun.nfile.net
+0.0.0.0 sarah2442.github.io
 0.0.0.0 sashumohan.com
 0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
@@ -1750,6 +1764,7 @@
 0.0.0.0 sgraturedi.casa
 0.0.0.0 shaderzone.org
 0.0.0.0 sharethrough.com
+0.0.0.0 sharpinsightd.top
 0.0.0.0 shiksharatna.com
 0.0.0.0 shipminttracking.net
 0.0.0.0 shqdown.ggzuhao.com
@@ -1819,7 +1834,6 @@
 0.0.0.0 spaceware.to
 0.0.0.0 speaknoevilsnl2.blogspot.com
 0.0.0.0 speakol.com
-0.0.0.0 specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev
 0.0.0.0 specificmedia.co.uk
 0.0.0.0 spectertrades.net
 0.0.0.0 speedupmypc.com
@@ -1832,7 +1846,6 @@
 0.0.0.0 src1.minibai.com
 0.0.0.0 srsorvete.com.br
 0.0.0.0 sskzlabs.com
-0.0.0.0 stable-beige-puehizob-dphx2rj4hcji.edgeone.dev
 0.0.0.0 stacysublett.com
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 stakato.mom
@@ -2130,7 +2143,6 @@
 0.0.0.0 wonderland-dpumd0w6vr5q.edgeone.dev
 0.0.0.0 worldpulseiq.pro
 0.0.0.0 worldrealize.com
-0.0.0.0 wpoprzekgdanskawbiegupoziemnym.top
 0.0.0.0 wtsvzt.click
 0.0.0.0 wurstclient.org
 0.0.0.0 www-banner.chat.ru

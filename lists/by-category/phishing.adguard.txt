@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-20
-# Domains: 917
+# Generated: 2026-12-21
+# Domains: 929
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -169,7 +169,6 @@
 ||138-124-182-120.cprapid.com^
 ||13d1fewbm0vsl-pages-dev.translate.goog^
 ||1436ad25.pinme.dev^
-||158-158-1-61.cprapid.com^
 ||158-158-105-168.cprapid.com^
 ||158-158-37-159.cprapid.com^
 ||158-158-47-200.cprapid.com^
@@ -212,7 +211,6 @@
 ||178wz.net^
 ||179tyesy.vercel.app^
 ||17gu4l.minhaparapsi.com^
-||180k-citi-anthropic-20261214.pages.dev^
 ||180tyesy.vercel.app^
 ||181tyesy.vercel.app^
 ||1823trtrtttttt.com^
@@ -238,6 +236,7 @@
 ||511374.eu.cc^
 ||56748438793.cfd^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
+||623466fa.top^
 ||6881221536-firmy.storage.googleapis.com^
 ||74u4cv.veralefufepiro.info^
 ||8862768766-miejsca.storage.googleapis.com^
@@ -261,10 +260,12 @@
 ||aldideals.alderstonepantry.shop^
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
+||aldimart.northmeadowgrocer.shop^
 ||aldiuk-market.cylentris.com^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.dk-oferta98234912.cyou^
+||alebilet.dk1213zazs3224.cyou^
 ||alebilet.oferty.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
@@ -274,6 +275,7 @@
 ||allegro.01201290.beauty^
 ||allegro.1200h8h.click^
 ||allegro.120102g4o.beer^
+||allegro.123990h45-45.casa^
 ||allegro.252352352hh.click^
 ||allegro.309238h75.shop^
 ||allegro.34590340795834.lol^
@@ -314,10 +316,12 @@
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl-oferta54343.cfd^
 ||allegrolokalnie.pl-oferta908212346.shop^
+||allegrolokalnie.pl-oferta99267993.top^
+||allegrolokalnie.pl-officialdesirepage78394.sbs^
 ||allegrolokalnie.pl01.rest^
 ||allegrolokalnie.shttp.sbs^
 ||allmediasuppliesinc.com^
-||alright-rose-bzbejtix-dpmaxxv5ww84.edgeone.dev^
+||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||andromacheverra.shop^
 ||anglesmachine.coldcodesoftware.com^
@@ -352,7 +356,6 @@
 ||bestoffers.it.com^
 ||better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev^
 ||bgxai.app^
-||binanceanzhuobanbenxiazai.com.cn^
 ||bisdank.cyou^
 ||bitcoin-buyer.app^
 ||bitcoin-evolution.com^
@@ -391,10 +394,8 @@
 ||clara-contalia.online^
 ||claracontalia-br.com^
 ||clarfondavia.pro^
-||classic-coral-0kqycwgp-dpy44lnykfw7.edgeone.dev^
 ||clouddlumen.top^
 ||coassistingvaxxnadates.info^
-||cokcekiciyiz.net^
 ||comizcepha.store^
 ||conexionfuturo.com^
 ||conjecturerttozonization.info^
@@ -440,6 +441,7 @@
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
+||edgemshesmu.store^
 ||ehrhfgbed.sbs^
 ||elegant-frock.shop^
 ||eliteqai.org^
@@ -450,7 +452,6 @@
 ||eurosystem.tech^
 ||euywhq.mkaffiliateinc.com^
 ||evadidispi.cyou^
-||everyday-orange-qr2oxutf-dpoo1viv4lah.edgeone.dev^
 ||everydayvista.com^
 ||evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev^
 ||ew-uniswap.vercel.app^
@@ -471,6 +472,7 @@
 ||finlab4-eligendi70.sbs^
 ||finlab9-provident49.sbs^
 ||finmanage.live^
+||finsy1-et20.cfd^
 ||finsy6-quidem51.sbs^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
@@ -496,6 +498,7 @@
 ||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
+||gabinetlexis.pl^
 ||gealpha.shop^
 ||gewinnekta.live^
 ||gintfondovas.live^
@@ -521,9 +524,11 @@
 ||id-review-case-10004285.firebaseapp.com^
 ||id2199785904.sbs^
 ||immediate-edge.co^
+||impunatten.cyou^
 ||incocphene.cyou^
 ||inowacjapl.site^
 ||inpolst.2j1ka2d.click^
+||inpost.paypay-pl6.my.id^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
 ||intercyborg.net^
@@ -563,6 +568,7 @@
 ||kzcixk.com^
 ||l8v2ke.lat^
 ||larg-profitarian.pro^
+||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
 ||lb1vso.sbs^
 ||ledgior-live.weebly.com^
 ||lesoirwarldyq.pro^
@@ -574,7 +580,9 @@
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||logromandatoro.com^
+||loyalvestwardship.net^
 ||ltzxsfr.bond^
+||lumperaigto.xyz^
 ||lymmfyjd.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
@@ -588,6 +596,7 @@
 ||medicine-archive.pl^
 ||meligimpel.cyou^
 ||melissajoymanning.mom^
+||mercadolibre-capital.live^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
@@ -596,7 +605,6 @@
 ||moganstvo-rastic.live^
 ||moja-paczka.fieoia.icu^
 ||motufondura.pro^
-||mozzapanel-dpyr0r25hq1m.edgeone.dev^
 ||msgvpop.wixsite.com^
 ||mt8743-53e1d.web.app^
 ||muse-rakuten-zoom-slides.pages.dev^
@@ -615,6 +623,7 @@
 ||nicarausan.store^
 ||nj-vanwardheater.com^
 ||nobrefortunivo.com^
+||nomos-finorix.net^
 ||norevanto.com^
 ||norvenvault.live^
 ||nosohhighl.store^
@@ -637,6 +646,7 @@
 ||olx.payprzelew-core1.fun^
 ||olx.pi-577125.lat^
 ||olx.pi-off858158512.lat^
+||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
@@ -644,6 +654,7 @@
 ||olx.ps-transport603.top^
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smar3465.shop^
+||olx.smartzakupy-24.sbs^
 ||olx.zakupy-ioo24hc.top^
 ||openprojecto.store^
 ||orbistack.site^
@@ -683,14 +694,17 @@
 ||pl-payu-paczka.eu.cc^
 ||playffarena.vercel.app^
 ||plendrik.com^
+||plissumap.site^
 ||plpertto.com^
 ||plurisaipl.com^
+||podatki-htm.poldsr.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
 ||portal-gerentepj.online^
 ||portbitsolution.com^
 ||possecircu.store^
 ||postap.qpon^
+||previo-app.com^
 ||prim-clients.com^
 ||print.syniexa.de^
 ||profit-edge.com^
@@ -709,6 +723,7 @@
 ||q3qtyo.qpon^
 ||qarfina.online^
 ||qelvadriktech.click^
+||quaniumai.pro^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
 ||quantum-ai.app^
@@ -723,7 +738,6 @@
 ||ravennaguadagivonai-it.live^
 ||rconinatpon.lovable.app^
 ||realgar-transom.shop^
-||recv-proj-fkbbtbcv-dp4j1y3daal4.edgeone.dev^
 ||rentixai-updates.org^
 ||reportnowdump.info^
 ||reserve-night-here.com^
@@ -737,10 +751,10 @@
 ||robotechbsb-dpv6dhakxpnv.edgeone.dev^
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
-||runfun-dpqcqd8yj82z.edgeone.dev^
 ||ruvnari.cc^
 ||safe-lkgdc.top^
 ||sale1.astuysep.shop^
+||sarah2442.github.io^
 ||sashumohan.com^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
@@ -754,6 +768,7 @@
 ||sesja-9f7l-pkobiznes-firma.lapaxe.com^
 ||setesdalmonitor.info^
 ||sgraturedi.casa^
+||sharpinsightd.top^
 ||silvermapleunion.digital^
 ||simoningag.store^
 ||sinoper-pantoufle.shop^
@@ -771,9 +786,7 @@
 ||sorvelutic-nl.live^
 ||sp5108.craftum.io^
 ||speaknoevilsnl2.blogspot.com^
-||specific-coral-u8qp5tds-dpwdk9tqtxgq.edgeone.dev^
 ||spectertrades.net^
-||stable-beige-puehizob-dphx2rj4hcji.edgeone.dev^
 ||staerkvaekstelse.net^
 ||stakato.mom^
 ||standardsformentoring.com^
@@ -894,7 +907,6 @@
 ||wolphone.net^
 ||wonderland-dpumd0w6vr5q.edgeone.dev^
 ||worldpulseiq.pro^
-||wpoprzekgdanskawbiegupoziemnym.top^
 ||wtsvzt.click^
 ||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
