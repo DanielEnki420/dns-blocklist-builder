@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-22
-# Domains: 871
+# Domains: 896
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -248,6 +248,7 @@ addizbusca.store
 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 adishitech.pages.dev
 ahoystack.com
+ai-bot-iplex.com
 aiutrassis.cyou
 aktinafm.net
 alabamacu.dev
@@ -264,6 +265,7 @@ alebilet.dk1213zazs3224.cyou
 alebilet.oferty.lol
 alebilet.pl-oferta749929.shop
 alebilet.pl82629.cyou
+alebilet.pl91zx726nu.cyou
 allegro-interbank-facebookddhl.ph
 allegro.01201290.beauty
 allegro.1200h8h.click
@@ -274,14 +276,17 @@ allegro.309238h75.shop
 allegro.5909f2s8rezerwacja.top
 allegro.85818521.click
 allegro.click-aukcja1832.lol
+allegro.irqkategoria32342341.sbs
 allegro.lokalna-ofeta21382173940112221.sbs
 allegro.oferta8597.click
 allegro.pi-ofeta7934.sbs
 allegro.pl-4337382.sbs
+allegro.pl-garminfenix9165361571.sbs
 allegro.pl-oferta-lokalna54351364.live
 allegro.pl-oferta729122.sbs
 allegro.pl-oferta748294820.shop
 allegro.pl-ogloszezenie12489187.shop
+allegro.rezerwacja281049.pl
 allegro.swsws.skin
 allegrolokalne.bih4837h4h93.shop
 allegrolokalnie.2169137.lol
@@ -327,6 +332,7 @@ ballmos-versions.firebaseapp.com
 banglatigers.ae
 baxleri.shop
 bd-digital.store
+bd1lnn.top
 be7bnq.cfd
 beanpulse.shop
 becudgelledooecholalic.info
@@ -360,6 +366,7 @@ brinvora.pro
 bt-cmp.link.cam
 btc-melora254.live
 btc-sincello.live
+btcunitary177v-ai.com
 c31kcg.quantumfuturedev.buzz
 cachedview.com
 caishouyadoru.com
@@ -384,6 +391,7 @@ crowngpt.digital
 crypto-bank.io
 crypto-genius.app
 cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev
+daggiricre.cyou
 davidmcgibney.org
 de.9hdxhairs.com
 dekyrie-entry-gate.base44.app
@@ -395,6 +403,7 @@ dfynelifeus.shop
 dhlcyoa.eu.cc
 displsfrom.casa
 distrdisch.store
+dk790weq183txz.cyou
 dlairevoi.net
 dnlstic.eu.cc
 domachetendi3.web.app
@@ -411,6 +420,7 @@ ecvk5p.odcinek86.forum
 edge-official.com
 edgearbit-romania.com
 edgemshesmu.store
+ehrhfgbed.sbs
 elegant-frock.shop
 eliteqai.org
 eloreance.net
@@ -428,6 +438,7 @@ extensionscoinbaisus.wixstudio.com
 ezi-koapteka.pl
 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 f8.binance-web.com
+faamwinstiek.net
 fd1c90.lovessparkle.com
 fgtc0o5k.cyou
 finanzadigitale.pro
@@ -479,9 +490,11 @@ halkidiki-realestate.gr
 hallaremarkets.com
 hallwaytray.shop
 hamiltonuae.com
+haveningry-au.pro
 hregafitep.lovable.app
 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 id-review-case-10004285.firebaseapp.com
+id2199785904.sbs
 immediate-edge.co
 impunatten.cyou
 incocphene.cyou
@@ -560,6 +573,7 @@ mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkze
 mikjv2zuc2ct-pages-dev.translate.goog
 mof-gov.web.app
 moganstvo-rastic.live
+moja-paczka.fieoia.icu
 motufondura.pro
 msgvpop.wixsite.com
 mt8743-53e1d.web.app
@@ -599,10 +613,13 @@ olx.ofep23891.shop
 olx.pay-u495328.cc
 olx.payprzelew-core1.fun
 olx.pi-577125.lat
+olx.pi-off858158512.lat
 olx.pl-numerbiletu92930.sbs
 olx.pl-oferta-3283-8415-3821.sbs
 olx.pl-oferta295938.shop
 olx.pl-oqloszenie3843577879234523764.com
+olx.pl522we712.cyou
+olx.ps-transport603.top
 olx.smar3465.shop
 olx.smartzakupy-24.sbs
 openprojecto.store
@@ -627,6 +644,8 @@ pepcortexatom-app.digital
 perfumeria.vftewfsdfescdsanharen-nl.sbs
 personalfinance-guard.live
 personelsecme.com
+phaslevel.site
+photehtoguys.vu
 photonix-sigma.net
 pizzaserviceeuropa-schwabischhall.de
 pl-124897a45.sbs
@@ -747,6 +766,7 @@ sugsynosuite.site
 suitapp-ensite.wixstudio.com
 supenshophot.shop
 swapavoirance-fr.live
+switchhubapp.click
 switchhubapp.net
 tacticalabsx.shop
 tampaslope.store
@@ -791,6 +811,7 @@ trevlico.cyou
 truly2-odit29.cfd
 truly3-quos16.cfd
 trust-wallet-support.com
+truteratradesolution.click
 truvantamarnoxispulse.com
 truvantamarnoxisventure.com
 tuzkohozamvar.net
@@ -818,6 +839,7 @@ vastruilaardschap.net
 velalucratura.org
 veldluxaris.live
 veloa.z9f6q3n.pics
+verif.notiificationrep.com
 veritasorb.digital
 veroflux.site
 vgtwlrlx.shop
@@ -827,8 +849,10 @@ vinted.etnie-okazje6271392.shop
 vinted.id-tbdh4kf9.rest
 vinted.innofertanumer212432342.sbs
 vinted.pi-4615125.lat
+vinted.pl-ofeta321291.sbs
 vinted.pl-ogloszenie-prywatne75634534.click
 vinted.pl-p45cr.sbs
+vinted.pl-zamowienie192391238.cfd
 virgin-ai.click
 vlamwaardiek.net
 vreloprinosin.net
@@ -849,6 +873,7 @@ wolphone.net
 wonderland-dpumd0w6vr5q.edgeone.dev
 worldpulseiq.pro
 wtsvzt.click
+www.bosepolska.pl
 www.brt-nau.eu.cc
 www.ershoujian.com
 www.fugglerspolska.pl

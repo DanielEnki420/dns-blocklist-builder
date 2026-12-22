@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-22
-# Domains: 1638
+# Domains: 1663
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -276,6 +276,7 @@
 ||aetherius.live^
 ||aftelecom.com.br^
 ||ahoystack.com^
+||ai-bot-iplex.com^
 ||aidlifempowerment.com^
 ||aiutrassis.cyou^
 ||aktinafm.net^
@@ -295,6 +296,7 @@
 ||alebilet.oferty.lol^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl82629.cyou^
+||alebilet.pl91zx726nu.cyou^
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.01201290.beauty^
@@ -306,14 +308,17 @@
 ||allegro.5909f2s8rezerwacja.top^
 ||allegro.85818521.click^
 ||allegro.click-aukcja1832.lol^
+||allegro.irqkategoria32342341.sbs^
 ||allegro.lokalna-ofeta21382173940112221.sbs^
 ||allegro.oferta8597.click^
 ||allegro.pi-ofeta7934.sbs^
 ||allegro.pl-4337382.sbs^
+||allegro.pl-garminfenix9165361571.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
 ||allegro.pl-oferta729122.sbs^
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
+||allegro.rezerwacja281049.pl^
 ||allegro.swsws.skin^
 ||allegro.wicreset.pl^
 ||allegrolokalne.bih4837h4h93.shop^
@@ -390,6 +395,7 @@
 ||baritoneclient.net^
 ||baxleri.shop^
 ||bd-digital.store^
+||bd1lnn.top^
 ||be7bnq.cfd^
 ||beak.in^
 ||beanpulse.shop^
@@ -456,6 +462,7 @@
 ||bt-cmp.link.cam^
 ||btc-melora254.live^
 ||btc-sincello.live^
+||btcunitary177v-ai.com^
 ||bundle.kpzip.com^
 ||bvmatqnam.com.vn^
 ||c2.hostcon.st^
@@ -549,6 +556,7 @@
 ||d.wanyouxi7.com^
 ||d2v3ds9n0260ed.cloudfront.net^
 ||d3cciiowg5l3jx.cloudfront.net^
+||daggiricre.cyou^
 ||damiancollier.com^
 ||dashijie2026.oss-ap-southeast-7.aliyuncs.com^
 ||data.yhydl.com^
@@ -575,6 +583,7 @@
 ||disk.accord1key.cn^
 ||displsfrom.casa^
 ||distrdisch.store^
+||dk790weq183txz.cyou^
 ||dl.1003b.56a.com^
 ||dl.2345.com^
 ||dl.dzqzd.com^
@@ -632,6 +641,7 @@
 ||edge-official.com^
 ||edgearbit-romania.com^
 ||edgemshesmu.store^
+||ehrhfgbed.sbs^
 ||eidoss.mx^
 ||electri.billregulator.com^
 ||elegant-frock.shop^
@@ -657,6 +667,7 @@
 ||f24-zfcloud.zdn.vn^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
+||faamwinstiek.net^
 ||fable-shine.com^
 ||fakers.co.jp^
 ||falsetry.com^
@@ -777,6 +788,7 @@
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
+||haveningry-au.pro^
 ||havenleaf3.com^
 ||hewadexchange.com^
 ||hhautoinvestment.co.tz^
@@ -802,6 +814,7 @@
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||icoffeecloud.com^
 ||id-review-case-10004285.firebaseapp.com^
+||id2199785904.sbs^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
@@ -971,6 +984,7 @@
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
 ||mogimall.com^
+||moja-paczka.fieoia.icu^
 ||moniquejhingon.com^
 ||motufondura.pro^
 ||mparivahan-challanlink.org^
@@ -1062,10 +1076,13 @@
 ||olx.pay-u495328.cc^
 ||olx.payprzelew-core1.fun^
 ||olx.pi-577125.lat^
+||olx.pi-off858158512.lat^
 ||olx.pl-numerbiletu92930.sbs^
 ||olx.pl-oferta-3283-8415-3821.sbs^
 ||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
+||olx.pl522we712.cyou^
+||olx.ps-transport603.top^
 ||olx.smar3465.shop^
 ||olx.smartzakupy-24.sbs^
 ||omnirbx.cc^
@@ -1112,6 +1129,8 @@
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||pfatrivandrum.org^
+||phaslevel.site^
+||photehtoguys.vu^
 ||photonix-sigma.net^
 ||pictureurl.com^
 ||pizzaclient.org^
@@ -1402,6 +1421,7 @@
 ||swapavoirance-fr.live^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
+||switchhubapp.click^
 ||switchhubapp.net^
 ||syncpopcorn.com^
 ||synergyconsulting.us^
@@ -1486,6 +1506,7 @@
 ||truly2-odit29.cfd^
 ||truly3-quos16.cfd^
 ||trust-wallet-support.com^
+||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
 ||tunnelfiles.sbs^
@@ -1533,6 +1554,7 @@
 ||velalucratura.org^
 ||veldluxaris.live^
 ||veloa.z9f6q3n.pics^
+||verif.notiificationrep.com^
 ||veritasorb.digital^
 ||veroflux.site^
 ||veryboys.com^
@@ -1546,8 +1568,10 @@
 ||vinted.id-tbdh4kf9.rest^
 ||vinted.innofertanumer212432342.sbs^
 ||vinted.pi-4615125.lat^
+||vinted.pl-ofeta321291.sbs^
 ||vinted.pl-ogloszenie-prywatne75634534.click^
 ||vinted.pl-p45cr.sbs^
+||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
 ||visam.info^
 ||vizyonuniversitesi.com.tr^
@@ -1597,6 +1621,7 @@
 ||wtsvzt.click^
 ||wurstclient.org^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
+||www.bosepolska.pl^
 ||www.brt-nau.eu.cc^
 ||www.ershoujian.com^
 ||www.fugglerspolska.pl^
