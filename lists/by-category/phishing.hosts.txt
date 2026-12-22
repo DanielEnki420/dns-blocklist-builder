@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-21
-# Domains: 914
+# Generated: 2026-12-22
+# Domains: 934
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -280,6 +280,7 @@
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.48tg34s1269h.beer
+0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.click-aukcja1832.lol
 0.0.0.0 allegro.irqkategoria32342341.sbs
@@ -305,6 +306,7 @@
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 0.0.0.0 allegrolokalnie.lokalna-ofeta56438769712.shop
+0.0.0.0 allegrolokalnie.oferta-21147874.cfd
 0.0.0.0 allegrolokalnie.oferta0409394245332.cfd
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
@@ -316,9 +318,11 @@
 0.0.0.0 allegrolokalnie.pl-oferta99267993.top
 0.0.0.0 allegrolokalnie.pl-officialdesirepage78394.sbs
 0.0.0.0 allegrolokalnie.pl01.rest
+0.0.0.0 allegrolokalnie.shttp.sbs
 0.0.0.0 allmediasuppliesinc.com
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
+0.0.0.0 andromacheverra.shop
 0.0.0.0 anglesmachine.coldcodesoftware.com
 0.0.0.0 annlivesley.wixsite.com
 0.0.0.0 apartsbook.pl
@@ -367,6 +371,7 @@
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bov-signin.web.app
 0.0.0.0 bradesco.atualize-acesso.click
+0.0.0.0 braviqueno.net
 0.0.0.0 brelzunki.net
 0.0.0.0 bremasor.com
 0.0.0.0 bright-dividenward.co.uk
@@ -408,6 +413,7 @@
 0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 dentasave.biz
+0.0.0.0 dfghfgd.sbs
 0.0.0.0 dfynelifeus.shop
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 disasoraco.cyou
@@ -444,12 +450,14 @@
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 eurosystem.tech
 0.0.0.0 euywhq.mkaffiliateinc.com
+0.0.0.0 evadidispi.cyou
 0.0.0.0 everydayvista.com
 0.0.0.0 evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev
 0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exazmcs.com
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 extensionscoinbaisus.wixstudio.com
+0.0.0.0 ezi-koapteka.pl
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 f8.binance-web.com
 0.0.0.0 faamwinstiek.net
@@ -474,6 +482,7 @@
 0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
+0.0.0.0 flowfoundex.net
 0.0.0.0 fonq-nl.top
 0.0.0.0 form.2341sm.com
 0.0.0.0 formularz-weryfikacji.top
@@ -530,6 +539,7 @@
 0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
 0.0.0.0 isostradio.store
+0.0.0.0 itrjn.beauty
 0.0.0.0 ivanhoemines-engine.com
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
@@ -546,6 +556,7 @@
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kalvexi.shop
 0.0.0.0 kategoria56543334.pl
+0.0.0.0 kayaktrip.info
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
@@ -582,7 +593,6 @@
 0.0.0.0 malceramika.mom
 0.0.0.0 maltorexiovalux.shop
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
-0.0.0.0 mavdari-zermuko-kavzelo.pages.dev
 0.0.0.0 mebledfgesign.shop
 0.0.0.0 medicine-archive.pl
 0.0.0.0 meligimpel.cyou
@@ -600,6 +610,7 @@
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 mx-flow.de
+0.0.0.0 n7j3kf.lat
 0.0.0.0 nest-trad.com
 0.0.0.0 netflix.gr.com
 0.0.0.0 neuralprofit.net
@@ -610,11 +621,14 @@
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
 0.0.0.0 nft-profit.app
+0.0.0.0 nicarausan.store
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nobrefortunivo.com
 0.0.0.0 nomos-finorix.net
 0.0.0.0 norevanto.com
 0.0.0.0 norvenvault.live
+0.0.0.0 norvethorne.org
+0.0.0.0 nosohhighl.store
 0.0.0.0 notoires-fr.com
 0.0.0.0 nowdiario.click
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
@@ -647,6 +661,7 @@
 0.0.0.0 orbistack.site
 0.0.0.0 orbyloop.site
 0.0.0.0 orderfinalize.icu
+0.0.0.0 orenthiovector.digital
 0.0.0.0 ornavkastlund.net
 0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 overall-azure-l9dhrfal-dpsy9jp08ssd.edgeone.dev
@@ -670,10 +685,12 @@
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pizzaserviceeuropa-schwabischhall.de
 0.0.0.0 pl-0i4w-pkobiznes-firma.mozesz.net
+0.0.0.0 pl-124897a45.sbs
 0.0.0.0 pl-2p6d-pkobiznes-firma.mozesz.net
 0.0.0.0 pl-6728618.shop
 0.0.0.0 pl-6k1c-pkobiznes.bankowosc-elektroniczna.net
 0.0.0.0 pl-glurvextopinai.net
+0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-oferta9182837428923712673281.lat
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
@@ -707,6 +724,7 @@
 0.0.0.0 pulsarvexline.click
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
+0.0.0.0 qarfina.online
 0.0.0.0 qelvadriktech.click
 0.0.0.0 quaniumai.pro
 0.0.0.0 quantezorio.live
@@ -729,11 +747,9 @@
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 ridgevaultex.space
 0.0.0.0 ringrchitc.store
-0.0.0.0 riparano.com
 0.0.0.0 ritualsonline.shop
 0.0.0.0 riznacnik-hr.com
 0.0.0.0 robodashtron.site
-0.0.0.0 robotechbsb-dpv6dhakxpnv.edgeone.dev
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 ruvnari.cc
@@ -758,7 +774,6 @@
 0.0.0.0 simoningag.store
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 skellig-capithorn.net
-0.0.0.0 slight-brown-5i5ue1ss-dpzhsumqcnbr.edgeone.dev
 0.0.0.0 smart-futura-ai.live
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smilingdead.com
@@ -779,6 +794,7 @@
 0.0.0.0 stardexnexovumlydynamics.com
 0.0.0.0 starkkapholm.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 stckfxequity.shop
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 structuressplash.favornet.com
@@ -851,6 +867,7 @@
 0.0.0.0 urbancityoutlet.shop
 0.0.0.0 urbnfarm.com
 0.0.0.0 urlnote.cn
+0.0.0.0 uvv36gsbdd.cfd
 0.0.0.0 uyotrasel.click
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valimoreza-ai.com
@@ -872,6 +889,8 @@
 0.0.0.0 vinted.innofertanumer212432342.sbs
 0.0.0.0 vinted.pi-4615125.lat
 0.0.0.0 vinted.pl-ofeta321291.sbs
+0.0.0.0 vinted.pl-ogloszenie-prywatne75634534.click
+0.0.0.0 vinted.pl-p45cr.sbs
 0.0.0.0 virgin-ai.click
 0.0.0.0 vlamwaardiek.net
 0.0.0.0 vreloprinosin.net
@@ -880,7 +899,6 @@
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
-0.0.0.0 weird-sapphire-41bic7al-dpdig9iwrf2e.edgeone.dev
 0.0.0.0 welcome-global-fvqepoj2-dpn77ls446c9.edgeone.dev
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
@@ -896,6 +914,7 @@
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.ershoujian.com
+0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
 0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.myproteinpolska.pl
@@ -915,6 +934,7 @@
 0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
+0.0.0.0 zenitkapitheim.net
 0.0.0.0 zenquri.pro
 0.0.0.0 zermelo-mavdani-velzuko.pages.dev
 0.0.0.0 zhbmusical.com
