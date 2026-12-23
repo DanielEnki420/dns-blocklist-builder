@@ -74,7 +74,9 @@ Keep apart what the category claims:
 - **Extremism** (compact, farright_intl): a classification by an authority (for example
   a domestic intelligence report) or a court, not a label from opponents.
 - **Proven disinformation** (conspiracy, antivax, climate_denial, epoch): repeated
-  false claims documented by fact-checks, not a single error.
+  false claims documented by fact-checks, not a single error. The category `conspiracy`
+  is shown as "Repeated False Claims": a listing there does not say that a site spreads
+  conspiracy theories. The id is kept because list URLs depend on it.
 
 A domain whose evidence does not hold is removed by a pull request that says why; its
 record moves to [docs/removed-domains.json](docs/removed-domains.json), so that it can be brought back.

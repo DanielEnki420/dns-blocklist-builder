@@ -14,7 +14,7 @@ example.com
 
 **Category:**
 <!-- Russian Propaganda · Epoch Times / Falun Gong · Far-Right (DACH) ·
-     Far-Right (International) · Conspiracy Theories · Anti-Vax / Medical Disinfo ·
+     Far-Right (International) · Repeated False Claims · Anti-Vax / Medical Disinfo ·
      Chinese State Propaganda · Climate Change Denial · Ad Tracking & Data Brokers ·
      Investment Fraud & Crypto Scam · Malware & Adware Distributors -->
 

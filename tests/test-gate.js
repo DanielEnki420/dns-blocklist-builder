@@ -549,7 +549,8 @@ test('delta, reviewed: a move between hand-curated categories is no loss, from o
     m.categories[from] += many.length; m.categories[to] -= many.length;
     return { previousManifest: m, previousSets: s, releases: 8 };
   };
-  const hand = swap('rt', 'conspiracy');
+  // `from` must be clearly smaller than `to`, or half of it cannot come from there
+  const hand = swap('chinese_state', 'conspiracy');
   assert.deepEqual(failedIds(gate(dir, hand)), ['delta']);
   assert.equal(gate(dir, { ...hand, reviewed: [] }).status, 'pass');
   // nor is it growth of the category it went to: conspiracy had less than two thirds

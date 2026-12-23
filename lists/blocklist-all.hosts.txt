@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2490
+# Domains: 2519
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -237,6 +237,8 @@
 0.0.0.0 198-macros.com
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
+0.0.0.0 1tv.com
+0.0.0.0 1tv.ru
 0.0.0.0 1wvfp73huh.ufs.sh
 0.0.0.0 20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev
 0.0.0.0 22lp1.784bcct.life
@@ -279,6 +281,7 @@
 0.0.0.0 acms.saleseos.com
 0.0.0.0 acrilicoporto.pt
 0.0.0.0 activitydocfresh.firebaseapp.com
+0.0.0.0 actualidad-rt.com
 0.0.0.0 ad-server.gulasidorna.se
 0.0.0.0 ad-space.net
 0.0.0.0 ad.abum.com
@@ -545,6 +548,8 @@
 0.0.0.0 arditopossedurio.org
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
+0.0.0.0 arm.sputniknews.ru
+0.0.0.0 armeniasputnik.am
 0.0.0.0 arvobrief.com
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
@@ -622,12 +627,6 @@
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
-0.0.0.0 bitcoin-buyer.app
-0.0.0.0 bitcoin-evolution.com
-0.0.0.0 bitcoin-loophole.io
-0.0.0.0 bitcoin-prime.app
-0.0.0.0 bitcoin-revolution.com
-0.0.0.0 bitcoin-up.live
 0.0.0.0 bitfhsoft.pro
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
@@ -679,7 +678,6 @@
 0.0.0.0 bright-dividenward.co.uk
 0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brinvora.pro
-0.0.0.0 browser-update.org
 0.0.0.0 bserail.com
 0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-melora254.live
@@ -758,7 +756,6 @@
 0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
-0.0.0.0 cleanmypc.com
 0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
 0.0.0.0 clickhereforcellphones.com
@@ -833,8 +830,6 @@
 0.0.0.0 crmocv.ru
 0.0.0.0 crowdgravity.com
 0.0.0.0 crowngpt.digital
-0.0.0.0 crypto-bank.io
-0.0.0.0 crypto-genius.app
 0.0.0.0 crystalclient.org
 0.0.0.0 crystalpvp.ru
 0.0.0.0 crystalpvpclient.com
@@ -941,7 +936,6 @@
 0.0.0.0 draft-loop.com
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
-0.0.0.0 driverupdate.net
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 drrobertyoung.com
 0.0.0.0 drroyspencer.com
@@ -955,6 +949,7 @@
 0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
+0.0.0.0 eadaily.com
 0.0.0.0 eas.almamedia.fi
 0.0.0.0 easycryptos.org
 0.0.0.0 easyrentbyowner.com
@@ -992,6 +987,8 @@
 0.0.0.0 epochtimes.fr
 0.0.0.0 eqy.link
 0.0.0.0 erne.co
+0.0.0.0 esrt.online
+0.0.0.0 esrt.press
 0.0.0.0 et.educationdynamics.com
 0.0.0.0 et.nytimes.com
 0.0.0.0 etahub.com
@@ -1056,7 +1053,6 @@
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 fipoxoo.com
 0.0.0.0 fireads.org
-0.0.0.0 firefox-update.org
 0.0.0.0 firmamentclient.com
 0.0.0.0 firo.to
 0.0.0.0 first-security-verden.de
@@ -1065,7 +1061,6 @@
 0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
-0.0.0.0 fixerrorsnow.com
 0.0.0.0 fjordsand.com
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
@@ -1263,7 +1258,6 @@
 0.0.0.0 interreklame.de
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
-0.0.0.0 iolo.com
 0.0.0.0 ios.qnios.cn
 0.0.0.0 iperceptions.com
 0.0.0.0 ipglfsq.top
@@ -1281,12 +1275,12 @@
 0.0.0.0 itrjn.beauty
 0.0.0.0 itssprout.com
 0.0.0.0 iyfbodn.com
+0.0.0.0 iz.ru
 0.0.0.0 izcle.com
 0.0.0.0 jads.co
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jasperclient.org
-0.0.0.0 java-update.org
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jd-forever.com
 0.0.0.0 jenniferloeffler.com
@@ -1298,6 +1292,7 @@
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 joetec.net
 0.0.0.0 johnmatthewalden.com
+0.0.0.0 journal-neo.su
 0.0.0.0 journalistenwatch.com
 0.0.0.0 jozefinskiatelje.si
 0.0.0.0 jsecoin.com
@@ -1370,6 +1365,7 @@
 0.0.0.0 legaldaily.com.cn
 0.0.0.0 legitim.ch
 0.0.0.0 leisureconnecting.com
+0.0.0.0 lenta.ru
 0.0.0.0 lesoirwarldyq.pro
 0.0.0.0 liadm.com
 0.0.0.0 libraryfacts.com
@@ -1417,7 +1413,6 @@
 0.0.0.0 m.meta-dm.com
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
-0.0.0.0 mackeeper.com
 0.0.0.0 madinad.com
 0.0.0.0 madvertise.de
 0.0.0.0 magnetise.io
@@ -1557,6 +1552,7 @@
 0.0.0.0 newkey.co.kr
 0.0.0.0 newly6-dolore89.cfd
 0.0.0.0 newnet.qsrch.com
+0.0.0.0 news-front.su
 0.0.0.0 news.cn
 0.0.0.0 newsmax.com
 0.0.0.0 newspunch.com
@@ -1567,7 +1563,6 @@
 0.0.0.0 nextgenmparivahan.online
 0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextlevelagency.com
-0.0.0.0 nft-profit.app
 0.0.0.0 nicarausan.store
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
@@ -1581,6 +1576,8 @@
 0.0.0.0 notalotofpeopleknowthat.wordpress.com
 0.0.0.0 notbak.com
 0.0.0.0 notenoughupdate.net
+0.0.0.0 noticiabrasil.net.br
+0.0.0.0 noticiaslatam.lat
 0.0.0.0 notoires-fr.com
 0.0.0.0 notrickszone.com
 0.0.0.0 nova-75.com
@@ -1591,6 +1588,7 @@
 0.0.0.0 nowdiario.click
 0.0.0.0 ntd.com
 0.0.0.0 ntdtv.com
+0.0.0.0 ntv.ru
 0.0.0.0 ntvk1.ru
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 nvic.org
@@ -1648,6 +1646,7 @@
 0.0.0.0 orderfinalize.icu
 0.0.0.0 orenthiovector.digital
 0.0.0.0 orgfeeds.co.zw
+0.0.0.0 orientalreview.su
 0.0.0.0 oringo-client.com
 0.0.0.0 oringo-client.net
 0.0.0.0 ornavkastlund.net
@@ -1679,7 +1678,6 @@
 0.0.0.0 pay.aqiu6.com
 0.0.0.0 paycounter.com
 0.0.0.0 pbterra.com
-0.0.0.0 pcspeedcat.com
 0.0.0.0 pcupd.com
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
@@ -1760,7 +1758,6 @@
 0.0.0.0 pro-market.net
 0.0.0.0 procuratio.nu
 0.0.0.0 profero.com
-0.0.0.0 profit-edge.com
 0.0.0.0 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 0.0.0.0 programandojuntos.us.tempcloudsite.com
 0.0.0.0 programattik.com
@@ -1805,7 +1802,6 @@
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantserve.com
-0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
 0.0.0.0 quartz-opal.com
@@ -1847,7 +1843,6 @@
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
 0.0.0.0 reifenquick.de
-0.0.0.0 reimage.com
 0.0.0.0 reitschuster.de
 0.0.0.0 reklama.mironet.cz
 0.0.0.0 remote.apcsolutions.tech
@@ -1887,11 +1882,25 @@
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 roshade.to
 0.0.0.0 roshaders.cc
+0.0.0.0 rossiyasegodnya.com
 0.0.0.0 rotabanner.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
 0.0.0.0 rt.com
+0.0.0.0 rt.rs
+0.0.0.0 rtarabic.com
 0.0.0.0 rtb.gumgum.com
+0.0.0.0 rtde.life
+0.0.0.0 rtde.live
+0.0.0.0 rtde.me
+0.0.0.0 rtde.site
+0.0.0.0 rtde.team
+0.0.0.0 rtde.tech
+0.0.0.0 rtde.website
+0.0.0.0 rtde.world
+0.0.0.0 rtde.xyz
+0.0.0.0 rtenfrance.tv
+0.0.0.0 rtr-planeta.com
 0.0.0.0 rubaltic.ru
 0.0.0.0 rubiconproject.com
 0.0.0.0 rubikon.news
@@ -1900,6 +1909,7 @@
 0.0.0.0 runelite.cc
 0.0.0.0 runeliteplus.net
 0.0.0.0 runewild.org
+0.0.0.0 russiatoday.ru
 0.0.0.0 ruthaiv.com
 0.0.0.0 ruvnari.cc
 0.0.0.0 s.adroll.com
@@ -1918,6 +1928,7 @@
 0.0.0.0 samrathalcabs.com
 0.0.0.0 samsungads.com
 0.0.0.0 sanghyun.nfile.net
+0.0.0.0 sarabic.ae
 0.0.0.0 sarah2442.github.io
 0.0.0.0 sashumohan.com
 0.0.0.0 satinmaple4.com
@@ -2008,10 +2019,10 @@
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartadserver.com
 0.0.0.0 smartermail.host
-0.0.0.0 smartpcfixer.com
 0.0.0.0 smetrics.foxnews.com
 0.0.0.0 smilewanted.com
 0.0.0.0 smilingdead.com
+0.0.0.0 smotrim.ru
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 smrtb.com
 0.0.0.0 smthemebazar.com
@@ -2035,6 +2046,7 @@
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 sourcemirrors.org
 0.0.0.0 southernalarm.screenconnect.com
+0.0.0.0 southfront.press
 0.0.0.0 southwindsfineart.com
 0.0.0.0 sovrn.com
 0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
@@ -2046,18 +2058,34 @@
 0.0.0.0 specificmedia.co.uk
 0.0.0.0 specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev
 0.0.0.0 spectertrades.net
-0.0.0.0 speedupmypc.com
 0.0.0.0 spellingthoughts.com
 0.0.0.0 spezialreporte.de
 0.0.0.0 spgint.com
 0.0.0.0 spinnaker-js.com
 0.0.0.0 splice.wtf
+0.0.0.0 spnfa.ir
 0.0.0.0 spotx.tv
 0.0.0.0 sprucewillow17.com
+0.0.0.0 sputnik-abkhazia.info
+0.0.0.0 sputnik-georgia.com
+0.0.0.0 sputnik-ossetia.com
+0.0.0.0 sputnik-tj.com
 0.0.0.0 sputnik.by
+0.0.0.0 sputnik.kg
+0.0.0.0 sputnik.kz
+0.0.0.0 sputnik.tj
+0.0.0.0 sputnikarabic.ae
 0.0.0.0 sputnikglobe.com
+0.0.0.0 sputniknews-uz.com
+0.0.0.0 sputniknews.africa
+0.0.0.0 sputniknews.cn
 0.0.0.0 sputniknews.com
+0.0.0.0 sputniknews.in
+0.0.0.0 sputniknews.jp
 0.0.0.0 sputniknews.lat
+0.0.0.0 sputniknews.uz
+0.0.0.0 sputniknewslv.com
+0.0.0.0 sputnikportal.rs
 0.0.0.0 spywords.com
 0.0.0.0 src1.minibai.com
 0.0.0.0 srrealestate.techzonecam.com
@@ -2100,6 +2128,7 @@
 0.0.0.0 stitch15.com
 0.0.0.0 stopworldcontrol.com
 0.0.0.0 stormfront.org
+0.0.0.0 strategic-culture.su
 0.0.0.0 streammobs.com
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 studiogioeli.it
@@ -2120,6 +2149,7 @@
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
 0.0.0.0 swapavoirance-fr.live
+0.0.0.0 swentr.site
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
 0.0.0.0 switchhubapp.click
@@ -2182,7 +2212,6 @@
 0.0.0.0 texebzplav.shop
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfip87.at
-0.0.0.0 the-news-spy.com
 0.0.0.0 theadex.com
 0.0.0.0 thebicyclehut.com
 0.0.0.0 thebl.com
@@ -2268,7 +2297,6 @@
 0.0.0.0 truckstomatoes.com
 0.0.0.0 truehits.net
 0.0.0.0 truly2-odit29.cfd
-0.0.0.0 trust-wallet-support.com
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
@@ -2280,6 +2308,8 @@
 0.0.0.0 tunnelfiles.sbs
 0.0.0.0 turn.com
 0.0.0.0 tuzkohozamvar.net
+0.0.0.0 tvc.ru
+0.0.0.0 tvzvezda.ru
 0.0.0.0 twitch.tj
 0.0.0.0 tworzymy.site
 0.0.0.0 twu-hwt.org
@@ -2297,7 +2327,6 @@
 0.0.0.0 uncutnews.ch
 0.0.0.0 undertone.com
 0.0.0.0 uni.site.je
-0.0.0.0 uniblue.com
 0.0.0.0 unidentifiedanalytics.web.app
 0.0.0.0 union.macoms.la
 0.0.0.0 unionapprenticeship.com
@@ -2343,6 +2372,7 @@
 0.0.0.0 veryboys.com
 0.0.0.0 vesti.ru
 0.0.0.0 vexonmods.shop
+0.0.0.0 vgtrk.ru
 0.0.0.0 vgtwlrlx.shop
 0.0.0.0 vidoomy.com
 0.0.0.0 vigierendoire.com
@@ -2406,7 +2436,6 @@
 0.0.0.0 winbitbrowser.com
 0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 windomstatetheater.com
-0.0.0.0 windowserrorfixer.com
 0.0.0.0 windriversfiles.imeitools.com
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wintricksbanner.googlepages.com

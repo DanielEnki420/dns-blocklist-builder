@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2323
+# Domains: 2296
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -609,12 +609,6 @@
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
-0.0.0.0 bitcoin-buyer.app
-0.0.0.0 bitcoin-evolution.com
-0.0.0.0 bitcoin-loophole.io
-0.0.0.0 bitcoin-prime.app
-0.0.0.0 bitcoin-revolution.com
-0.0.0.0 bitcoin-up.live
 0.0.0.0 bitfhsoft.pro
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
@@ -665,7 +659,6 @@
 0.0.0.0 bright-dividenward.co.uk
 0.0.0.0 bright.moonlightcodex.us
 0.0.0.0 brinvora.pro
-0.0.0.0 browser-update.org
 0.0.0.0 bserail.com
 0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-melora254.live
@@ -736,7 +729,6 @@
 0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
-0.0.0.0 cleanmypc.com
 0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
 0.0.0.0 clickhereforcellphones.com
@@ -799,8 +791,6 @@
 0.0.0.0 crmocv.ru
 0.0.0.0 crowdgravity.com
 0.0.0.0 crowngpt.digital
-0.0.0.0 crypto-bank.io
-0.0.0.0 crypto-genius.app
 0.0.0.0 crystalclient.org
 0.0.0.0 crystalpvp.ru
 0.0.0.0 crystalpvpclient.com
@@ -901,7 +891,6 @@
 0.0.0.0 draft-loop.com
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
-0.0.0.0 driverupdate.net
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 dsp.io
 0.0.0.0 du-pa-co-online.weebly.com
@@ -1007,7 +996,6 @@
 0.0.0.0 finzy9-nemo80.sbs
 0.0.0.0 fipoxoo.com
 0.0.0.0 fireads.org
-0.0.0.0 firefox-update.org
 0.0.0.0 firmamentclient.com
 0.0.0.0 firo.to
 0.0.0.0 first-security-verden.de
@@ -1016,7 +1004,6 @@
 0.0.0.0 fisio1-velit24.sbs
 0.0.0.0 fisio9-nam14.sbs
 0.0.0.0 fisios4-molestiae29.sbs
-0.0.0.0 fixerrorsnow.com
 0.0.0.0 fjordsand.com
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
@@ -1197,7 +1184,6 @@
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 interreklame.de
 0.0.0.0 io-simplswep-apps.wixstudio.com
-0.0.0.0 iolo.com
 0.0.0.0 ios.qnios.cn
 0.0.0.0 iperceptions.com
 0.0.0.0 ipglfsq.top
@@ -1220,7 +1206,6 @@
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jasperclient.org
-0.0.0.0 java-update.org
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jd-forever.com
 0.0.0.0 jenniferloeffler.com
@@ -1343,7 +1328,6 @@
 0.0.0.0 m.meta-dm.com
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
-0.0.0.0 mackeeper.com
 0.0.0.0 madinad.com
 0.0.0.0 madvertise.de
 0.0.0.0 magnetise.io
@@ -1481,7 +1465,6 @@
 0.0.0.0 nextgenmparivahan.online
 0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextlevelagency.com
-0.0.0.0 nft-profit.app
 0.0.0.0 nicarausan.store
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
@@ -1586,7 +1569,6 @@
 0.0.0.0 pay.aqiu6.com
 0.0.0.0 paycounter.com
 0.0.0.0 pbterra.com
-0.0.0.0 pcspeedcat.com
 0.0.0.0 pcupd.com
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
@@ -1660,7 +1642,6 @@
 0.0.0.0 pro-market.net
 0.0.0.0 procuratio.nu
 0.0.0.0 profero.com
-0.0.0.0 profit-edge.com
 0.0.0.0 profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev
 0.0.0.0 programandojuntos.us.tempcloudsite.com
 0.0.0.0 programattik.com
@@ -1700,7 +1681,6 @@
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantserve.com
-0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
 0.0.0.0 quartz-opal.com
@@ -1740,7 +1720,6 @@
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
 0.0.0.0 reifenquick.de
-0.0.0.0 reimage.com
 0.0.0.0 reklama.mironet.cz
 0.0.0.0 remote.apcsolutions.tech
 0.0.0.0 render-96.com
@@ -1888,7 +1867,6 @@
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smartadserver.com
 0.0.0.0 smartermail.host
-0.0.0.0 smartpcfixer.com
 0.0.0.0 smetrics.foxnews.com
 0.0.0.0 smilewanted.com
 0.0.0.0 smilingdead.com
@@ -1926,7 +1904,6 @@
 0.0.0.0 specificmedia.co.uk
 0.0.0.0 specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev
 0.0.0.0 spectertrades.net
-0.0.0.0 speedupmypc.com
 0.0.0.0 spellingthoughts.com
 0.0.0.0 spezialreporte.de
 0.0.0.0 spgint.com
@@ -2050,7 +2027,6 @@
 0.0.0.0 texebzplav.shop
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfip87.at
-0.0.0.0 the-news-spy.com
 0.0.0.0 theadex.com
 0.0.0.0 thebicyclehut.com
 0.0.0.0 thegeldronaiupdates.org
@@ -2121,7 +2097,6 @@
 0.0.0.0 truckstomatoes.com
 0.0.0.0 truehits.net
 0.0.0.0 truly2-odit29.cfd
-0.0.0.0 trust-wallet-support.com
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
@@ -2145,7 +2120,6 @@
 0.0.0.0 umutlukoop.com
 0.0.0.0 undertone.com
 0.0.0.0 uni.site.je
-0.0.0.0 uniblue.com
 0.0.0.0 unidentifiedanalytics.web.app
 0.0.0.0 union.macoms.la
 0.0.0.0 unionapprenticeship.com
@@ -2247,7 +2221,6 @@
 0.0.0.0 winbitbrowser.com
 0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 windomstatetheater.com
-0.0.0.0 windowserrorfixer.com
 0.0.0.0 windriversfiles.imeitools.com
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wintricksbanner.googlepages.com

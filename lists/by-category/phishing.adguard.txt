@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 873
+# Domains: 860
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -335,12 +335,6 @@
 ||benmeammin.store^
 ||better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev^
 ||bisdank.cyou^
-||bitcoin-buyer.app^
-||bitcoin-evolution.com^
-||bitcoin-loophole.io^
-||bitcoin-prime.app^
-||bitcoin-revolution.com^
-||bitcoin-up.live^
 ||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
 ||bitnera-ai.com^
@@ -380,8 +374,6 @@
 ||corvidventures.net^
 ||courierguyzarr.weebly.com^
 ||crowngpt.digital^
-||crypto-bank.io^
-||crypto-genius.app^
 ||cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev^
 ||daggiricre.cyou^
 ||davidmcgibney.org^
@@ -577,7 +569,6 @@
 ||nexellenergy.com^
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
-||nft-profit.app^
 ||nicarausan.store^
 ||nj-vanwardheater.com^
 ||norevanto.com^
@@ -654,7 +645,6 @@
 ||postap.qpon^
 ||prim-clients.com^
 ||print.syniexa.de^
-||profit-edge.com^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
@@ -673,7 +663,6 @@
 ||qelvadriktech.click^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
-||quantum-ai.app^
 ||quantum-capital.live^
 ||quantum-rise.pro^
 ||quiglyai.net^
@@ -770,7 +759,6 @@
 ||tewznvqlka.shop^
 ||texebzplav.shop^
 ||texemxxoxs.click^
-||the-news-spy.com^
 ||thegeldronaiupdates.org^
 ||thrivecapitalbase.com^
 ||tickets-sprawnymarketing.com^
@@ -788,7 +776,6 @@
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||truly2-odit29.cfd^
-||trust-wallet-support.com^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^

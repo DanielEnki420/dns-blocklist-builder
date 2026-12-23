@@ -1,6 +1,6 @@
 # 🛡️ DNS Blocklist Builder
 
-> Generate DNS blocklists against disinformation, state propaganda and conspiracy sites,
+> Generate DNS blocklists against disinformation, state propaganda and sites that repeatedly spread false claims,
 > and against trackers, scams and malware.
 > No tracking by default (anonymous usage stats only if you switch them on).
 > No dependencies. Works offline.
@@ -11,7 +11,7 @@
 
 ## Features
 
-- **11 categories** – eight curated by hand (Russian propaganda, Epoch Times/Falun Gong, Far-right DACH, Far-right International, Conspiracy theories, Anti-vax, Chinese state media, Climate denial) and three filled from public lists (Ad tracking & data brokers, Investment fraud & crypto scams, Malware & adware)
+- **11 categories** – eight curated by hand (Russian propaganda, Epoch Times/Falun Gong, Far-right DACH, Far-right International, Repeated false claims, Anti-vax, Chinese state media, Climate denial) and three filled from public lists (Ad tracking & data brokers, Investment fraud & crypto scams, Malware & adware)
 - **6 formats** – dnsmasq, hosts file, Pi-hole, AdGuard Home, Unbound, RPZ Zone
 - **6 languages** – DE, EN, IT, ES, FR, PT
 - **4 profiles** – Security Core, Privacy & Security, Editorial Filter, Complete Protection (ready-made files in [`lists/profiles/`](lists/profiles/))
@@ -180,6 +180,12 @@ in [`lists/by-category/`](lists/by-category/), or pick them in the tool and down
 
 Every profile exists in all six formats.
 
+**Already using Hagezi or StevenBlack?** Then the automatic categories add little. On a Pi-hole
+with StevenBlack, Hagezi Pro and Hagezi TIF Medium, on 23 December 2026 those lists already
+had all 650 tracking domains, 712 of 800 malware domains and 477 of 873 phishing domains, but
+none of the 167 editorial ones. The Editorial Filter is enough there; duplicates do no harm in
+Pi-hole, they only add nothing.
+
 ### AdGuard Home
 Go to Filters → DNS blocklists → Add blocklist → Add a custom list, with this URL:
 ```
@@ -213,24 +219,23 @@ A hosts file has no wildcards: it blocks exactly the listed names, not their sub
 
 ## Categories
 
-Counts as of 23 December 2026 for the editorial categories and of 19 November 2026 for
-the automatic ones, which have grown since. The
+Counts as of 23 December 2026; the automatic categories change daily. The
 current number is in the header of every file in `lists/` (`# Domains: …`) and in
 [`lists/manifest.json`](lists/manifest.json).
 
 | Category | Domains | Description |
 |----------|---------|-------------|
-| 🇷🇺 Russian Propaganda | 19 | RT, Sputnik, TASS, Voice of Europe |
+| 🇷🇺 Russian Propaganda | 75 | RT and Sputnik with their mirror addresses, TASS, Channel One, NTV, Izvestia, SouthFront |
 | 📰 Epoch Times / Falun Gong | 8 | NTD, Epoch Times, The BL, Vision Times |
 | 🇩🇪 Far-right DACH | 11 | Compact, PI-News, AUF1, Heimatkurier |
 | 🌍 Far-right International | 4 | Daily Stormer, Stormfront, National Vanguard |
-| 🌀 Conspiracy Theories | 66 | InfoWars, Breitbart, NaturalNews, Rense |
+| 🌀 Repeated False Claims | 66 | sites with several claims that fact-checkers rated as false or misleading, and conspiracy sites: InfoWars, Breitbart, NaturalNews, Rense |
 | 💉 Anti-Vax / Medical Disinfo | 16 | Mercola, CHD, NVIC, UK Column |
 | 🇨🇳 Chinese State Media | 25 | CGTN, Xinhua, China Daily, Global Times |
 | 🌡️ Climate Denial | 18 | EIKE, CFACT, Heartland, Watts Up |
-| 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
-| 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
-| 🦠 Malware & Adware Distributors | 314 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |
+| 📡 Ad Tracking & Data Brokers | 650 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
+| 🎣 Investment Fraud & Crypto Scam | 860 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
+| 🦠 Malware & Adware Distributors | 786 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |
 
 The eight editorial categories are curated by hand. The last three are filled
 automatically: a domain must appear in at least two sources of its category before
@@ -265,8 +270,8 @@ Every domain is a record in [`data/domains.json`](data/domains.json): category, 
 it was added by hand or by the update, its sources (name, URL, when seen), reason,
 first and last seen, last reviewed, and confidence. Domains that existed before
 30 November 2026 started without sources and reason (none were recorded then) and with
-the confidence `unreviewed`, until they have been checked against sources. For the eight
-categories curated by hand this is done ([docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md)). `index.html` gets its
+the confidence `unreviewed`, until they have been checked against sources. For every
+domain added by hand this is done ([docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md)). `index.html` gets its
 data from this file ([`scripts/build-web.js`](scripts/build-web.js)).
 
 [`scripts/publish.js`](scripts/publish.js) builds all files and runs the quality gate

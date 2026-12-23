@@ -31,7 +31,6 @@ test('the database keeps the 11 categories, 6 languages and the migrated 2275 do
 
 test('legacy hand-curated domains carry no invented evidence', () => {
   const hand = valid().domains.filter(r => r.origin === 'hand' && !r.last_reviewed);
-  assert.ok(hand.length > 0);
   for (const r of hand) {
     assert.deepEqual(r.sources, [], r.domain);
     assert.equal(r.reason, null, r.domain);
@@ -50,6 +49,20 @@ test('a reviewed hand-curated domain says why it is listed and which page says s
     for (const s of r.sources) assert.match(s.url || '', /^https:\/\/[^\s@]+$/, `${r.domain}: ${s.name}`);
     assert.equal(new Set(r.sources.map(s => s.url)).size, r.sources.length, `${r.domain}: the same page twice`);
   }
+});
+
+// Until 23 December 2026 the automatic categories still held 78 hand-added domains
+// without any source, among them browser-update.org (a harmless project) as malware.
+test('no hand-added domain is without a source, in the automatic categories either', () => {
+  assert.deepEqual(valid().domains.filter(r => r.origin === 'hand' && !r.sources.length).map(r => r.domain), []);
+});
+
+// Newsmax or Tichys Einblick are listed for claims rated as false, not for conspiracy
+// theories: the name must say what the evidence shows. The id stays, URLs depend on it.
+test('the category conspiracy is named after what its evidence shows', () => {
+  const { name } = valid().categories.find(c => c.id === 'conspiracy');
+  assert.equal(name.en, 'Repeated False Claims');
+  for (const [l, n] of Object.entries(name)) assert.doesNotMatch(n, /conspir|verschw|complot/i, l);
 });
 
 test('validation finds each kind of problem', () => {
