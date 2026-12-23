@@ -217,6 +217,34 @@ node -e '
 (cd "$tmp/up" && node scripts/publish.js --no-zone --allow-delta test >/dev/null && "${G[@]}" commit -qam "auto-update blocklists")
 same "one release with 60 new phishing domains is still refused" "$(update pihole)" 1
 
+echo "data update, many domains taken out on purpose"
+# On 23 December 2026 a hand-curated category went from 48 to 16 domains in four
+# releases, each within the limits. A Pi that had missed them refused the sum, and
+# every later update with it. What stands in docs/removed-domains.json is no collapse.
+take_out() { # ARCHIVE(0|1) COUNT - one release with COUNT fewer domains in epoch
+  node -e '
+    const [, up, archive, count] = process.argv; const fs = require("fs"); const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
+    const out = d.domains.filter(x => x.category === "epoch").slice(0, Number(count));
+    d.domains = d.domains.filter(x => !out.includes(x)); db.save(d);
+    const f = up + "/docs/removed-domains.json", a = JSON.parse(fs.readFileSync(f, "utf8"));
+    if (archive === "1") a.removed.push(...out.map(record => ({ removed: "2026-12-23", why: "test", record })));
+    fs.writeFileSync(f, JSON.stringify(a));' "$tmp/up" "$1" "$2"
+  (cd "$tmp/up" && node scripts/publish.js --no-zone >/dev/null && "${G[@]}" commit -qam "review") || fail_ "take_out $2 (test setup)"
+}
+fresh
+update pihole >/dev/null
+take_out 1 13
+take_out 1 6
+same "two documented releases, together more than half, arrive" "$(update pihole)" 0
+same "  ... and the lists are upstream's" "$(lists_like "$tmp/inst" "$tmp/up")" same
+has "  ... the gate says what it did not count" "$log/out" "not counting documented changes: 19 removed"
+fresh
+update pihole >/dev/null
+take_out 0 13
+take_out 0 6
+same "the same without an entry in the archive is refused" "$(update pihole)" 1
+has "  ... for that category" "$log/out" "category epoch"
+
 echo "data update, releases taken back on main"
 fresh
 update pihole >/dev/null
@@ -355,6 +383,23 @@ lacks "  ... counting no list commits as software" "$log/out" "auto-update block
 (cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh" --apply) >"$log/out" 2>&1
 same "--apply moves the code to upstream" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
 same "  ... and the data update after it leaves a clean tree" "$(git -C "$tmp/inst" status --porcelain | grep -v '^?? .telegram' | grep -c .)" 0
+
+echo "software update, many commits behind"
+# more than the ten the check names: "git log | head" failed the pipe in every
+# second run, and the script ended without a word
+fresh
+for i in $(seq 40); do echo "# line $i" >>"$tmp/up/README.md" && "${G[@]}" -C "$tmp/up" commit -qam "docs: software change $i"; done
+echo "# new" >>"$tmp/up/setup-pi5.sh" && "${G[@]}" -C "$tmp/up" commit -qam "setup: a change"
+rcs=""
+for i in 1 2 3 4 5 6; do
+  (cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh") >"$log/out" 2>&1
+  rcs="$rcs$?"
+done
+same "the check runs through every time" "$rcs" 000000
+same "  ... and names ten of the commits" "$(grep -c 'software change\|setup: a change' "$log/out")" 10
+(cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh" --apply) >"$log/out" 2>&1
+same "--apply moves the code to upstream" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
+has "  ... and says that setup-pi5.sh changed" "$log/out" "run setup-pi5.sh again"
 
 echo "software update, the published lists have a new category"
 # the data update brought its files; HEAD does not know them, so git calls them
