@@ -9,7 +9,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019636 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020245 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1601,8 +1601,6 @@ conjecturerttozonization.info CNAME .
 *.conjecturerttozonization.info CNAME .
 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev CNAME .
 *.conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev CNAME .
-conservativetreehouse.com CNAME .
-*.conservativetreehouse.com CNAME .
 cont.ws CNAME .
 *.cont.ws CNAME .
 contadores.miarroba.com CNAME .
@@ -4567,6 +4565,8 @@ thebl.tv CNAME .
 *.thebl.tv CNAME .
 theblaze.com CNAME .
 *.theblaze.com CNAME .
+theconservativetreehouse.com CNAME .
+*.theconservativetreehouse.com CNAME .
 theepochtimes.com CNAME .
 *.theepochtimes.com CNAME .
 thefederalist.com CNAME .

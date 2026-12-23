@@ -803,7 +803,6 @@
 ||confiant-integrations.net^
 ||conjecturerttozonization.info^
 ||conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev^
-||conservativetreehouse.com^
 ||cont.ws^
 ||contadores.miarroba.com^
 ||contextweb.com^
@@ -2286,6 +2285,7 @@
 ||thebl.com^
 ||thebl.tv^
 ||theblaze.com^
+||theconservativetreehouse.com^
 ||theepochtimes.com^
 ||thefederalist.com^
 ||thegatewaypundit.com^

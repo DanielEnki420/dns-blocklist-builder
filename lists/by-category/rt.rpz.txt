@@ -3,12 +3,12 @@
 ; Category: rt
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 48
+; Domains: 47
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019551 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020105 86400 900 2592000 7200
 @ IN NS localhost.
 anna-news.info CNAME .
 *.anna-news.info CNAME .
@@ -26,8 +26,6 @@ fondsk.ru CNAME .
 *.fondsk.ru CNAME .
 geopolitika.news CNAME .
 *.geopolitika.news CNAME .
-globalresearch.ca CNAME .
-*.globalresearch.ca CNAME .
 imperiya.by CNAME .
 *.imperiya.by CNAME .
 inforeactor.ru CNAME .

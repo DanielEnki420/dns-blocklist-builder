@@ -201,17 +201,18 @@ cat blocklist_*.txt | sudo tee -a /etc/hosts >/dev/null
 
 ## Categories
 
-Counts as of 19 November 2026 (the automatic categories have grown since). The
+Counts as of 23 December 2026 for the editorial categories and of 19 November 2026 for
+the automatic ones, which have grown since. The
 current number is in the header of every file in `lists/` (`# Domains: …`) and in
 [`lists/manifest.json`](lists/manifest.json).
 
 | Category | Domains | Description |
 |----------|---------|-------------|
-| 🇷🇺 Russian Propaganda | 49 | RT, Sputnik, TASS, Voice of Europe |
+| 🇷🇺 Russian Propaganda | 47 | RT, Sputnik, TASS, Voice of Europe |
 | 📰 Epoch Times / Falun Gong | 38 | NTD, Epoch Times (all languages), Minghui |
-| 🇩🇪 Far-right DACH | 48 | Compact, Junge Freiheit, PI-News, AUF1 |
-| 🌍 Far-right International | 48 | InfoWars, Breitbart, Daily Stormer |
-| 🌀 Conspiracy Theories | 36 | NaturalNews, Rense, BeforeItsNews |
+| 🇩🇪 Far-right DACH | 38 | Compact, Junge Freiheit, PI-News, AUF1 |
+| 🌍 Far-right International | 32 | Daily Stormer, Stormfront, VDARE |
+| 🌀 Conspiracy Theories | 63 | InfoWars, Breitbart, NaturalNews, Rense |
 | 💉 Anti-Vax / Medical Disinfo | 31 | Impfkritik, Mercola, CHD, NVIC |
 | 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |
 | 🌡️ Climate Denial | 26 | EIKE, Heartland, GWPF, Watts Up |

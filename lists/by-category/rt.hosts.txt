@@ -3,7 +3,7 @@
 # Category: rt
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 48
+# Domains: 47
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -15,7 +15,6 @@
 0.0.0.0 eurasia.expert
 0.0.0.0 fondsk.ru
 0.0.0.0 geopolitika.news
-0.0.0.0 globalresearch.ca
 0.0.0.0 imperiya.by
 0.0.0.0 inforeactor.ru
 0.0.0.0 inotv.rt.com

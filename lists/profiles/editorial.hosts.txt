@@ -55,7 +55,6 @@
 0.0.0.0 co2is.life
 0.0.0.0 co2science.org
 0.0.0.0 compact-online.de
-0.0.0.0 conservativetreehouse.com
 0.0.0.0 cont.ws
 0.0.0.0 coreysdigs.com
 0.0.0.0 corona-blog.net
@@ -263,6 +262,7 @@
 0.0.0.0 thebl.com
 0.0.0.0 thebl.tv
 0.0.0.0 theblaze.com
+0.0.0.0 theconservativetreehouse.com
 0.0.0.0 theepochtimes.com
 0.0.0.0 thefederalist.com
 0.0.0.0 thegatewaypundit.com
