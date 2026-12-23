@@ -9,7 +9,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019552 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019553 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -279,8 +279,8 @@ joannenova.com.au CNAME .
 *.joannenova.com.au CNAME .
 journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
-junge-freiheit.de CNAME .
-*.junge-freiheit.de CNAME .
+jungefreiheit.de CNAME .
+*.jungefreiheit.de CNAME .
 katehon.com CNAME .
 *.katehon.com CNAME .
 kenfm.de CNAME .

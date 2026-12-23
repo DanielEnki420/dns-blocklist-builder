@@ -1360,7 +1360,7 @@
 0.0.0.0 juicyads.me
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
-0.0.0.0 junge-freiheit.de
+0.0.0.0 jungefreiheit.de
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd

@@ -9,7 +9,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019552 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019553 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -2715,8 +2715,8 @@ jumalputty.com CNAME .
 *.jumalputty.com CNAME .
 jumptap.com CNAME .
 *.jumptap.com CNAME .
-junge-freiheit.de CNAME .
-*.junge-freiheit.de CNAME .
+jungefreiheit.de CNAME .
+*.jungefreiheit.de CNAME .
 jysk.outlook-mediagalaxy.shop CNAME .
 *.jysk.outlook-mediagalaxy.shop CNAME .
 k.iinfo.cz CNAME .

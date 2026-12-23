@@ -142,7 +142,7 @@
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 joannenova.com.au
 0.0.0.0 journalistenwatch.com
-0.0.0.0 junge-freiheit.de
+0.0.0.0 jungefreiheit.de
 0.0.0.0 katehon.com
 0.0.0.0 kenfm.de
 0.0.0.0 kla.tv

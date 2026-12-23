@@ -26,7 +26,7 @@
 0.0.0.0 hintergrund.de
 0.0.0.0 identitaere-bewegung.at
 0.0.0.0 journalistenwatch.com
-0.0.0.0 junge-freiheit.de
+0.0.0.0 jungefreiheit.de
 0.0.0.0 kenfm.de
 0.0.0.0 kopp-online.com
 0.0.0.0 kopp-verlag.de
