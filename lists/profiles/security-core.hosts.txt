@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 1648
+# Domains: 1673
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -256,6 +256,7 @@
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 888.kkkkwb.com
 0.0.0.0 9ubzya.info
+0.0.0.0 a-q-software.com
 0.0.0.0 a.lvhuiming.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 abudhabiwinch.com
@@ -268,6 +269,7 @@
 0.0.0.0 adcentral.com.mx
 0.0.0.0 addizbusca.store
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
+0.0.0.0 addwets.top
 0.0.0.0 adishitech.pages.dev
 0.0.0.0 admin.byte.in.ua
 0.0.0.0 adnanrahim.co
@@ -290,6 +292,7 @@
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldieu.primemoon.shop
 0.0.0.0 aldiuk-market.cylentris.com
+0.0.0.0 aldiuk.ciprolab.shop
 0.0.0.0 aldiuk.ultimateaphid.shop
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
@@ -315,6 +318,7 @@
 0.0.0.0 allegro.pl-oferta748294820.shop
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.rezerwacja281049.pl
+0.0.0.0 allegro.safasdws.top
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalne.bih4837h4h93.shop
@@ -322,6 +326,7 @@
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.72362.click
 0.0.0.0 allegrolokalnie.7494921.mom
+0.0.0.0 allegrolokalnie.aukcja522.shop
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
@@ -358,6 +363,7 @@
 0.0.0.0 apricotquaycorner.shop
 0.0.0.0 aqianniao.com
 0.0.0.0 ardguisser.com
+0.0.0.0 arditopossedurio.org
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
 0.0.0.0 arvobrief.com
@@ -374,6 +380,7 @@
 0.0.0.0 audicontadores.com
 0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 aurilinebtc82trade.com
+0.0.0.0 aurinmovia.net
 0.0.0.0 auroralinkplatform.com
 0.0.0.0 automobile-bk.de
 0.0.0.0 ayumiya.co.jp
@@ -458,6 +465,7 @@
 0.0.0.0 bundle.kpzip.com
 0.0.0.0 buruujtech.com
 0.0.0.0 bvmatqnam.com.vn
+0.0.0.0 bzmufhqtybi.firebaseapp.com
 0.0.0.0 c2.hostcon.st
 0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 cachedview.com
@@ -661,6 +669,7 @@
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 evadidispi.cyou
 0.0.0.0 everydayvista.com
+0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
 0.0.0.0 evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev
 0.0.0.0 exazmcs.com
 0.0.0.0 exelonplatformaia.net
@@ -731,6 +740,7 @@
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 franbond.org
+0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 friendsmeal.cyou
 0.0.0.0 friumectam.lovable.app
 0.0.0.0 frvncou.web.app
@@ -760,6 +770,7 @@
 0.0.0.0 globalbank.us
 0.0.0.0 globaloneassist.com
 0.0.0.0 globaltraderscorporation.net
+0.0.0.0 goldqueen.net
 0.0.0.0 goodlandfp.com
 0.0.0.0 goto.stnts.com
 0.0.0.0 goxlr.ai
@@ -821,6 +832,7 @@
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 infomaker.jp
+0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 infrwin.ink
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
@@ -862,11 +874,13 @@
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k1cq8b.cfd
 0.0.0.0 kailywoodl.casa
+0.0.0.0 kajuaru-uedingunoaide.com
 0.0.0.0 kalvexi.shop
 0.0.0.0 kategoria56543334.pl
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
 0.0.0.0 kayaktrip.info
+0.0.0.0 kayit-oi.pro
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 kelvaroqzindarel.com
@@ -904,6 +918,7 @@
 0.0.0.0 ld-me.sbs
 0.0.0.0 leap-bronze.com
 0.0.0.0 ledgior-live.weebly.com
+0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
 0.0.0.0 leisureconnecting.com
 0.0.0.0 lesoirwarldyq.pro
 0.0.0.0 librecreditance.live
@@ -917,6 +932,7 @@
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
+0.0.0.0 localnewsmatrix.com
 0.0.0.0 logromandatoro.com
 0.0.0.0 lol.businesstour.net
 0.0.0.0 lomejordesalamanca.es
@@ -1061,11 +1077,13 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx-82725800.gp47.com
+0.0.0.0 olx.171328482-wszystkie.shop
 0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pi-577125.lat
 0.0.0.0 olx.pi-off858158512.lat
+0.0.0.0 olx.pl-oferta04842855.shop
 0.0.0.0 olx.pl-oferta295938.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 olx.pl522we712.cyou
@@ -1133,6 +1151,7 @@
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
+0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
 0.0.0.0 plpertto.com
@@ -1166,6 +1185,7 @@
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
 0.0.0.0 psiodrip.site
+0.0.0.0 psyathon.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1229,6 +1249,7 @@
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 reshow35.com
+0.0.0.0 retw22.com
 0.0.0.0 reutilizemais.co.mz
 0.0.0.0 rheddh.com
 0.0.0.0 riderspin.com
@@ -1343,6 +1364,7 @@
 0.0.0.0 softdl.360tpcdn.com
 0.0.0.0 softdl2.360tpcdn.com
 0.0.0.0 softdl4.360.cn
+0.0.0.0 solidariteitwelvaart-digital.pages.dev
 0.0.0.0 solidariteitwelvaart.net
 0.0.0.0 solucita-ya.lovable.app
 0.0.0.0 solvavermburg.shop
@@ -1614,6 +1636,7 @@
 0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
+0.0.0.0 www.prime-gamma-eight.vercel.app
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.tanasi.shop
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
@@ -1632,6 +1655,7 @@
 0.0.0.0 xoveniq.org
 0.0.0.0 xshop.com.tr
 0.0.0.0 xuvrel.click
+0.0.0.0 xwprdter.shop
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yakult-hk.com
 0.0.0.0 yarnawharf.digital
@@ -1647,6 +1671,7 @@
 0.0.0.0 zamilgroups.com
 0.0.0.0 zbvision.com
 0.0.0.0 zenitkapitheim.net
+0.0.0.0 zenlihoving.shop
 0.0.0.0 zenquri.pro
 0.0.0.0 zermelo-mavdani-velzuko.pages.dev
 0.0.0.0 zhbmusical.com

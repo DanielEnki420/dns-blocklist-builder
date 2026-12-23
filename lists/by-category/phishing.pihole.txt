@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 848
+# Domains: 873
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -238,11 +238,13 @@
 ||74u4cv.veralefufepiro.info^
 ||8862768766-miejsca.storage.googleapis.com^
 ||9ubzya.info^
+||a-q-software.com^
 ||a6sa5k.renacermujerhoy.com^
 ||accettelem.store^
 ||activitydocfresh.firebaseapp.com^
 ||addizbusca.store^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
+||addwets.top^
 ||adishitech.pages.dev^
 ||ahoystack.com^
 ||ai-bot-iplex.com^
@@ -256,6 +258,7 @@
 ||aldieu.celvionselect.shop^
 ||aldieu.primemoon.shop^
 ||aldiuk-market.cylentris.com^
+||aldiuk.ciprolab.shop^
 ||aldiuk.ultimateaphid.shop^
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.dk-oferta98234912.cyou^
@@ -280,12 +283,14 @@
 ||allegro.pl-oferta748294820.shop^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.rezerwacja281049.pl^
+||allegro.safasdws.top^
 ||allegro.swsws.skin^
 ||allegrolokalne.bih4837h4h93.shop^
 ||allegrolokalnie.2169137.lol^
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.72362.click^
 ||allegrolokalnie.7494921.mom^
+||allegrolokalnie.aukcja522.shop^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
@@ -306,6 +311,7 @@
 ||apartsbook.pl^
 ||apps-ledgrr-live.wixstudio.com^
 ||apricotquaycorner.shop^
+||arditopossedurio.org^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -314,6 +320,7 @@
 ||atendimentosenioraqui.online^
 ||auctisfin.com^
 ||aurilinebtc82trade.com^
+||aurinmovia.net^
 ||auroralinkplatform.com^
 ||bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link^
 ||ballmos-versions.firebaseapp.com^
@@ -351,6 +358,7 @@
 ||btc-melora254.live^
 ||btc-sincello.live^
 ||btcunitary177v-ai.com^
+||bzmufhqtybi.firebaseapp.com^
 ||c31kcg.quantumfuturedev.buzz^
 ||cachedview.com^
 ||caishouyadoru.com^
@@ -417,6 +425,7 @@
 ||euywhq.mkaffiliateinc.com^
 ||evadidispi.cyou^
 ||everydayvista.com^
+||everythingjingkerbell-dp2gng0qya80.edgeone.dev^
 ||evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev^
 ||exazmcs.com^
 ||exelonplatformaia.net^
@@ -451,6 +460,7 @@
 ||fortirendovanz.pro^
 ||fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev^
 ||fpv6dk.elceego.pl^
+||frelkdlasmna.cloudaccess.host^
 ||friendsmeal.cyou^
 ||friumectam.lovable.app^
 ||frvncou.web.app^
@@ -461,6 +471,7 @@
 ||gewinnekta.live^
 ||glaum-totch.shop^
 ||globaltraderscorporation.net^
+||goldqueen.net^
 ||grandepargence.com^
 ||greekdispatch.digital^
 ||gsports.info^
@@ -478,6 +489,7 @@
 ||id-review-case-10004285.firebaseapp.com^
 ||id2199785904.sbs^
 ||immediate-edge.co^
+||infringe-appeal-form-46401.web.app^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
@@ -502,9 +514,11 @@
 ||jysk.outlook-mediagalaxy.shop^
 ||k1cq8b.cfd^
 ||kailywoodl.casa^
+||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
 ||kategoria56543334.pl^
 ||kayaktrip.info^
+||kayit-oi.pro^
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
 ||kelvaroqzindarel.com^
@@ -521,6 +535,7 @@
 ||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
 ||lb1vso.sbs^
 ||ledgior-live.weebly.com^
+||left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev^
 ||lesoirwarldyq.pro^
 ||librecreditance.live^
 ||lish.li^
@@ -528,6 +543,7 @@
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
+||localnewsmatrix.com^
 ||logromandatoro.com^
 ||ltzxsfr.bond^
 ||lymmfyjd.com^
@@ -578,11 +594,13 @@
 ||oferta94281.cfd^
 ||offer-vinted.com^
 ||olx-82725800.gp47.com^
+||olx.171328482-wszystkie.shop^
 ||olx.dk-fk8128gc.sbs^
 ||olx.ofep23891.shop^
 ||olx.pay-u495328.cc^
 ||olx.pi-577125.lat^
 ||olx.pi-off858158512.lat^
+||olx.pl-oferta04842855.shop^
 ||olx.pl-oferta295938.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||olx.pl522we712.cyou^
@@ -624,6 +642,7 @@
 ||pl-ofert372973share.lol^
 ||pl-ogloszenia-firmowe-83445.click^
 ||pl-payu-paczka.eu.cc^
+||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
 ||playffarena.vercel.app^
 ||plendrik.com^
 ||plpertto.com^
@@ -640,6 +659,7 @@
 ||provechfirme.net^
 ||proximusai.live^
 ||psiodrip.site^
+||psyathon.org^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
@@ -669,6 +689,7 @@
 ||reportnowdump.info^
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
+||retw22.com^
 ||ringrchitc.store^
 ||ritualsonline.shop^
 ||riznacnik-hr.com^
@@ -699,6 +720,7 @@
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||snerventos.casa^
+||solidariteitwelvaart-digital.pages.dev^
 ||solidariteitwelvaart.net^
 ||solucita-ya.lovable.app^
 ||solvavermburg.shop^
@@ -835,6 +857,7 @@
 ||www.loftbedexport.com^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
+||www.prime-gamma-eight.vercel.app^
 ||www.stussy-polska.pl^
 ||www.tanasi.shop^
 ||wwxhajudjgwjklckvzgs3.web.app^
@@ -843,12 +866,14 @@
 ||xn--albilet-b9a.pl-oferta57423598.shop^
 ||xoveniq.org^
 ||xuvrel.click^
+||xwprdter.shop^
 ||yahoostorage.weebly.com^
 ||yarnawharf.digital^
 ||ysemtntwu.top^
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zenitkapitheim.net^
+||zenlihoving.shop^
 ||zenquri.pro^
 ||zermelo-mavdani-velzuko.pages.dev^
 ||zhbmusical.com^
