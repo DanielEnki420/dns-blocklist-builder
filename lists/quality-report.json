@@ -2,7 +2,7 @@
  "schema_version": 1,
  "status": "pass",
  "generated": "2026-12-23",
- "domains": 2643,
+ "domains": 2606,
  "categories": {
   "rt": 49,
   "epoch": 38,
@@ -13,14 +13,14 @@
   "chinese_state": 32,
   "climate_denial": 26,
   "tracking": 650,
-  "phishing": 918,
-  "malware": 767
+  "phishing": 848,
+  "malware": 800
  },
  "profiles": {
-  "security-core": 1685,
-  "privacy-security": 2335,
+  "security-core": 1648,
+  "privacy-security": 2298,
   "editorial": 308,
-  "complete": 2643
+  "complete": 2606
  },
  "formats": [
   "hosts.txt",
@@ -50,7 +50,7 @@
   {
    "id": "identical",
    "status": "pass",
-   "message": "2643 domains in all 6 combined formats"
+   "message": "2606 domains in all 6 combined formats"
   },
   {
    "id": "domains",
@@ -70,7 +70,7 @@
   {
    "id": "database",
    "status": "pass",
-   "message": "data/domains.json valid (2643 domains) and equal to the lists"
+   "message": "data/domains.json valid (2606 domains) and equal to the lists"
   }
  ]
 }
