@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 2540
+# Domains: 2525
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -436,7 +436,6 @@
 ||affili.net^
 ||affiliates.thrixxx.com^
 ||aftelecom.com.br^
-||ageofautism.com^
 ||agt.p.360.cn^
 ||ahalogy.com^
 ||ahoystack.com^
@@ -827,8 +826,6 @@
 ||counter.rambler.ru^
 ||counter.snackly.co^
 ||courierguyzarr.weebly.com^
-||covidvaccineinjuries.com^
-||covidvax.live^
 ||cpays.com^
 ||cpc188.day^
 ||cpofficial.com^
@@ -890,7 +887,6 @@
 ||dentasave.biz^
 ||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||der-dritte-weg.info^
-||deswegen.net^
 ||dev.visualwebsiteoptimizer.com^
 ||dezcom.com^
 ||dfghfgd.sbs^
@@ -1000,7 +996,6 @@
 ||emltrk.com^
 ||emxdigital.com^
 ||en.taichuan.com^
-||endthevax.com^
 ||energyfools.com^
 ||enovira.shop^
 ||entropyclient.net^
@@ -1263,11 +1258,8 @@
 ||immediate-edge.co^
 ||impectorinternational.com^
 ||imperia243.com^
-||impfen-nein-danke.de^
-||impfkritik.de^
 ||indexexchange.com^
 ||industrybrains.com^
-||infokrieg.tv^
 ||infolinks.com^
 ||infomaker.jp^
 ||infowars.com^
@@ -1842,7 +1834,6 @@
 ||quantum-capital.live^
 ||quantum-rise.pro^
 ||quartz-opal.com^
-||questioningcovid.com^
 ||quiclkq.com^
 ||quiglyai.net^
 ||quill-95.com^
@@ -2365,17 +2356,12 @@
 ||uyotrasel.click^
 ||v120733.dpvps.com.au^
 ||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
-||vaccinationinformationnetwork.com^
-||vaccine-injury.info^
-||vaccinedamage.news^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
 ||valimoreza-ai.com^
 ||valueclick.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
-||vaxtruth.org^
-||vaxxed.com^
 ||vdare.com^
 ||veille-referencement.com^
 ||vektorex.com^
@@ -2441,7 +2427,6 @@
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
 ||westernjournal.com^
-||whale.to^
 ||whatdoesitmean.com^
 ||whatsappz-5tn.pages.dev^
 ||wickedreports.com^

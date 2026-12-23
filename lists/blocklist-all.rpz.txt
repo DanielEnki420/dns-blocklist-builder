@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
 ; Categories: 11
-; Domains: 2540
+; Domains: 2525
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798034199 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798034787 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -867,8 +867,6 @@ affiliates.thrixxx.com CNAME .
 *.affiliates.thrixxx.com CNAME .
 aftelecom.com.br CNAME .
 *.aftelecom.com.br CNAME .
-ageofautism.com CNAME .
-*.ageofautism.com CNAME .
 agt.p.360.cn CNAME .
 *.agt.p.360.cn CNAME .
 ahalogy.com CNAME .
@@ -1649,10 +1647,6 @@ counter.snackly.co CNAME .
 *.counter.snackly.co CNAME .
 courierguyzarr.weebly.com CNAME .
 *.courierguyzarr.weebly.com CNAME .
-covidvaccineinjuries.com CNAME .
-*.covidvaccineinjuries.com CNAME .
-covidvax.live CNAME .
-*.covidvax.live CNAME .
 cpays.com CNAME .
 *.cpays.com CNAME .
 cpc188.day CNAME .
@@ -1775,8 +1769,6 @@ depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev CNAME .
 *.depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev CNAME .
 der-dritte-weg.info CNAME .
 *.der-dritte-weg.info CNAME .
-deswegen.net CNAME .
-*.deswegen.net CNAME .
 dev.visualwebsiteoptimizer.com CNAME .
 *.dev.visualwebsiteoptimizer.com CNAME .
 dezcom.com CNAME .
@@ -1995,8 +1987,6 @@ emxdigital.com CNAME .
 *.emxdigital.com CNAME .
 en.taichuan.com CNAME .
 *.en.taichuan.com CNAME .
-endthevax.com CNAME .
-*.endthevax.com CNAME .
 energyfools.com CNAME .
 *.energyfools.com CNAME .
 enovira.shop CNAME .
@@ -2521,16 +2511,10 @@ impectorinternational.com CNAME .
 *.impectorinternational.com CNAME .
 imperia243.com CNAME .
 *.imperia243.com CNAME .
-impfen-nein-danke.de CNAME .
-*.impfen-nein-danke.de CNAME .
-impfkritik.de CNAME .
-*.impfkritik.de CNAME .
 indexexchange.com CNAME .
 *.indexexchange.com CNAME .
 industrybrains.com CNAME .
 *.industrybrains.com CNAME .
-infokrieg.tv CNAME .
-*.infokrieg.tv CNAME .
 infolinks.com CNAME .
 *.infolinks.com CNAME .
 infomaker.jp CNAME .
@@ -3679,8 +3663,6 @@ quantum-rise.pro CNAME .
 *.quantum-rise.pro CNAME .
 quartz-opal.com CNAME .
 *.quartz-opal.com CNAME .
-questioningcovid.com CNAME .
-*.questioningcovid.com CNAME .
 quiclkq.com CNAME .
 *.quiclkq.com CNAME .
 quiglyai.net CNAME .
@@ -4725,12 +4707,6 @@ v120733.dpvps.com.au CNAME .
 *.v120733.dpvps.com.au CNAME .
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
 *.v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
-vaccinationinformationnetwork.com CNAME .
-*.vaccinationinformationnetwork.com CNAME .
-vaccine-injury.info CNAME .
-*.vaccine-injury.info CNAME .
-vaccinedamage.news CNAME .
-*.vaccinedamage.news CNAME .
 vaibhavtripathi.in CNAME .
 *.vaibhavtripathi.in CNAME .
 valenzaalpha-aiv.org CNAME .
@@ -4743,10 +4719,6 @@ valutorretrade.com CNAME .
 *.valutorretrade.com CNAME .
 vasterendesse.com CNAME .
 *.vasterendesse.com CNAME .
-vaxtruth.org CNAME .
-*.vaxtruth.org CNAME .
-vaxxed.com CNAME .
-*.vaxxed.com CNAME .
 vdare.com CNAME .
 *.vdare.com CNAME .
 veille-referencement.com CNAME .
@@ -4877,8 +4849,6 @@ weryf-x629n.eu.cc CNAME .
 *.weryf-x629n.eu.cc CNAME .
 westernjournal.com CNAME .
 *.westernjournal.com CNAME .
-whale.to CNAME .
-*.whale.to CNAME .
 whatdoesitmean.com CNAME .
 *.whatdoesitmean.com CNAME .
 whatsappz-5tn.pages.dev CNAME .

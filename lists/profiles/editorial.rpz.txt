@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 217
+; Domains: 202
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798034199 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798034787 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -23,8 +23,6 @@ achgut.com CNAME .
 *.achgut.com CNAME .
 aerzte-fuer-aufklaerung.de CNAME .
 *.aerzte-fuer-aufklaerung.de CNAME .
-ageofautism.com CNAME .
-*.ageofautism.com CNAME .
 alles-schallundrauch.blogspot.com CNAME .
 *.alles-schallundrauch.blogspot.com CNAME .
 americanthinker.com CNAME .
@@ -99,10 +97,6 @@ corona-transition.org CNAME .
 *.corona-transition.org CNAME .
 counter-currents.com CNAME .
 *.counter-currents.com CNAME .
-covidvaccineinjuries.com CNAME .
-*.covidvaccineinjuries.com CNAME .
-covidvax.live CNAME .
-*.covidvax.live CNAME .
 cri.cn CNAME .
 *.cri.cn CNAME .
 dailyexpose.uk CNAME .
@@ -119,8 +113,6 @@ demokratischerwiderstand.de CNAME .
 *.demokratischerwiderstand.de CNAME .
 der-dritte-weg.info CNAME .
 *.der-dritte-weg.info CNAME .
-deswegen.net CNAME .
-*.deswegen.net CNAME .
 dinardetectives.com CNAME .
 *.dinardetectives.com CNAME .
 dinarrecaps.com CNAME .
@@ -135,8 +127,6 @@ ecns.cn CNAME .
 *.ecns.cn CNAME .
 eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
-endthevax.com CNAME .
-*.endthevax.com CNAME .
 epochtimes.com CNAME .
 *.epochtimes.com CNAME .
 epochtimes.de CNAME .
@@ -181,12 +171,6 @@ huanqiu.com CNAME .
 *.huanqiu.com CNAME .
 identitaere-bewegung.at CNAME .
 *.identitaere-bewegung.at CNAME .
-impfen-nein-danke.de CNAME .
-*.impfen-nein-danke.de CNAME .
-impfkritik.de CNAME .
-*.impfkritik.de CNAME .
-infokrieg.tv CNAME .
-*.infokrieg.tv CNAME .
 infowars.com CNAME .
 *.infowars.com CNAME .
 infowars.net CNAME .
@@ -287,8 +271,6 @@ qmap.pub CNAME .
 *.qmap.pub CNAME .
 qstheory.cn CNAME .
 *.qstheory.cn CNAME .
-questioningcovid.com CNAME .
-*.questioningcovid.com CNAME .
 radii.co CNAME .
 *.radii.co CNAME .
 radixjournal.com CNAME .
@@ -401,16 +383,6 @@ unz.com CNAME .
 *.unz.com CNAME .
 unzensuriert.de CNAME .
 *.unzensuriert.de CNAME .
-vaccinationinformationnetwork.com CNAME .
-*.vaccinationinformationnetwork.com CNAME .
-vaccine-injury.info CNAME .
-*.vaccine-injury.info CNAME .
-vaccinedamage.news CNAME .
-*.vaccinedamage.news CNAME .
-vaxtruth.org CNAME .
-*.vaxtruth.org CNAME .
-vaxxed.com CNAME .
-*.vaxxed.com CNAME .
 vdare.com CNAME .
 *.vdare.com CNAME .
 verdensalt.dk CNAME .
@@ -425,8 +397,6 @@ wenweipo.com CNAME .
 *.wenweipo.com CNAME .
 westernjournal.com CNAME .
 *.westernjournal.com CNAME .
-whale.to CNAME .
-*.whale.to CNAME .
 whatdoesitmean.com CNAME .
 *.whatdoesitmean.com CNAME .
 wnd.com CNAME .
