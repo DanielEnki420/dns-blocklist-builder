@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2521
+# Domains: 2546
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -442,6 +442,7 @@
 0.0.0.0 ahalogy.com
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-bot-iplex.com
+0.0.0.0 ai-nexork.com
 0.0.0.0 aidlifempowerment.com
 0.0.0.0 aim4media.com
 0.0.0.0 airpush.com
@@ -564,6 +565,7 @@
 0.0.0.0 athena-ads.wikia.com
 0.0.0.0 atomicplanets.cc
 0.0.0.0 attach.66rpg.com
+0.0.0.0 aubreehjkgeraldine.pages.dev
 0.0.0.0 auctisfin.com
 0.0.0.0 audicontadores.com
 0.0.0.0 auf1.info
@@ -940,6 +942,7 @@
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 drrobertyoung.com
 0.0.0.0 drroyspencer.com
+0.0.0.0 dshshd.com
 0.0.0.0 dsp.io
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
@@ -979,6 +982,7 @@
 0.0.0.0 emxdigital.com
 0.0.0.0 en.taichuan.com
 0.0.0.0 energyfools.com
+0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 entropyclient.net
 0.0.0.0 epanpano.com
@@ -1022,6 +1026,7 @@
 0.0.0.0 fable-shine.com
 0.0.0.0 fabric.io
 0.0.0.0 fakers.co.jp
+0.0.0.0 falesiarendivo.net
 0.0.0.0 falsetry.com
 0.0.0.0 farmhelpersb.com
 0.0.0.0 farmutils.com
@@ -1052,6 +1057,7 @@
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 finzy9-nemo80.sbs
+0.0.0.0 fiord-coinmere.org
 0.0.0.0 fipoxoo.com
 0.0.0.0 fireads.org
 0.0.0.0 firmamentclient.com
@@ -1336,6 +1342,7 @@
 0.0.0.0 kplks.hypstok.info
 0.0.0.0 kplkss.hypstok.info
 0.0.0.0 kramersmarionnettes.com
+0.0.0.0 kredibuldum.com
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
 0.0.0.0 krungsriv1.com
@@ -1361,6 +1368,7 @@
 0.0.0.0 ld-me.sbs
 0.0.0.0 leadclick.com
 0.0.0.0 leap-bronze.com
+0.0.0.0 ledgeranity.cloud
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
 0.0.0.0 legaldaily.com.cn
@@ -1399,6 +1407,7 @@
 0.0.0.0 lol.businesstour.net
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
+0.0.0.0 losadi-lasono.info
 0.0.0.0 lotame.com
 0.0.0.0 loty.website
 0.0.0.0 ltzxsfr.bond
@@ -1497,6 +1506,7 @@
 0.0.0.0 monkeyapes.com
 0.0.0.0 motionspots.com
 0.0.0.0 motufondura.pro
+0.0.0.0 movingbtrades.net
 0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-nxtgen10.org
 0.0.0.0 mparivahangovt.org
@@ -1627,6 +1637,7 @@
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smartzakupy-24.sbs
+0.0.0.0 omega-banking.pages.dev
 0.0.0.0 omnirbx.cc
 0.0.0.0 onaudience.com
 0.0.0.0 onegg.site
@@ -1701,6 +1712,7 @@
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 phaslevel.site
 0.0.0.0 philosophia-perennis.com
+0.0.0.0 phontesystem.com
 0.0.0.0 photehtoguys.vu
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pi-news.net
@@ -1726,6 +1738,7 @@
 0.0.0.0 plurisaipl.com
 0.0.0.0 pocketfaucet.com
 0.0.0.0 pocustrack.com
+0.0.0.0 podiumambition.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 pointtohealth.com
 0.0.0.0 poland-corepay4.eu.cc
@@ -1743,6 +1756,7 @@
 0.0.0.0 post-49.com
 0.0.0.0 postap.qpon
 0.0.0.0 postelnini.mk
+0.0.0.0 poweredbyvr.com
 0.0.0.0 prchecker.info
 0.0.0.0 preciosasjoyitas.com.mx
 0.0.0.0 prepareforchange.net
@@ -1764,6 +1778,7 @@
 0.0.0.0 programattik.com
 0.0.0.0 programloader.click
 0.0.0.0 projetodegente.com
+0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
@@ -1805,6 +1820,7 @@
 0.0.0.0 quantserve.com
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
+0.0.0.0 quantumaitechnology.digital
 0.0.0.0 quartz-opal.com
 0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
@@ -2247,6 +2263,7 @@
 0.0.0.0 tip90.at
 0.0.0.0 tip90.co
 0.0.0.0 tiptayatirimlar.net
+0.0.0.0 tiwofiana8.web.app
 0.0.0.0 tkp.at
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
@@ -2328,8 +2345,10 @@
 0.0.0.0 umutlukoop.com
 0.0.0.0 uncutnews.ch
 0.0.0.0 undertone.com
+0.0.0.0 unhaisomeg.store
 0.0.0.0 uni.site.je
 0.0.0.0 unidentifiedanalytics.web.app
+0.0.0.0 unikalnyplsk.site
 0.0.0.0 union.macoms.la
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
@@ -2389,6 +2408,7 @@
 0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
+0.0.0.0 visionkeflexfin-digital.pages.dev
 0.0.0.0 visiontimes.com
 0.0.0.0 vivads.net
 0.0.0.0 vizyonuniversitesi.com.tr
@@ -2457,7 +2477,9 @@
 0.0.0.0 www-banner.chat.ru
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 0.0.0.0 www.bosepolska.pl
+0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
+0.0.0.0 www.busanopen.org
 0.0.0.0 www.ershoujian.com
 0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
@@ -2465,8 +2487,10 @@
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.prime-gamma-eight.vercel.app
+0.0.0.0 www.rovencrest-ai.com
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.tanasi.shop
+0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
@@ -2503,6 +2527,7 @@
 0.0.0.0 yieldmo.com
 0.0.0.0 yifayiapp.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 ymbbbklz4w24ikhj.public.blob.vercel-storage.com
+0.0.0.0 yostrendz.org
 0.0.0.0 youradexchange.com
 0.0.0.0 youreonlymassive.com
 0.0.0.0 yournewswire.com

@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 860
+# Domains: 885
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -248,6 +248,7 @@
 0.0.0.0 adishitech.pages.dev
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-bot-iplex.com
+0.0.0.0 ai-nexork.com
 0.0.0.0 aiutrassis.cyou
 0.0.0.0 aktinafm.net
 0.0.0.0 alabamacu.dev
@@ -318,6 +319,7 @@
 0.0.0.0 assentfund.click
 0.0.0.0 astmata.info
 0.0.0.0 atendimentosenioraqui.online
+0.0.0.0 aubreehjkgeraldine.pages.dev
 0.0.0.0 auctisfin.com
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 aurinmovia.net
@@ -398,6 +400,7 @@
 0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
 0.0.0.0 drpbxlgn92q.alert-notifications.app
+0.0.0.0 dshshd.com
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
@@ -411,6 +414,7 @@
 0.0.0.0 elegant-frock.shop
 0.0.0.0 eliteqai.org
 0.0.0.0 eloreance.net
+0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 epeirenbai.online
 0.0.0.0 ethamg26system-com.pages.dev
@@ -426,6 +430,7 @@
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 f8.binance-web.com
 0.0.0.0 faamwinstiek.net
+0.0.0.0 falesiarendivo.net
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 ferveurplacoire.net
 0.0.0.0 fgtc0o5k.cyou
@@ -439,6 +444,7 @@
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 finzy9-nemo80.sbs
+0.0.0.0 fiord-coinmere.org
 0.0.0.0 fipoxoo.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
@@ -517,6 +523,7 @@
 0.0.0.0 kneyinvrd.study
 0.0.0.0 konyakutuharf.net
 0.0.0.0 kowalewskaph.mom
+0.0.0.0 kredibuldum.com
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kuldra.shop
 0.0.0.0 kuvrothelx-ai.live
@@ -526,6 +533,7 @@
 0.0.0.0 larg-profitarian.pro
 0.0.0.0 large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev
 0.0.0.0 lb1vso.sbs
+0.0.0.0 ledgeranity.cloud
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
 0.0.0.0 lesoirwarldyq.pro
@@ -537,6 +545,7 @@
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 logromandatoro.com
+0.0.0.0 losadi-lasono.info
 0.0.0.0 ltzxsfr.bond
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m5trce.mkaffiliateinc.com
@@ -555,6 +564,7 @@
 0.0.0.0 moganstvo-rastic.live
 0.0.0.0 moja-paczka.fieoia.icu
 0.0.0.0 motufondura.pro
+0.0.0.0 movingbtrades.net
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
@@ -598,6 +608,7 @@
 0.0.0.0 olx.ps-transport603.top
 0.0.0.0 olx.pt-zapakowane83641.cyou
 0.0.0.0 olx.smartzakupy-24.sbs
+0.0.0.0 omega-banking.pages.dev
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
 0.0.0.0 orbyloop.site
@@ -622,6 +633,7 @@
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
 0.0.0.0 phaslevel.site
+0.0.0.0 phontesystem.com
 0.0.0.0 photehtoguys.vu
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pizzaserviceeuropa-schwabischhall.de
@@ -638,13 +650,16 @@
 0.0.0.0 plendrik.com
 0.0.0.0 plpertto.com
 0.0.0.0 plurisaipl.com
+0.0.0.0 podiumambition.com
 0.0.0.0 podslyszanezparapetuobokpiekarninowej.pro
 0.0.0.0 poland-corepay4.eu.cc
 0.0.0.0 portbitsolution.com
 0.0.0.0 possecircu.store
 0.0.0.0 postap.qpon
+0.0.0.0 poweredbyvr.com
 0.0.0.0 prim-clients.com
 0.0.0.0 print.syniexa.de
+0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
@@ -665,6 +680,7 @@
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
+0.0.0.0 quantumaitechnology.digital
 0.0.0.0 quiglyai.net
 0.0.0.0 qvantaro-digital.pages.dev
 0.0.0.0 qwyg9j.gans-law.com
@@ -763,6 +779,7 @@
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tickets-sprawnymarketing.com
 0.0.0.0 tiptayatirimlar.net
+0.0.0.0 tiwofiana8.web.app
 0.0.0.0 topperformancetc.info
 0.0.0.0 totallybrazenmassage.com
 0.0.0.0 touesquestiondossier.web.app
@@ -787,6 +804,8 @@
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukmister.net
 0.0.0.0 ultracloses.space
+0.0.0.0 unhaisomeg.store
+0.0.0.0 unikalnyplsk.site
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 uphold-en.zapier.app
@@ -817,6 +836,7 @@
 0.0.0.0 vinted.pl-p45cr.sbs
 0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 virgin-ai.click
+0.0.0.0 visionkeflexfin-digital.pages.dev
 0.0.0.0 vlamwaardiek.net
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
@@ -837,7 +857,9 @@
 0.0.0.0 worldpulseiq.pro
 0.0.0.0 wtsvzt.click
 0.0.0.0 www.bosepolska.pl
+0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
+0.0.0.0 www.busanopen.org
 0.0.0.0 www.ershoujian.com
 0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
@@ -845,8 +867,10 @@
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.prime-gamma-eight.vercel.app
+0.0.0.0 www.rovencrest-ai.com
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.tanasi.shop
+0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
@@ -856,6 +880,7 @@
 0.0.0.0 xwprdter.shop
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yarnawharf.digital
+0.0.0.0 yostrendz.org
 0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc

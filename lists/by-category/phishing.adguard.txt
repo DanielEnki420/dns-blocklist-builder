@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 860
+# Domains: 885
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -248,6 +248,7 @@
 ||adishitech.pages.dev^
 ||ahoystack.com^
 ||ai-bot-iplex.com^
+||ai-nexork.com^
 ||aiutrassis.cyou^
 ||aktinafm.net^
 ||alabamacu.dev^
@@ -318,6 +319,7 @@
 ||assentfund.click^
 ||astmata.info^
 ||atendimentosenioraqui.online^
+||aubreehjkgeraldine.pages.dev^
 ||auctisfin.com^
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
@@ -398,6 +400,7 @@
 ||doralumind.shop^
 ||doriomavuel.info^
 ||drpbxlgn92q.alert-notifications.app^
+||dshshd.com^
 ||du-pa-co-online.weebly.com^
 ||duranepoli.pro^
 ||dynamictrevion.digital^
@@ -411,6 +414,7 @@
 ||elegant-frock.shop^
 ||eliteqai.org^
 ||eloreance.net^
+||eng-suiteap.wixstudio.com^
 ||enovira.shop^
 ||epeirenbai.online^
 ||ethamg26system-com.pages.dev^
@@ -426,6 +430,7 @@
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
 ||faamwinstiek.net^
+||falesiarendivo.net^
 ||fd1c90.lovessparkle.com^
 ||ferveurplacoire.net^
 ||fgtc0o5k.cyou^
@@ -439,6 +444,7 @@
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||finzy9-nemo80.sbs^
+||fiord-coinmere.org^
 ||fipoxoo.com^
 ||fisio0-quis95.sbs^
 ||fisio1-velit24.sbs^
@@ -517,6 +523,7 @@
 ||kneyinvrd.study^
 ||konyakutuharf.net^
 ||kowalewskaph.mom^
+||kredibuldum.com^
 ||krenvuzo.shop^
 ||kuldra.shop^
 ||kuvrothelx-ai.live^
@@ -526,6 +533,7 @@
 ||larg-profitarian.pro^
 ||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
 ||lb1vso.sbs^
+||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
 ||left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev^
 ||lesoirwarldyq.pro^
@@ -537,6 +545,7 @@
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||localnewsmatrix.com^
 ||logromandatoro.com^
+||losadi-lasono.info^
 ||ltzxsfr.bond^
 ||lymmfyjd.com^
 ||m5trce.mkaffiliateinc.com^
@@ -555,6 +564,7 @@
 ||moganstvo-rastic.live^
 ||moja-paczka.fieoia.icu^
 ||motufondura.pro^
+||movingbtrades.net^
 ||msgvpop.wixsite.com^
 ||mt8743-53e1d.web.app^
 ||muse-rakuten-zoom-slides.pages.dev^
@@ -598,6 +608,7 @@
 ||olx.ps-transport603.top^
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smartzakupy-24.sbs^
+||omega-banking.pages.dev^
 ||openprojecto.store^
 ||orbistack.site^
 ||orbyloop.site^
@@ -622,6 +633,7 @@
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||phaslevel.site^
+||phontesystem.com^
 ||photehtoguys.vu^
 ||photonix-sigma.net^
 ||pizzaserviceeuropa-schwabischhall.de^
@@ -638,13 +650,16 @@
 ||plendrik.com^
 ||plpertto.com^
 ||plurisaipl.com^
+||podiumambition.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
 ||portbitsolution.com^
 ||possecircu.store^
 ||postap.qpon^
+||poweredbyvr.com^
 ||prim-clients.com^
 ||print.syniexa.de^
+||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
@@ -665,6 +680,7 @@
 ||quantgptv5-click.pages.dev^
 ||quantum-capital.live^
 ||quantum-rise.pro^
+||quantumaitechnology.digital^
 ||quiglyai.net^
 ||qvantaro-digital.pages.dev^
 ||qwyg9j.gans-law.com^
@@ -763,6 +779,7 @@
 ||thrivecapitalbase.com^
 ||tickets-sprawnymarketing.com^
 ||tiptayatirimlar.net^
+||tiwofiana8.web.app^
 ||topperformancetc.info^
 ||totallybrazenmassage.com^
 ||touesquestiondossier.web.app^
@@ -787,6 +804,8 @@
 ||uk-aldi.glimmerthicket.shop^
 ||ukmister.net^
 ||ultracloses.space^
+||unhaisomeg.store^
+||unikalnyplsk.site^
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
 ||uphold-en.zapier.app^
@@ -817,6 +836,7 @@
 ||vinted.pl-p45cr.sbs^
 ||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
+||visionkeflexfin-digital.pages.dev^
 ||vlamwaardiek.net^
 ||vreloprinosin.net^
 ||vruktazelin.net^
@@ -837,7 +857,9 @@
 ||worldpulseiq.pro^
 ||wtsvzt.click^
 ||www.bosepolska.pl^
+||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
+||www.busanopen.org^
 ||www.ershoujian.com^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
@@ -845,8 +867,10 @@
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.prime-gamma-eight.vercel.app^
+||www.rovencrest-ai.com^
 ||www.stussy-polska.pl^
 ||www.tanasi.shop^
+||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wyxbf.com^
 ||x-com.help^
@@ -856,6 +880,7 @@
 ||xwprdter.shop^
 ||yahoostorage.weebly.com^
 ||yarnawharf.digital^
+||yostrendz.org^
 ||ysemtntwu.top^
 ||ytxfbj.com^
 ||zagran423.eu.cc^

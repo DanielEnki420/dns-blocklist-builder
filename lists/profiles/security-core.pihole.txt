@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 1646
+# Domains: 1671
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -279,6 +279,7 @@
 ||aftelecom.com.br^
 ||ahoystack.com^
 ||ai-bot-iplex.com^
+||ai-nexork.com^
 ||aidlifempowerment.com^
 ||aiutrassis.cyou^
 ||aktinafm.net^
@@ -376,6 +377,7 @@
 ||atendimentosenioraqui.online^
 ||atomicplanets.cc^
 ||attach.66rpg.com^
+||aubreehjkgeraldine.pages.dev^
 ||auctisfin.com^
 ||audicontadores.com^
 ||auntieschaikhana.co.uk^
@@ -621,6 +623,7 @@
 ||dreamwatchevent.com^
 ||drgenov.com^
 ||drpbxlgn92q.alert-notifications.app^
+||dshshd.com^
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
 ||duelvalenza.it^
@@ -650,6 +653,7 @@
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
 ||en.taichuan.com^
+||eng-suiteap.wixstudio.com^
 ||enovira.shop^
 ||entropyclient.net^
 ||epanpano.com^
@@ -670,6 +674,7 @@
 ||faamwinstiek.net^
 ||fable-shine.com^
 ||fakers.co.jp^
+||falesiarendivo.net^
 ||falsetry.com^
 ||farmhelpersb.com^
 ||farmutils.com^
@@ -698,6 +703,7 @@
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||finzy9-nemo80.sbs^
+||fiord-coinmere.org^
 ||fipoxoo.com^
 ||firmamentclient.com^
 ||firo.to^
@@ -881,6 +887,7 @@
 ||kplks.hypstok.info^
 ||kplkss.hypstok.info^
 ||kramersmarionnettes.com^
+||kredibuldum.com^
 ||krenvuzo.shop^
 ||kreuz-halbmeil.de^
 ||krungsriv1.com^
@@ -902,6 +909,7 @@
 ||lb1vso.sbs^
 ||ld-me.sbs^
 ||leap-bronze.com^
+||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
 ||left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev^
 ||leisureconnecting.com^
@@ -922,6 +930,7 @@
 ||lol.businesstour.net^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
+||losadi-lasono.info^
 ||loty.website^
 ||ltzxsfr.bond^
 ||luizmatoso.com.br^
@@ -978,6 +987,7 @@
 ||moja-paczka.fieoia.icu^
 ||moniquejhingon.com^
 ||motufondura.pro^
+||movingbtrades.net^
 ||mparivahan-challanlink.org^
 ||mparivahan-nxtgen10.org^
 ||mparivahangovt.org^
@@ -1073,6 +1083,7 @@
 ||olx.ps-transport603.top^
 ||olx.pt-zapakowane83641.cyou^
 ||olx.smartzakupy-24.sbs^
+||omega-banking.pages.dev^
 ||omnirbx.cc^
 ||onfiltre.com.tr^
 ||onmobile.co.za^
@@ -1118,6 +1129,7 @@
 ||personelsecme.com^
 ||pfatrivandrum.org^
 ||phaslevel.site^
+||phontesystem.com^
 ||photehtoguys.vu^
 ||photonix-sigma.net^
 ||pictureurl.com^
@@ -1138,6 +1150,7 @@
 ||plendrik.com^
 ||plpertto.com^
 ||plurisaipl.com^
+||podiumambition.com^
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||pointtohealth.com^
 ||poland-corepay4.eu.cc^
@@ -1151,6 +1164,7 @@
 ||post-49.com^
 ||postap.qpon^
 ||postelnini.mk^
+||poweredbyvr.com^
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
 ||press98.com^
@@ -1162,6 +1176,7 @@
 ||programandojuntos.us.tempcloudsite.com^
 ||programloader.click^
 ||projetodegente.com^
+||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
@@ -1190,6 +1205,7 @@
 ||quantgptv5-click.pages.dev^
 ||quantum-capital.live^
 ||quantum-rise.pro^
+||quantumaitechnology.digital^
 ||quartz-opal.com^
 ||quiclkq.com^
 ||quiglyai.net^
@@ -1463,6 +1479,7 @@
 ||tip90.at^
 ||tip90.co^
 ||tiptayatirimlar.net^
+||tiwofiana8.web.app^
 ||tm-women.ca^
 ||tmcksa.com^
 ||toolix.me^
@@ -1505,7 +1522,9 @@
 ||ukrainian-queens.com^
 ||ultracloses.space^
 ||umutlukoop.com^
+||unhaisomeg.store^
 ||uni.site.je^
+||unikalnyplsk.site^
 ||union.macoms.la^
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
@@ -1554,6 +1573,7 @@
 ||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
 ||visam.info^
+||visionkeflexfin-digital.pages.dev^
 ||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^
 ||vlamwaardiek.net^
@@ -1602,7 +1622,9 @@
 ||wurstclient.org^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
 ||www.bosepolska.pl^
+||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
+||www.busanopen.org^
 ||www.ershoujian.com^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
@@ -1610,8 +1632,10 @@
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.prime-gamma-eight.vercel.app^
+||www.rovencrest-ai.com^
 ||www.stussy-polska.pl^
 ||www.tanasi.shop^
+||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wyxbf.com^
 ||x-com.help^
@@ -1636,6 +1660,7 @@
 ||yektamehr.com^
 ||yifayiapp.oss-cn-hongkong.aliyuncs.com^
 ||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^
+||yostrendz.org^
 ||youreonlymassive.com^
 ||youtransfer.net^
 ||ysemtntwu.top^
