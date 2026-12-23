@@ -3,35 +3,28 @@
 # Category: conspiracy
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 77
+# Domains: 69
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 0.0.0.0 100percentfedup.com
 0.0.0.0 8kun.top
-0.0.0.0 abundanthope.net
 0.0.0.0 achgut.com
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 americanthinker.com
 0.0.0.0 ansage.org
 0.0.0.0 apolut.net
-0.0.0.0 ascensionwithearth.com
 0.0.0.0 bigleaguepolitics.com
 0.0.0.0 breitbart.com
-0.0.0.0 coreysdigs.com
 0.0.0.0 corona-transition.org
 0.0.0.0 dailywire.com
-0.0.0.0 dinardetectives.com
-0.0.0.0 dinarrecaps.com
 0.0.0.0 discernreport.com
 0.0.0.0 exxpress.at
-0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 fourwinds10.com
 0.0.0.0 gaia.com
 0.0.0.0 globalresearch.ca
 0.0.0.0 henrymakow.com
 0.0.0.0 infowars.com
-0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 journalistenwatch.com
 0.0.0.0 kenfm.de
@@ -76,7 +69,6 @@
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 uncensored.co.nz
 0.0.0.0 uncutnews.ch
-0.0.0.0 verdensalt.dk
 0.0.0.0 westernjournal.com
 0.0.0.0 whatdoesitmean.com
 0.0.0.0 wnd.com

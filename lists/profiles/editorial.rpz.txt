@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 190
+; Domains: 174
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798035541 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798035698 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -17,8 +17,6 @@ $TTL 3600
 *.81.cn CNAME .
 8kun.top CNAME .
 *.8kun.top CNAME .
-abundanthope.net CNAME .
-*.abundanthope.net CNAME .
 achgut.com CNAME .
 *.achgut.com CNAME .
 aerzte-fuer-aufklaerung.de CNAME .
@@ -33,8 +31,6 @@ ansage.org CNAME .
 *.ansage.org CNAME .
 apolut.net CNAME .
 *.apolut.net CNAME .
-ascensionwithearth.com CNAME .
-*.ascensionwithearth.com CNAME .
 auf1.info CNAME .
 *.auf1.info CNAME .
 auf1.tv CNAME .
@@ -77,8 +73,6 @@ co2science.org CNAME .
 *.co2science.org CNAME .
 compact-online.de CNAME .
 *.compact-online.de CNAME .
-coreysdigs.com CNAME .
-*.coreysdigs.com CNAME .
 corona-blog.net CNAME .
 *.corona-blog.net CNAME .
 corona-transition.org CNAME .
@@ -101,10 +95,6 @@ demokratischerwiderstand.de CNAME .
 *.demokratischerwiderstand.de CNAME .
 der-dritte-weg.info CNAME .
 *.der-dritte-weg.info CNAME .
-dinardetectives.com CNAME .
-*.dinardetectives.com CNAME .
-dinarrecaps.com CNAME .
-*.dinarrecaps.com CNAME .
 discernreport.com CNAME .
 *.discernreport.com CNAME .
 drrobertyoung.com CNAME .
@@ -125,14 +115,10 @@ exxpress.at CNAME .
 *.exxpress.at CNAME .
 fondsk.ru CNAME .
 *.fondsk.ru CNAME .
-forbiddenknowledgetv.net CNAME .
-*.forbiddenknowledgetv.net CNAME .
 fourwinds10.com CNAME .
 *.fourwinds10.com CNAME .
 freie-sachsen.info CNAME .
 *.freie-sachsen.info CNAME .
-fulcrumnews.com CNAME .
-*.fulcrumnews.com CNAME .
 gaia.com CNAME .
 *.gaia.com CNAME .
 globalresearch.ca CNAME .
@@ -159,12 +145,8 @@ identitaere-bewegung.at CNAME .
 *.identitaere-bewegung.at CNAME .
 infowars.com CNAME .
 *.infowars.com CNAME .
-infowars.net CNAME .
-*.infowars.net CNAME .
 inotv.rt.com CNAME .
 *.inotv.rt.com CNAME .
-inteldinarchronicles.blogspot.com CNAME .
-*.inteldinarchronicles.blogspot.com CNAME .
 investmentwatchblog.com CNAME .
 *.investmentwatchblog.com CNAME .
 journalistenwatch.com CNAME .
@@ -221,12 +203,8 @@ nvic.org CNAME .
 *.nvic.org CNAME .
 oann.com CNAME .
 *.oann.com CNAME .
-occidentaldissent.com CNAME .
-*.occidentaldissent.com CNAME .
 operationdisclosureofficial.com CNAME .
 *.operationdisclosureofficial.com CNAME .
-patriotpulse.net CNAME .
-*.patriotpulse.net CNAME .
 people.cn CNAME .
 *.people.cn CNAME .
 people.com.cn CNAME .
@@ -257,8 +235,6 @@ realamericasvoice.com CNAME .
 *.realamericasvoice.com CNAME .
 realclimatescience.com CNAME .
 *.realclimatescience.com CNAME .
-realnews24.com CNAME .
-*.realnews24.com CNAME .
 reitschuster.de CNAME .
 *.reitschuster.de CNAME .
 ren.tv CNAME .
@@ -331,8 +307,6 @@ thepaper.cn CNAME .
 *.thepaper.cn CNAME .
 thepostmillennial.com CNAME .
 *.thepostmillennial.com CNAME .
-therightstuff.biz CNAME .
-*.therightstuff.biz CNAME .
 tichyseinblick.de CNAME .
 *.tichyseinblick.de CNAME .
 tkp.at CNAME .
@@ -341,8 +315,6 @@ topwar.ru CNAME .
 *.topwar.ru CNAME .
 townhall.com CNAME .
 *.townhall.com CNAME .
-trumpist.com CNAME .
-*.trumpist.com CNAME .
 tsargrad.tv CNAME .
 *.tsargrad.tv CNAME .
 ufosightingsdaily.com CNAME .
@@ -355,14 +327,10 @@ uncensored.co.nz CNAME .
 *.uncensored.co.nz CNAME .
 uncutnews.ch CNAME .
 *.uncutnews.ch CNAME .
-unz.com CNAME .
-*.unz.com CNAME .
 unzensuriert.de CNAME .
 *.unzensuriert.de CNAME .
 vdare.com CNAME .
 *.vdare.com CNAME .
-verdensalt.dk CNAME .
-*.verdensalt.dk CNAME .
 vesti.ru CNAME .
 *.vesti.ru CNAME .
 visiontimes.com CNAME .

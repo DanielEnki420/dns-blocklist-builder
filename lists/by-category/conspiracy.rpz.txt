@@ -3,19 +3,17 @@
 ; Category: conspiracy
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 77
+; Domains: 69
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798032175 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798035698 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
 8kun.top CNAME .
 *.8kun.top CNAME .
-abundanthope.net CNAME .
-*.abundanthope.net CNAME .
 achgut.com CNAME .
 *.achgut.com CNAME .
 alles-schallundrauch.blogspot.com CNAME .
@@ -26,28 +24,18 @@ ansage.org CNAME .
 *.ansage.org CNAME .
 apolut.net CNAME .
 *.apolut.net CNAME .
-ascensionwithearth.com CNAME .
-*.ascensionwithearth.com CNAME .
 bigleaguepolitics.com CNAME .
 *.bigleaguepolitics.com CNAME .
 breitbart.com CNAME .
 *.breitbart.com CNAME .
-coreysdigs.com CNAME .
-*.coreysdigs.com CNAME .
 corona-transition.org CNAME .
 *.corona-transition.org CNAME .
 dailywire.com CNAME .
 *.dailywire.com CNAME .
-dinardetectives.com CNAME .
-*.dinardetectives.com CNAME .
-dinarrecaps.com CNAME .
-*.dinarrecaps.com CNAME .
 discernreport.com CNAME .
 *.discernreport.com CNAME .
 exxpress.at CNAME .
 *.exxpress.at CNAME .
-forbiddenknowledgetv.net CNAME .
-*.forbiddenknowledgetv.net CNAME .
 fourwinds10.com CNAME .
 *.fourwinds10.com CNAME .
 gaia.com CNAME .
@@ -58,8 +46,6 @@ henrymakow.com CNAME .
 *.henrymakow.com CNAME .
 infowars.com CNAME .
 *.infowars.com CNAME .
-inteldinarchronicles.blogspot.com CNAME .
-*.inteldinarchronicles.blogspot.com CNAME .
 investmentwatchblog.com CNAME .
 *.investmentwatchblog.com CNAME .
 journalistenwatch.com CNAME .
@@ -148,8 +134,6 @@ uncensored.co.nz CNAME .
 *.uncensored.co.nz CNAME .
 uncutnews.ch CNAME .
 *.uncutnews.ch CNAME .
-verdensalt.dk CNAME .
-*.verdensalt.dk CNAME .
 westernjournal.com CNAME .
 *.westernjournal.com CNAME .
 whatdoesitmean.com CNAME .

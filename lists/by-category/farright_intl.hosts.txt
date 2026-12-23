@@ -3,7 +3,7 @@
 # Category: farright_intl
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 16
+# Domains: 8
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -11,15 +11,7 @@
 0.0.0.0 counter-currents.com
 0.0.0.0 dailystormer.name
 0.0.0.0 dailystormer.su
-0.0.0.0 fulcrumnews.com
-0.0.0.0 infowars.net
 0.0.0.0 nationalvanguard.org
-0.0.0.0 occidentaldissent.com
-0.0.0.0 patriotpulse.net
 0.0.0.0 radixjournal.com
-0.0.0.0 realnews24.com
 0.0.0.0 stormfront.org
-0.0.0.0 therightstuff.biz
-0.0.0.0 trumpist.com
-0.0.0.0 unz.com
 0.0.0.0 vdare.com

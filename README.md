@@ -223,8 +223,8 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 | 🇷🇺 Russian Propaganda | 19 | RT, Sputnik, TASS, Voice of Europe |
 | 📰 Epoch Times / Falun Gong | 8 | NTD, Epoch Times, The BL, Vision Times |
 | 🇩🇪 Far-right DACH | 13 | Compact, PI-News, AUF1, Heimatkurier |
-| 🌍 Far-right International | 16 | Daily Stormer, Stormfront, VDARE |
-| 🌀 Conspiracy Theories | 77 | InfoWars, Breitbart, NaturalNews, Rense |
+| 🌍 Far-right International | 8 | Daily Stormer, Stormfront, VDARE |
+| 🌀 Conspiracy Theories | 69 | InfoWars, Breitbart, NaturalNews, Rense |
 | 💉 Anti-Vax / Medical Disinfo | 14 | Mercola, CHD, NVIC, UK Column |
 | 🇨🇳 Chinese State Media | 25 | CGTN, Xinhua, China Daily, Global Times |
 | 🌡️ Climate Denial | 18 | EIKE, CFACT, Heartland, Watts Up |
@@ -265,8 +265,8 @@ Every domain is a record in [`data/domains.json`](data/domains.json): category, 
 it was added by hand or by the update, its sources (name, URL, when seen), reason,
 first and last seen, last reviewed, and confidence. Domains that existed before
 30 November 2026 started without sources and reason (none were recorded then) and with
-the confidence `unreviewed`; they keep it until they have been checked against sources
-(first pass: [docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md)). `index.html` gets its
+the confidence `unreviewed`, until they have been checked against sources. For the eight
+categories curated by hand this is done ([docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md)). `index.html` gets its
 data from this file ([`scripts/build-web.js`](scripts/build-web.js)).
 
 [`scripts/publish.js`](scripts/publish.js) builds all files and runs the quality gate
