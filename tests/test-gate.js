@@ -510,6 +510,101 @@ test('delta: a collapse is refused however many releases were missed', () => {
   assert.match(gate(dir, { previousManifest: prev2, releases: 500 }).checks.at(-1).message, /category phishing/);
 });
 
+// A Pi sees the sum of what the maintainer took out over several releases. With the
+// archive (docs/removed-domains.json) that is no collapse; everything else still is.
+const ghosts = n => Array.from({ length: n }, (_, i) => `gone-${i}.example.org`);
+// the lists before: today's, plus `n` domains in `id` that are gone now
+function before(id, n) {
+  const sets = require('../lib/gate').readPreviousSets(path.join(dir, 'lists')), prev = manifestOf(dir), gone = ghosts(n);
+  for (const x of gone) sets[id].add(x);
+  prev.categories[id] += n; prev.domains += n;
+  return { gone, previousManifest: prev, previousSets: sets, releases: 8 };
+}
+
+test('delta, reviewed: documented removals from a hand-curated category are no collapse', () => {
+  const n = manifestOf(dir).categories.rt + 20;                 // more than half of what was there
+  const { gone, ...prev } = before('rt', n);
+  assert.deepEqual(failedIds(gate(dir, prev)), ['delta'], 'without the archive the limit holds');
+  const r = gate(dir, { ...prev, reviewed: gone });
+  assert.equal(r.status, 'pass');
+  assert.match(r.checks.at(-1).message, new RegExp(`not counting documented changes: ${n} removed, 0 moved`));
+  assert.match(r.checks.at(-1).message, new RegExp(`rt: \\+0 -${n}`), 'the report still names every removed domain');
+  assert.equal(prev.previousSets.rt.size, prev.previousManifest.categories.rt, 'the previous lists were changed');
+});
+
+test('delta, reviewed: undocumented losses next to documented ones are refused', () => {
+  const now = manifestOf(dir).categories.rt;
+  const { gone, ...prev } = before('rt', now + 20);
+  const r = gate(dir, { ...prev, reviewed: gone.slice(0, 10) }); // the other now + 10 vanished by themselves
+  assert.deepEqual(failedIds(r), ['delta']);
+  assert.match(r.checks.at(-1).message, new RegExp(`category rt: ${2 * now + 10} -> ${now}`));
+  assert.deepEqual(failedIds(gate(dir, { ...prev, releases: 1, reviewed: gone.slice(0, 10) })), ['delta']);
+});
+
+test('delta, reviewed: a move between hand-curated categories is no loss, from or to an automatic one it is', () => {
+  const swap = (from, to) => {                                   // half of `to` stood in `from` before
+    const { previousManifest: m, previousSets: s } = before('rt', 0);
+    const many = [...s[to]].slice(0, m.categories[from] + 5);
+    for (const x of many) { s[to].delete(x); s[from].add(x); }
+    m.categories[from] += many.length; m.categories[to] -= many.length;
+    return { previousManifest: m, previousSets: s, releases: 8 };
+  };
+  const hand = swap('rt', 'conspiracy');
+  assert.deepEqual(failedIds(gate(dir, hand)), ['delta']);
+  assert.equal(gate(dir, { ...hand, reviewed: [] }).status, 'pass');
+  // nor is it growth of the category it went to: conspiracy had less than two thirds
+  const { previousManifest: m, previousSets: s } = before('rt', 0), many = [...s.conspiracy].slice(0, Math.ceil(m.categories.conspiracy * 0.4));
+  for (const x of many) { s.conspiracy.delete(x); s.rt.add(x); }
+  m.categories.conspiracy -= many.length; m.categories.rt += many.length;
+  const grown = { previousManifest: m, previousSets: s, releases: 1 };
+  assert.match(gate(dir, grown).checks.at(-1).message, /category conspiracy: \d+ -> \d+/);
+  assert.equal(gate(dir, { ...grown, reviewed: [] }).status, 'pass');
+  for (const [from, to] of [['rt', 'phishing'], ['tracking', 'malware']])
+    assert.deepEqual(failedIds(gate(dir, { ...swap(from, to), reviewed: [] })), ['delta'], `${from} -> ${to}`);
+});
+
+test('delta, reviewed: the archive does not lift the limits of an automatic category or of the total', () => {
+  const feed = before('tracking', manifestOf(dir).categories.tracking + 20);
+  assert.match(gate(dir, { ...feed, reviewed: feed.gone }).checks.at(-1).message, /category tracking/);
+  const all = before('rt', manifestOf(dir).domains);             // half of everything gone, all of it documented
+  assert.match(gate(dir, { ...all, reviewed: all.gone }).checks.at(-1).message, /less than 70%/);
+});
+
+test('delta, reviewed: publish.js does not use the archive, a large change needs --allow-delta there', () => {
+  assert.doesNotMatch(fs.readFileSync(path.join(root, 'scripts', 'publish.js'), 'utf8'), /reviewed/);
+});
+
+test('delta, reviewed: a missing or damaged archive leaves the strict limits', () => {
+  const { gone, ...prev } = before('rt', manifestOf(dir).categories.rt + 20);
+  const w = tmp('gate-rev-');
+  try {
+    const live = path.join(w, 'live'), file = path.join(w, 'removed.json');
+    fs.cpSync(path.join(dir, 'lists'), live, { recursive: true });
+    fs.writeFileSync(path.join(live, 'by-category', 'rt.pihole.txt'), [...prev.previousSets.rt].map(x => `||${x}^`).join('\n') + '\n');
+    fs.writeFileSync(path.join(live, 'manifest.json'), JSON.stringify(prev.previousManifest));
+    const promote = () => nodeFail(root, 'scripts/promote.js', '--from', path.join(dir, 'lists'), '--to', live, '--no-db', '--no-zone', '--reviewed', file);
+    const good = { removed: gone.map(domain => ({ record: { domain, origin: 'hand' } })) };
+    const auto = { removed: [{ record: { domain: gone[0], origin: 'auto' } }, ...good.removed.slice(1)] };
+    for (const text of [null, '', '{', '{}', '{"removed":[null]}', JSON.stringify(auto)]) {
+      if (text === null) fs.rmSync(file, { force: true }); else fs.writeFileSync(file, text);
+      const r = promote();
+      assert.equal(r.status, 1, `${text}: ${r.stdout}${r.stderr}`);
+      assert.match(r.stderr, /not used, every removed domain counts/);
+    }
+    fs.writeFileSync(file, JSON.stringify(good));
+    assert.equal(promote().status, 0);
+  } finally { rm(w); }
+});
+
+test('the archive of removed domains is one a Pi can read, and none of it is still listed', () => {
+  const text = fs.readFileSync(path.join(root, 'docs', 'removed-domains.json'), 'utf8');
+  const domains = require('../lib/gate').readReviewed(text);
+  assert.equal(new Set(domains).size, domains.length, 'a domain twice');
+  for (const r of JSON.parse(text).removed) assert.ok(/^\d{4}-\d\d-\d\d$/.test(r.removed) && r.why?.trim(), `${r.record.domain}: date or reason missing`);
+  const listed = new Set(dbm.load(path.join(root, 'data', 'domains.json')).domains.map(r => r.domain));
+  assert.deepEqual(domains.filter(d => listed.has(d)), []);
+});
+
 test('delta: a category that vanished from the lists fails; a new category passes', () => {
   const prevSets = require('../lib/gate').readPreviousSets(path.join(dir, 'lists'));
   const prev = manifestOf(dir);

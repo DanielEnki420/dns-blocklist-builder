@@ -45,7 +45,9 @@ git -C "$INSTALL_DIR" fetch --quiet origin "$BRANCH"
 pending=$(git -C "$INSTALL_DIR" rev-list --count "HEAD..origin/$BRANCH" -- . ':(exclude)lists' ':(exclude)data/domains.json' ':(exclude)index.html')
 if [ "$pending" -eq 0 ]; then log "software is up to date"; exit 0; fi
 
-changes=$(git -C "$INSTALL_DIR" log --oneline "HEAD..origin/$BRANCH" -- . ':(exclude)lists' ':(exclude)data/domains.json' ':(exclude)index.html' | head -n 10)
+# -n 10, not "| head -n 10": under pipefail head leaving early fails the pipe, and
+# with more than ten commits the script ended here in half of all runs, saying nothing
+changes=$(git -C "$INSTALL_DIR" log -n 10 --oneline "HEAD..origin/$BRANCH" -- . ':(exclude)lists' ':(exclude)data/domains.json' ':(exclude)index.html')
 if [ "$APPLY" = 0 ]; then
   log "$pending software commit(s) available:"
   printf '%s\n' "$changes"
@@ -77,7 +79,7 @@ fi
 restore_lists
 rm -rf "$KEEP"
 log "software updated: $old -> $(git -C "$INSTALL_DIR" rev-parse HEAD)"
-if git -C "$INSTALL_DIR" diff --name-only "$old" HEAD | grep -qE '^(setup-pi5\.sh|ops/|bot-listener\.js)'; then
+if ! git -C "$INSTALL_DIR" diff --quiet "$old" HEAD -- setup-pi5.sh ops bot-listener.js; then
   log "setup-pi5.sh, ops/ or the bot changed: run setup-pi5.sh again to refresh the systemd units"
 fi
 flock -u 9

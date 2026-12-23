@@ -4,7 +4,7 @@
 //
 //   node scripts/promote.js --from STAGING [--to lists] [--lkg DIR] [--keep 5]
 //        [--db data/domains.json | --no-db] [--allow-delta "reason"] [--web index.html]
-//        [--releases N]
+//        [--releases N] [--reviewed docs/removed-domains.json]
 //
 // 1. quality gate on STAGING, compared with the lists that are live now
 // 2. if it fails: exit 1, the live lists are not touched
@@ -13,11 +13,14 @@
 //    is taken (and pruned to --keep).
 // --releases N: STAGING is N published releases ahead of the live lists (a Pi that
 // missed some); the limits of the delta check are per release and add up.
+// --reviewed FILE: the hand-curated domains taken out on purpose; they and moves
+// between hand-curated categories do not count as lost. For the Pi: publish.js does
+// not pass it, a large change needs --allow-delta there.
 // Used by scripts/publish.js (repository) and by the Pi's update-data.sh.
 
 const fs   = require('fs');
 const path = require('path');
-const { runGate, deterministic, readPreviousSets } = require('../lib/gate');
+const { runGate, deterministic, readPreviousSets, readReviewed } = require('../lib/gate');
 const lkg  = require('../lib/lkg');
 const dbm  = require('../lib/db');
 
@@ -38,7 +41,13 @@ function main() {
   try { previousManifest = JSON.parse(fs.readFileSync(path.join(to, 'manifest.json'), 'utf8')); } catch { /* first publication */ }
   if (previousManifest) previousSets = readPreviousSets(to);
 
-  const result = runGate({ listsDir: from, db, previousManifest, previousSets, policy, allowDelta: arg('--allow-delta'), releases: Number(arg('--releases', 1)), zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
+  let reviewed;
+  if (arg('--reviewed')) {
+    try { reviewed = readReviewed(fs.readFileSync(arg('--reviewed'), 'utf8')); }
+    catch (e) { console.error(`${arg('--reviewed')} not used, every removed domain counts: ${e.message}`); }
+  }
+
+  const result = runGate({ listsDir: from, db, previousManifest, previousSets, policy, allowDelta: arg('--allow-delta'), releases: Number(arg('--releases', 1)), reviewed, zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
   const icon = { pass: '✓', fail: '✗', warn: '!', skip: '-' };
   for (const c of result.checks) console.log(`${icon[c.status]} ${c.id.padEnd(11)} ${c.message}`);
   if (arg('--run-report')) fs.mkdirSync(path.dirname(path.resolve(arg('--run-report'))), { recursive: true }), fs.writeFileSync(arg('--run-report'), JSON.stringify({ ...result, checked_at: new Date().toISOString() }, null, 1) + '\n');
