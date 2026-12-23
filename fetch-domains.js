@@ -18,8 +18,15 @@
 // have not confirmed it for expire_after_days AND in at least expire_min_missed_runs
 // complete runs. Hand-curated domains never expire and are never removed here.
 //
+// A new domain must exist: a candidate both cleanup resolvers answer with NXDOMAIN
+// is not added, and neither is one the DNS cleanup removed. Both are remembered in
+// dead_domains and tried again after dns_cleanup.retry_dead_after_days. The sources
+// keep listing dead names, and the pick below is a fixed order: without this memory
+// every removed domain came straight back (15 to 22 Dec 2026: 492 of 550 additions).
+//
 // A source that fails (HTTP error, timeout, too large, too few valid domains,
-// less than half of what it delivered last time) is skipped so the others still
+// less than half of what it delivered last time, until it has done so for
+// SHORT_RUNS runs and SHORT_HOURS hours) is skipped so the others still
 // update, and it is reported: listed at the end, as a GitHub warning in
 // Actions, and written to $FAILED_SOURCES_FILE if that is set (the workflow
 // turns a non-empty file into a failed run, so it is noticed).
@@ -45,6 +52,12 @@ const DNS_BATCH    = 30; // concurrent DNS lookups during cleanup
 // A source that returns less than this share of what it returned last time is
 // treated as truncated, not as "these domains are gone".
 const TRUNCATED_BELOW = 0.5;
+// ... unless it keeps delivering about that much: then the list really is shorter,
+// and the short one becomes the new baseline. Before, it was refused for ever.
+// Counted in the database (short_sources), not in the cache: a run with a refused
+// source is red, and actions/cache saves nothing after a red run.
+const SHORT_RUNS  = 3;
+const SHORT_HOURS = 48;
 
 // ── Sources ───────────────────────────────────────────────────────────────────
 // Each source maps to a category id (data/domains.json).
@@ -134,7 +147,7 @@ function saveCache(file, cache) {
 // Timeouts, network errors, 429 and 5xx may pass; 404 or 410 will not.
 const retryable = err => (!err.status && !/too large|refused/.test(err.message)) || err.status === 429 || err.status >= 500;
 
-async function fetchSource(source, cache, retryDelayMs, httpOpts) {
+async function fetchSource(source, cache, short, retryDelayMs, httpOpts, nowMs) {
   const cached = cache[source.url];
   const condHeaders = {};
   if (cached?.etag)          condHeaders['If-None-Match']     = cached.etag;
@@ -153,14 +166,24 @@ async function fetchSource(source, cache, retryDelayMs, httpOpts) {
 
   if (res.status === 304 && cached?.domains) {
     process.stdout.write('304 Not Modified → ');
+    short.delete(source.name);
     return { domains: cached.domains, previous: cached.domains.length };
   }
 
   const domains = parseDomains(res.body, source.hostsFormat);
   const previous = cached?.domains?.length ?? null;
   // Judged before the cache is overwritten: a truncated answer must not become the baseline
-  if (previous && domains.length < previous * TRUNCATED_BELOW)
-    throw new Error(`only ${domains.length} valid domains, last time ${previous} (less than ${Math.round(TRUNCATED_BELOW * 100)}%: looks truncated)`);
+  if (previous && domains.length < previous * TRUNCATED_BELOW) {
+    // much shorter again than the last short answer: that is no stable new size, count anew
+    const before = short.get(source.name);
+    const s = before && domains.length >= before.count * TRUNCATED_BELOW ? before : { runs: 0, since: new Date(nowMs).toISOString() };
+    const runs = s.runs + 1;
+    short.set(source.name, { name: source.name, count: domains.length, runs, since: s.since });
+    if (runs < SHORT_RUNS || nowMs - Date.parse(s.since) < SHORT_HOURS * 3600 * 1000)
+      throw new Error(`only ${domains.length} valid domains, last time ${previous} (less than ${Math.round(TRUNCATED_BELOW * 100)}%: looks truncated; run ${runs} like this, the new size is accepted after ${SHORT_RUNS} runs and ${SHORT_HOURS} h)`);
+    console.log(`only ${domains.length} domains instead of ${previous} for ${runs} runs: accepted as the new size of this source`);
+    if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Source shrank::${source.name}: ${previous} -> ${domains.length} domains, accepted after ${runs} runs`);
+  } else short.delete(source.name);
   cache[source.url] = {
     etag: res.headers['etag']          ?? cached?.etag ?? null,
     lm:   res.headers['last-modified'] ?? cached?.lm   ?? null,
@@ -224,6 +247,21 @@ function applyAllowlist(db, allow, autoCats) {
 //   - only automatic domains are removed, and at most max_removed_fraction of
 //     them per run. A hand-curated domain that looks dead is reported for a
 //     human decision, never removed.
+const isDead = codes => codes.length > 0 && codes.every(c => c === 'ENOTFOUND');
+
+// pickAlive - the first WANT of NAMES that are not dead, looking up at most
+// MAXLOOKUPS of them. An unknown answer (timeout, SERVFAIL) is not "dead", so
+// resolver trouble never keeps a domain off the list.
+async function pickAlive(names, want, resolve, maxLookups) {
+  const alive = [], dead = [], todo = names.slice(0, maxLookups);
+  for (let i = 0; i < todo.length && alive.length < want; i += DNS_BATCH) {
+    const batch = todo.slice(i, i + DNS_BATCH);
+    const answers = await Promise.all(batch.map(d => resolve(d)));
+    batch.forEach((d, j) => (isDead(answers[j]) ? dead : alive).push(d));
+  }
+  return { picked: alive.slice(0, want), dead };
+}
+
 function makeResolver(servers) {
   const rs = servers.map(s => { const r = new dnsmod.Resolver({ timeout: 4000, tries: 2 }); r.setServers([s]); return r; });
   return (domain) => Promise.all(rs.map(r => new Promise(res => {
@@ -242,7 +280,7 @@ async function dnsCleanup(db, { policy, nowMs, resolveFn, log = console.log }) {
     const answers = await Promise.all(batch.map(r => resolve(r.domain)));
     answers.forEach((codes, j) => {
       const d = batch[j].domain;
-      if (codes.every(c => c === 'ENOTFOUND')) nx.add(d);
+      if (isDead(codes)) nx.add(d);
       else if (codes.some(c => c === 'OK' || c === 'ENODATA')) { /* alive */ }
       else unknown.add(d);
     });
@@ -299,7 +337,7 @@ async function main({
   retryDelayMs = 10000,
   nowMs       = Date.now(),
   allowHttp   = false,          // tests only: the sources are served from 127.0.0.1
-  resolveFn,                    // tests only: replaces the DNS lookup of --cleanup
+  resolveFn,                    // tests only: replaces the DNS lookups
 } = {}) {
   const DRY_RUN = argv.includes('--dry-run');
   const CLEANUP = argv.includes('--cleanup');
@@ -349,6 +387,12 @@ async function main({
   // and for the domains already in the database: catId → Map<domain, sources listing it>
   const confirm = {};
   const own = new Map(db.domains.map(r => [r.domain, r]));
+  // names known to be dead, until it is time to try them again
+  const retryMs = policy.dns_cleanup.retry_dead_after_days * 86400000;
+  const dead = new Map((db.dead_domains || []).filter(r => nowMs - Date.parse(r.since) < retryMs).map(r => [r.domain, r.since]));
+  const resolve = resolveFn || makeResolver(policy.dns_cleanup.resolvers);
+  // sources that delivered far less than before, by name (see SHORT_RUNS)
+  const short = new Map((db.short_sources || []).map(s => [s.name, s]));
   const prot = loadProtected(), pslList = psl();
   const rejected = new Set();
 
@@ -356,7 +400,7 @@ async function main({
     process.stdout.write(`Fetching ${source.name}... `);
     let domains;
     try {
-      ({ domains } = await fetchSource(source, cache, retryDelayMs, { allowHttp }));
+      ({ domains } = await fetchSource(source, cache, short, retryDelayMs, { allowHttp }, nowMs));
       const min = source.minEntries ?? 1;
       if (domains.length < min)
         throw new Error(`only ${domains.length} valid domains, expected at least ${min}`);
@@ -378,7 +422,7 @@ async function main({
         if (!confirm[source.cat].has(d)) confirm[source.cat].set(d, new Set());
         confirm[source.cat].get(d).add(source.name);
       }
-      if (allExisting.has(d) || allow.domains.has(d)) continue;
+      if (allExisting.has(d) || allow.domains.has(d) || dead.has(d)) continue;
       // never a public suffix, hosting platform or protected host (checked once per name)
       if (!catMap.has(d)) {
         if (checkProtected(d, pslList, prot)) { rejected.add(d); continue; }
@@ -404,7 +448,7 @@ async function main({
   // failed source never loosens the filter) and apply the per-category cap.
   // Over the cap, candidates are taken in the order of a hash of the name: a
   // fixed but spread-out order. Alphabetical order took only names starting
-  // with a digit, week after week.
+  // with a digit, week after week. Dead names are passed over, not counted.
   const additions = {};
   const addedFrom = {}; // domain -> sources
   for (const [catId, domainMap] of Object.entries(seen)) {
@@ -413,12 +457,14 @@ async function main({
     const candidates = [...domainMap.entries()]
       .filter(([, srcs]) => srcs.size >= minApp)
       .map(([d]) => d);
-    const filtered = candidates
+    const order = candidates
       .map(d => [crypto.createHash('sha256').update(d).digest('hex'), d])
       .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
-      .slice(0, maxNew)
-      .map(([, d]) => d)
-      .sort();
+      .map(([, d]) => d);
+    const pick = await pickAlive(order, maxNew, resolve, policy.dns_cleanup.max_new_lookups_per_run);
+    const filtered = pick.picked.sort();
+    for (const d of pick.dead) dead.set(d, today);
+    if (pick.dead.length) console.log(`  ${catId}: ${pick.dead.length} candidates do not exist any more (NXDOMAIN), not added`);
     if (candidates.length > maxNew)
       console.log(`  ${catId}: ${candidates.length} candidates, cap ${maxNew} per run — the rest follows in later runs`);
     if (filtered.length) additions[catId] = filtered;
@@ -491,9 +537,15 @@ async function main({
   if (CLEANUP && !DRY_RUN) {
     cleanup = await dnsCleanup(db, { policy, nowMs, resolveFn });
     for (const p of cleanup.problems) expiry.problems.push(p);
+    for (const d of cleanup.removed) dead.set(d, today);
   } else if (CLEANUP) {
     console.log('\n[DRY RUN] Skipping DNS cleanup.');
   }
+
+  const listed = new Set(db.domains.map(r => r.domain)); // a name someone added by hand is no longer "dead"
+  db.dead_domains = [...dead].filter(([d]) => !listed.has(d)).map(([domain, since]) => ({ domain, since }));
+
+  if (short.size) db.short_sources = [...short.values()]; else delete db.short_sources;
 
   if (!DRY_RUN) {
     const problems = dbm.validate(db, { now: today });
@@ -518,10 +570,10 @@ async function main({
 function report(failed, frozen, status, allowlist, expiry, failedFile, summaryFile, policy) {
   const gh = !!process.env.GITHUB_ACTIONS;
   const lines = [];
-  for (const msg of [...allowlist.problems, ...expiry.problems]) {
+  for (const [title, msgs] of [['Allowlist', allowlist.problems], ['Expiry or DNS cleanup', expiry.problems]]) for (const msg of msgs) {
     lines.push(msg);
     console.log(`\n${msg}`);
-    if (gh) console.log(`::error title=Allowlist::${msg}`);
+    if (gh) console.log(`::error title=${title}::${msg}`);
   }
   for (const f of frozen) {
     const msg = `category ${f.cat}: only ${f.working} of ${f.of} sources working — it gets no new domains`;

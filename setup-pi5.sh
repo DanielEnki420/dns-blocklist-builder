@@ -4,6 +4,9 @@
 # One-liner:
 #   curl -fsSL https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder/main/setup-pi5.sh | sudo bash
 #
+# Run it again at any time: what an earlier run or you wrote to
+# /etc/default/dns-blocklist-builder is kept, an env var given now wins.
+#
 # Env-var overrides:
 #   INSTALL_DIR=/opt/dns-blocklist-builder   Clone location (default shown)
 #   CRON_SCHEDULE="20 */6 * * *"            Data update schedule (default: every 6 hours)
@@ -20,18 +23,33 @@
 set -euo pipefail
 
 REPO_URL="https://github.com/DanielEnki420/dns-blocklist-builder.git"
-INSTALL_DIR="${INSTALL_DIR:-/opt/dns-blocklist-builder}"
-CRON_SCHEDULE="${CRON_SCHEDULE:-20 */6 * * *}"
-SOFTWARE_CHECK="${SOFTWARE_CHECK:-0 4 * * 1}"
-STATE_DIR="${STATE_DIR:-/var/lib/dns-blocklist}"
+CONFIG_FILE="${DNSBL_CONFIG:-/etc/default/dns-blocklist-builder}"
+
+# ── Settings: env var, else the config of an earlier run, else the default ────
+# setting KEY DEFAULT - sets KEY. An env var set to nothing (METRICS_FILE=) counts:
+# that is how a setting is switched off again.
+setting() {
+  [ -z "${!1+x}" ] || return 0
+  local v=""
+  if [ -r "$CONFIG_FILE" ]; then
+    # shellcheck source=/dev/null
+    v=$(set +eu; . "$CONFIG_FILE" >/dev/null; printf '%s' "${!1}")
+  fi
+  printf -v "$1" '%s' "${v:-$2}"
+}
+setting INSTALL_DIR      /opt/dns-blocklist-builder
+setting CRON_SCHEDULE    "20 */6 * * *"
+setting SOFTWARE_CHECK   "0 4 * * 1"
+setting STATE_DIR        /var/lib/dns-blocklist
+setting METRICS_FILE     ""
+setting DNS_TEST_SERVER  127.0.0.1
+setting SKIP_PIHOLE      0
+setting SKIP_CRON        0
+setting PIHOLE_CONTAINER pihole
+setting BRANCH           main
+# ── end of the settings ───────────────────────────────────────────────────────
 LOCK_FILE="/run/dns-blocklist/update.lock"  # root-owned: /run/lock is writable by every user
-CONFIG_FILE="/etc/default/dns-blocklist-builder"
-METRICS_FILE="${METRICS_FILE:-}"
-DNS_TEST_SERVER="${DNS_TEST_SERVER:-127.0.0.1}"
 BOT_USER=dnsbl-bot
-SKIP_PIHOLE="${SKIP_PIHOLE:-0}"
-SKIP_CRON="${SKIP_CRON:-0}"
-PIHOLE_CONTAINER="${PIHOLE_CONTAINER:-pihole}"
 # A Pi-hole in Docker cannot read $INSTALL_DIR, so it gets the published list by URL
 LIST_URL="https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder/main/lists/blocklist-all.pihole.txt"
 TELEGRAM_BOT_TOKEN="${TELEGRAM_BOT_TOKEN:-}"
@@ -113,10 +131,19 @@ install_flock() {
 setup_repo() {
   if [ -d "$INSTALL_DIR/.git" ]; then
     info "Updating repo at $INSTALL_DIR…"
-    # lists/ is regenerated locally and always differs from upstream (at least
-    # the "# Generated:" date); without this the pull refuses to overwrite it.
+    # The data update replaces lists/, so it differs from HEAD, with files HEAD
+    # does not know when a category is new. git pulls only over a clean tree: keep
+    # the live lists aside, and put them back if the pull fails.
+    local keep; keep=$(mktemp -d)
+    [ ! -d "$INSTALL_DIR/lists" ] || cp -a "$INSTALL_DIR/lists" "$keep/lists"
     git -C "$INSTALL_DIR" checkout --quiet -- lists/ index.html data/domains.json 2>/dev/null || true
-    git -C "$INSTALL_DIR" pull --ff-only --quiet
+    git -C "$INSTALL_DIR" clean -fdq -- lists/
+    if ! git -C "$INSTALL_DIR" pull --ff-only --quiet; then
+      [ ! -d "$keep/lists" ] || { rm -rf "$INSTALL_DIR/lists" && cp -a "$keep/lists" "$INSTALL_DIR/lists"; }
+      rm -rf "$keep"
+      die "git pull failed in $INSTALL_DIR; the lists are as before"
+    fi
+    rm -rf "$keep"
     ok "Repo updated"
   else
     info "Cloning to $INSTALL_DIR…"
@@ -231,13 +258,18 @@ ensure_bot_user() {
 # (scripts/update-software.sh) are files of the repository; this writes their
 # configuration and keeps update-pi5.sh as the name people and cron know.
 write_update_script() {
-  local script="$INSTALL_DIR/update-pi5.sh"
+  local script="$INSTALL_DIR/update-pi5.sh" k own=""
+  local keys="INSTALL_DIR STATE_DIR PIHOLE_CONTAINER SKIP_PIHOLE METRICS_FILE DNS_TEST_SERVER BRANCH CRON_SCHEDULE SOFTWARE_CHECK SKIP_CRON"
+  # every other line is the owner's (DNS_TEST_PROFILE, DNS_TEST_REFERENCE, notes): kept as it is
+  [ ! -f "$CONFIG_FILE" ] || own=$(grep -vE "^(# written by setup-pi5\.sh|(LOCK_FILE|LOG_FILE|${keys// /|})=)" "$CONFIG_FILE" || true)
   {
     echo "# written by setup-pi5.sh"
-    printf 'INSTALL_DIR=%q\nSTATE_DIR=%q\nLOCK_FILE=%q\nLOG_FILE=%q\n' "$INSTALL_DIR" "$STATE_DIR" "$LOCK_FILE" "$LOG_FILE"
-    printf 'PIHOLE_CONTAINER=%q\nSKIP_PIHOLE=%q\nMETRICS_FILE=%q\nDNS_TEST_SERVER=%q\nBRANCH=main\n' "$PIHOLE_CONTAINER" "$SKIP_PIHOLE" "$METRICS_FILE" "${DNS_TEST_SERVER:-127.0.0.1}"
-  } > "${DNSBL_CONFIG:-$CONFIG_FILE}"
-  chmod 644 "${DNSBL_CONFIG:-$CONFIG_FILE}"
+    printf 'LOCK_FILE=%q\nLOG_FILE=%q\n' "$LOCK_FILE" "$LOG_FILE"
+    for k in $keys; do printf '%s=%q\n' "$k" "${!k}"; done
+    [ -z "$own" ] || printf '%s\n' "$own"
+  } > "$CONFIG_FILE.tmp"
+  chmod 644 "$CONFIG_FILE.tmp"
+  mv "$CONFIG_FILE.tmp" "$CONFIG_FILE"
   cat > "$script" << 'UPDATESCRIPT'
 #!/usr/bin/env bash
 # Written by setup-pi5.sh. The data update: new lists, never new code.
@@ -245,7 +277,7 @@ write_update_script() {
 exec "$(cd "$(dirname "$0")" && pwd)/scripts/update-data.sh" "$@"
 UPDATESCRIPT
   chmod +x "$script" "$INSTALL_DIR/scripts/update-data.sh" "$INSTALL_DIR/scripts/update-software.sh" "$INSTALL_DIR/scripts/dns-test.sh"
-  ok "Update script: $script (config ${DNSBL_CONFIG:-$CONFIG_FILE})"
+  ok "Update script: $script (config $CONFIG_FILE)"
 }
 
 install_bot_service() {
@@ -302,7 +334,7 @@ print_summary() {
   printf "\n"
   info "Update data now:   sudo $INSTALL_DIR/update-pi5.sh"
   info "Update software:   sudo $INSTALL_DIR/scripts/update-software.sh --apply"
-  info "Roll back lists:   sudo node $INSTALL_DIR/scripts/rollback.js --lkg $STATE_DIR/lkg --lists $INSTALL_DIR/lists"
+  info "Roll back lists:   sudo node $INSTALL_DIR/scripts/rollback.js --lkg $STATE_DIR/lkg --lists $INSTALL_DIR/lists --no-db"
   info "Blocklist files:   $INSTALL_DIR/lists/"
 }
 

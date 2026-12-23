@@ -55,3 +55,16 @@ test('the license section names every source of the weekly update', () => {
   for (const s of SOURCES)
     assert.ok(section.includes(s.name), `the license section in README.md does not name "${s.name}": add its terms`);
 });
+
+// The README said "at most 5 % per run" long after phishing had its own 50 %.
+test('the README names the cleanup limits of config/policy.json', () => {
+  const p = JSON.parse(read('config/policy.json'));
+  const text = read('README.md').replace(/\s+/g, ' ');
+  const pct = c => `${c} ${Math.round((p.categories[c].dns_max_removed_fraction ?? p.dns_cleanup.max_removed_fraction) * 100)} %`;
+  assert.ok(text.includes(`(${['phishing', 'malware', 'tracking'].map(pct).join(', ')})`), ['phishing', 'malware', 'tracking'].map(pct).join(', '));
+  assert.ok(text.includes(`for ${p.dns_cleanup.retry_dead_after_days} days`), 'retry_dead_after_days');
+});
+
+test('allowlist.txt points to the file the hand-curated domains live in', () => {
+  assert.match(read('allowlist.txt').replace(/\n# ?/g, ' '), /removed in data\/domains\.json by hand/);
+});

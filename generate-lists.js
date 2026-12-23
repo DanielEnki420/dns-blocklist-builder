@@ -18,7 +18,7 @@ const fs   = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const dbm  = require('./lib/db');
-const { FORMATS } = require('./lib/formats');
+const { FORMATS, LISTS_SCHEMA } = require('./lib/formats');
 
 const arg = (name, dflt) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : dflt; };
 const OUT  = path.resolve(arg('--out', path.join(__dirname, 'lists')));
@@ -158,7 +158,7 @@ console.log(`✓ profiles/ (${profiles.length} profiles x ${FORMATS.length} form
 const files = Object.fromEntries(Object.entries(written).sort(([a], [b]) => (a < b ? -1 : 1))
   .map(([k, v]) => [k, { sha256: v.sha256, bytes: v.bytes, domains: v.domains }]));
 const manifest = {
-  schema_version: dbm.SCHEMA_VERSION,
+  schema_version: LISTS_SCHEMA,
   generated: Object.values(written).map(w => w.date).sort().at(-1),
   domains: allDomains.length,
   categories: Object.fromEntries(CATS.map(c => [c.id, c.domains.length])),

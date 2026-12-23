@@ -168,6 +168,13 @@ async function run(opts) {
     reference: o.reference ? `${o.reference.server}:${o.reference.port}` : null, status: checks.every(c => c.ok) ? 'pass' : 'fail', checks, skipped };
 }
 
+// address "1.1.1.1", "1.1.1.1:5353", "2606:4700:4700::1111" or "[2606:4700:4700::1111]:5353"
+// (without the brackets the last group of an IPv6 address is not a port)
+function address(s) {
+  const m = s.match(/^\[([^\]]+)\](?::(\d+))?$/) || s.match(/^([^:]+)(?::(\d+))?$/) || [null, s];
+  return { server: m[1], port: Number(m[2] || 53) };
+}
+
 // options - the run() options of a command line
 function options(argv) {
   const arg = (n, d) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : d; };
@@ -175,7 +182,7 @@ function options(argv) {
   // the reference proves that a sample exists; "none" turns that off (then a dead
   // sample can pass as blocked, the result says reference: null)
   const refArg = arg('--reference', '1.1.1.1');
-  const reference = refArg === 'none' ? null : { server: refArg.replace(/:\d+$/, ''), port: Number((refArg.match(/:(\d+)$/) || [])[1] || 53) };
+  const reference = refArg === 'none' ? null : address(refArg);
   return {
     reference, profile: arg('--profile') || undefined,
     server: arg('--server', '127.0.0.1'), port: Number(arg('--port', 53)), timeoutMs: Number(arg('--timeout-ms', 2000)),

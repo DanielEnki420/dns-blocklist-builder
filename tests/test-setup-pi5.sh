@@ -52,6 +52,10 @@ fn() {
   ' "$setup"
 }
 eval "$(grep '^LIST_URL=' "$setup")"
+# The settings block, from CONFIG_FILE= to its end marker. Both must be there: read
+# to the end of the file, eval would run the whole setup, as root if this is root.
+settings=$(awk '/^CONFIG_FILE=/ { on = 1 } on { print } on && /^# ── end of the settings/ { end = 1; exit } END { exit !end }' "$setup") ||
+  { echo "setup-pi5.sh: no settings block (CONFIG_FILE= ... '# ── end of the settings')"; exit 2; }
 # a placeholder that matches nothing, so the URL checks fail instead of the run
 [ -n "${LIST_URL:-}" ] || LIST_URL="(setup-pi5.sh defines no LIST_URL)"
 ok() { echo "ok: $*"; }
@@ -105,6 +109,16 @@ publish_upstream() {
     "${G[@]}" commit -qam "auto-update blocklists")
 }
 
+# write_config - the settings block and write_update_script of setup-pi5.sh with
+# $tmp/config, as a run of the setup with the caller's env vars would do it
+write_config() {
+  local DNSBL_CONFIG=$tmp/config
+  eval "$settings"
+  LOCK_FILE=$tmp/lock LOG_FILE=$log/update.log
+  eval "$(fn write_update_script)"
+  write_update_script
+}
+
 # fresh [SKIP_PIHOLE] - an installed Pi, then a new list release upstream:
 #   upstream: the repository above; install: cloned from it, configured by
 #   setup-pi5.sh's write_update_script; upstream again: CI published new lists
@@ -113,10 +127,8 @@ fresh() {
   mkdir -p "$log"
   git clone -q "$tmp/src" "$tmp/up"
   git clone -q "$tmp/up" "$tmp/inst"
-  (INSTALL_DIR=$tmp/inst PIHOLE_CONTAINER=pihole SKIP_PIHOLE=${1:-0} STATE_DIR=$tmp/state
-    LOCK_FILE=$tmp/lock LOG_FILE=$log/update.log METRICS_FILE=${FRESH_METRICS:-} DNSBL_CONFIG=$tmp/config
-    eval "$(fn write_update_script)"
-    write_update_script) >/dev/null
+  (export INSTALL_DIR=$tmp/inst PIHOLE_CONTAINER=pihole SKIP_PIHOLE=${1:-0} STATE_DIR=$tmp/state METRICS_FILE=${FRESH_METRICS:-}
+    write_config) >/dev/null
   printf 'BOT_TOKEN=1:fake\nCHAT_ID=1\n' >"$tmp/inst/.telegram"
   OLD_HEAD=$(head_of "$tmp/inst")
   publish_upstream || fail_ "upstream publish (test setup)"
@@ -144,7 +156,77 @@ has "a Pi-hole in Docker gets its gravity refreshed" "$log/docker.log" "exec pih
 has "  ... and the message says so" "$log/curl.log" "Pi-hole gravity refreshed"
 rm -f "$log/curl.log"
 same "a second run with nothing new runs through" "$(update pihole)" 0
-lacks "  ... without a Telegram message every 6 hours" "$log/curl.log" "Blocklist updated"
+lacks "  ... without a Telegram message every 6 hours" "$log/curl.log" "sendMessage"
+same "an update the bot asked for runs through" "$(NOTIFY_UNCHANGED=1 update pihole)" 0
+has "  ... and answers although nothing changed" "$log/curl.log" "No domain changes"
+
+echo "data update, as many domains new as gone"
+fresh
+update pihole >/dev/null
+rm -f "$log/curl.log"
+node -e '
+  process.chdir(process.argv[1]); const db = require(process.argv[1] + "/lib/db.js"); const d = db.load(db.DB_PATH);
+  const r = d.domains.find(x => x.origin === "hand"); r.domain = "swapped-in.example.net"; db.save(d);' "$tmp/up"
+(cd "$tmp/up" && node scripts/publish.js --no-zone >/dev/null && "${G[@]}" commit -qam "auto-update blocklists")
+same "the update runs through" "$(update pihole)" 0
+has "  ... and is reported although the count is the same" "$log/curl.log" "1 domains added, ➖ 1 removed"
+
+echo "data update, several releases missed"
+# +20 phishing domains in each of four releases, at most 25 per release: together
+# more than the gate allows for one. It refused this, and with it every later update.
+missed() { # RELEASES - publishes that many upstream
+  local i
+  for ((i = 1; i <= $1; i++)); do
+    node -e '
+      const [, up, tag] = process.argv; const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
+      const like = d.domains.find(x => x.category === "phishing" && x.origin === "auto");
+      for (let k = 0; k < 20; k++) d.domains.push({ ...like, domain: `missed-${tag}-${k}.example.net` });
+      db.save(d);' "$tmp/up" "$i"
+    (cd "$tmp/up" && node scripts/publish.js --no-zone >/dev/null && "${G[@]}" commit -qam "auto-update blocklists") || fail_ "release $i (test setup)"
+  done
+}
+fresh
+update pihole >/dev/null
+missed 4
+same "the update catches up on four releases" "$(update pihole)" 0
+same "  ... and the lists are upstream's" "$(lists_like "$tmp/inst" "$tmp/up")" same
+has "  ... the gate knew how many there were" "$log/out" "(4 releases)"
+(cd "$tmp/inst" && node scripts/rollback.js --lkg "$tmp/state/lkg" --lists "$tmp/inst/lists" --no-db) >"$log/rb" 2>&1
+same "after a rollback the next update brings them back" "$(update pihole)" 0
+has "  ... counted from the lists that are live" "$log/out" "(4 releases)"
+node -e '
+  const [, up] = process.argv; const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
+  const like = d.domains.find(x => x.category === "phishing" && x.origin === "auto");
+  for (let k = 0; k < 60; k++) d.domains.push({ ...like, domain: `flood-${k}.example.net` });
+  db.save(d);' "$tmp/up"
+(cd "$tmp/up" && node scripts/publish.js --no-zone --allow-delta test >/dev/null && "${G[@]}" commit -qam "auto-update blocklists")
+same "one release with 60 new phishing domains is still refused" "$(update pihole)" 1
+
+echo "data update, releases taken back on main"
+fresh
+update pihole >/dev/null
+missed 3
+same "the bad releases arrive" "$(update pihole)" 0
+"${G[@]}" -C "$tmp/up" revert --no-commit HEAD HEAD~1 HEAD~2 >/dev/null 2>&1 && "${G[@]}" -C "$tmp/up" commit -qm "revert: bad releases"
+same "their revert (one commit, -60 domains) arrives too" "$(update pihole)" 0
+same "  ... and the lists are upstream's" "$(lists_like "$tmp/inst" "$tmp/up")" same
+has "  ... counted as the three releases it takes back" "$log/out" "(3 releases)"
+"${G[@]}" -C "$tmp/up" revert --no-commit HEAD >/dev/null 2>&1 && "${G[@]}" -C "$tmp/up" commit -qm "revert the revert"
+same "a revert of the revert (+60 domains) as well" "$(update pihole)" 0
+"${G[@]}" -C "$tmp/up" revert --no-commit HEAD >/dev/null 2>&1 && "${G[@]}" -C "$tmp/up" commit -qm "revert: bad releases again"
+missed 1
+same "a missed revert and a release after it" "$(update pihole)" 0
+has "  ... counted together" "$log/out" "(4 releases)"
+
+echo "data update, started by cron"
+# cron's PATH is /usr/bin:/bin; the fake docker logs the one it is started with
+fresh
+printf '#!/usr/bin/env bash\nprintf "%%s\\n" "$PATH" >"$FAKE_LOG/path"\nexec "%s/docker" "$@"\n' "$bin" >"$tmp/pathbin-docker"
+mkdir -p "$tmp/pathbin" && mv "$tmp/pathbin-docker" "$tmp/pathbin/docker" && chmod +x "$tmp/pathbin/docker"
+(cd "$tmp" && env -i HOME="$HOME" FAKE_LOG="$log" FAKE_CONTAINERS=pihole DNSBL_CONFIG="$tmp/config" \
+  PATH="$tmp/pathbin:$bin:$(dirname "$(command -v node)"):/usr/bin:/bin" bash "$tmp/inst/update-pi5.sh") >"$log/out" 2>&1
+same "the update runs through" "$?" 0
+has "  ... and looks for pihole in /usr/local/bin too" "$log/path" ":/usr/bin:/bin:/usr/local/sbin:/usr/local/bin:"
 
 echo "rollback on the Pi"
 fresh
@@ -156,6 +238,17 @@ same "the update runs through" "$(update pihole)" 0
 same "rolling back to the setup's snapshot works" "$?" 0
 same "  ... and the old lists are live again" "$(diff -r "$tmp/old-lists" "$tmp/inst/lists" >/dev/null && echo same || echo different)" same
 same "  ... without touching code, database or index.html" "$(git -C "$tmp/inst" status --porcelain | grep -v '^?? \(.telegram\|update-pi5.sh\)' | grep -c .)" 0
+(cd "$tmp/inst" && node scripts/rollback.js --lkg "$tmp/state/lkg" --lists "$tmp/inst/lists" --no-db) >"$log/rb" 2>&1
+has "without --to there is nothing older than the setup's snapshot" "$log/rb" "nothing to go back to"
+update pihole >/dev/null
+# the command setup-pi5.sh prints at the end
+(INSTALL_DIR=$tmp/inst STATE_DIR=$tmp/state SKIP_CRON=1; header() { :; }; eval "$(fn print_summary)"; print_summary) >"$log/summary" 2>&1
+cmd=$(sed -n 's/.*Roll back lists: *sudo //p' "$log/summary")
+(cd "$tmp" && bash -c "$cmd") >"$log/rb" 2>&1
+same "the printed rollback command goes back one version" "$(diff -r "$tmp/old-lists" "$tmp/inst/lists" >/dev/null && echo same || echo different)" same
+saved=$(sed -n 's/.*saved as //p' "$log/rb")
+(cd "$tmp" && bash -c "$cmd --to $saved") >"$log/rb" 2>&1
+same "  ... and can be undone" "$(lists_like "$tmp/inst" "$tmp/up")" same
 rm -rf "$tmp/old-lists"
 
 echo "data update with Prometheus metrics"
@@ -248,6 +341,26 @@ lacks "  ... counting no list commits as software" "$log/out" "auto-update block
 same "--apply moves the code to upstream" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
 same "  ... and the data update after it leaves a clean tree" "$(git -C "$tmp/inst" status --porcelain | grep -v '^?? .telegram' | grep -c .)" 0
 
+echo "software update, the published lists have a new category"
+# the data update brought its files; HEAD does not know them, so git calls them
+# untracked and refuses to merge the commit that adds them
+new_category() {
+  node -e '
+    const [, up] = process.argv; const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
+    d.categories.push({ ...d.categories[0], id: "newcat" });
+    const like = d.domains.find(x => x.origin === "hand");
+    d.domains.push({ ...like, domain: "newcat.example.net", category: "newcat" }); db.save(d);' "$tmp/up"
+  (cd "$tmp/up" && node scripts/publish.js --no-zone >/dev/null && "${G[@]}" add -A && "${G[@]}" commit -qm "a new category") || fail_ "new category (test setup)"
+}
+fresh
+new_category
+same "the data update brings the new files" "$(update pihole)$([ -f "$tmp/inst/lists/by-category/newcat.pihole.txt" ] && echo " there")" "0 there"
+echo "# new line" >>"$tmp/up/README.md" && "${G[@]}" -C "$tmp/up" commit -qam "docs: a software change"
+(cd "$tmp" && PATH="$bin:$PATH" DNSBL_CONFIG=$tmp/config bash "$tmp/inst/scripts/update-software.sh" --apply) >"$log/out" 2>&1
+same "--apply works over them" "$?" 0
+same "  ... the code is upstream's" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
+same "  ... and so are the lists" "$(lists_like "$tmp/inst" "$tmp/up")" same
+
 echo "software update, merge not possible"
 fresh
 (update pihole) >/dev/null
@@ -276,6 +389,34 @@ echo "setup: repository update"
 fresh
 (INSTALL_DIR=$tmp/inst; eval "$(fn setup_repo)"; setup_repo) >"$log/out" 2>&1
 same "running setup again over updated lists works" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
+
+fresh
+new_category
+update pihole >/dev/null
+(INSTALL_DIR=$tmp/inst; eval "$(fn setup_repo)"; setup_repo) >"$log/out" 2>&1
+same "  ... also when they contain a new category" "$(head_of "$tmp/inst")" "$(head_of "$tmp/up")"
+git -C "$tmp/inst" reset -q --hard HEAD~1 && update pihole >/dev/null
+git -C "$tmp/inst" remote set-url origin "$tmp/gone"
+(INSTALL_DIR=$tmp/inst; eval "$(fn setup_repo)"; setup_repo) >"$log/out" 2>&1
+has "a failed pull ends the setup" "$log/out" "die: git pull failed"
+same "  ... and the live lists stay live" "$(lists_like "$tmp/inst" "$tmp/up")" same
+
+echo "setup: run again"
+fresh
+rm -f "$tmp/config"
+(export INSTALL_DIR=$tmp/inst METRICS_FILE=/m/x.prom PIHOLE_CONTAINER=my-pihole CRON_SCHEDULE="7 */4 * * *"; write_config) >/dev/null
+printf 'DNS_TEST_PROFILE=security-core\n# my note\nDNS_TEST_REFERENCE=9.9.9.9\n' >>"$tmp/config"
+cp "$tmp/config" "$tmp/config.first"
+(write_config) >/dev/null
+same "the settings of the first run and the owner's own lines stay" "$(cat "$tmp/config")" "$(cat "$tmp/config.first")"
+has "  ... the metrics file among them" "$tmp/config" "METRICS_FILE=/m/x.prom"
+has "  ... and the profile of the DNS test" "$tmp/config" "DNS_TEST_PROFILE=security-core"
+(export METRICS_FILE='' PIHOLE_CONTAINER=other; write_config) >/dev/null
+has "a variable given now wins" "$tmp/config" "PIHOLE_CONTAINER=other"
+lacks "  ... an empty one switches the setting off" "$tmp/config" "/m/x.prom"
+has "  ... and the rest stays" "$tmp/config" "INSTALL_DIR=$tmp/inst"
+(CRON_SCHEDULE='' ; unset CRON_SCHEDULE; DNSBL_CONFIG=$tmp/config; eval "$settings"; echo "$CRON_SCHEDULE") >"$log/out"
+has "the schedule survives with its asterisks" "$log/out" "7 */4 * * *"
 
 echo "setup: Node.js"
 node_case() { # VERSION - runs install_node with "node --version" = VERSION

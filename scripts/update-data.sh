@@ -10,12 +10,18 @@
 #     code in $INSTALL_DIR stays as it is; that is update-software.sh's job
 #  3. data format newer than this code: stop, say so (Telegram), keep the lists
 #  4. scripts/promote.js: quality gate on the new lists, compared with the live
-#     ones; only if it passes they replace lists/ (one rename) and become a
-#     last-known-good snapshot in $STATE_DIR/lkg
+#     ones and told how many releases lie between them; only if it passes they
+#     replace lists/ (one rename) and become a last-known-good snapshot in
+#     $STATE_DIR/lkg
 #  5. Pi-hole gravity, state file, Prometheus metrics, Telegram
 #
+# NOTIFY_UNCHANGED=1: a Telegram message even when nothing changed (set for the
+# updates the bot asks for: it promises an answer).
 # Rollback: node $INSTALL_DIR/scripts/rollback.js --lkg $STATE_DIR/lkg --lists $INSTALL_DIR/lists --no-db
 set -Eeuo pipefail
+# cron starts with PATH=/usr/bin:/bin, but Pi-hole lives in /usr/local/bin (and
+# node may): without this line a Pi-hole on the host was "not found" every time
+PATH="$PATH:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 
 CONFIG=${DNSBL_CONFIG:-/etc/default/dns-blocklist-builder}
 # shellcheck source=/dev/null
@@ -46,11 +52,25 @@ send_telegram() {
     --data-urlencode "parse_mode=HTML" -o /dev/null || true
 }
 
-count_domains() {
-  # grep -c prints 0 and fails on no match; "|| echo 0" would then print 0 twice
-  local n
-  n=$(grep -c '^[^#[:space:]]' "$PIHOLE_LIST" 2>/dev/null || true)
-  echo "${n:-0}"
+# domains - the live list, sorted; count_domains - how many
+domains() { { grep '^[^#[:space:]]' "$PIHOLE_LIST" 2>/dev/null || true; } | LC_ALL=C sort; }
+count_domains() { domains | wc -l | tr -d ' '; }
+
+# releases_behind - how many published releases the live lists are behind
+# origin/$BRANCH, for the limits of the gate. Every release changes
+# lists/manifest.json, so its versions are counted, oldest first: a new version is
+# one step; one that was there before (a revert, docs/ROLLBACK.md) is as many steps
+# as it takes back, or this Pi would refuse the revert of a few bad releases.
+# Unknown live lists (edited by hand): from the version this software came with.
+releases_behind() {
+  local f=lists/manifest.json versions blob n
+  versions=$(git -C "$INSTALL_DIR" rev-list --reverse "origin/$BRANCH" -- "$f" | sed "s|\$|:$f|" | git -C "$INSTALL_DIR" cat-file --batch-check='%(objectname)')
+  for blob in "$(git -C "$INSTALL_DIR" hash-object "$INSTALL_DIR/$f" 2>/dev/null || true)" "$(git -C "$INSTALL_DIR" rev-parse "HEAD:$f")"; do
+    n=$(awk -v live="$blob" '{ total += ($1 in at) ? total - at[$1] : 1; at[$1] = total }
+      END { if (live in at) print total - at[live] }' <<<"$versions")
+    [ -z "$n" ] || { echo "$(( n > 0 ? n : 1 ))"; return; }
+  done
+  echo 1
 }
 
 # write_state RESULT DOMAINS - $STATE_DIR/state.json, read by the bot and metrics
@@ -81,8 +101,9 @@ pihole_container_running() {
 
 STARTED=$(date +%s)
 STAGING=""
+OLD_DOMAINS=""
 PROMOTED=0
-cleanup() { [ -z "$STAGING" ] || rm -rf "$STAGING"; }
+cleanup() { [ -z "$STAGING" ] || rm -rf "$STAGING"; [ -z "$OLD_DOMAINS" ] || rm -f "$OLD_DOMAINS"; }
 trap cleanup EXIT
 
 # Any failing command ends this script (set -e). Say so instead of going quiet:
@@ -106,10 +127,13 @@ mkdir -p "$(dirname "$LOCK_FILE")" "$STATE_DIR"
 exec 9>>"$LOCK_FILE"
 if ! flock -n 9; then
   log "another update is running (lock $LOCK_FILE), nothing to do"
+  [ "${NOTIFY_UNCHANGED:-0}" != 1 ] || send_telegram "⏳ Another blocklist update is running right now, nothing more to do"
   exit 0
 fi
 
 BEFORE=$(count_domains)
+OLD_DOMAINS=$(mktemp)
+domains >"$OLD_DOMAINS"
 log "Starting data update (current: $BEFORE domains)"
 
 # ── fetch the published lists, not the code ──────────────────────────────────
@@ -127,18 +151,19 @@ The published lists contain a link or special file. The previous lists stay acti
 fi
 
 remote_schema=$(node -e 'console.log(JSON.parse(require("fs").readFileSync(process.argv[1], "utf8")).schema_version)' "$STAGING/lists/manifest.json")
-local_schema=$(node -e 'console.log(require(process.argv[1]).SCHEMA_VERSION)' "$INSTALL_DIR/lib/db.js")
-if [ "$remote_schema" != "$local_schema" ]; then
-  log "data format $remote_schema, this software reads $local_schema: run update-software.sh"
+local_schema=$(node -e 'console.log(require(process.argv[1]).LISTS_SCHEMA)' "$INSTALL_DIR/lib/formats.js")
+if ! [[ $remote_schema =~ ^[0-9]+$ ]] || [ "$remote_schema" -gt "$local_schema" ]; then
+  log "data format $remote_schema, this software reads up to $local_schema: run update-software.sh"
   write_state schema "$BEFORE"
   send_telegram "⚠️ <b>Blocklist data not updated</b>
-The published lists use data format ${remote_schema}, this install reads ${local_schema}. The previous lists stay active.
+The published lists use data format ${remote_schema}, this install reads up to ${local_schema}. The previous lists stay active.
 Update the software: sudo $INSTALL_DIR/scripts/update-software.sh --apply"
   exit 3
 fi
 
 # ── quality gate, then swap ───────────────────────────────────────────────────
-if ! node "$INSTALL_DIR/scripts/promote.js" --from "$STAGING/lists" --to "$INSTALL_DIR/lists" \
+BEHIND=$(releases_behind)
+if ! node "$INSTALL_DIR/scripts/promote.js" --from "$STAGING/lists" --to "$INSTALL_DIR/lists" --releases "$BEHIND" \
      --lkg "$STATE_DIR/lkg" --keep 10 --no-db --no-zone --run-report "$STATE_DIR/last-gate.json"; then
   log "the new lists failed the quality gate: the previous lists stay"
   write_state rejected "$BEFORE"
@@ -150,7 +175,9 @@ fi
 
 PROMOTED=1
 AFTER=$(count_domains)
-DELTA=$((AFTER - BEFORE))
+# the domains themselves, not the count: 25 new and 25 gone are 50 changes, not none
+ADDED=$(domains | LC_ALL=C comm -13 "$OLD_DOMAINS" - | wc -l | tr -d ' ')
+REMOVED=$(domains | LC_ALL=C comm -23 "$OLD_DOMAINS" - | wc -l | tr -d ' ')
 PIHOLE_LINE=""
 
 if [ "$SKIP_PIHOLE" = 1 ]; then
@@ -169,20 +196,24 @@ else
 fi
 
 write_state ok "$AFTER"
-log "Done — $AFTER domains total (Δ $DELTA)"
+log "Done — $AFTER domains total (+$ADDED -$REMOVED)"
 
 # ── Notification ──────────────────────────────────────────────────────────────
-if [ "$DELTA" -gt 0 ]; then
-  DELTA_STR="➕ +${DELTA} domains added"
-elif [ "$DELTA" -lt 0 ]; then
-  DELTA_STR="➖ ${DELTA#-} domains removed"
+TITLE="Blocklist updated"
+if [ "$ADDED" -gt 0 ] && [ "$REMOVED" -gt 0 ]; then
+  DELTA_STR="➕ ${ADDED} domains added, ➖ ${REMOVED} removed"
+elif [ "$ADDED" -gt 0 ]; then
+  DELTA_STR="➕ ${ADDED} domains added"
+elif [ "$REMOVED" -gt 0 ]; then
+  DELTA_STR="➖ ${REMOVED} domains removed"
 else
+  TITLE="Blocklist checked"
   DELTA_STR="↔️  No domain changes"
 fi
 
 # no message every 6 hours when nothing changed
-if [ "$DELTA" -ne 0 ] || [ "${NOTIFY_UNCHANGED:-0}" = 1 ]; then
-  send_telegram "🛡 <b>Blocklist updated</b>
+if [ "$((ADDED + REMOVED))" -ne 0 ] || [ "${NOTIFY_UNCHANGED:-0}" = 1 ]; then
+  send_telegram "🛡 <b>${TITLE}</b>
 ${DELTA_STR}
 📊 Total: ${AFTER} domains
 📅 $(date -u '+%Y-%m-%d %H:%M') UTC${PIHOLE_LINE}"

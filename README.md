@@ -59,8 +59,8 @@ in automatically: the weekly check only tells you, and you apply it yourself:
 ```bash
 sudo /opt/dns-blocklist-builder/scripts/update-software.sh --apply
 ```
-Back to an earlier version of the lists (the newest snapshot, or `--to ID`; `--list`
-shows them):
+Back to the version before the live one (run it again to go back one more; `--list` shows
+the snapshots, `--to ID` picks one):
 ```bash
 sudo node /opt/dns-blocklist-builder/scripts/rollback.js --lkg /var/lib/dns-blocklist/lkg --lists /opt/dns-blocklist-builder/lists --no-db
 ```
@@ -94,7 +94,7 @@ gravity downloads. A rollback of the published lists is a revert on `main` plus 
 When an update changes the lists you get a Telegram message like:
 ```
 🛡 Blocklist updated
-➕ +100 domains added
+➕ 100 domains added, ➖ 25 removed
 📊 Total: 1003 domains
 📅 2026-11-16 03:00 UTC
 ✅ Pi-hole gravity refreshed
@@ -106,7 +106,12 @@ both cases the previous lists stay active.
 
 The Telegram bot answers `/status`, `/stats`, `/update` and `/help`. It runs as the user
 `dnsbl-bot` without any privileges: `/update` only drops a request file, and a systemd
-path unit starts the update service (see [`ops/systemd/`](ops/systemd/)).
+path unit starts the update service (see [`ops/systemd/`](ops/systemd/)). An update you
+asked for this way always ends with a message, also when nothing changed.
+
+Run the setup again at any time: it keeps your settings from
+`/etc/default/dns-blocklist-builder`. A variable you pass wins, an empty one
+(`METRICS_FILE=`) switches the setting off.
 
 **Monitoring:** with `METRICS_FILE` set, every update and DNS test writes Prometheus
 metrics ([`scripts/metrics.js`](scripts/metrics.js)). A Perses dashboard and alert rules
@@ -142,6 +147,9 @@ scp blocklist_*.conf root@ROUTER_IP:/etc/dnsmasq.d/
 # Restart dnsmasq
 ssh root@ROUTER_IP "/etc/init.d/dnsmasq restart"
 ```
+The file has two lines per domain, `address=/…/0.0.0.0` for IPv4 and `address=/…/::` for
+IPv6. An older file has only the first one: dnsmasq then passes IPv6 queries on, and the
+site stays reachable over IPv6. Download a new file.
 
 ### Pi-hole
 Add this URL as an adlist (Pi-hole 6: Lists; Pi-hole 5: Group Management → Adlists),
@@ -222,12 +230,18 @@ days, see [`config/policy.json`](config/policy.json)); a run in which one of the
 category's sources failed does not count. Domains added by hand never expire. The daily
 malware run also checks whether automatic domains still exist: only a domain that two
 public resolvers (1.1.1.1, 8.8.8.8) answered with NXDOMAIN on three runs at least 12
-hours apart is dropped, at most 5 % per run; a timeout or SERVFAIL never counts.
+hours apart is dropped; a timeout or SERVFAIL never counts. If more than a set share of a
+category is due at once (phishing 50 %, malware 25 %, tracking 5 %), nothing is dropped and
+the run reports it. New domains are looked up the same way before they are added. A name
+that does not exist is not taken from the sources again for 14 days. A source that
+suddenly delivers less than half of its usual number is refused until it has done so for
+three runs and 48 hours.
 
 **What the automatic categories do not do.** The phishing category takes at most 25
 new domains per run out of a source with well over 100,000 entries, chosen by a fixed
 hash (spread evenly, not by age or risk). GitHub runs the scheduled update when it has
-capacity, in practice about once a day, so it adds roughly 25 domains a day. It is a
+capacity, in December 2026 about three times a day, so it adds up to about 75 domains a
+day. It is a
 sample, not phishing protection; for that, subscribe to a dedicated feed (for example
 HaGeZi's Threat Intelligence Feeds) next to these lists. The category name describes
 the intent ("investment fraud & crypto scam"); the source is a general phishing list.

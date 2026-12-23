@@ -74,7 +74,10 @@ test('a changed byte makes the manifest check fail', () => {
 
 const mutants = [
   ['a domain missing in one format', 'blocklist-all.adguard.txt', t => lines(t).filter((l, i, a) => i !== a.findIndex(x => x.startsWith('||'))).join('\n'), ['syntax', 'identical']],
-  ['an extra domain in one format', 'blocklist-all.dnsmasq.conf', t => t + 'address=/extra-domain.example/0.0.0.0\n', ['syntax', 'identical']],
+  ['an extra domain in one format', 'blocklist-all.dnsmasq.conf', t => t + 'address=/extra-domain.example/0.0.0.0\naddress=/extra-domain.example/::\n', ['syntax', 'identical']],
+  // without its "::" line dnsmasq forwards AAAA and the site stays reachable over IPv6
+  ['a dnsmasq domain without its IPv6 line', 'blocklist-all.dnsmasq.conf', t => lines(t).filter((l, i, a) => i !== a.findIndex(x => x.endsWith('/::'))).join('\n'), ['syntax']],
+  ['a dnsmasq IPv6 line without its 0.0.0.0 line', 'blocklist-all.dnsmasq.conf', t => t + 'address=/extra-domain.example/::\n', ['syntax']],
   ['a duplicate line', 'blocklist-all.hosts.txt', t => t + lines(t).find(l => l.startsWith('0.0.0.0 ')) + '\n', ['syntax', 'duplicates']],
   ['a line that is no rule', 'blocklist-all.pihole.txt', t => t + 'this is not a domain\n', ['syntax']],
   ['a hosts line with a wrong address', 'blocklist-all.hosts.txt', t => t.replace(/^0\.0\.0\.0 /m, '127.0.0.1 '), ['syntax']],
@@ -241,7 +244,7 @@ test('rollback refuses a damaged snapshot and leaves the live lists alone', () =
     const [id] = fs.readdirSync(lkgDir).filter(x => fs.existsSync(path.join(lkgDir, x, 'snapshot.json')));
     fs.appendFileSync(path.join(lkgDir, id, 'lists', 'blocklist-all.hosts.txt'), '0.0.0.0 tampered.example\n');
     const before = treeHash(path.join(d, 'lists'));
-    const r = nodeFail(d, 'scripts/rollback.js', '--lkg', lkgDir);
+    const r = nodeFail(d, 'scripts/rollback.js', '--lkg', lkgDir, '--to', id);
     assert.notEqual(r.status, 0);
     assert.match(r.stderr, /damaged/);
     assert.deepEqual(treeHash(path.join(d, 'lists')), before);
@@ -252,8 +255,117 @@ test('snapshots are pruned to the number asked for', () => {
   const d = repo();
   try {
     const lkg = require('../lib/lkg');
-    for (let i = 0; i < 4; i++) { lkg.snapshot(path.join(d, 'lists'), path.join(d, '.lkg'), { keep: 3 }); }
-    assert.ok(lkg.list(path.join(d, '.lkg')).length <= 3);
+    // a note forces a snapshot although the lists are the same (see below)
+    for (let i = 0; i < 4; i++) { lkg.snapshot(path.join(d, 'lists'), path.join(d, '.lkg'), { keep: 3, note: `n${i}` }); }
+    assert.equal(lkg.list(path.join(d, '.lkg')).length, 3);
+  } finally { rm(d); }
+});
+
+// next release: one tracking domain less; returns the hash of the live lists
+function release(d, ...extra) {
+  const f = path.join(d, 'data', 'domains.json');
+  const db = dbm.load(f);
+  db.domains.splice(db.domains.findIndex(r => r.category === 'tracking' && r.origin === 'auto'), 1);
+  dbm.save(db, f);
+  node(d, 'scripts/publish.js', '--lkg', path.join(d, '.lkg'), '--keep', '10', '--no-zone', ...extra);
+  return treeHash(path.join(d, 'lists'));
+}
+const rollback = (d, ...args) => nodeFail(d, 'scripts/rollback.js', '--lkg', path.join(d, '.lkg'), ...args);
+
+test('rollback without --to goes back to the version before the live one, one more each time', () => {
+  const d = repo();
+  try {
+    const lists = path.join(d, 'lists');
+    const v1 = treeHash(lists), v2 = release(d), v3 = release(d);
+    assert.notDeepEqual(v2, v3);
+    let r = rollback(d);                      // used to "roll back" to v3, the live version
+    assert.equal(r.status, 0, r.stderr);
+    assert.deepEqual(treeHash(lists), v2, 'not the version before');
+    const saved = r.stdout.match(/saved as (\S+)/)[1];
+    r = rollback(d);
+    assert.equal(r.status, 0, r.stderr);
+    assert.deepEqual(treeHash(lists), v1, 'not one more');
+    r = rollback(d);
+    assert.equal(r.status, 1);
+    assert.match(r.stderr, /nothing to go back to/);
+    assert.deepEqual(treeHash(lists), v1);
+    assert.equal(rollback(d, '--to', saved).status, 0);
+    assert.deepEqual(treeHash(lists), v3, 'the rollback can not be undone');
+  } finally { rm(d); }
+});
+
+test('rollback to the oldest of a full set of snapshots does not delete it first', () => {
+  const d = repo();
+  try {
+    const v1 = treeHash(path.join(d, 'lists'));
+    const lkg = require('../lib/lkg');
+    release(d);
+    while (lkg.list(path.join(d, '.lkg')).length < 10) lkg.snapshot(path.join(d, 'lists'), path.join(d, '.lkg'), { dbFile: path.join(d, 'data', 'domains.json'), keep: 10, note: 'fill' });
+    const oldest = lkg.list(path.join(d, '.lkg')).at(-1);
+    const r = rollback(d, '--to', oldest);
+    assert.equal(r.status, 0, r.stderr);
+    assert.deepEqual(treeHash(path.join(d, 'lists')), v1);
+    assert.ok(lkg.list(path.join(d, '.lkg')).includes(oldest), 'the snapshot rolled back to is gone');
+  } finally { rm(d); }
+});
+
+test('a rollback to a snapshot without a database can be undone even without --no-db (the Pi)', () => {
+  const d = repo();
+  try {
+    const lists = path.join(d, 'lists'), lkgDir = path.join(d, '.lkg');
+    const dbOld = fs.readFileSync(path.join(d, 'data', 'domains.json'));
+    rm(lkgDir);
+    require('../lib/lkg').snapshot(lists, lkgDir, { note: 'setup' });
+    const v2 = release(d, '--no-db');
+    fs.writeFileSync(path.join(d, 'data', 'domains.json'), dbOld);   // on the Pi it stays as old as the software
+    let r = rollback(d);
+    assert.equal(r.status, 0, r.stderr);
+    r = rollback(d, '--to', r.stdout.match(/saved as (\S+)/)[1]);
+    assert.equal(r.status, 0, r.stderr);
+    assert.deepEqual(treeHash(lists), v2);
+    assert.deepEqual(fs.readFileSync(path.join(d, 'data', 'domains.json')), dbOld, 'the database was touched');
+  } finally { rm(d); }
+});
+
+test('updates without a change do not push the older versions out of the snapshots', () => {
+  const d = repo();
+  try {
+    const lkg = require('../lib/lkg'), lkgDir = path.join(d, '.lkg');
+    release(d);
+    const before = lkg.list(lkgDir);
+    for (let i = 0; i < 3; i++) node(d, 'scripts/publish.js', '--lkg', lkgDir, '--keep', '2', '--no-zone');
+    assert.deepEqual(lkg.list(lkgDir), before);
+    fs.mkdirSync(path.join(lkgDir, '99990101T000000000Z-x-1.tmp'));   // a snapshot cut off by a power failure
+    assert.deepEqual(lkg.list(lkgDir), before);
+  } finally { rm(d); }
+});
+
+test('publish leaves no staging directory behind, published or refused', () => {
+  const d = repo(), t = tmp('gate-tmpdir-');
+  try {
+    const env = { ...process.env, TMPDIR: t };
+    assert.equal(spawnSync(process.execPath, ['scripts/publish.js', '--no-zone'], { cwd: d, env }).status, 0);
+    fs.writeFileSync(path.join(d, 'config', 'policy.json'), JSON.stringify({ ...policy, gate: { min_total_domains: 99999 } }));
+    assert.equal(spawnSync(process.execPath, ['scripts/publish.js', '--no-zone'], { cwd: d, env }).status, 1);
+    assert.deepEqual(fs.readdirSync(t), []);
+  } finally { rm(d); rm(t); }
+});
+
+// ── older list formats ───────────────────────────────────────────────────────
+
+test('lists and snapshots in format 1 (dnsmasq without "::") still pass; a newer format does not', () => {
+  const d = copyRepo(tmp('gate-v1-')); fs.cpSync(path.join(dir, 'lists'), path.join(d, 'lists'), { recursive: true });
+  try {
+    const mf = path.join(d, 'lists', 'manifest.json');
+    const files = Object.keys(manifestOf(d).files).filter(f => f.endsWith('.dnsmasq.conf'));
+    assert.equal(files.length, 16);
+    for (const f of files) damage(d, f, t => lines(t).filter(l => !l.endsWith('/::')).join('\n'));
+    assert.deepEqual(failedIds(gate(d)), ['syntax'], 'format 2 needs the pair');
+    const schema = v => fs.writeFileSync(mf, JSON.stringify({ ...manifestOf(d), schema_version: v }));
+    schema(1);
+    assert.equal(gate(d).status, 'pass');
+    schema(3);
+    assert.ok(failedIds(gate(d)).includes('manifest'));
   } finally { rm(d); }
 });
 
@@ -349,6 +461,29 @@ test('delta: an automatic category may not gain more than max_new_per_run in one
   const r = gate(dir, { previousManifest: prev, previousSets: prevSets });
   assert.deepEqual(failedIds(r), ['delta']);
   assert.match(r.checks.at(-1).message, /phishing: \+30 new, at most 25/);
+});
+
+// A Pi that missed releases: each one passed the limits, the sum of them did not,
+// and the distance only grew. No update ever got through again.
+test('delta: over several missed releases the limits for new and removed domains add up', () => {
+  const { readPreviousSets } = require('../lib/gate');
+  const prevSets = readPreviousSets(path.join(dir, 'lists'));
+  const prev = manifestOf(dir);
+  for (const x of [...prevSets.phishing].slice(0, 60)) prevSets.phishing.delete(x);     // +60 since then, limit 25
+  for (let i = 0; i < 60; i++) prevSets.phishing.add(`gone-${i}.removed-feed.com`);
+  const at = releases => gate(dir, { previousManifest: prev, previousSets: prevSets, releases });
+  assert.deepEqual(failedIds(at(1)), ['delta']);
+  assert.match(at(2).checks.at(-1).message, /phishing: \+60 new, at most 25 per run \(2 releases\)/);
+  assert.equal(at(3).status, 'pass');
+  assert.match(at(3).checks.at(-1).message, /within limits \(3 releases\)/);
+  assert.deepEqual(failedIds(at(NaN)), ['delta'], 'nonsense counts as one release');
+});
+
+test('delta: a collapse is refused however many releases were missed', () => {
+  const prev = manifestOf(dir); prev.domains = Math.ceil(prev.domains / 0.6);
+  assert.match(gate(dir, { previousManifest: prev, releases: 500 }).checks.at(-1).message, /less than 70%/);
+  const prev2 = manifestOf(dir); prev2.categories.phishing *= 3;
+  assert.match(gate(dir, { previousManifest: prev2, releases: 500 }).checks.at(-1).message, /category phishing/);
 });
 
 test('delta: a category that vanished from the lists fails; a new category passes', () => {

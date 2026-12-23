@@ -88,7 +88,9 @@ function atTestClock(db) {
 // database first (set last_seen, missed_runs ...). `dir` keeps the directory
 // (and with it the source cache) for a second run. Returns what main()
 // returned, its output, the resulting database, the failed-sources file.
-async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits = {}, allowlist = '', patch, now = NOW, dir, port } = {}) {
+// dns: { domain: [answer of resolver 1, answer of resolver 2] }, everything else
+// exists; without this stand-in the invented names here would be NXDOMAIN.
+async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits = {}, allowlist = '', patch, now = NOW, dir, port, dns = {} } = {}) {
   const own = !dir;
   dir ||= tmp('fetch-domains-');
   const dbPath = path.join(dir, 'domains.json');
@@ -109,7 +111,8 @@ async function run(sources, routes, { argv = ['node', 'fetch-domains.js'], hits 
       summaryFile: path.join(dir, 'summary.md'),
       argv, retryDelayMs: 10, nowMs: now, allowHttp: true,
     };
-    const driver = `require(${JSON.stringify(script)}).main(${JSON.stringify(opts)})
+    const driver = `const dns = ${JSON.stringify(dns)};
+      require(${JSON.stringify(script)}).main({ ...${JSON.stringify(opts)}, resolveFn: async d => dns[d] || ['OK', 'OK'] })
       .then(r => require('fs').writeFileSync(${JSON.stringify(path.join(dir, 'result.json'))}, JSON.stringify(r)))`;
     const env = { ...process.env };
     delete env.GITHUB_ACTIONS; delete env.FAILED_SOURCES_FILE;
@@ -298,6 +301,42 @@ test('a source that suddenly delivers less than half of the last time is reporte
     assert.deepEqual(r.failed.map(f => f.name), ['A']);
     assert.match(r.failedText, /^A: only 2 valid domains, last time 40 .*truncated/m);
   } finally { rm(dir); }
+});
+
+// The port stays the same (the cache is keyed by URL). A run with a refused source
+// is red, and actions/cache saves nothing then: the cache of the last green run
+// comes back every time, so the counter must not live in it.
+async function shrinkRuns(hours, deliver) {
+  const dir = tmp('fetch-shrink-');
+  try {
+    const list = n => Array.from({ length: n }, (_, i) => `s${i}-shrink.net`).join('\n') + '\n';
+    const probe = http.createServer(); await new Promise(r => probe.listen(0, '127.0.0.1', r));
+    const port = probe.address().port; await new Promise(r => probe.close(r));
+    const cacheFile = path.join(dir, 'cache', 'source-cache.json');
+    const go = (n, now) => run([src('A', '/a')], { '/a': [200, list(n)] }, { dir, port, now });
+    await go(100, NOW);
+    const out = [];
+    for (const [i, h] of hours.entries()) {
+      const green = fs.readFileSync(cacheFile);
+      const r = await go(deliver(i), NOW + h * 3600 * 1000);
+      out.push(r.failed.length ? 'refused' : 'ok');
+      if (r.failed.length) fs.writeFileSync(cacheFile, green);
+    }
+    return { out, db: JSON.parse(fs.readFileSync(path.join(dir, 'domains.json'), 'utf8')) };
+  } finally { rm(dir); }
+}
+
+test('a source that stays short is accepted after three runs and 48 hours, not refused for ever', async () => {
+  const daily = await shrinkRuns([24, 48, 72, 96], () => 40);
+  assert.deepEqual(daily.out, ['refused', 'refused', 'ok', 'ok']);
+  assert.equal(daily.db.short_sources, undefined, 'the counter is gone once the new size is the baseline');
+  const often = await shrinkRuns([6, 12, 18, 24], () => 40);
+  assert.deepEqual(often.out, ['refused', 'refused', 'refused', 'refused'], 'three runs within 12 hours are not enough');
+});
+
+test('a short answer in between does not add up: full answers and new collapses start the count again', async () => {
+  assert.deepEqual((await shrinkRuns([24, 48, 72, 96], i => (i === 1 ? 100 : 40))).out, ['refused', 'ok', 'refused', 'refused']);
+  assert.deepEqual((await shrinkRuns([24, 48, 72, 96], i => [40, 40, 3, 3][i])).out, ['refused', 'refused', 'refused', 'refused']);
 });
 
 test('a name that is a public suffix or a hosting platform is never added, a single site below it is', async () => {
@@ -561,4 +600,48 @@ test('dns cleanup: a category may allow more dead domains (phishing dies fast); 
 
 test('the default resolvers do not filter malware', () => {
   for (const r of policy.dns_cleanup.resolvers) assert.ok(['1.1.1.1', '8.8.8.8', '8.8.4.4', '1.0.0.1'].includes(r), `${r} may answer NXDOMAIN for malware`);
+});
+
+// --- no churn: dead names are not added, and removed ones do not come back ----
+// Until 23 Dec 2026 the cleanup removed dead phishing domains, the source still
+// listed them, and the fixed pick order took the same ones again: 492 of 550.
+
+const NX = ['ENOTFOUND', 'ENOTFOUND'];
+const day = 24 * HOUR;
+const pool = Array.from({ length: 40 }, (_, i) => `pool${i}-churn.net`);
+const byHash = [...pool].sort((a, b) => { const h = x => require('node:crypto').createHash('sha256').update(x).digest('hex'); return h(a) < h(b) ? -1 : 1; });
+const poolRun = opts => run([src('A', '/a', { maxNew: 5 }), src('B', '/b', { maxNew: 5 })],
+  { '/a': [200, pool.join('\n')], '/b': [200, pool.join('\n')] }, opts);
+
+test('a candidate that does not exist is passed over, and the living ones get its slot', async () => {
+  const gone = byHash.slice(0, 4);
+  const r = await poolRun({ dns: Object.fromEntries(gone.map(d => [d, NX])) });
+  assert.deepEqual(r.additions.tracking, byHash.slice(4, 9).sort());
+  for (const d of gone) assert.ok(r.db.dead_domains.some(x => x.domain === d && x.since === TODAY), `${d} is not remembered`);
+});
+
+test('a candidate is dead only when both resolvers say NXDOMAIN', async () => {
+  const [a, b, c] = byHash;
+  const r = await poolRun({ dns: { [a]: ['ESERVFAIL', 'ESERVFAIL'], [b]: ['ENOTFOUND', 'ETIMEOUT'], [c]: ['ENOTFOUND', 'OK'] } });
+  assert.deepEqual(r.additions.tracking, byHash.slice(0, 5).sort());
+  assert.equal(r.db.dead_domains, undefined);
+});
+
+test('a domain the DNS cleanup removed does not come back while its source still lists it', async () => {
+  const dir = tmp('fetch-churn-');
+  try {
+    const first = (await poolRun({ dir })).additions.tracking;
+    const dns = { [first[0]]: NX };
+    const argv = ['node', 'fetch-domains.js', '--cleanup'];
+    let r;
+    for (let i = 1; i <= 3; i++) r = await poolRun({ dir, dns, argv, now: NOW + i * day });
+    assert.deepEqual(r.cleanup.removed, [first[0]]);
+    r = await poolRun({ dir, dns, now: NOW + 4 * day });
+    assert.equal(rec(r.db, first[0]), undefined, 'the removed domain was added again');
+    // it lives again later: after retry_dead_after_days it gets a new chance
+    const left = policy.dns_cleanup.retry_dead_after_days;
+    for (let i = 0; i < 8; i++) r = await poolRun({ dir, now: NOW + (3 + left + i) * day });
+    assert.ok(rec(r.db, first[0]), 'a domain that exists again is never tried again');
+    assert.equal((r.db.dead_domains || []).length, 0);
+  } finally { rm(dir); }
 });

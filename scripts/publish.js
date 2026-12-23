@@ -16,10 +16,16 @@ const { spawnSync } = require('child_process');
 
 const root = path.join(__dirname, '..');
 const pass = process.argv.slice(2);
-const staging = fs.mkdtempSync(path.join(os.tmpdir(), 'dnsbl-staging-'));
-try {
-  const gen = spawnSync(process.execPath, [path.join(root, 'generate-lists.js'), '--out', staging, '--base', path.join(root, 'lists')], { stdio: 'inherit' });
-  if (gen.status !== 0) { console.error('generation failed: nothing published'); process.exit(1); }
-  const run = spawnSync(process.execPath, [path.join(__dirname, 'promote.js'), '--from', staging, '--web', path.join(root, 'index.html'), ...pass], { stdio: 'inherit' });
-  process.exit(run.status ?? 2);
-} finally { fs.rmSync(staging, { recursive: true, force: true }); }
+
+// returns the exit code: process.exit() in here would skip the cleanup of the
+// staging directory (about 3 MB left in /tmp by every run)
+function main() {
+  const staging = fs.mkdtempSync(path.join(os.tmpdir(), 'dnsbl-staging-'));
+  try {
+    const gen = spawnSync(process.execPath, [path.join(root, 'generate-lists.js'), '--out', staging, '--base', path.join(root, 'lists')], { stdio: 'inherit' });
+    if (gen.status !== 0) { console.error('generation failed: nothing published'); return 1; }
+    const run = spawnSync(process.execPath, [path.join(__dirname, 'promote.js'), '--from', staging, '--web', path.join(root, 'index.html'), ...pass], { stdio: 'inherit' });
+    return run.status ?? 2;
+  } finally { fs.rmSync(staging, { recursive: true, force: true }); }
+}
+process.exit(main());

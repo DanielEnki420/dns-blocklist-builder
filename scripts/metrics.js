@@ -44,7 +44,7 @@ function render({ listsDir, stateDir }) {
   }
   if (stateDir) {
     const lkg = path.join(stateDir, 'lkg');
-    const snaps = fs.existsSync(lkg) ? fs.readdirSync(lkg).filter(d => fs.statSync(path.join(lkg, d)).isDirectory()) : null;
+    const snaps = fs.existsSync(lkg) ? fs.readdirSync(lkg).filter(d => !d.endsWith('.tmp') && fs.statSync(path.join(lkg, d)).isDirectory()) : null;
     if (snaps) metric('dnsbl_lkg_snapshots', 'Last-known-good snapshots kept', 'gauge', [[{}, snaps.length]]);
     const g = readJson(path.join(stateDir, 'last-gate.json'));
     if (g) {

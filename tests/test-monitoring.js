@@ -197,6 +197,17 @@ test('the CLI checks with a reference resolver by default and takes --profile', 
   assert.match(sh, /--reference "\$DNS_TEST_REFERENCE"/);
 });
 
+test('--reference takes IPv4 and IPv6, each with and without a port', () => {
+  const ref = s => dns.options(['--reference', s]).reference;
+  assert.deepStrictEqual(ref('9.9.9.9'), { server: '9.9.9.9', port: 53 });
+  assert.deepStrictEqual(ref('127.0.0.1:5335'), { server: '127.0.0.1', port: 5335 });
+  assert.deepStrictEqual(ref('2606:4700:4700::1111'), { server: '2606:4700:4700::1111', port: 53 });
+  assert.deepStrictEqual(ref('::1'), { server: '::1', port: 53 });
+  assert.deepStrictEqual(ref('[::1]'), { server: '::1', port: 53 });
+  assert.deepStrictEqual(ref('[2606:4700:4700::1111]:5353'), { server: '2606:4700:4700::1111', port: 5353 });
+  assert.strictEqual(ref('none'), null);
+});
+
 test('the query and the answer parser agree (compression pointer, :: )', () => {
   const q = dns.buildQuery(4660, 'a.example.com', 'AAAA');
   assert.strictEqual(q.readUInt16BE(0), 4660);

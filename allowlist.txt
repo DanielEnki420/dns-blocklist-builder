@@ -11,5 +11,5 @@
 #   shop.example.org   # legitimate shop, listed by mistake - issue #12
 #
 # Hand-curated categories are not touched by this file: a domain from one of
-# them is removed in index.html by hand. Listing one here, or a name whose
+# them is removed in data/domains.json by hand. Listing one here, or a name whose
 # parent domain stays blocked, fails the run with a message saying so.

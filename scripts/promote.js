@@ -4,12 +4,15 @@
 //
 //   node scripts/promote.js --from STAGING [--to lists] [--lkg DIR] [--keep 5]
 //        [--db data/domains.json | --no-db] [--allow-delta "reason"] [--web index.html]
+//        [--releases N]
 //
 // 1. quality gate on STAGING, compared with the lists that are live now
 // 2. if it fails: exit 1, the live lists are not touched
 // 3. else the live directory is replaced in one rename, the web tool's embedded
 //    data is brought in step (--web), and with --lkg a last-known-good snapshot
 //    is taken (and pruned to --keep).
+// --releases N: STAGING is N published releases ahead of the live lists (a Pi that
+// missed some); the limits of the delta check are per release and add up.
 // Used by scripts/publish.js (repository) and by the Pi's update-data.sh.
 
 const fs   = require('fs');
@@ -35,7 +38,7 @@ function main() {
   try { previousManifest = JSON.parse(fs.readFileSync(path.join(to, 'manifest.json'), 'utf8')); } catch { /* first publication */ }
   if (previousManifest) previousSets = readPreviousSets(to);
 
-  const result = runGate({ listsDir: from, db, previousManifest, previousSets, policy, allowDelta: arg('--allow-delta'), zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
+  const result = runGate({ listsDir: from, db, previousManifest, previousSets, policy, allowDelta: arg('--allow-delta'), releases: Number(arg('--releases', 1)), zoneCheck: flag('--no-zone') ? 'off' : 'auto' });
   const icon = { pass: '✓', fail: '✗', warn: '!', skip: '-' };
   for (const c of result.checks) console.log(`${icon[c.status]} ${c.id.padEnd(11)} ${c.message}`);
   if (arg('--run-report')) fs.mkdirSync(path.dirname(path.resolve(arg('--run-report'))), { recursive: true }), fs.writeFileSync(arg('--run-report'), JSON.stringify({ ...result, checked_at: new Date().toISOString() }, null, 1) + '\n');

@@ -30,6 +30,7 @@ test('the bot can only request the one update service, with fixed arguments', ()
   assert.match(p, /^Unit=dns-blocklist-update\.service$/m);
   assert.match(s, /^ExecStartPre=\/bin\/rm -f \/run\/dns-blocklist\/trigger\/update$/m);
   assert.match(s, /^ExecStart=@INSTALL_DIR@\/scripts\/update-data\.sh$/m, 'no argument from the bot');
+  assert.match(s, /^Environment=NOTIFY_UNCHANGED=1$/m, 'the bot promises a message, also when nothing changed');
   assert.match(unit('dns-blocklist.tmpfiles.conf'), /\/run\/dns-blocklist\/trigger\s+0770 dnsbl-bot dnsbl-bot/);
 });
 

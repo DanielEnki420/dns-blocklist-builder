@@ -16,6 +16,8 @@ Type=oneshot
 # the request is used up before the update runs, so the path unit does not fire again
 ExecStartPre=/bin/rm -f /run/dns-blocklist/trigger/update
 ExecStart=@INSTALL_DIR@/scripts/update-data.sh
+# the bot promised an answer, so there is one even when nothing changed
+Environment=NOTIFY_UNCHANGED=1
 StandardOutput=append:/var/log/dns-blocklist-update.log
 StandardError=append:/var/log/dns-blocklist-update.log
 TimeoutStartSec=30min
