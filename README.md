@@ -251,8 +251,9 @@ the intent ("investment fraud & crypto scam"); the source is a general phishing 
 Every domain is a record in [`data/domains.json`](data/domains.json): category, whether
 it was added by hand or by the update, its sources (name, URL, when seen), reason,
 first and last seen, last reviewed, and confidence. Domains that existed before
-30 November 2026 carry no sources or reason (none were recorded then) and the
-confidence `unreviewed`; nothing was filled in after the fact. `index.html` gets its
+30 November 2026 started without sources and reason (none were recorded then) and with
+the confidence `unreviewed`; they keep it until they have been checked against sources
+(first pass: [docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md)). `index.html` gets its
 data from this file ([`scripts/build-web.js`](scripts/build-web.js)).
 
 [`scripts/publish.js`](scripts/publish.js) builds all files and runs the quality gate
