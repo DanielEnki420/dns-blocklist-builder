@@ -3,34 +3,27 @@
 # Category: chinese_state
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 32
+# Domains: 25
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||81.cn^
 ||cctv.com^
-||cctv.net^
 ||cgtn.com^
-||cgtn.eu^
 ||chinadaily.com.cn^
-||chinafocus.com^
 ||chinamil.com.cn^
 ||chinanews.com.cn^
 ||cri.cn^
 ||ecns.cn^
 ||globaltimes.cn^
-||guancha.cn^
 ||hkcd.com^
 ||huanqiu.com^
 ||legaldaily.com.cn^
 ||mod.gov.cn^
 ||news.cn^
-||pandaily.com^
 ||people.cn^
 ||people.com.cn^
-||pladaily.com.cn^
 ||qstheory.cn^
-||radii.co^
 ||shine.cn^
 ||sixthtone.com^
 ||stdaily.com^

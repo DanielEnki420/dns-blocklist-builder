@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2525
+# Domains: 2513
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -719,7 +719,6 @@
 0.0.0.0 cat.xiaoshabi.nl
 0.0.0.0 catbaparadisehotel.com.vn
 0.0.0.0 cctv.com
-0.0.0.0 cctv.net
 0.0.0.0 cdaonline.com.ar
 0.0.0.0 cdn.branch.io
 0.0.0.0 cdn.file6.goodid.com
@@ -737,7 +736,6 @@
 0.0.0.0 cfs7.blog.daum.net
 0.0.0.0 cfs9.blog.daum.net
 0.0.0.0 cgtn.com
-0.0.0.0 cgtn.eu
 0.0.0.0 chalkdream.com
 0.0.0.0 chant66.com
 0.0.0.0 chant98.com
@@ -751,7 +749,6 @@
 0.0.0.0 chi.or.kr
 0.0.0.0 childrenshealthdefense.org
 0.0.0.0 chinadaily.com.cn
-0.0.0.0 chinafocus.com
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
 0.0.0.0 chiptune.com
@@ -776,10 +773,8 @@
 0.0.0.0 climate.news
 0.0.0.0 climateaudit.org
 0.0.0.0 climatechangedispatch.com
-0.0.0.0 climateconversation.wordpress.com
 0.0.0.0 climatedepot.com
 0.0.0.0 climaterealism.com
-0.0.0.0 climatesciencenews.com
 0.0.0.0 clkrev.com
 0.0.0.0 cloud-client.org
 0.0.0.0 cloud-quick.link
@@ -788,7 +783,6 @@
 0.0.0.0 clubdetiroelpicarcho.com
 0.0.0.0 cn.unionlever.com
 0.0.0.0 co2coalition.org
-0.0.0.0 co2is.life
 0.0.0.0 co2science.org
 0.0.0.0 coalmerchants.com
 0.0.0.0 coassistingvaxxnadates.info
@@ -1177,7 +1171,6 @@
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 gsports.info
 0.0.0.0 guaitcimer.online
-0.0.0.0 guancha.cn
 0.0.0.0 gufouaccor.cyou
 0.0.0.0 gxd.bgplay.cn
 0.0.0.0 gyromsmode.casa
@@ -1614,7 +1607,6 @@
 0.0.0.0 ntvk1.ru
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 nvic.org
-0.0.0.0 nzcpr.com
 0.0.0.0 oann.com
 0.0.0.0 oascentral.chicagobusiness.com
 0.0.0.0 obsidianmesa.com
@@ -1694,7 +1686,6 @@
 0.0.0.0 pagead.l.google.com
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 palharesinformatica.com.br
-0.0.0.0 pandaily.com
 0.0.0.0 panlivo.shop
 0.0.0.0 parchedsofa.com
 0.0.0.0 paretandassociates.screenconnect.com
@@ -1743,7 +1734,6 @@
 0.0.0.0 pl-ofert372973share.lol
 0.0.0.0 pl-ogloszenia-firmowe-83445.click
 0.0.0.0 pl-payu-paczka.eu.cc
-0.0.0.0 pladaily.com.cn
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
 0.0.0.0 playffarena.vercel.app
@@ -1843,7 +1833,6 @@
 0.0.0.0 qwer.santa-clara-1.storage.gcore.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 r2.visualwebsiteoptimizer.com
-0.0.0.0 radii.co
 0.0.0.0 radium-client.net
 0.0.0.0 radixjournal.com
 0.0.0.0 ralimo.shop
@@ -1866,7 +1855,6 @@
 0.0.0.0 rbxshade.com
 0.0.0.0 rbxtools.to
 0.0.0.0 rcf.co.mz
-0.0.0.0 rclutz.com
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 rdm.91yunma.cn
 0.0.0.0 realamericasvoice.com

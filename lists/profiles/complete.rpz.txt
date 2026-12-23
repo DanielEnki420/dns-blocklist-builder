@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 2525
+; Domains: 2513
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798034787 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798035541 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1433,8 +1433,6 @@ catbaparadisehotel.com.vn CNAME .
 *.catbaparadisehotel.com.vn CNAME .
 cctv.com CNAME .
 *.cctv.com CNAME .
-cctv.net CNAME .
-*.cctv.net CNAME .
 cdaonline.com.ar CNAME .
 *.cdaonline.com.ar CNAME .
 cdn.branch.io CNAME .
@@ -1469,8 +1467,6 @@ cfs9.blog.daum.net CNAME .
 *.cfs9.blog.daum.net CNAME .
 cgtn.com CNAME .
 *.cgtn.com CNAME .
-cgtn.eu CNAME .
-*.cgtn.eu CNAME .
 chalkdream.com CNAME .
 *.chalkdream.com CNAME .
 chant66.com CNAME .
@@ -1497,8 +1493,6 @@ childrenshealthdefense.org CNAME .
 *.childrenshealthdefense.org CNAME .
 chinadaily.com.cn CNAME .
 *.chinadaily.com.cn CNAME .
-chinafocus.com CNAME .
-*.chinafocus.com CNAME .
 chinamil.com.cn CNAME .
 *.chinamil.com.cn CNAME .
 chinanews.com.cn CNAME .
@@ -1547,14 +1541,10 @@ climateaudit.org CNAME .
 *.climateaudit.org CNAME .
 climatechangedispatch.com CNAME .
 *.climatechangedispatch.com CNAME .
-climateconversation.wordpress.com CNAME .
-*.climateconversation.wordpress.com CNAME .
 climatedepot.com CNAME .
 *.climatedepot.com CNAME .
 climaterealism.com CNAME .
 *.climaterealism.com CNAME .
-climatesciencenews.com CNAME .
-*.climatesciencenews.com CNAME .
 clkrev.com CNAME .
 *.clkrev.com CNAME .
 cloud-client.org CNAME .
@@ -1571,8 +1561,6 @@ cn.unionlever.com CNAME .
 *.cn.unionlever.com CNAME .
 co2coalition.org CNAME .
 *.co2coalition.org CNAME .
-co2is.life CNAME .
-*.co2is.life CNAME .
 co2science.org CNAME .
 *.co2science.org CNAME .
 coalmerchants.com CNAME .
@@ -2349,8 +2337,6 @@ gsports.info CNAME .
 *.gsports.info CNAME .
 guaitcimer.online CNAME .
 *.guaitcimer.online CNAME .
-guancha.cn CNAME .
-*.guancha.cn CNAME .
 gufouaccor.cyou CNAME .
 *.gufouaccor.cyou CNAME .
 gxd.bgplay.cn CNAME .
@@ -3223,8 +3209,6 @@ nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev CNAME .
 *.nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev CNAME .
 nvic.org CNAME .
 *.nvic.org CNAME .
-nzcpr.com CNAME .
-*.nzcpr.com CNAME .
 oann.com CNAME .
 *.oann.com CNAME .
 oascentral.chicagobusiness.com CNAME .
@@ -3383,8 +3367,6 @@ pakaz-id32849.eu.cc CNAME .
 *.pakaz-id32849.eu.cc CNAME .
 palharesinformatica.com.br CNAME .
 *.palharesinformatica.com.br CNAME .
-pandaily.com CNAME .
-*.pandaily.com CNAME .
 panlivo.shop CNAME .
 *.panlivo.shop CNAME .
 parchedsofa.com CNAME .
@@ -3481,8 +3463,6 @@ pl-ogloszenia-firmowe-83445.click CNAME .
 *.pl-ogloszenia-firmowe-83445.click CNAME .
 pl-payu-paczka.eu.cc CNAME .
 *.pl-payu-paczka.eu.cc CNAME .
-pladaily.com.cn CNAME .
-*.pladaily.com.cn CNAME .
 plain-wnam-prod-public.komododecks.com CNAME .
 *.plain-wnam-prod-public.komododecks.com CNAME .
 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev CNAME .
@@ -3681,8 +3661,6 @@ qwyg9j.gans-law.com CNAME .
 *.qwyg9j.gans-law.com CNAME .
 r2.visualwebsiteoptimizer.com CNAME .
 *.r2.visualwebsiteoptimizer.com CNAME .
-radii.co CNAME .
-*.radii.co CNAME .
 radium-client.net CNAME .
 *.radium-client.net CNAME .
 radixjournal.com CNAME .
@@ -3727,8 +3705,6 @@ rbxtools.to CNAME .
 *.rbxtools.to CNAME .
 rcf.co.mz CNAME .
 *.rcf.co.mz CNAME .
-rclutz.com CNAME .
-*.rclutz.com CNAME .
 rconinatpon.lovable.app CNAME .
 *.rconinatpon.lovable.app CNAME .
 rdm.91yunma.cn CNAME .

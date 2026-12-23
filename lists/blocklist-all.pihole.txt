@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2525
+# Domains: 2513
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -719,7 +719,6 @@
 ||cat.xiaoshabi.nl^
 ||catbaparadisehotel.com.vn^
 ||cctv.com^
-||cctv.net^
 ||cdaonline.com.ar^
 ||cdn.branch.io^
 ||cdn.file6.goodid.com^
@@ -737,7 +736,6 @@
 ||cfs7.blog.daum.net^
 ||cfs9.blog.daum.net^
 ||cgtn.com^
-||cgtn.eu^
 ||chalkdream.com^
 ||chant66.com^
 ||chant98.com^
@@ -751,7 +749,6 @@
 ||chi.or.kr^
 ||childrenshealthdefense.org^
 ||chinadaily.com.cn^
-||chinafocus.com^
 ||chinamil.com.cn^
 ||chinanews.com.cn^
 ||chiptune.com^
@@ -776,10 +773,8 @@
 ||climate.news^
 ||climateaudit.org^
 ||climatechangedispatch.com^
-||climateconversation.wordpress.com^
 ||climatedepot.com^
 ||climaterealism.com^
-||climatesciencenews.com^
 ||clkrev.com^
 ||cloud-client.org^
 ||cloud-quick.link^
@@ -788,7 +783,6 @@
 ||clubdetiroelpicarcho.com^
 ||cn.unionlever.com^
 ||co2coalition.org^
-||co2is.life^
 ||co2science.org^
 ||coalmerchants.com^
 ||coassistingvaxxnadates.info^
@@ -1177,7 +1171,6 @@
 ||growthpoint.co.tz^
 ||gsports.info^
 ||guaitcimer.online^
-||guancha.cn^
 ||gufouaccor.cyou^
 ||gxd.bgplay.cn^
 ||gyromsmode.casa^
@@ -1614,7 +1607,6 @@
 ||ntvk1.ru^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
 ||nvic.org^
-||nzcpr.com^
 ||oann.com^
 ||oascentral.chicagobusiness.com^
 ||obsidianmesa.com^
@@ -1694,7 +1686,6 @@
 ||pagead.l.google.com^
 ||pakaz-id32849.eu.cc^
 ||palharesinformatica.com.br^
-||pandaily.com^
 ||panlivo.shop^
 ||parchedsofa.com^
 ||paretandassociates.screenconnect.com^
@@ -1743,7 +1734,6 @@
 ||pl-ofert372973share.lol^
 ||pl-ogloszenia-firmowe-83445.click^
 ||pl-payu-paczka.eu.cc^
-||pladaily.com.cn^
 ||plain-wnam-prod-public.komododecks.com^
 ||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
 ||playffarena.vercel.app^
@@ -1843,7 +1833,6 @@
 ||qwer.santa-clara-1.storage.gcore.dev^
 ||qwyg9j.gans-law.com^
 ||r2.visualwebsiteoptimizer.com^
-||radii.co^
 ||radium-client.net^
 ||radixjournal.com^
 ||ralimo.shop^
@@ -1866,7 +1855,6 @@
 ||rbxshade.com^
 ||rbxtools.to^
 ||rcf.co.mz^
-||rclutz.com^
 ||rconinatpon.lovable.app^
 ||rdm.91yunma.cn^
 ||realamericasvoice.com^

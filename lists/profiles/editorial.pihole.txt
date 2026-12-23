@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 202
+# Domains: 190
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -27,24 +27,18 @@
 ||breitbart.com^
 ||c3headlines.com^
 ||cctv.com^
-||cctv.net^
 ||cfact.org^
 ||cgtn.com^
-||cgtn.eu^
 ||childrenshealthdefense.org^
 ||chinadaily.com.cn^
-||chinafocus.com^
 ||chinamil.com.cn^
 ||chinanews.com.cn^
 ||climate.news^
 ||climateaudit.org^
 ||climatechangedispatch.com^
-||climateconversation.wordpress.com^
 ||climatedepot.com^
 ||climaterealism.com^
-||climatesciencenews.com^
 ||co2coalition.org^
-||co2is.life^
 ||co2science.org^
 ||compact-online.de^
 ||coreysdigs.com^
@@ -79,7 +73,6 @@
 ||globalresearch.ca^
 ||globaltimes.cn^
 ||greenmedinfo.com^
-||guancha.cn^
 ||healthimpactnews.com^
 ||heartland.org^
 ||heimatkurier.at^
@@ -119,17 +112,14 @@
 ||ntd.com^
 ||ntdtv.com^
 ||nvic.org^
-||nzcpr.com^
 ||oann.com^
 ||occidentaldissent.com^
 ||operationdisclosureofficial.com^
-||pandaily.com^
 ||patriotpulse.net^
 ||people.cn^
 ||people.com.cn^
 ||philosophia-perennis.com^
 ||pi-news.net^
-||pladaily.com.cn^
 ||politikstube.com^
 ||prepareforchange.net^
 ||principia-scientific.com^
@@ -138,9 +128,7 @@
 ||qanon.pub^
 ||qmap.pub^
 ||qstheory.cn^
-||radii.co^
 ||radixjournal.com^
-||rclutz.com^
 ||realamericasvoice.com^
 ||realclimatescience.com^
 ||realnews24.com^

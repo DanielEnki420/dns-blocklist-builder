@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 202
+; Domains: 190
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798034787 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798035541 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -49,20 +49,14 @@ c3headlines.com CNAME .
 *.c3headlines.com CNAME .
 cctv.com CNAME .
 *.cctv.com CNAME .
-cctv.net CNAME .
-*.cctv.net CNAME .
 cfact.org CNAME .
 *.cfact.org CNAME .
 cgtn.com CNAME .
 *.cgtn.com CNAME .
-cgtn.eu CNAME .
-*.cgtn.eu CNAME .
 childrenshealthdefense.org CNAME .
 *.childrenshealthdefense.org CNAME .
 chinadaily.com.cn CNAME .
 *.chinadaily.com.cn CNAME .
-chinafocus.com CNAME .
-*.chinafocus.com CNAME .
 chinamil.com.cn CNAME .
 *.chinamil.com.cn CNAME .
 chinanews.com.cn CNAME .
@@ -73,18 +67,12 @@ climateaudit.org CNAME .
 *.climateaudit.org CNAME .
 climatechangedispatch.com CNAME .
 *.climatechangedispatch.com CNAME .
-climateconversation.wordpress.com CNAME .
-*.climateconversation.wordpress.com CNAME .
 climatedepot.com CNAME .
 *.climatedepot.com CNAME .
 climaterealism.com CNAME .
 *.climaterealism.com CNAME .
-climatesciencenews.com CNAME .
-*.climatesciencenews.com CNAME .
 co2coalition.org CNAME .
 *.co2coalition.org CNAME .
-co2is.life CNAME .
-*.co2is.life CNAME .
 co2science.org CNAME .
 *.co2science.org CNAME .
 compact-online.de CNAME .
@@ -153,8 +141,6 @@ globaltimes.cn CNAME .
 *.globaltimes.cn CNAME .
 greenmedinfo.com CNAME .
 *.greenmedinfo.com CNAME .
-guancha.cn CNAME .
-*.guancha.cn CNAME .
 healthimpactnews.com CNAME .
 *.healthimpactnews.com CNAME .
 heartland.org CNAME .
@@ -233,16 +219,12 @@ ntdtv.com CNAME .
 *.ntdtv.com CNAME .
 nvic.org CNAME .
 *.nvic.org CNAME .
-nzcpr.com CNAME .
-*.nzcpr.com CNAME .
 oann.com CNAME .
 *.oann.com CNAME .
 occidentaldissent.com CNAME .
 *.occidentaldissent.com CNAME .
 operationdisclosureofficial.com CNAME .
 *.operationdisclosureofficial.com CNAME .
-pandaily.com CNAME .
-*.pandaily.com CNAME .
 patriotpulse.net CNAME .
 *.patriotpulse.net CNAME .
 people.cn CNAME .
@@ -253,8 +235,6 @@ philosophia-perennis.com CNAME .
 *.philosophia-perennis.com CNAME .
 pi-news.net CNAME .
 *.pi-news.net CNAME .
-pladaily.com.cn CNAME .
-*.pladaily.com.cn CNAME .
 politikstube.com CNAME .
 *.politikstube.com CNAME .
 prepareforchange.net CNAME .
@@ -271,12 +251,8 @@ qmap.pub CNAME .
 *.qmap.pub CNAME .
 qstheory.cn CNAME .
 *.qstheory.cn CNAME .
-radii.co CNAME .
-*.radii.co CNAME .
 radixjournal.com CNAME .
 *.radixjournal.com CNAME .
-rclutz.com CNAME .
-*.rclutz.com CNAME .
 realamericasvoice.com CNAME .
 *.realamericasvoice.com CNAME .
 realclimatescience.com CNAME .

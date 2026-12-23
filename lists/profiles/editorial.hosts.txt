@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 202
+# Domains: 190
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -27,24 +27,18 @@
 0.0.0.0 breitbart.com
 0.0.0.0 c3headlines.com
 0.0.0.0 cctv.com
-0.0.0.0 cctv.net
 0.0.0.0 cfact.org
 0.0.0.0 cgtn.com
-0.0.0.0 cgtn.eu
 0.0.0.0 childrenshealthdefense.org
 0.0.0.0 chinadaily.com.cn
-0.0.0.0 chinafocus.com
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
 0.0.0.0 climate.news
 0.0.0.0 climateaudit.org
 0.0.0.0 climatechangedispatch.com
-0.0.0.0 climateconversation.wordpress.com
 0.0.0.0 climatedepot.com
 0.0.0.0 climaterealism.com
-0.0.0.0 climatesciencenews.com
 0.0.0.0 co2coalition.org
-0.0.0.0 co2is.life
 0.0.0.0 co2science.org
 0.0.0.0 compact-online.de
 0.0.0.0 coreysdigs.com
@@ -79,7 +73,6 @@
 0.0.0.0 globalresearch.ca
 0.0.0.0 globaltimes.cn
 0.0.0.0 greenmedinfo.com
-0.0.0.0 guancha.cn
 0.0.0.0 healthimpactnews.com
 0.0.0.0 heartland.org
 0.0.0.0 heimatkurier.at
@@ -119,17 +112,14 @@
 0.0.0.0 ntd.com
 0.0.0.0 ntdtv.com
 0.0.0.0 nvic.org
-0.0.0.0 nzcpr.com
 0.0.0.0 oann.com
 0.0.0.0 occidentaldissent.com
 0.0.0.0 operationdisclosureofficial.com
-0.0.0.0 pandaily.com
 0.0.0.0 patriotpulse.net
 0.0.0.0 people.cn
 0.0.0.0 people.com.cn
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 pi-news.net
-0.0.0.0 pladaily.com.cn
 0.0.0.0 politikstube.com
 0.0.0.0 prepareforchange.net
 0.0.0.0 principia-scientific.com
@@ -138,9 +128,7 @@
 0.0.0.0 qanon.pub
 0.0.0.0 qmap.pub
 0.0.0.0 qstheory.cn
-0.0.0.0 radii.co
 0.0.0.0 radixjournal.com
-0.0.0.0 rclutz.com
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
 0.0.0.0 realnews24.com
