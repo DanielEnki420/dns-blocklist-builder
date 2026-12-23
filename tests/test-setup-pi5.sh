@@ -223,12 +223,14 @@ echo "data update, many domains taken out on purpose"
 # every later update with it. What stands in docs/removed-domains.json is no collapse.
 # The category and the two amounts come from the data (the largest hand-curated category,
 # half of it, then half of the rest), so that the next review does not break the test.
+# Counted upstream after fresh: it takes one hand domain out, maybe one of this category.
+fresh
 read -r big first second < <(node -e '
   const db = require(process.argv[1] + "/lib/db.js"); const n = {};
   for (const x of db.load(db.DB_PATH).domains) if (x.origin === "hand") n[x.category] = (n[x.category] || 0) + 1;
   const auto = ["phishing", "malware", "tracking"];
   const [c, k] = Object.entries(n).filter(([c]) => !auto.includes(c)).sort((a, b) => b[1] - a[1])[0];
-  const a = Math.floor(k / 2); console.log(c, a, Math.floor((k - a) / 2));' "$root")
+  const a = Math.floor(k / 2); console.log(c, a, Math.floor((k - a) / 2));' "$tmp/up")
 take_out() { # ARCHIVE(0|1) COUNT - one release with COUNT fewer domains in $big
   node -e '
     const [, up, archive, count, big] = process.argv; const fs = require("fs"); const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
@@ -239,7 +241,6 @@ take_out() { # ARCHIVE(0|1) COUNT - one release with COUNT fewer domains in $big
     fs.writeFileSync(f, JSON.stringify(a));' "$tmp/up" "$1" "$2" "$big"
   (cd "$tmp/up" && node scripts/publish.js --no-zone >/dev/null && "${G[@]}" commit -qam "review") || fail_ "take_out $2 (test setup)"
 }
-fresh
 update pihole >/dev/null
 take_out 1 "$first"
 take_out 1 "$second"

@@ -3,26 +3,18 @@
 ; Category: farright_intl
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 8
+; Domains: 4
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798035698 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798039003 86400 900 2592000 7200
 @ IN NS localhost.
-amren.com CNAME .
-*.amren.com CNAME .
 counter-currents.com CNAME .
 *.counter-currents.com CNAME .
 dailystormer.name CNAME .
 *.dailystormer.name CNAME .
-dailystormer.su CNAME .
-*.dailystormer.su CNAME .
 nationalvanguard.org CNAME .
 *.nationalvanguard.org CNAME .
-radixjournal.com CNAME .
-*.radixjournal.com CNAME .
 stormfront.org CNAME .
 *.stormfront.org CNAME .
-vdare.com CNAME .
-*.vdare.com CNAME .

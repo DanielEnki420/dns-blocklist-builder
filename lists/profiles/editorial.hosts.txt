@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 176
+# Domains: 167
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -15,7 +15,6 @@
 0.0.0.0 aerzte-fuer-aufklaerung.de
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 americanthinker.com
-0.0.0.0 amren.com
 0.0.0.0 ansage.org
 0.0.0.0 apolut.net
 0.0.0.0 auf1.info
@@ -45,10 +44,8 @@
 0.0.0.0 cri.cn
 0.0.0.0 dailyexpose.uk
 0.0.0.0 dailystormer.name
-0.0.0.0 dailystormer.su
 0.0.0.0 dailywire.com
 0.0.0.0 de.rt.com
-0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 der-dritte-weg.info
 0.0.0.0 discernreport.com
 0.0.0.0 drrobertyoung.com
@@ -61,7 +58,6 @@
 0.0.0.0 expose-news.com
 0.0.0.0 exxpress.at
 0.0.0.0 fondsk.ru
-0.0.0.0 fourwinds10.com
 0.0.0.0 freie-sachsen.info
 0.0.0.0 gaia.com
 0.0.0.0 globalresearch.ca
@@ -79,7 +75,6 @@
 0.0.0.0 inotv.rt.com
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 journalistenwatch.com
-0.0.0.0 jungefreiheit.de
 0.0.0.0 katehon.com
 0.0.0.0 kenfm.de
 0.0.0.0 kla.tv
@@ -118,14 +113,12 @@
 0.0.0.0 qanon.pub
 0.0.0.0 qmap.pub
 0.0.0.0 qstheory.cn
-0.0.0.0 radixjournal.com
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
 0.0.0.0 reitschuster.de
 0.0.0.0 ren.tv
 0.0.0.0 rense.com
 0.0.0.0 report24.news
-0.0.0.0 resistthemainstream.com
 0.0.0.0 rg.ru
 0.0.0.0 ria.ru
 0.0.0.0 rt.com
@@ -166,10 +159,8 @@
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
-0.0.0.0 uncensored.co.nz
 0.0.0.0 uncutnews.ch
 0.0.0.0 unzensuriert.de
-0.0.0.0 vdare.com
 0.0.0.0 vesti.ru
 0.0.0.0 visiontimes.com
 0.0.0.0 wattsupwiththat.com

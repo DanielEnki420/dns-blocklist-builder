@@ -3,7 +3,7 @@
 # Category: conspiracy
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 69
+# Domains: 66
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -20,7 +20,6 @@
 ||dailywire.com^
 ||discernreport.com^
 ||exxpress.at^
-||fourwinds10.com^
 ||gaia.com^
 ||globalresearch.ca^
 ||henrymakow.com^
@@ -50,7 +49,6 @@
 ||realamericasvoice.com^
 ||reitschuster.de^
 ||rense.com^
-||resistthemainstream.com^
 ||rubikon.news^
 ||rumormillnews.com^
 ||slaynews.com^
@@ -67,7 +65,6 @@
 ||topwar.ru^
 ||townhall.com^
 ||ufosightingsdaily.com^
-||uncensored.co.nz^
 ||uncutnews.ch^
 ||westernjournal.com^
 ||whatdoesitmean.com^

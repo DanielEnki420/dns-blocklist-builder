@@ -3,12 +3,12 @@
 ; Category: compact
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 13
+; Domains: 11
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798039003 86400 900 2592000 7200
 @ IN NS localhost.
 auf1.info CNAME .
 *.auf1.info CNAME .
@@ -16,8 +16,6 @@ auf1.tv CNAME .
 *.auf1.tv CNAME .
 compact-online.de CNAME .
 *.compact-online.de CNAME .
-demokratischerwiderstand.de CNAME .
-*.demokratischerwiderstand.de CNAME .
 der-dritte-weg.info CNAME .
 *.der-dritte-weg.info CNAME .
 freie-sachsen.info CNAME .
@@ -26,8 +24,6 @@ heimatkurier.at CNAME .
 *.heimatkurier.at CNAME .
 identitaere-bewegung.at CNAME .
 *.identitaere-bewegung.at CNAME .
-jungefreiheit.de CNAME .
-*.jungefreiheit.de CNAME .
 pi-news.net CNAME .
 *.pi-news.net CNAME .
 report24.news CNAME .

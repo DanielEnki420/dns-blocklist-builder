@@ -3,15 +3,11 @@
 # Category: farright_intl
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 8
+# Domains: 4
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
-0.0.0.0 amren.com
 0.0.0.0 counter-currents.com
 0.0.0.0 dailystormer.name
-0.0.0.0 dailystormer.su
 0.0.0.0 nationalvanguard.org
-0.0.0.0 radixjournal.com
 0.0.0.0 stormfront.org
-0.0.0.0 vdare.com

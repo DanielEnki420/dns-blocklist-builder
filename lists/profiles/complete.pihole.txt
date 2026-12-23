@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 2499
+# Domains: 2490
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -512,7 +512,6 @@
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
 ||americanthinker.com^
-||amren.com^
 ||analytics.algoepico.net^
 ||andromacheverra.shop^
 ||annadegismen.com^
@@ -854,7 +853,6 @@
 ||daggiricre.cyou^
 ||dailyexpose.uk^
 ||dailystormer.name^
-||dailystormer.su^
 ||dailywire.com^
 ||dallaswebserv.com^
 ||damiancollier.com^
@@ -874,7 +872,6 @@
 ||delp-heizungsbau.de^
 ||delta-canvas.com^
 ||deltaoutline8.com^
-||demokratischerwiderstand.de^
 ||dentasave.biz^
 ||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||der-dritte-weg.info^
@@ -1089,7 +1086,6 @@
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
 ||fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev^
-||fourwinds10.com^
 ||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
 ||frame-kite.com^
@@ -1309,7 +1305,6 @@
 ||juicyads.me^
 ||jumalputty.com^
 ||jumptap.com^
-||jungefreiheit.de^
 ||jysk.outlook-mediagalaxy.shop^
 ||k.iinfo.cz^
 ||k1cq8b.cfd^
@@ -1824,7 +1819,6 @@
 ||qwyg9j.gans-law.com^
 ||r2.visualwebsiteoptimizer.com^
 ||radium-client.net^
-||radixjournal.com^
 ||ralimo.shop^
 ||ramiadison.cyou^
 ||ramirex.ro^
@@ -1866,7 +1860,6 @@
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
 ||reshow35.com^
-||resistthemainstream.com^
 ||responsiveads.com^
 ||retw22.com^
 ||reutilizemais.co.mz^
@@ -2301,7 +2294,6 @@
 ||ukrainian-queens.com^
 ||ultracloses.space^
 ||umutlukoop.com^
-||uncensored.co.nz^
 ||uncutnews.ch^
 ||undertone.com^
 ||uni.site.je^
@@ -2337,7 +2329,6 @@
 ||valueclick.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
-||vdare.com^
 ||veille-referencement.com^
 ||vektorex.com^
 ||velalucratura.org^

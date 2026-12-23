@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2499
+# Domains: 2490
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -512,7 +512,6 @@
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 0.0.0.0 amcchina.com
 0.0.0.0 americanthinker.com
-0.0.0.0 amren.com
 0.0.0.0 analytics.algoepico.net
 0.0.0.0 andromacheverra.shop
 0.0.0.0 annadegismen.com
@@ -854,7 +853,6 @@
 0.0.0.0 daggiricre.cyou
 0.0.0.0 dailyexpose.uk
 0.0.0.0 dailystormer.name
-0.0.0.0 dailystormer.su
 0.0.0.0 dailywire.com
 0.0.0.0 dallaswebserv.com
 0.0.0.0 damiancollier.com
@@ -874,7 +872,6 @@
 0.0.0.0 delp-heizungsbau.de
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
-0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 dentasave.biz
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 der-dritte-weg.info
@@ -1089,7 +1086,6 @@
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortirendovanz.pro
 0.0.0.0 fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
-0.0.0.0 fourwinds10.com
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 frame-kite.com
@@ -1309,7 +1305,6 @@
 0.0.0.0 juicyads.me
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
-0.0.0.0 jungefreiheit.de
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd
@@ -1824,7 +1819,6 @@
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 r2.visualwebsiteoptimizer.com
 0.0.0.0 radium-client.net
-0.0.0.0 radixjournal.com
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
@@ -1866,7 +1860,6 @@
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 reshow35.com
-0.0.0.0 resistthemainstream.com
 0.0.0.0 responsiveads.com
 0.0.0.0 retw22.com
 0.0.0.0 reutilizemais.co.mz
@@ -2301,7 +2294,6 @@
 0.0.0.0 ukrainian-queens.com
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
-0.0.0.0 uncensored.co.nz
 0.0.0.0 uncutnews.ch
 0.0.0.0 undertone.com
 0.0.0.0 uni.site.je
@@ -2337,7 +2329,6 @@
 0.0.0.0 valueclick.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
-0.0.0.0 vdare.com
 0.0.0.0 veille-referencement.com
 0.0.0.0 vektorex.com
 0.0.0.0 velalucratura.org
