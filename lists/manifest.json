@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-22",
- "domains": 2621,
+ "generated": "2026-12-23",
+ "domains": 2643,
  "categories": {
   "rt": 49,
   "epoch": 38,
@@ -12,7 +12,7 @@
   "chinese_state": 32,
   "climate_denial": 26,
   "tracking": 650,
-  "phishing": 896,
+  "phishing": 918,
   "malware": 767
  },
  "profiles": {
@@ -21,7 +21,7 @@
     "malware",
     "phishing"
    ],
-   "domains": 1663
+   "domains": 1685
   },
   "privacy-security": {
    "categories": [
@@ -29,7 +29,7 @@
     "phishing",
     "tracking"
    ],
-   "domains": 2313
+   "domains": 2335
   },
   "editorial": {
    "categories": [
@@ -58,39 +58,39 @@
     "phishing",
     "malware"
    ],
-   "domains": 2621
+   "domains": 2643
   }
  },
  "files": {
   "blocklist-all.adguard.txt": {
-   "sha256": "8bfe31df42b533ceca0c69d0972f3c6c35abed7be72e6da602bec4d941898362",
-   "bytes": 58067,
-   "domains": 2621
+   "sha256": "25832eb251fae7728306280a4121aacc2d971abd1564266f75e3fee558b2bc9b",
+   "bytes": 58628,
+   "domains": 2643
   },
   "blocklist-all.dnsmasq.conf": {
-   "sha256": "d4898dd28eae93acb93ce2b695a1f80b3a89de68a928e463e688e1ea95d75de4",
-   "bytes": 94756,
-   "domains": 2621
+   "sha256": "0c646a5c8a2464e14812f476c3a5219b1f54b21ad5798dde30a244af48bf315d",
+   "bytes": 95625,
+   "domains": 2643
   },
   "blocklist-all.hosts.txt": {
-   "sha256": "c17a9a71330400dcc6293d4c46dbe429e3eb09727cdbc87b63480306dba50ce1",
-   "bytes": 71178,
-   "domains": 2621
+   "sha256": "34633110cdc5e3786495bd4ef172f3a2f6227c6287605bcf56602ac28b060104",
+   "bytes": 71849,
+   "domains": 2643
   },
   "blocklist-all.pihole.txt": {
-   "sha256": "7e3be6ccd957b33733315a01137dbf1b3a92a1f365b63d06a592e650557cde2d",
-   "bytes": 50206,
-   "domains": 2621
+   "sha256": "5285d69603fa79d2e184edf099f813b1f73530c4da82ea86fd4221c53c76c8cf",
+   "bytes": 50701,
+   "domains": 2643
   },
   "blocklist-all.rpz.txt": {
-   "sha256": "18e3080c1b021c4a18e5494906759cea71a890bc38a706b014a8f1094b3d9ffa",
-   "bytes": 147097,
-   "domains": 2621
+   "sha256": "ef0d11685c30004405a830292a6baa769cbdc903d76ac1ceda0dba85a690ebcc",
+   "bytes": 148483,
+   "domains": 2643
   },
   "blocklist-all.unbound.conf": {
-   "sha256": "e10b3cb1a6ac898f10c3d997c1ad51c1a7b9e883740178fcae11d2162afb9780",
-   "bytes": 107861,
-   "domains": 2621
+   "sha256": "16890243456b40dd3032a6db9d1dc4f902d3f3181c46bda47b8649a4640c48fb",
+   "bytes": 108840,
+   "domains": 2643
   },
   "by-category/antivax.adguard.txt": {
    "sha256": "657fcecc71d1c82ab10e700470f58bb9e249e116eaf5f6b93f63f24f5d95b7eb",
@@ -333,34 +333,34 @@
    "domains": 767
   },
   "by-category/phishing.adguard.txt": {
-   "sha256": "cdb2d171a4f8b490cb9841a688807c8b5903f616ffea8829177bb9ebed72484b",
-   "bytes": 24016,
-   "domains": 896
+   "sha256": "cd85751a88aed50ca86779fa95595dfa704dfaa705fe95bfbd6e236e4f5dfb0b",
+   "bytes": 24577,
+   "domains": 918
   },
   "by-category/phishing.dnsmasq.conf": {
-   "sha256": "c7604ac669b3465eb73ec47474e573d1c04ea2798732c2c0eea7f506ca3223eb",
-   "bytes": 36555,
-   "domains": 896
+   "sha256": "b5d6763ac7b98bfbc00386726fd1dfbdef303f8e0e2708d3d02f39d1057de163",
+   "bytes": 37424,
+   "domains": 918
   },
   "by-category/phishing.hosts.txt": {
-   "sha256": "6e55691d1e7443bef6a9bbcce4688336dd96642d74224cf30742e7a968785364",
-   "bytes": 28502,
-   "domains": 896
+   "sha256": "0a539f9f10382bd1b0561398f390e60efe5037726edd4c99a5219dfd587c862c",
+   "bytes": 29173,
+   "domains": 918
   },
   "by-category/phishing.pihole.txt": {
-   "sha256": "a14502dbdd93d8f0bc1a3288098065c2483b185679a2eed41c184ff288f9907a",
-   "bytes": 21330,
-   "domains": 896
+   "sha256": "d5911d2ae1c39228962b2ef5a3bd3dbc2c09ef0d2624b72860180ad05f2bc79a",
+   "bytes": 21825,
+   "domains": 918
   },
   "by-category/phishing.rpz.txt": {
-   "sha256": "b409e9d3fd95fa6ae612f396dec23805db882048b36c99d6aa57100f5333cfdb",
-   "bytes": 58408,
-   "domains": 896
+   "sha256": "dcd3d4093625aae51ae1918c05e6e599c67a91a0992150ee0fa83b26c49ceaf7",
+   "bytes": 59794,
+   "domains": 918
   },
   "by-category/phishing.unbound.conf": {
-   "sha256": "da2edaae65c5880d631bf208aea04acd187e921063ba9cc03d9a326b2a28dea1",
-   "bytes": 41035,
-   "domains": 896
+   "sha256": "57e48356fa29e7d400d4dbfeac262a190d540aec3ba2182368fa3d320035e919",
+   "bytes": 42014,
+   "domains": 918
   },
   "by-category/rt.adguard.txt": {
    "sha256": "c5c96fda912b8d7efee6fd46d86d03e2ed5890575e53067ddf69d9fc65cb1ba8",
@@ -423,34 +423,34 @@
    "domains": 650
   },
   "profiles/complete.adguard.txt": {
-   "sha256": "6cebaa96f4f7694a3f1db395295ed6725dd4afd02ad6e2ba6b9b60e8ec800aa0",
-   "bytes": 58141,
-   "domains": 2621
+   "sha256": "adcf133c03f97188636f1c9a2d8096bfb18e3f50d5436fa535f793191d0e3a87",
+   "bytes": 58702,
+   "domains": 2643
   },
   "profiles/complete.dnsmasq.conf": {
-   "sha256": "f7acc4a1f48211255c35ef21259c29c2ddbd87529905112d2b1a6768a9e73f86",
-   "bytes": 94830,
-   "domains": 2621
+   "sha256": "ac897dbd8618e03563fe79dcf2b7d92e27ccca9accee2f269b2892a6bc3bbcf2",
+   "bytes": 95699,
+   "domains": 2643
   },
   "profiles/complete.hosts.txt": {
-   "sha256": "e35d4946b7331807dc3ebfac37d6fdd3c23bc3f55e07a88d77d121754e4401c6",
-   "bytes": 71252,
-   "domains": 2621
+   "sha256": "1e96d57484fcc7126a351dc00637ab7282ec938947157a4c687121cd6d76847c",
+   "bytes": 71923,
+   "domains": 2643
   },
   "profiles/complete.pihole.txt": {
-   "sha256": "998c6d4f667687f8c1db5eeacb101e1da036affd04530c822c396c6ccaa3e445",
-   "bytes": 50280,
-   "domains": 2621
+   "sha256": "abc4b799ad67d1c743388d588fe2b880085268f2053775683d0aa23e778959b2",
+   "bytes": 50775,
+   "domains": 2643
   },
   "profiles/complete.rpz.txt": {
-   "sha256": "5fb6b40526fe9f17c52c839f4be58770603ed618feef6f799cadc8cec063052e",
-   "bytes": 147171,
-   "domains": 2621
+   "sha256": "1cd99d76edac18b2f98a2aa9f9e9fafaa3f1efd6e3d8ca82e94e5a7a3355bd7f",
+   "bytes": 148557,
+   "domains": 2643
   },
   "profiles/complete.unbound.conf": {
-   "sha256": "b9507fb0d20dad546f5f28af04221bcc8ba57dd23dfe9965620420a5d7e0f136",
-   "bytes": 107935,
-   "domains": 2621
+   "sha256": "a80d64769e88b534eb95b4392528f353c16876ab6e17e53a5367f79b08f7a4cf",
+   "bytes": 108914,
+   "domains": 2643
   },
   "profiles/editorial.adguard.txt": {
    "sha256": "3bf4e030bd5994780bcde421b0be449739f05df6d82118c71aa915031b0efc0f",
@@ -483,64 +483,64 @@
    "domains": 308
   },
   "profiles/privacy-security.adguard.txt": {
-   "sha256": "2410f5d073607f837e69ce260a5a2ed8b765cf2818b159997ef015fd04d3b037",
-   "bytes": 52394,
-   "domains": 2313
+   "sha256": "8eefccc1c4f2985a268fca618e839594b4c0141dffab8c6d6521fc78ef59e8c7",
+   "bytes": 52955,
+   "domains": 2335
   },
   "profiles/privacy-security.dnsmasq.conf": {
-   "sha256": "b7a50cf469c37848d86453c6ce9663867ef7f9db92f8de6d28b659dce2cdbeb5",
-   "bytes": 84771,
-   "domains": 2313
+   "sha256": "9740b58e21bcf4922b0c7782ddf29a497a7a9a9ed0f91fbd0b1f5a3a143524c7",
+   "bytes": 85640,
+   "domains": 2335
   },
   "profiles/privacy-security.hosts.txt": {
-   "sha256": "0478d3a34299f1e391b807511af6223abc0d28c244ee317d4416f9db1c9e9d5e",
-   "bytes": 63965,
-   "domains": 2313
+   "sha256": "89847fd010e529dd26db290185e96ec7eeb919e5400c82ac614a80aaa3025886",
+   "bytes": 64636,
+   "domains": 2335
   },
   "profiles/privacy-security.pihole.txt": {
-   "sha256": "619217970c4ca632357d2b1569c34e1e8e64f7b01e1165f3bef76097f29f4cbf",
-   "bytes": 45457,
-   "domains": 2313
+   "sha256": "ca6ea474c11e81882733c1cd0fe4122c2b392f8cf3f51d10cef7128c153ae8cd",
+   "bytes": 45952,
+   "domains": 2335
   },
   "profiles/privacy-security.rpz.txt": {
-   "sha256": "d05a6514abef82a047223a0cf0b9be94e589e411128bdf78d0febe4036006a8f",
-   "bytes": 132121,
-   "domains": 2313
+   "sha256": "7bdc7dec28590c6afc35afbfe28a39dd5442eb1fe33662a8a85d072663f4f15a",
+   "bytes": 133507,
+   "domains": 2335
   },
   "profiles/privacy-security.unbound.conf": {
-   "sha256": "5847729345e4072000318c2073283de2a0bbac39a9b5033c8aaa72a7ec7889ea",
-   "bytes": 96336,
-   "domains": 2313
+   "sha256": "f6ef785eb501fc65b73506a2f8b6ae7511f3b5361ec64ea2dd6dcacf7b8137a2",
+   "bytes": 97315,
+   "domains": 2335
   },
   "profiles/security-core.adguard.txt": {
-   "sha256": "fef862f7d4f199b74ae649d404fca12857e6d0803af4fba03deef62540fff9c7",
-   "bytes": 40174,
-   "domains": 1663
+   "sha256": "f93474085914d24f118316ca5771ec5ecff8c43de24b3f04c779fc8f6efb0c5a",
+   "bytes": 40735,
+   "domains": 1685
   },
   "profiles/security-core.dnsmasq.conf": {
-   "sha256": "ae8e9f7aa0c2bfca727554f7a409002716e9fd27580b30bc6668f07badec491d",
-   "bytes": 63451,
-   "domains": 1663
+   "sha256": "bb311f63c9c9fd4d010c786b9885805756bd255830e6d1631a449f49f453ed27",
+   "bytes": 64320,
+   "domains": 1685
   },
   "profiles/security-core.hosts.txt": {
-   "sha256": "d6f100f093f90e560b406a422ea792d275218e58b78895c06745751a6f9eca49",
-   "bytes": 48495,
-   "domains": 1663
+   "sha256": "50004c953ae00a1d6faaae33479ac4b5c26304f91a08edd1c6c870d24c604978",
+   "bytes": 49166,
+   "domains": 1685
   },
   "profiles/security-core.pihole.txt": {
-   "sha256": "0ba194ba2272436b64fb0d78eca5128b1c5010576ea1a07d8077f39dab8474ff",
-   "bytes": 35187,
-   "domains": 1663
+   "sha256": "2310a2703b3bf1b215fa9d754226e32bfbdf304f8fff9e61410f96c5c252542a",
+   "bytes": 35682,
+   "domains": 1685
   },
   "profiles/security-core.rpz.txt": {
-   "sha256": "1b0eafb17a4faba895ea3b73283693bf06a216524da441aeb9fd444ffd053f2e",
-   "bytes": 99899,
-   "domains": 1663
+   "sha256": "43b6164142a963a1c434f34984ce199f569accb0acab29ad8becfc387afacc9d",
+   "bytes": 101285,
+   "domains": 1685
   },
   "profiles/security-core.unbound.conf": {
-   "sha256": "dda54f7e8fef5ef795ef92b3dd857eee63c3855a60624b3275430b975b47c499",
-   "bytes": 71766,
-   "domains": 1663
+   "sha256": "43d8c76ac68de454fb1a18e72b8fce5d705673b8b795066cfb4c7d1905f6b3c2",
+   "bytes": 72745,
+   "domains": 1685
   }
  }
 }
