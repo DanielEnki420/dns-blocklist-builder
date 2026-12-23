@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 275
+# Domains: 261
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -26,7 +26,6 @@
 ||auf1.tv^
 ||baltnews.com^
 ||bigleaguepolitics.com^
-||blu-news.org^
 ||breitbart.com^
 ||c3headlines.com^
 ||cctv.com^
@@ -73,9 +72,7 @@
 ||drroyspencer.com^
 ||e-news.su^
 ||ecns.cn^
-||ef-magazin.de^
 ||eike-klima-energie.eu^
-||eingeschenkt.tv^
 ||endthevax.com^
 ||epochtimes.ca^
 ||epochtimes.co.il^
@@ -109,7 +106,6 @@
 ||heartland.org^
 ||heimatkurier.at^
 ||henrymakow.com^
-||hintergrund.de^
 ||hk.epochtimes.com^
 ||hkcd.com^
 ||hockeyschtick.blogspot.com^
@@ -129,27 +125,21 @@
 ||jungefreiheit.de^
 ||kenfm.de^
 ||kla.tv^
-||kopp-online.com^
 ||kopp-verlag.de^
 ||legaldaily.com.cn^
 ||legitim.ch^
 ||life.ru^
 ||lifesitenews.com^
-||m-online.net^
 ||mercola.com^
 ||michael-mannheimer.net^
 ||mmnews.de^
 ||mod.gov.cn^
-||multipolar-magazin.de^
 ||mwgfd.org^
-||nachdenkseiten.de^
 ||nahnews.org^
 ||nationalfile.com^
 ||nationalvanguard.org^
 ||naturalnews.com^
 ||neonnettle.com^
-||neue-debatte.com^
-||neulandrebellen.de^
 ||news.cn^
 ||newsmax.com^
 ||newspunch.com^
@@ -163,7 +153,6 @@
 ||oann.com^
 ||occidentaldissent.com^
 ||operationdisclosureofficial.com^
-||opposition24.com^
 ||pandaily.com^
 ||patriotpulse.net^
 ||people.cn^
@@ -180,7 +169,6 @@
 ||qalerts.app^
 ||qanon.pub^
 ||qmap.pub^
-||qpress.de^
 ||qstheory.cn^
 ||questioningcovid.com^
 ||radii.co^
@@ -210,7 +198,6 @@
 ||russia-insider.com^
 ||russland.news^
 ||rusvesna.su^
-||schweizerzeit.ch^
 ||shine.cn^
 ||sixthtone.com^
 ||slavyangrad.org^
@@ -247,7 +234,6 @@
 ||tkp.at^
 ||topwar.ru^
 ||townhall.com^
-||transition-news.org^
 ||trumpist.com^
 ||tsargrad.tv^
 ||tw.epochtimes.com^

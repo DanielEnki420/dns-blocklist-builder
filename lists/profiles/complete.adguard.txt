@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 2573
+# Domains: 2559
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -646,7 +646,6 @@
 ||blogs.sokun.jp^
 ||bloom-88.com^
 ||bloombertrading.com^
-||blu-news.org^
 ||bluekai.com^
 ||bluelithium.com^
 ||blushingbeast.com^
@@ -982,12 +981,10 @@
 ||edge-official.com^
 ||edgearbit-romania.com^
 ||educacom.com.br^
-||ef-magazin.de^
 ||egg-dpqkwz9sw88g.edgeone.dev^
 ||ehrhfgbed.sbs^
 ||eidoss.mx^
 ||eike-klima-energie.eu^
-||eingeschenkt.tv^
 ||electri.billregulator.com^
 ||elegant-frock.shop^
 ||elisans.novayonetim.com^
@@ -1225,7 +1222,6 @@
 ||hhautoinvestment.co.tz^
 ||hightrafficads.com^
 ||higreens.co.in^
-||hintergrund.de^
 ||hit-parade.com^
 ||hitlist.ru^
 ||hitman-pro.ru^
@@ -1372,7 +1368,6 @@
 ||komoona.com^
 ||konsor.ru^
 ||konyakutuharf.net^
-||kopp-online.com^
 ||kopp-verlag.de^
 ||kowalewskaph.mom^
 ||kplks.hypstok.info^
@@ -1450,7 +1445,6 @@
 ||luminexclient.net^
 ||luminouspower.com.pk^
 ||lymmfyjd.com^
-||m-online.net^
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
@@ -1555,7 +1549,6 @@
 ||muaw.downfa.cn^
 ||muledo.com^
 ||multi-roblox.cc^
-||multipolar-magazin.de^
 ||multiroblx.com^
 ||munihuacho.gob.pe^
 ||muse-rakuten-zoom-slides.pages.dev^
@@ -1573,7 +1566,6 @@
 ||myvcart.com^
 ||n.vs108.com^
 ||n7j3kf.lat^
-||nachdenkseiten.de^
 ||nahnews.org^
 ||namagil.com^
 ||namuvpn.com^
@@ -1592,8 +1584,6 @@
 ||netflix.gr.com^
 ||netpool.netbookia.net^
 ||netshelter.net^
-||neue-debatte.com^
-||neulandrebellen.de^
 ||neuralprofit.net^
 ||neustrade.com^
 ||neuvefondvrac.digital^
@@ -1686,7 +1676,6 @@
 ||openx.net^
 ||operationdisclosureofficial.com^
 ||opoxv.com^
-||opposition24.com^
 ||opsecmod.st^
 ||orbistack.site^
 ||orbyloop.site^
@@ -1847,7 +1836,6 @@
 ||qelvadriktech.click^
 ||qiniuyunxz.yxflzs.com^
 ||qmap.pub^
-||qpress.de^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
 ||qstheory.cn^
@@ -1992,7 +1980,6 @@
 ||scandalinen.live^
 ||scanscout.com^
 ||schemaleap1.com^
-||schweizerzeit.ch^
 ||scoala1gherla.ro^
 ||scope68.com^
 ||scorecardresearch.com^
@@ -2323,7 +2310,6 @@
 ||trafficshop.com^
 ||trafficstrategies.com^
 ||trafficz.com^
-||transition-news.org^
 ||transparenciacanaa.com.br^
 ||traveqinorux.pro^
 ||trek40.com^

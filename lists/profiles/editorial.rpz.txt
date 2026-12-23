@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 275
+; Domains: 261
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798025151 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -47,8 +47,6 @@ baltnews.com CNAME .
 *.baltnews.com CNAME .
 bigleaguepolitics.com CNAME .
 *.bigleaguepolitics.com CNAME .
-blu-news.org CNAME .
-*.blu-news.org CNAME .
 breitbart.com CNAME .
 *.breitbart.com CNAME .
 c3headlines.com CNAME .
@@ -141,12 +139,8 @@ e-news.su CNAME .
 *.e-news.su CNAME .
 ecns.cn CNAME .
 *.ecns.cn CNAME .
-ef-magazin.de CNAME .
-*.ef-magazin.de CNAME .
 eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
-eingeschenkt.tv CNAME .
-*.eingeschenkt.tv CNAME .
 endthevax.com CNAME .
 *.endthevax.com CNAME .
 epochtimes.ca CNAME .
@@ -213,8 +207,6 @@ heimatkurier.at CNAME .
 *.heimatkurier.at CNAME .
 henrymakow.com CNAME .
 *.henrymakow.com CNAME .
-hintergrund.de CNAME .
-*.hintergrund.de CNAME .
 hk.epochtimes.com CNAME .
 *.hk.epochtimes.com CNAME .
 hkcd.com CNAME .
@@ -253,8 +245,6 @@ kenfm.de CNAME .
 *.kenfm.de CNAME .
 kla.tv CNAME .
 *.kla.tv CNAME .
-kopp-online.com CNAME .
-*.kopp-online.com CNAME .
 kopp-verlag.de CNAME .
 *.kopp-verlag.de CNAME .
 legaldaily.com.cn CNAME .
@@ -265,8 +255,6 @@ life.ru CNAME .
 *.life.ru CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
-m-online.net CNAME .
-*.m-online.net CNAME .
 mercola.com CNAME .
 *.mercola.com CNAME .
 michael-mannheimer.net CNAME .
@@ -275,12 +263,8 @@ mmnews.de CNAME .
 *.mmnews.de CNAME .
 mod.gov.cn CNAME .
 *.mod.gov.cn CNAME .
-multipolar-magazin.de CNAME .
-*.multipolar-magazin.de CNAME .
 mwgfd.org CNAME .
 *.mwgfd.org CNAME .
-nachdenkseiten.de CNAME .
-*.nachdenkseiten.de CNAME .
 nahnews.org CNAME .
 *.nahnews.org CNAME .
 nationalfile.com CNAME .
@@ -291,10 +275,6 @@ naturalnews.com CNAME .
 *.naturalnews.com CNAME .
 neonnettle.com CNAME .
 *.neonnettle.com CNAME .
-neue-debatte.com CNAME .
-*.neue-debatte.com CNAME .
-neulandrebellen.de CNAME .
-*.neulandrebellen.de CNAME .
 news.cn CNAME .
 *.news.cn CNAME .
 newsmax.com CNAME .
@@ -321,8 +301,6 @@ occidentaldissent.com CNAME .
 *.occidentaldissent.com CNAME .
 operationdisclosureofficial.com CNAME .
 *.operationdisclosureofficial.com CNAME .
-opposition24.com CNAME .
-*.opposition24.com CNAME .
 pandaily.com CNAME .
 *.pandaily.com CNAME .
 patriotpulse.net CNAME .
@@ -355,8 +333,6 @@ qanon.pub CNAME .
 *.qanon.pub CNAME .
 qmap.pub CNAME .
 *.qmap.pub CNAME .
-qpress.de CNAME .
-*.qpress.de CNAME .
 qstheory.cn CNAME .
 *.qstheory.cn CNAME .
 questioningcovid.com CNAME .
@@ -415,8 +391,6 @@ russland.news CNAME .
 *.russland.news CNAME .
 rusvesna.su CNAME .
 *.rusvesna.su CNAME .
-schweizerzeit.ch CNAME .
-*.schweizerzeit.ch CNAME .
 shine.cn CNAME .
 *.shine.cn CNAME .
 sixthtone.com CNAME .
@@ -489,8 +463,6 @@ topwar.ru CNAME .
 *.topwar.ru CNAME .
 townhall.com CNAME .
 *.townhall.com CNAME .
-transition-news.org CNAME .
-*.transition-news.org CNAME .
 trumpist.com CNAME .
 *.trumpist.com CNAME .
 tsargrad.tv CNAME .

@@ -3,84 +3,36 @@
 ; Category: compact
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 37
+; Domains: 13
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
 @ IN NS localhost.
-achgut.com CNAME .
-*.achgut.com CNAME .
-alles-schallundrauch.blogspot.com CNAME .
-*.alles-schallundrauch.blogspot.com CNAME .
-apolut.net CNAME .
-*.apolut.net CNAME .
 auf1.info CNAME .
 *.auf1.info CNAME .
 auf1.tv CNAME .
 *.auf1.tv CNAME .
-blu-news.org CNAME .
-*.blu-news.org CNAME .
 compact-online.de CNAME .
 *.compact-online.de CNAME .
 demokratischerwiderstand.de CNAME .
 *.demokratischerwiderstand.de CNAME .
 der-dritte-weg.info CNAME .
 *.der-dritte-weg.info CNAME .
-ef-magazin.de CNAME .
-*.ef-magazin.de CNAME .
-eingeschenkt.tv CNAME .
-*.eingeschenkt.tv CNAME .
 freie-sachsen.info CNAME .
 *.freie-sachsen.info CNAME .
 heimatkurier.at CNAME .
 *.heimatkurier.at CNAME .
-hintergrund.de CNAME .
-*.hintergrund.de CNAME .
 identitaere-bewegung.at CNAME .
 *.identitaere-bewegung.at CNAME .
 jungefreiheit.de CNAME .
 *.jungefreiheit.de CNAME .
-kenfm.de CNAME .
-*.kenfm.de CNAME .
-kopp-online.com CNAME .
-*.kopp-online.com CNAME .
-kopp-verlag.de CNAME .
-*.kopp-verlag.de CNAME .
-m-online.net CNAME .
-*.m-online.net CNAME .
-michael-mannheimer.net CNAME .
-*.michael-mannheimer.net CNAME .
-mmnews.de CNAME .
-*.mmnews.de CNAME .
-multipolar-magazin.de CNAME .
-*.multipolar-magazin.de CNAME .
-nachdenkseiten.de CNAME .
-*.nachdenkseiten.de CNAME .
-neue-debatte.com CNAME .
-*.neue-debatte.com CNAME .
-neulandrebellen.de CNAME .
-*.neulandrebellen.de CNAME .
-opposition24.com CNAME .
-*.opposition24.com CNAME .
-philosophia-perennis.com CNAME .
-*.philosophia-perennis.com CNAME .
 pi-news.net CNAME .
 *.pi-news.net CNAME .
-qpress.de CNAME .
-*.qpress.de CNAME .
 report24.news CNAME .
 *.report24.news CNAME .
-rubikon.news CNAME .
-*.rubikon.news CNAME .
-schweizerzeit.ch CNAME .
-*.schweizerzeit.ch CNAME .
 tagesstimme.com CNAME .
 *.tagesstimme.com CNAME .
-tichyseinblick.de CNAME .
-*.tichyseinblick.de CNAME .
-transition-news.org CNAME .
-*.transition-news.org CNAME .
 unzensuriert.de CNAME .
 *.unzensuriert.de CNAME .

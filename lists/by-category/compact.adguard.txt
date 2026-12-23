@@ -3,44 +3,20 @@
 # Category: compact
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 37
+# Domains: 13
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
-||achgut.com^
-||alles-schallundrauch.blogspot.com^
-||apolut.net^
 ||auf1.info^
 ||auf1.tv^
-||blu-news.org^
 ||compact-online.de^
 ||demokratischerwiderstand.de^
 ||der-dritte-weg.info^
-||ef-magazin.de^
-||eingeschenkt.tv^
 ||freie-sachsen.info^
 ||heimatkurier.at^
-||hintergrund.de^
 ||identitaere-bewegung.at^
 ||jungefreiheit.de^
-||kenfm.de^
-||kopp-online.com^
-||kopp-verlag.de^
-||m-online.net^
-||michael-mannheimer.net^
-||mmnews.de^
-||multipolar-magazin.de^
-||nachdenkseiten.de^
-||neue-debatte.com^
-||neulandrebellen.de^
-||opposition24.com^
-||philosophia-perennis.com^
 ||pi-news.net^
-||qpress.de^
 ||report24.news^
-||rubikon.news^
-||schweizerzeit.ch^
 ||tagesstimme.com^
-||tichyseinblick.de^
-||transition-news.org^
 ||unzensuriert.de^

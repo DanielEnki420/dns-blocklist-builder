@@ -3,15 +3,18 @@
 # Category: conspiracy
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 66
+# Domains: 76
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||100percentfedup.com^
 ||8kun.top^
 ||abundanthope.net^
+||achgut.com^
+||alles-schallundrauch.blogspot.com^
 ||americanthinker.com^
 ||ansage.org^
+||apolut.net^
 ||ascensionwithearth.com^
 ||bigleaguepolitics.com^
 ||breitbart.com^
@@ -31,8 +34,12 @@
 ||inteldinarchronicles.blogspot.com^
 ||investmentwatchblog.com^
 ||journalistenwatch.com^
+||kenfm.de^
+||kopp-verlag.de^
 ||legitim.ch^
 ||lifesitenews.com^
+||michael-mannheimer.net^
+||mmnews.de^
 ||nationalfile.com^
 ||naturalnews.com^
 ||neonnettle.com^
@@ -40,6 +47,7 @@
 ||newspunch.com^
 ||oann.com^
 ||operationdisclosureofficial.com^
+||philosophia-perennis.com^
 ||politikstube.com^
 ||prepareforchange.net^
 ||qagg.news^
@@ -50,6 +58,7 @@
 ||reitschuster.de^
 ||rense.com^
 ||resistthemainstream.com^
+||rubikon.news^
 ||rumormillnews.com^
 ||slaynews.com^
 ||stillnessinthestorm.com^
@@ -60,6 +69,7 @@
 ||thenationalpulse.com^
 ||thenewamerican.com^
 ||thepostmillennial.com^
+||tichyseinblick.de^
 ||tkp.at^
 ||townhall.com^
 ||ufosightingsdaily.com^
