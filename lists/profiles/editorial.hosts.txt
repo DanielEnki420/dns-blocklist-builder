@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 275
+# Domains: 261
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -26,7 +26,6 @@
 0.0.0.0 auf1.tv
 0.0.0.0 baltnews.com
 0.0.0.0 bigleaguepolitics.com
-0.0.0.0 blu-news.org
 0.0.0.0 breitbart.com
 0.0.0.0 c3headlines.com
 0.0.0.0 cctv.com
@@ -73,9 +72,7 @@
 0.0.0.0 drroyspencer.com
 0.0.0.0 e-news.su
 0.0.0.0 ecns.cn
-0.0.0.0 ef-magazin.de
 0.0.0.0 eike-klima-energie.eu
-0.0.0.0 eingeschenkt.tv
 0.0.0.0 endthevax.com
 0.0.0.0 epochtimes.ca
 0.0.0.0 epochtimes.co.il
@@ -109,7 +106,6 @@
 0.0.0.0 heartland.org
 0.0.0.0 heimatkurier.at
 0.0.0.0 henrymakow.com
-0.0.0.0 hintergrund.de
 0.0.0.0 hk.epochtimes.com
 0.0.0.0 hkcd.com
 0.0.0.0 hockeyschtick.blogspot.com
@@ -129,27 +125,21 @@
 0.0.0.0 jungefreiheit.de
 0.0.0.0 kenfm.de
 0.0.0.0 kla.tv
-0.0.0.0 kopp-online.com
 0.0.0.0 kopp-verlag.de
 0.0.0.0 legaldaily.com.cn
 0.0.0.0 legitim.ch
 0.0.0.0 life.ru
 0.0.0.0 lifesitenews.com
-0.0.0.0 m-online.net
 0.0.0.0 mercola.com
 0.0.0.0 michael-mannheimer.net
 0.0.0.0 mmnews.de
 0.0.0.0 mod.gov.cn
-0.0.0.0 multipolar-magazin.de
 0.0.0.0 mwgfd.org
-0.0.0.0 nachdenkseiten.de
 0.0.0.0 nahnews.org
 0.0.0.0 nationalfile.com
 0.0.0.0 nationalvanguard.org
 0.0.0.0 naturalnews.com
 0.0.0.0 neonnettle.com
-0.0.0.0 neue-debatte.com
-0.0.0.0 neulandrebellen.de
 0.0.0.0 news.cn
 0.0.0.0 newsmax.com
 0.0.0.0 newspunch.com
@@ -163,7 +153,6 @@
 0.0.0.0 oann.com
 0.0.0.0 occidentaldissent.com
 0.0.0.0 operationdisclosureofficial.com
-0.0.0.0 opposition24.com
 0.0.0.0 pandaily.com
 0.0.0.0 patriotpulse.net
 0.0.0.0 people.cn
@@ -180,7 +169,6 @@
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub
 0.0.0.0 qmap.pub
-0.0.0.0 qpress.de
 0.0.0.0 qstheory.cn
 0.0.0.0 questioningcovid.com
 0.0.0.0 radii.co
@@ -210,7 +198,6 @@
 0.0.0.0 russia-insider.com
 0.0.0.0 russland.news
 0.0.0.0 rusvesna.su
-0.0.0.0 schweizerzeit.ch
 0.0.0.0 shine.cn
 0.0.0.0 sixthtone.com
 0.0.0.0 slavyangrad.org
@@ -247,7 +234,6 @@
 0.0.0.0 tkp.at
 0.0.0.0 topwar.ru
 0.0.0.0 townhall.com
-0.0.0.0 transition-news.org
 0.0.0.0 trumpist.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 tw.epochtimes.com

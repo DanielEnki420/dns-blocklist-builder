@@ -3,12 +3,12 @@
 ; Category: conspiracy
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 66
+; Domains: 76
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798025151 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -16,10 +16,16 @@ $TTL 3600
 *.8kun.top CNAME .
 abundanthope.net CNAME .
 *.abundanthope.net CNAME .
+achgut.com CNAME .
+*.achgut.com CNAME .
+alles-schallundrauch.blogspot.com CNAME .
+*.alles-schallundrauch.blogspot.com CNAME .
 americanthinker.com CNAME .
 *.americanthinker.com CNAME .
 ansage.org CNAME .
 *.ansage.org CNAME .
+apolut.net CNAME .
+*.apolut.net CNAME .
 ascensionwithearth.com CNAME .
 *.ascensionwithearth.com CNAME .
 bigleaguepolitics.com CNAME .
@@ -58,10 +64,18 @@ investmentwatchblog.com CNAME .
 *.investmentwatchblog.com CNAME .
 journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
+kenfm.de CNAME .
+*.kenfm.de CNAME .
+kopp-verlag.de CNAME .
+*.kopp-verlag.de CNAME .
 legitim.ch CNAME .
 *.legitim.ch CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
+michael-mannheimer.net CNAME .
+*.michael-mannheimer.net CNAME .
+mmnews.de CNAME .
+*.mmnews.de CNAME .
 nationalfile.com CNAME .
 *.nationalfile.com CNAME .
 naturalnews.com CNAME .
@@ -76,6 +90,8 @@ oann.com CNAME .
 *.oann.com CNAME .
 operationdisclosureofficial.com CNAME .
 *.operationdisclosureofficial.com CNAME .
+philosophia-perennis.com CNAME .
+*.philosophia-perennis.com CNAME .
 politikstube.com CNAME .
 *.politikstube.com CNAME .
 prepareforchange.net CNAME .
@@ -96,6 +112,8 @@ rense.com CNAME .
 *.rense.com CNAME .
 resistthemainstream.com CNAME .
 *.resistthemainstream.com CNAME .
+rubikon.news CNAME .
+*.rubikon.news CNAME .
 rumormillnews.com CNAME .
 *.rumormillnews.com CNAME .
 slaynews.com CNAME .
@@ -116,6 +134,8 @@ thenewamerican.com CNAME .
 *.thenewamerican.com CNAME .
 thepostmillennial.com CNAME .
 *.thepostmillennial.com CNAME .
+tichyseinblick.de CNAME .
+*.tichyseinblick.de CNAME .
 tkp.at CNAME .
 *.tkp.at CNAME .
 townhall.com CNAME .

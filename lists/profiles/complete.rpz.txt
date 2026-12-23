@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 2573
+; Domains: 2559
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798025151 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1287,8 +1287,6 @@ bloom-88.com CNAME .
 *.bloom-88.com CNAME .
 bloombertrading.com CNAME .
 *.bloombertrading.com CNAME .
-blu-news.org CNAME .
-*.blu-news.org CNAME .
 bluekai.com CNAME .
 *.bluekai.com CNAME .
 bluelithium.com CNAME .
@@ -1959,8 +1957,6 @@ edgearbit-romania.com CNAME .
 *.edgearbit-romania.com CNAME .
 educacom.com.br CNAME .
 *.educacom.com.br CNAME .
-ef-magazin.de CNAME .
-*.ef-magazin.de CNAME .
 egg-dpqkwz9sw88g.edgeone.dev CNAME .
 *.egg-dpqkwz9sw88g.edgeone.dev CNAME .
 ehrhfgbed.sbs CNAME .
@@ -1969,8 +1965,6 @@ eidoss.mx CNAME .
 *.eidoss.mx CNAME .
 eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
-eingeschenkt.tv CNAME .
-*.eingeschenkt.tv CNAME .
 electri.billregulator.com CNAME .
 *.electri.billregulator.com CNAME .
 elegant-frock.shop CNAME .
@@ -2445,8 +2439,6 @@ hightrafficads.com CNAME .
 *.hightrafficads.com CNAME .
 higreens.co.in CNAME .
 *.higreens.co.in CNAME .
-hintergrund.de CNAME .
-*.hintergrund.de CNAME .
 hit-parade.com CNAME .
 *.hit-parade.com CNAME .
 hitlist.ru CNAME .
@@ -2739,8 +2731,6 @@ konsor.ru CNAME .
 *.konsor.ru CNAME .
 konyakutuharf.net CNAME .
 *.konyakutuharf.net CNAME .
-kopp-online.com CNAME .
-*.kopp-online.com CNAME .
 kopp-verlag.de CNAME .
 *.kopp-verlag.de CNAME .
 kowalewskaph.mom CNAME .
@@ -2895,8 +2885,6 @@ luminouspower.com.pk CNAME .
 *.luminouspower.com.pk CNAME .
 lymmfyjd.com CNAME .
 *.lymmfyjd.com CNAME .
-m-online.net CNAME .
-*.m-online.net CNAME .
 m.jkoa.co.kr CNAME .
 *.m.jkoa.co.kr CNAME .
 m.meta-dm.com CNAME .
@@ -3105,8 +3093,6 @@ muledo.com CNAME .
 *.muledo.com CNAME .
 multi-roblox.cc CNAME .
 *.multi-roblox.cc CNAME .
-multipolar-magazin.de CNAME .
-*.multipolar-magazin.de CNAME .
 multiroblx.com CNAME .
 *.multiroblx.com CNAME .
 munihuacho.gob.pe CNAME .
@@ -3141,8 +3127,6 @@ n.vs108.com CNAME .
 *.n.vs108.com CNAME .
 n7j3kf.lat CNAME .
 *.n7j3kf.lat CNAME .
-nachdenkseiten.de CNAME .
-*.nachdenkseiten.de CNAME .
 nahnews.org CNAME .
 *.nahnews.org CNAME .
 namagil.com CNAME .
@@ -3179,10 +3163,6 @@ netpool.netbookia.net CNAME .
 *.netpool.netbookia.net CNAME .
 netshelter.net CNAME .
 *.netshelter.net CNAME .
-neue-debatte.com CNAME .
-*.neue-debatte.com CNAME .
-neulandrebellen.de CNAME .
-*.neulandrebellen.de CNAME .
 neuralprofit.net CNAME .
 *.neuralprofit.net CNAME .
 neustrade.com CNAME .
@@ -3367,8 +3347,6 @@ operationdisclosureofficial.com CNAME .
 *.operationdisclosureofficial.com CNAME .
 opoxv.com CNAME .
 *.opoxv.com CNAME .
-opposition24.com CNAME .
-*.opposition24.com CNAME .
 opsecmod.st CNAME .
 *.opsecmod.st CNAME .
 orbistack.site CNAME .
@@ -3689,8 +3667,6 @@ qiniuyunxz.yxflzs.com CNAME .
 *.qiniuyunxz.yxflzs.com CNAME .
 qmap.pub CNAME .
 *.qmap.pub CNAME .
-qpress.de CNAME .
-*.qpress.de CNAME .
 qqqwww2222222.tos-cn-shanghai.volces.com CNAME .
 *.qqqwww2222222.tos-cn-shanghai.volces.com CNAME .
 qqwwaa.tos-cn-hongkong.volces.com CNAME .
@@ -3979,8 +3955,6 @@ scanscout.com CNAME .
 *.scanscout.com CNAME .
 schemaleap1.com CNAME .
 *.schemaleap1.com CNAME .
-schweizerzeit.ch CNAME .
-*.schweizerzeit.ch CNAME .
 scoala1gherla.ro CNAME .
 *.scoala1gherla.ro CNAME .
 scope68.com CNAME .
@@ -4641,8 +4615,6 @@ trafficstrategies.com CNAME .
 *.trafficstrategies.com CNAME .
 trafficz.com CNAME .
 *.trafficz.com CNAME .
-transition-news.org CNAME .
-*.transition-news.org CNAME .
 transparenciacanaa.com.br CNAME .
 *.transparenciacanaa.com.br CNAME .
 traveqinorux.pro CNAME .
