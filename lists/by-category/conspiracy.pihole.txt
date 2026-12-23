@@ -15,7 +15,6 @@ ansage.org
 ascensionwithearth.com
 beforeitsnews.com
 breitbart.com
-conservativetreehouse.com
 coreysdigs.com
 corona-transition.org
 dailywire.com
@@ -54,6 +53,7 @@ sgtreport.com
 slaynews.com
 stillnessinthestorm.com
 theblaze.com
+theconservativetreehouse.com
 thefederalist.com
 thegatewaypundit.com
 thenationalpulse.com

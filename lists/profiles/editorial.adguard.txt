@@ -55,7 +55,6 @@
 ||co2is.life^
 ||co2science.org^
 ||compact-online.de^
-||conservativetreehouse.com^
 ||cont.ws^
 ||coreysdigs.com^
 ||corona-blog.net^
@@ -263,6 +262,7 @@
 ||thebl.com^
 ||thebl.tv^
 ||theblaze.com^
+||theconservativetreehouse.com^
 ||theepochtimes.com^
 ||thefederalist.com^
 ||thegatewaypundit.com^

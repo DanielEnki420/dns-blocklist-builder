@@ -15,7 +15,6 @@
 0.0.0.0 ascensionwithearth.com
 0.0.0.0 beforeitsnews.com
 0.0.0.0 breitbart.com
-0.0.0.0 conservativetreehouse.com
 0.0.0.0 coreysdigs.com
 0.0.0.0 corona-transition.org
 0.0.0.0 dailywire.com
@@ -54,6 +53,7 @@
 0.0.0.0 slaynews.com
 0.0.0.0 stillnessinthestorm.com
 0.0.0.0 theblaze.com
+0.0.0.0 theconservativetreehouse.com
 0.0.0.0 thefederalist.com
 0.0.0.0 thegatewaypundit.com
 0.0.0.0 thenationalpulse.com

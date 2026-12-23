@@ -8,7 +8,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020107 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020245 86400 900 2592000 7200
 @ IN NS localhost.
 8kun.top CNAME .
 *.8kun.top CNAME .
@@ -26,8 +26,6 @@ beforeitsnews.com CNAME .
 *.beforeitsnews.com CNAME .
 breitbart.com CNAME .
 *.breitbart.com CNAME .
-conservativetreehouse.com CNAME .
-*.conservativetreehouse.com CNAME .
 coreysdigs.com CNAME .
 *.coreysdigs.com CNAME .
 corona-transition.org CNAME .
@@ -104,6 +102,8 @@ stillnessinthestorm.com CNAME .
 *.stillnessinthestorm.com CNAME .
 theblaze.com CNAME .
 *.theblaze.com CNAME .
+theconservativetreehouse.com CNAME .
+*.theconservativetreehouse.com CNAME .
 thefederalist.com CNAME .
 *.thefederalist.com CNAME .
 thegatewaypundit.com CNAME .
