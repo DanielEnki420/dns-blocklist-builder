@@ -3,12 +3,12 @@
 ; Category: climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 23
+; Domains: 18
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798035541 86400 900 2592000 7200
 @ IN NS localhost.
 c3headlines.com CNAME .
 *.c3headlines.com CNAME .
@@ -20,18 +20,12 @@ climateaudit.org CNAME .
 *.climateaudit.org CNAME .
 climatechangedispatch.com CNAME .
 *.climatechangedispatch.com CNAME .
-climateconversation.wordpress.com CNAME .
-*.climateconversation.wordpress.com CNAME .
 climatedepot.com CNAME .
 *.climatedepot.com CNAME .
 climaterealism.com CNAME .
 *.climaterealism.com CNAME .
-climatesciencenews.com CNAME .
-*.climatesciencenews.com CNAME .
 co2coalition.org CNAME .
 *.co2coalition.org CNAME .
-co2is.life CNAME .
-*.co2is.life CNAME .
 co2science.org CNAME .
 *.co2science.org CNAME .
 drroyspencer.com CNAME .
@@ -46,12 +40,8 @@ notalotofpeopleknowthat.wordpress.com CNAME .
 *.notalotofpeopleknowthat.wordpress.com CNAME .
 notrickszone.com CNAME .
 *.notrickszone.com CNAME .
-nzcpr.com CNAME .
-*.nzcpr.com CNAME .
 principia-scientific.com CNAME .
 *.principia-scientific.com CNAME .
-rclutz.com CNAME .
-*.rclutz.com CNAME .
 realclimatescience.com CNAME .
 *.realclimatescience.com CNAME .
 wattsupwiththat.com CNAME .

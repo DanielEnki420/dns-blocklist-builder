@@ -3,7 +3,7 @@
 # Category: climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 23
+# Domains: 18
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -12,12 +12,9 @@
 ||climate.news^
 ||climateaudit.org^
 ||climatechangedispatch.com^
-||climateconversation.wordpress.com^
 ||climatedepot.com^
 ||climaterealism.com^
-||climatesciencenews.com^
 ||co2coalition.org^
-||co2is.life^
 ||co2science.org^
 ||drroyspencer.com^
 ||eike-klima-energie.eu^
@@ -25,8 +22,6 @@
 ||hockeyschtick.blogspot.com^
 ||notalotofpeopleknowthat.wordpress.com^
 ||notrickszone.com^
-||nzcpr.com^
 ||principia-scientific.com^
-||rclutz.com^
 ||realclimatescience.com^
 ||wattsupwiththat.com^

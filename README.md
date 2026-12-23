@@ -226,8 +226,8 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 | 🌍 Far-right International | 16 | Daily Stormer, Stormfront, VDARE |
 | 🌀 Conspiracy Theories | 77 | InfoWars, Breitbart, NaturalNews, Rense |
 | 💉 Anti-Vax / Medical Disinfo | 14 | Mercola, CHD, NVIC, UK Column |
-| 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |
-| 🌡️ Climate Denial | 23 | EIKE, CFACT, Heartland, Watts Up |
+| 🇨🇳 Chinese State Media | 25 | CGTN, Xinhua, China Daily, Global Times |
+| 🌡️ Climate Denial | 18 | EIKE, CFACT, Heartland, Watts Up |
 | 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
 | 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
 | 🦠 Malware & Adware Distributors | 314 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |
