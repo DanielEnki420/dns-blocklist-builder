@@ -225,7 +225,7 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 | 🇩🇪 Far-right DACH | 13 | Compact, PI-News, AUF1, Heimatkurier |
 | 🌍 Far-right International | 16 | Daily Stormer, Stormfront, VDARE |
 | 🌀 Conspiracy Theories | 77 | InfoWars, Breitbart, NaturalNews, Rense |
-| 💉 Anti-Vax / Medical Disinfo | 29 | Impfkritik, Mercola, CHD, NVIC |
+| 💉 Anti-Vax / Medical Disinfo | 14 | Mercola, CHD, NVIC, UK Column |
 | 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |
 | 🌡️ Climate Denial | 23 | EIKE, CFACT, Heartland, Watts Up |
 | 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |

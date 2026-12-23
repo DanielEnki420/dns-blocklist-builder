@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2540
+# Domains: 2525
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -436,7 +436,6 @@
 0.0.0.0 affili.net
 0.0.0.0 affiliates.thrixxx.com
 0.0.0.0 aftelecom.com.br
-0.0.0.0 ageofautism.com
 0.0.0.0 agt.p.360.cn
 0.0.0.0 ahalogy.com
 0.0.0.0 ahoystack.com
@@ -827,8 +826,6 @@
 0.0.0.0 counter.rambler.ru
 0.0.0.0 counter.snackly.co
 0.0.0.0 courierguyzarr.weebly.com
-0.0.0.0 covidvaccineinjuries.com
-0.0.0.0 covidvax.live
 0.0.0.0 cpays.com
 0.0.0.0 cpc188.day
 0.0.0.0 cpofficial.com
@@ -890,7 +887,6 @@
 0.0.0.0 dentasave.biz
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 der-dritte-weg.info
-0.0.0.0 deswegen.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
 0.0.0.0 dfghfgd.sbs
@@ -1000,7 +996,6 @@
 0.0.0.0 emltrk.com
 0.0.0.0 emxdigital.com
 0.0.0.0 en.taichuan.com
-0.0.0.0 endthevax.com
 0.0.0.0 energyfools.com
 0.0.0.0 enovira.shop
 0.0.0.0 entropyclient.net
@@ -1263,11 +1258,8 @@
 0.0.0.0 immediate-edge.co
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
-0.0.0.0 impfen-nein-danke.de
-0.0.0.0 impfkritik.de
 0.0.0.0 indexexchange.com
 0.0.0.0 industrybrains.com
-0.0.0.0 infokrieg.tv
 0.0.0.0 infolinks.com
 0.0.0.0 infomaker.jp
 0.0.0.0 infowars.com
@@ -1842,7 +1834,6 @@
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
 0.0.0.0 quartz-opal.com
-0.0.0.0 questioningcovid.com
 0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
 0.0.0.0 quill-95.com
@@ -2365,17 +2356,12 @@
 0.0.0.0 uyotrasel.click
 0.0.0.0 v120733.dpvps.com.au
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
-0.0.0.0 vaccinationinformationnetwork.com
-0.0.0.0 vaccine-injury.info
-0.0.0.0 vaccinedamage.news
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valueclick.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
-0.0.0.0 vaxtruth.org
-0.0.0.0 vaxxed.com
 0.0.0.0 vdare.com
 0.0.0.0 veille-referencement.com
 0.0.0.0 vektorex.com
@@ -2441,7 +2427,6 @@
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 westernjournal.com
-0.0.0.0 whale.to
 0.0.0.0 whatdoesitmean.com
 0.0.0.0 whatsappz-5tn.pages.dev
 0.0.0.0 wickedreports.com

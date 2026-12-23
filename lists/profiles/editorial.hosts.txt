@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 217
+# Domains: 202
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -14,7 +14,6 @@
 0.0.0.0 abundanthope.net
 0.0.0.0 achgut.com
 0.0.0.0 aerzte-fuer-aufklaerung.de
-0.0.0.0 ageofautism.com
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 americanthinker.com
 0.0.0.0 amren.com
@@ -52,8 +51,6 @@
 0.0.0.0 corona-blog.net
 0.0.0.0 corona-transition.org
 0.0.0.0 counter-currents.com
-0.0.0.0 covidvaccineinjuries.com
-0.0.0.0 covidvax.live
 0.0.0.0 cri.cn
 0.0.0.0 dailyexpose.uk
 0.0.0.0 dailystormer.name
@@ -62,7 +59,6 @@
 0.0.0.0 de.rt.com
 0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 der-dritte-weg.info
-0.0.0.0 deswegen.net
 0.0.0.0 dinardetectives.com
 0.0.0.0 dinarrecaps.com
 0.0.0.0 discernreport.com
@@ -70,7 +66,6 @@
 0.0.0.0 drroyspencer.com
 0.0.0.0 ecns.cn
 0.0.0.0 eike-klima-energie.eu
-0.0.0.0 endthevax.com
 0.0.0.0 epochtimes.com
 0.0.0.0 epochtimes.de
 0.0.0.0 epochtimes.fr
@@ -93,9 +88,6 @@
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 huanqiu.com
 0.0.0.0 identitaere-bewegung.at
-0.0.0.0 impfen-nein-danke.de
-0.0.0.0 impfkritik.de
-0.0.0.0 infokrieg.tv
 0.0.0.0 infowars.com
 0.0.0.0 infowars.net
 0.0.0.0 inotv.rt.com
@@ -146,7 +138,6 @@
 0.0.0.0 qanon.pub
 0.0.0.0 qmap.pub
 0.0.0.0 qstheory.cn
-0.0.0.0 questioningcovid.com
 0.0.0.0 radii.co
 0.0.0.0 radixjournal.com
 0.0.0.0 rclutz.com
@@ -203,11 +194,6 @@
 0.0.0.0 uncutnews.ch
 0.0.0.0 unz.com
 0.0.0.0 unzensuriert.de
-0.0.0.0 vaccinationinformationnetwork.com
-0.0.0.0 vaccine-injury.info
-0.0.0.0 vaccinedamage.news
-0.0.0.0 vaxtruth.org
-0.0.0.0 vaxxed.com
 0.0.0.0 vdare.com
 0.0.0.0 verdensalt.dk
 0.0.0.0 vesti.ru
@@ -215,7 +201,6 @@
 0.0.0.0 wattsupwiththat.com
 0.0.0.0 wenweipo.com
 0.0.0.0 westernjournal.com
-0.0.0.0 whale.to
 0.0.0.0 whatdoesitmean.com
 0.0.0.0 wnd.com
 0.0.0.0 wochenblick.at

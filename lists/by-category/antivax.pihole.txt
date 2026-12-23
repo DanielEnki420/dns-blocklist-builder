@@ -3,36 +3,21 @@
 # Category: antivax
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 29
+# Domains: 14
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||aerzte-fuer-aufklaerung.de^
-||ageofautism.com^
 ||childrenshealthdefense.org^
 ||corona-blog.net^
-||covidvaccineinjuries.com^
-||covidvax.live^
 ||dailyexpose.uk^
-||deswegen.net^
 ||drrobertyoung.com^
-||endthevax.com^
 ||greenmedinfo.com^
 ||healthimpactnews.com^
-||impfen-nein-danke.de^
-||impfkritik.de^
-||infokrieg.tv^
 ||kla.tv^
 ||mercola.com^
 ||mwgfd.org^
 ||nvic.org^
-||questioningcovid.com^
 ||stopworldcontrol.com^
 ||ukcolumn.org^
-||vaccinationinformationnetwork.com^
-||vaccine-injury.info^
-||vaccinedamage.news^
-||vaxtruth.org^
-||vaxxed.com^
-||whale.to^
 ||worlddoctorsalliance.com^
