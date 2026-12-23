@@ -221,29 +221,37 @@ echo "data update, many domains taken out on purpose"
 # On 23 December 2026 a hand-curated category went from 48 to 16 domains in four
 # releases, each within the limits. A Pi that had missed them refused the sum, and
 # every later update with it. What stands in docs/removed-domains.json is no collapse.
-take_out() { # ARCHIVE(0|1) COUNT - one release with COUNT fewer domains in epoch
+# The category and the two amounts come from the data (the largest hand-curated category,
+# half of it, then half of the rest), so that the next review does not break the test.
+read -r big first second < <(node -e '
+  const db = require(process.argv[1] + "/lib/db.js"); const n = {};
+  for (const x of db.load(db.DB_PATH).domains) if (x.origin === "hand") n[x.category] = (n[x.category] || 0) + 1;
+  const auto = ["phishing", "malware", "tracking"];
+  const [c, k] = Object.entries(n).filter(([c]) => !auto.includes(c)).sort((a, b) => b[1] - a[1])[0];
+  const a = Math.floor(k / 2); console.log(c, a, Math.floor((k - a) / 2));' "$root")
+take_out() { # ARCHIVE(0|1) COUNT - one release with COUNT fewer domains in $big
   node -e '
-    const [, up, archive, count] = process.argv; const fs = require("fs"); const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
-    const out = d.domains.filter(x => x.category === "epoch").slice(0, Number(count));
+    const [, up, archive, count, big] = process.argv; const fs = require("fs"); const db = require(up + "/lib/db.js"); const d = db.load(db.DB_PATH);
+    const out = d.domains.filter(x => x.category === big).slice(0, Number(count));
     d.domains = d.domains.filter(x => !out.includes(x)); db.save(d);
     const f = up + "/docs/removed-domains.json", a = JSON.parse(fs.readFileSync(f, "utf8"));
     if (archive === "1") a.removed.push(...out.map(record => ({ removed: "2026-12-23", why: "test", record })));
-    fs.writeFileSync(f, JSON.stringify(a));' "$tmp/up" "$1" "$2"
+    fs.writeFileSync(f, JSON.stringify(a));' "$tmp/up" "$1" "$2" "$big"
   (cd "$tmp/up" && node scripts/publish.js --no-zone >/dev/null && "${G[@]}" commit -qam "review") || fail_ "take_out $2 (test setup)"
 }
 fresh
 update pihole >/dev/null
-take_out 1 13
-take_out 1 6
+take_out 1 "$first"
+take_out 1 "$second"
 same "two documented releases, together more than half, arrive" "$(update pihole)" 0
 same "  ... and the lists are upstream's" "$(lists_like "$tmp/inst" "$tmp/up")" same
-has "  ... the gate says what it did not count" "$log/out" "not counting documented changes: 19 removed"
+has "  ... the gate says what it did not count" "$log/out" "not counting documented changes: $((first + second)) removed"
 fresh
 update pihole >/dev/null
-take_out 0 13
-take_out 0 6
+take_out 0 "$first"
+take_out 0 "$second"
 same "the same without an entry in the archive is refused" "$(update pihole)" 1
-has "  ... for that category" "$log/out" "category epoch"
+has "  ... for that category" "$log/out" "category $big"
 
 echo "data update, releases taken back on main"
 fresh

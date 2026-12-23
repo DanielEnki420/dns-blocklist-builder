@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 236
+# Domains: 217
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -71,21 +71,9 @@
 ||ecns.cn^
 ||eike-klima-energie.eu^
 ||endthevax.com^
-||epochtimes.ca^
-||epochtimes.co.il^
-||epochtimes.co.uk^
 ||epochtimes.com^
-||epochtimes.com.au^
-||epochtimes.com.br^
 ||epochtimes.de^
-||epochtimes.es^
-||epochtimes.it^
-||epochtimes.jp^
-||epochtimes.nl^
-||epochtimes.pl^
-||epochtimes.ru^
-||epochtimes.se^
-||epochweekly.com^
+||epochtimes.fr^
 ||exxpress.at^
 ||fondsk.ru^
 ||forbiddenknowledgetv.net^
@@ -101,7 +89,6 @@
 ||heartland.org^
 ||heimatkurier.at^
 ||henrymakow.com^
-||hk.epochtimes.com^
 ||hkcd.com^
 ||hockeyschtick.blogspot.com^
 ||huanqiu.com^
@@ -138,7 +125,6 @@
 ||notalotofpeopleknowthat.wordpress.com^
 ||notrickszone.com^
 ||ntd.com^
-||ntd.tv^
 ||ntdtv.com^
 ||nvic.org^
 ||nzcpr.com^
@@ -181,7 +167,6 @@
 ||shine.cn^
 ||sixthtone.com^
 ||slaynews.com^
-||soundofhope.org^
 ||sputnik.by^
 ||sputnikglobe.com^
 ||sputniknews.com^
@@ -195,7 +180,6 @@
 ||tass.com^
 ||tass.ru^
 ||thebl.com^
-||thebl.tv^
 ||theblaze.com^
 ||theconservativetreehouse.com^
 ||theepochtimes.com^
@@ -212,7 +196,6 @@
 ||townhall.com^
 ||trumpist.com^
 ||tsargrad.tv^
-||tw.epochtimes.com^
 ||ufosightingsdaily.com^
 ||ukcolumn.org^
 ||ukraina.ru^
@@ -229,8 +212,6 @@
 ||verdensalt.dk^
 ||vesti.ru^
 ||visiontimes.com^
-||visiontimes.de^
-||visiontimes.fr^
 ||wattsupwiththat.com^
 ||wenweipo.com^
 ||westernjournal.com^

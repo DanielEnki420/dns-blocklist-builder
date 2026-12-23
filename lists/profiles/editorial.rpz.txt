@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 236
+; Domains: 217
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798032175 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798034199 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -137,36 +137,12 @@ eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
 endthevax.com CNAME .
 *.endthevax.com CNAME .
-epochtimes.ca CNAME .
-*.epochtimes.ca CNAME .
-epochtimes.co.il CNAME .
-*.epochtimes.co.il CNAME .
-epochtimes.co.uk CNAME .
-*.epochtimes.co.uk CNAME .
 epochtimes.com CNAME .
 *.epochtimes.com CNAME .
-epochtimes.com.au CNAME .
-*.epochtimes.com.au CNAME .
-epochtimes.com.br CNAME .
-*.epochtimes.com.br CNAME .
 epochtimes.de CNAME .
 *.epochtimes.de CNAME .
-epochtimes.es CNAME .
-*.epochtimes.es CNAME .
-epochtimes.it CNAME .
-*.epochtimes.it CNAME .
-epochtimes.jp CNAME .
-*.epochtimes.jp CNAME .
-epochtimes.nl CNAME .
-*.epochtimes.nl CNAME .
-epochtimes.pl CNAME .
-*.epochtimes.pl CNAME .
-epochtimes.ru CNAME .
-*.epochtimes.ru CNAME .
-epochtimes.se CNAME .
-*.epochtimes.se CNAME .
-epochweekly.com CNAME .
-*.epochweekly.com CNAME .
+epochtimes.fr CNAME .
+*.epochtimes.fr CNAME .
 exxpress.at CNAME .
 *.exxpress.at CNAME .
 fondsk.ru CNAME .
@@ -197,8 +173,6 @@ heimatkurier.at CNAME .
 *.heimatkurier.at CNAME .
 henrymakow.com CNAME .
 *.henrymakow.com CNAME .
-hk.epochtimes.com CNAME .
-*.hk.epochtimes.com CNAME .
 hkcd.com CNAME .
 *.hkcd.com CNAME .
 hockeyschtick.blogspot.com CNAME .
@@ -271,8 +245,6 @@ notrickszone.com CNAME .
 *.notrickszone.com CNAME .
 ntd.com CNAME .
 *.ntd.com CNAME .
-ntd.tv CNAME .
-*.ntd.tv CNAME .
 ntdtv.com CNAME .
 *.ntdtv.com CNAME .
 nvic.org CNAME .
@@ -357,8 +329,6 @@ sixthtone.com CNAME .
 *.sixthtone.com CNAME .
 slaynews.com CNAME .
 *.slaynews.com CNAME .
-soundofhope.org CNAME .
-*.soundofhope.org CNAME .
 sputnik.by CNAME .
 *.sputnik.by CNAME .
 sputnikglobe.com CNAME .
@@ -385,8 +355,6 @@ tass.ru CNAME .
 *.tass.ru CNAME .
 thebl.com CNAME .
 *.thebl.com CNAME .
-thebl.tv CNAME .
-*.thebl.tv CNAME .
 theblaze.com CNAME .
 *.theblaze.com CNAME .
 theconservativetreehouse.com CNAME .
@@ -419,8 +387,6 @@ trumpist.com CNAME .
 *.trumpist.com CNAME .
 tsargrad.tv CNAME .
 *.tsargrad.tv CNAME .
-tw.epochtimes.com CNAME .
-*.tw.epochtimes.com CNAME .
 ufosightingsdaily.com CNAME .
 *.ufosightingsdaily.com CNAME .
 ukcolumn.org CNAME .
@@ -453,10 +419,6 @@ vesti.ru CNAME .
 *.vesti.ru CNAME .
 visiontimes.com CNAME .
 *.visiontimes.com CNAME .
-visiontimes.de CNAME .
-*.visiontimes.de CNAME .
-visiontimes.fr CNAME .
-*.visiontimes.fr CNAME .
 wattsupwiththat.com CNAME .
 *.wattsupwiththat.com CNAME .
 wenweipo.com CNAME .

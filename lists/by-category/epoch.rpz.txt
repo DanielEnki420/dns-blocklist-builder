@@ -3,64 +3,26 @@
 ; Category: epoch
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 27
+; Domains: 8
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798034199 86400 900 2592000 7200
 @ IN NS localhost.
-epochtimes.ca CNAME .
-*.epochtimes.ca CNAME .
-epochtimes.co.il CNAME .
-*.epochtimes.co.il CNAME .
-epochtimes.co.uk CNAME .
-*.epochtimes.co.uk CNAME .
 epochtimes.com CNAME .
 *.epochtimes.com CNAME .
-epochtimes.com.au CNAME .
-*.epochtimes.com.au CNAME .
-epochtimes.com.br CNAME .
-*.epochtimes.com.br CNAME .
 epochtimes.de CNAME .
 *.epochtimes.de CNAME .
-epochtimes.es CNAME .
-*.epochtimes.es CNAME .
-epochtimes.it CNAME .
-*.epochtimes.it CNAME .
-epochtimes.jp CNAME .
-*.epochtimes.jp CNAME .
-epochtimes.nl CNAME .
-*.epochtimes.nl CNAME .
-epochtimes.pl CNAME .
-*.epochtimes.pl CNAME .
-epochtimes.ru CNAME .
-*.epochtimes.ru CNAME .
-epochtimes.se CNAME .
-*.epochtimes.se CNAME .
-epochweekly.com CNAME .
-*.epochweekly.com CNAME .
-hk.epochtimes.com CNAME .
-*.hk.epochtimes.com CNAME .
+epochtimes.fr CNAME .
+*.epochtimes.fr CNAME .
 ntd.com CNAME .
 *.ntd.com CNAME .
-ntd.tv CNAME .
-*.ntd.tv CNAME .
 ntdtv.com CNAME .
 *.ntdtv.com CNAME .
-soundofhope.org CNAME .
-*.soundofhope.org CNAME .
 thebl.com CNAME .
 *.thebl.com CNAME .
-thebl.tv CNAME .
-*.thebl.tv CNAME .
 theepochtimes.com CNAME .
 *.theepochtimes.com CNAME .
-tw.epochtimes.com CNAME .
-*.tw.epochtimes.com CNAME .
 visiontimes.com CNAME .
 *.visiontimes.com CNAME .
-visiontimes.de CNAME .
-*.visiontimes.de CNAME .
-visiontimes.fr CNAME .
-*.visiontimes.fr CNAME .

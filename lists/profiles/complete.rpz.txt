@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 2559
+; Domains: 2540
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798033948 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798034199 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -2007,36 +2007,12 @@ epanpano.com CNAME .
 *.epanpano.com CNAME .
 epeirenbai.online CNAME .
 *.epeirenbai.online CNAME .
-epochtimes.ca CNAME .
-*.epochtimes.ca CNAME .
-epochtimes.co.il CNAME .
-*.epochtimes.co.il CNAME .
-epochtimes.co.uk CNAME .
-*.epochtimes.co.uk CNAME .
 epochtimes.com CNAME .
 *.epochtimes.com CNAME .
-epochtimes.com.au CNAME .
-*.epochtimes.com.au CNAME .
-epochtimes.com.br CNAME .
-*.epochtimes.com.br CNAME .
 epochtimes.de CNAME .
 *.epochtimes.de CNAME .
-epochtimes.es CNAME .
-*.epochtimes.es CNAME .
-epochtimes.it CNAME .
-*.epochtimes.it CNAME .
-epochtimes.jp CNAME .
-*.epochtimes.jp CNAME .
-epochtimes.nl CNAME .
-*.epochtimes.nl CNAME .
-epochtimes.pl CNAME .
-*.epochtimes.pl CNAME .
-epochtimes.ru CNAME .
-*.epochtimes.ru CNAME .
-epochtimes.se CNAME .
-*.epochtimes.se CNAME .
-epochweekly.com CNAME .
-*.epochweekly.com CNAME .
+epochtimes.fr CNAME .
+*.epochtimes.fr CNAME .
 eqy.link CNAME .
 *.eqy.link CNAME .
 erne.co CNAME .
@@ -2465,8 +2441,6 @@ hits.sh CNAME .
 *.hits.sh CNAME .
 hitstation.nl CNAME .
 *.hitstation.nl CNAME .
-hk.epochtimes.com CNAME .
-*.hk.epochtimes.com CNAME .
 hkcd.com CNAME .
 *.hkcd.com CNAME .
 hnjgdl.geps.glodon.com CNAME .
@@ -3257,8 +3231,6 @@ nowdiario.click CNAME .
 *.nowdiario.click CNAME .
 ntd.com CNAME .
 *.ntd.com CNAME .
-ntd.tv CNAME .
-*.ntd.tv CNAME .
 ntdtv.com CNAME .
 *.ntdtv.com CNAME .
 ntvk1.ru CNAME .
@@ -4167,8 +4139,6 @@ sorvelutic-de.live CNAME .
 *.sorvelutic-de.live CNAME .
 sorvelutic-nl.live CNAME .
 *.sorvelutic-nl.live CNAME .
-soundofhope.org CNAME .
-*.soundofhope.org CNAME .
 sourcemirrors.org CNAME .
 *.sourcemirrors.org CNAME .
 southernalarm.screenconnect.com CNAME .
@@ -4475,8 +4445,6 @@ thebicyclehut.com CNAME .
 *.thebicyclehut.com CNAME .
 thebl.com CNAME .
 *.thebl.com CNAME .
-thebl.tv CNAME .
-*.thebl.tv CNAME .
 theblaze.com CNAME .
 *.theblaze.com CNAME .
 theconservativetreehouse.com CNAME .
@@ -4667,8 +4635,6 @@ turn.com CNAME .
 *.turn.com CNAME .
 tuzkohozamvar.net CNAME .
 *.tuzkohozamvar.net CNAME .
-tw.epochtimes.com CNAME .
-*.tw.epochtimes.com CNAME .
 twitch.tj CNAME .
 *.twitch.tj CNAME .
 tworzymy.site CNAME .
@@ -4843,10 +4809,6 @@ visam.info CNAME .
 *.visam.info CNAME .
 visiontimes.com CNAME .
 *.visiontimes.com CNAME .
-visiontimes.de CNAME .
-*.visiontimes.de CNAME .
-visiontimes.fr CNAME .
-*.visiontimes.fr CNAME .
 vivads.net CNAME .
 *.vivads.net CNAME .
 vizyonuniversitesi.com.tr CNAME .
