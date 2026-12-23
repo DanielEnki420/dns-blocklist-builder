@@ -1,5 +1,5 @@
 {
- "schema_version": 2,
+ "schema_version": 3,
  "generated": "2026-12-23",
  "domains": 2582,
  "categories": {
@@ -78,8 +78,8 @@
    "domains": 2582
   },
   "blocklist-all.pihole.txt": {
-   "sha256": "e239f01f7812432f03b3a095f008999ad5146f1c7c62aedc4cc200438ad66cb2",
-   "bytes": 49335,
+   "sha256": "daa284119c22048566c15f05fe8d0dd4ec23ec63561218edd6f93fd3d34f3c6d",
+   "bytes": 57081,
    "domains": 2582
   },
   "blocklist-all.rpz.txt": {
@@ -108,8 +108,8 @@
    "domains": 29
   },
   "by-category/antivax.pihole.txt": {
-   "sha256": "cf7491d246cb545f31b58fd2f102a45888e53de7056b94b782de4e8f4490bd37",
-   "bytes": 907,
+   "sha256": "3a0996127e1fa687e4192c7cb19e733d0f173df1ce19b82b0afaffe799e180ee",
+   "bytes": 994,
    "domains": 29
   },
   "by-category/antivax.rpz.txt": {
@@ -138,8 +138,8 @@
    "domains": 32
   },
   "by-category/chinese_state.pihole.txt": {
-   "sha256": "cf7ec22f2d9815bacf3572b4cc6b5f2dab72038af00a5371890715776e0ca9f2",
-   "bytes": 793,
+   "sha256": "6ac62502f0040cbcbb93f926d4da76a3a32c4328a6dd9b35a424ee68d482a4f6",
+   "bytes": 889,
    "domains": 32
   },
   "by-category/chinese_state.rpz.txt": {
@@ -168,8 +168,8 @@
    "domains": 23
   },
   "by-category/climate_denial.pihole.txt": {
-   "sha256": "a1c1f8d189f5209cd8fd11365d19957980ff566eb09f5d41ad16b30bef1ff3ef",
-   "bytes": 856,
+   "sha256": "7af15d38010ddf550f8e4e2c4844e13521bff71489fb2b216f4faac251d8462f",
+   "bytes": 925,
    "domains": 23
   },
   "by-category/climate_denial.rpz.txt": {
@@ -198,8 +198,8 @@
    "domains": 37
   },
   "by-category/compact.pihole.txt": {
-   "sha256": "e9073dc72c0c87f235f5188dc5d0e52b652d6e5418d500576cbbbea9f384b884",
-   "bytes": 1016,
+   "sha256": "14796a7699602a3bcc9c3209678c71b7efa98be2a9733af76c65f1fb8055b433",
+   "bytes": 1127,
    "domains": 37
   },
   "by-category/compact.rpz.txt": {
@@ -228,8 +228,8 @@
    "domains": 60
   },
   "by-category/conspiracy.pihole.txt": {
-   "sha256": "d00fba4310a8e09ea6ef6a02dd31340c7519663629b0170ad78ad7031c9f152e",
-   "bytes": 1414,
+   "sha256": "aa32648481747a4a4494481054a8dd42225057f369b7dab6e0b18cbe3cd3b225",
+   "bytes": 1594,
    "domains": 60
   },
   "by-category/conspiracy.rpz.txt": {
@@ -258,8 +258,8 @@
    "domains": 27
   },
   "by-category/epoch.pihole.txt": {
-   "sha256": "955afd393c363a788e486b68565fa40768e7339eda0ea90ae874a3b11b63fdfd",
-   "bytes": 795,
+   "sha256": "dcf03638c6e2cdba00fe3a867e452b6266393ea0d0a0432173b9e3fa6bb9dc52",
+   "bytes": 876,
    "domains": 27
   },
   "by-category/epoch.rpz.txt": {
@@ -288,8 +288,8 @@
    "domains": 31
   },
   "by-category/farright_intl.pihole.txt": {
-   "sha256": "c559f51fdf097319acf68ce9666c90462372ea4f98945f5237e8999b5e2709f1",
-   "bytes": 908,
+   "sha256": "ce487f526fbdb0fd8eee7d323a237bd2d987f71fb3741defbab111245952d29a",
+   "bytes": 1001,
    "domains": 31
   },
   "by-category/farright_intl.rpz.txt": {
@@ -318,8 +318,8 @@
    "domains": 800
   },
   "by-category/malware.pihole.txt": {
-   "sha256": "e4e508578ae37c47eab10e4d7c5a2ebf61cfb64ffe4518abedae457a5df09a8c",
-   "bytes": 14825,
+   "sha256": "813c424f6d345bc9c3422d62ac1600a4cdbfd65c206d12dc2dc670a156296068",
+   "bytes": 17225,
    "domains": 800
   },
   "by-category/malware.rpz.txt": {
@@ -348,8 +348,8 @@
    "domains": 848
   },
   "by-category/phishing.pihole.txt": {
-   "sha256": "7f19da6323f9c64d5615cb184b86dd6c37deae6ba27e8aef857c16ab113d9832",
-   "bytes": 20292,
+   "sha256": "cdd44fa95f831f43879b03efdaf06d347386e6dc0c9eb5bbaf1a6ad3aaf125d3",
+   "bytes": 22836,
    "domains": 848
   },
   "by-category/phishing.rpz.txt": {
@@ -378,8 +378,8 @@
    "domains": 45
   },
   "by-category/rt.pihole.txt": {
-   "sha256": "f6f0693e68232998a6ce6457798f1ffb77ea29059d2bed7d7f296e92f7b10075",
-   "bytes": 920,
+   "sha256": "881221f43abcb4b2cd1e4ca56bdd5b9b2427570362fc8cc0426a4dbd0c5c6977",
+   "bytes": 1055,
    "domains": 45
   },
   "by-category/rt.rpz.txt": {
@@ -408,8 +408,8 @@
    "domains": 650
   },
   "by-category/tracking.pihole.txt": {
-   "sha256": "098909aabef6c1d705a60e2e328794eda76e1187d0ab749304868abdd469adb9",
-   "bytes": 10730,
+   "sha256": "f955e0ef528341c2c096a108afcc2432e1d253a52b67bbe1407e0710d6ecf701",
+   "bytes": 12680,
    "domains": 650
   },
   "by-category/tracking.rpz.txt": {
@@ -438,8 +438,8 @@
    "domains": 2582
   },
   "profiles/complete.pihole.txt": {
-   "sha256": "fed13ae54cdd1f7395e711ccfda00754abbc73a700a282923f06e9b392d6eb7b",
-   "bytes": 49409,
+   "sha256": "7b03a005987796440d7b44024d1dbbbe37b36f829cfd408ba09de4ad6f40233c",
+   "bytes": 57155,
    "domains": 2582
   },
   "profiles/complete.rpz.txt": {
@@ -468,8 +468,8 @@
    "domains": 284
   },
   "profiles/editorial.pihole.txt": {
-   "sha256": "2c6e4bc6fced27d4ecf9b2acb51a0b858bc51e37c71b090e5571d34704f31311",
-   "bytes": 4846,
+   "sha256": "82a374dc42c33605a2dfb9983e17463e1a4e7a51dfdf8a66d8622a4b4775e18b",
+   "bytes": 5698,
    "domains": 284
   },
   "profiles/editorial.rpz.txt": {
@@ -498,8 +498,8 @@
    "domains": 2298
   },
   "profiles/privacy-security.pihole.txt": {
-   "sha256": "3ebd598fdb37e67fc848e2195f03ff320c34b34b1f97f729784fcd33696d55fa",
-   "bytes": 44936,
+   "sha256": "176a58f49c7ca7461852b56814f02c53c524a544a5a07a3c9c1982c657ef072e",
+   "bytes": 51830,
    "domains": 2298
   },
   "profiles/privacy-security.rpz.txt": {
@@ -528,8 +528,8 @@
    "domains": 1648
   },
   "profiles/security-core.pihole.txt": {
-   "sha256": "37cd3f301481f83703dedd7863be0aa70e69c18bcc0dab4f543df0fb6ba26ed5",
-   "bytes": 34666,
+   "sha256": "7612f1732320d77c1a6597026dfb6ec5030475c341207d559dc76be817ee5270",
+   "bytes": 39610,
    "domains": 1648
   },
   "profiles/security-core.rpz.txt": {

@@ -16,7 +16,7 @@ const { execFileSync, spawnSync } = require('node:child_process');
 const { root, copyRepo, tmp, rm } = require('./helpers');
 const dbm = require('../lib/db');
 const { runGate } = require('../lib/gate');
-const { FORMATS } = require('../lib/formats');
+const { FORMATS, LISTS_SCHEMA } = require('../lib/formats');
 
 const policy = JSON.parse(fs.readFileSync(path.join(root, 'config', 'policy.json'), 'utf8'));
 
@@ -44,6 +44,8 @@ function damage(dir, rel, fn) {
   fs.writeFileSync(mf, JSON.stringify(m));
 }
 const lines = (t) => t.split('\n');
+// the Pi-hole files as they were before lists schema 3: plain names
+const plainPihole = d => { for (const f of Object.keys(manifestOf(d).files).filter(f => f.endsWith('.pihole.txt'))) damage(d, f, t => t.replace(/^\|\|(.*)\^$/gm, '$1')); };
 
 const dir = repo();
 test.after(() => rm(dir));
@@ -353,20 +355,42 @@ test('publish leaves no staging directory behind, published or refused', () => {
 
 // ── older list formats ───────────────────────────────────────────────────────
 
-test('lists and snapshots in format 1 (dnsmasq without "::") still pass; a newer format does not', () => {
+test('lists and snapshots in an older format still pass; a newer format does not', () => {
   const d = copyRepo(tmp('gate-v1-')); fs.cpSync(path.join(dir, 'lists'), path.join(d, 'lists'), { recursive: true });
   try {
     const mf = path.join(d, 'lists', 'manifest.json');
     const files = Object.keys(manifestOf(d).files).filter(f => f.endsWith('.dnsmasq.conf'));
     assert.equal(files.length, 16);
     for (const f of files) damage(d, f, t => lines(t).filter(l => !l.endsWith('/::')).join('\n'));
-    assert.deepEqual(failedIds(gate(d)), ['syntax'], 'format 2 needs the pair');
+    assert.deepEqual(failedIds(gate(d)), ['syntax'], 'format 2 and later need the pair (dnsmasq)');
     const schema = v => fs.writeFileSync(mf, JSON.stringify({ ...manifestOf(d), schema_version: v }));
+    plainPihole(d);
     schema(1);
     assert.equal(gate(d).status, 'pass');
-    schema(3);
+    schema(LISTS_SCHEMA + 1);
     assert.ok(failedIds(gate(d)).includes('manifest'));
   } finally { rm(d); }
+});
+
+// Format 3 (23 Dec 2026): "||d^" for Pi-hole. The first release after the change is
+// compared with one in the old format; read wrongly, every domain counts as new.
+test('the change to "||d^" is no change of domains: previous lists in format 2 are read as such', () => {
+  const d = copyRepo(tmp('gate-v2-')); fs.cpSync(path.join(dir, 'lists'), path.join(d, 'lists'), { recursive: true });
+  try {
+    plainPihole(d);
+    fs.writeFileSync(path.join(d, 'lists', 'manifest.json'), JSON.stringify({ ...manifestOf(d), schema_version: 2 }));
+    assert.equal(gate(d).status, 'pass', 'format 2 with plain names');
+    const previousSets = require('../lib/gate').readPreviousSets(path.join(d, 'lists'));
+    const r = gate(dir, { previousManifest: manifestOf(d), previousSets });
+    const delta = r.checks.find(c => c.id === 'delta');
+    assert.equal(delta.status, 'pass', delta.message);
+    assert.match(delta.message, /no domain changed/);
+  } finally { rm(d); }
+});
+
+test('format 3 refuses a plain name in a Pi-hole file: it would leave the subdomains open', () => {
+  const d = copyRepo(tmp('gate-v3-')); fs.cpSync(path.join(dir, 'lists'), path.join(d, 'lists'), { recursive: true });
+  try { plainPihole(d); assert.ok(failedIds(gate(d)).includes('syntax')); } finally { rm(d); }
 });
 
 // ── the committed lists ──────────────────────────────────────────────────────
@@ -381,7 +405,7 @@ test('lists/blocklist-all.pihole.txt keeps its path and format (Pi-hole instance
   assert.ok(t[0].startsWith('# ====='));
   const rules = t.filter(l => l && !l.startsWith('#'));
   assert.ok(rules.length >= 1000);
-  for (const l of rules) assert.match(l, /^[a-z0-9.-]+$/);
+  for (const l of rules) assert.match(l, /^\|\|[a-z0-9.-]+\^$/);
 });
 
 test('snapshots copy only plain files: a symlink in the lists is refused', () => {

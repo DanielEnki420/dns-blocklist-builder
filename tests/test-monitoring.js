@@ -10,6 +10,7 @@ const dgram = require('dgram');
 const fs = require('fs');
 const path = require('path');
 const { tmp, rm } = require('./helpers');
+const { parseList } = require('../lib/formats');
 
 const root = path.join(__dirname, '..');
 const dns = require(path.resolve(process.env.DNS_TEST || path.join(root, 'scripts', 'dns-functional-test.js')));
@@ -119,7 +120,7 @@ test('a control without IPv6 (empty AAAA) is fine', async () => {
 });
 
 test('samples come from the hand-curated editorial profile and are stable', () => {
-  const ed = new Set(fs.readFileSync(path.join(root, 'lists', 'profiles', 'editorial.pihole.txt'), 'utf8').split('\n'));
+  const ed = parseList('pihole.txt', fs.readFileSync(path.join(root, 'lists', 'profiles', 'editorial.pihole.txt'), 'utf8')).domains;
   const a = dns.samples(path.join(root, 'lists'), 5);
   assert.strictEqual(a.length, 5);
   assert.ok(a.every(d => ed.has(d)));
@@ -164,7 +165,7 @@ test('a resolver that answers NXDOMAIN for live listed domains still passes (NXD
 });
 
 test('samples come from the subscribed profile (--profile)', () => {
-  const sec = new Set(fs.readFileSync(path.join(lists, 'profiles', 'security-core.pihole.txt'), 'utf8').split('\n'));
+  const sec = parseList('pihole.txt', fs.readFileSync(path.join(lists, 'profiles', 'security-core.pihole.txt'), 'utf8')).domains;
   const a = dns.samples(lists, 5, 'security-core');
   assert.strictEqual(a.length, 5);
   assert.ok(a.every(d => sec.has(d)), 'samples outside the profile');
@@ -180,10 +181,12 @@ test('with a profile, a domain listed only days ago is never a sample (Pi-hole m
     for (let i = 0; i < 40; i++) recs.push({ domain: `new${i}.fresh-feed.com`, origin: 'auto', first_seen: today });
     for (let i = 0; i < 3; i++) recs.push({ domain: `old${i}.fresh-feed.com`, origin: 'auto', first_seen: '2026-01-01' });
     recs.push({ domain: 'hand.fresh-feed.com', origin: 'hand', first_seen: today });
-    fs.writeFileSync(path.join(d, 'lists', 'profiles', 'p.pihole.txt'), recs.map(r => r.domain).join('\n') + '\n');
     fs.writeFileSync(path.join(d, 'data', 'domains.json'), JSON.stringify({ domains: recs }));
-    const got = dns.samples(path.join(d, 'lists'), 10, 'p');
-    assert.deepStrictEqual(got.slice().sort(), ['hand.fresh-feed.com', 'old0.fresh-feed.com', 'old1.fresh-feed.com', 'old2.fresh-feed.com']);
+    for (const line of [r => `||${r.domain}^`, r => r.domain]) { // lists schema 3, and the one before
+      fs.writeFileSync(path.join(d, 'lists', 'profiles', 'p.pihole.txt'), recs.map(line).join('\n') + '\n');
+      const got = dns.samples(path.join(d, 'lists'), 10, 'p');
+      assert.deepStrictEqual(got.slice().sort(), ['hand.fresh-feed.com', 'old0.fresh-feed.com', 'old1.fresh-feed.com', 'old2.fresh-feed.com']);
+    }
   } finally { rm(d); }
 });
 

@@ -74,7 +74,7 @@ test('automatic categories are not called MIT, hand-curated ones are', () => {
 test('the domain lines are unchanged: one per domain, no comment among them', () => {
   const all = [...new Set(CATS.flatMap(c => c.domains))];
   const pihole = fs.readFileSync(path.join(lists, 'blocklist-all.pihole.txt'), 'utf8').split('\n').filter(l => l && !l.startsWith('#'));
-  assert.deepEqual(pihole, [...all].sort());
+  assert.deepEqual(pihole, [...all].sort().map(d => `||${d}^`));
   const rpz = fs.readFileSync(path.join(lists, 'blocklist-all.rpz.txt'), 'utf8').split('\n').filter(l => l && !/^[;$@]/.test(l));
   assert.deepEqual(rpz, [...all].sort().flatMap(d => [`${d} CNAME .`, `*.${d} CNAME .`]));
 });
@@ -152,7 +152,7 @@ test('every profile holds exactly the domains of its categories', () => {
     const ids = p.categories === '*' ? CATS.map(c => c.id) : p.categories;
     const want = [...new Set(CATS.filter(c => ids.includes(c.id)).flatMap(c => c.domains))].sort();
     const got = fs.readFileSync(path.join(lists, 'profiles', `${p.id}.pihole.txt`), 'utf8').split('\n').filter(l => l && !l.startsWith('#'));
-    assert.deepEqual(got, want, p.id);
+    assert.deepEqual(got, want.map(d => `||${d}^`), p.id);
   }
 });
 
