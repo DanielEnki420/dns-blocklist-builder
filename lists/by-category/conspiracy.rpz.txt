@@ -3,12 +3,12 @@
 ; Category: conspiracy
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 47
+; Domains: 63
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020106 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020107 86400 900 2592000 7200
 @ IN NS localhost.
 8kun.top CNAME .
 *.8kun.top CNAME .
@@ -16,16 +16,24 @@ abundanthope.net CNAME .
 *.abundanthope.net CNAME .
 activistpost.com CNAME .
 *.activistpost.com CNAME .
+americanthinker.com CNAME .
+*.americanthinker.com CNAME .
 ansage.org CNAME .
 *.ansage.org CNAME .
 ascensionwithearth.com CNAME .
 *.ascensionwithearth.com CNAME .
 beforeitsnews.com CNAME .
 *.beforeitsnews.com CNAME .
+breitbart.com CNAME .
+*.breitbart.com CNAME .
+conservativetreehouse.com CNAME .
+*.conservativetreehouse.com CNAME .
 coreysdigs.com CNAME .
 *.coreysdigs.com CNAME .
 corona-transition.org CNAME .
 *.corona-transition.org CNAME .
+dailywire.com CNAME .
+*.dailywire.com CNAME .
 dinardetectives.com CNAME .
 *.dinardetectives.com CNAME .
 dinarrecaps.com CNAME .
@@ -44,6 +52,8 @@ globalresearch.ca CNAME .
 *.globalresearch.ca CNAME .
 henrymakow.com CNAME .
 *.henrymakow.com CNAME .
+infowars.com CNAME .
+*.infowars.com CNAME .
 inteldinarchronicles.blogspot.com CNAME .
 *.inteldinarchronicles.blogspot.com CNAME .
 investmentwatchblog.com CNAME .
@@ -52,8 +62,16 @@ journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
 legitim.ch CNAME .
 *.legitim.ch CNAME .
+lifesitenews.com CNAME .
+*.lifesitenews.com CNAME .
 naturalnews.com CNAME .
 *.naturalnews.com CNAME .
+newsmax.com CNAME .
+*.newsmax.com CNAME .
+newspunch.com CNAME .
+*.newspunch.com CNAME .
+oann.com CNAME .
+*.oann.com CNAME .
 operationdisclosureofficial.com CNAME .
 *.operationdisclosureofficial.com CNAME .
 politikstube.com CNAME .
@@ -84,10 +102,20 @@ slaynews.com CNAME .
 *.slaynews.com CNAME .
 stillnessinthestorm.com CNAME .
 *.stillnessinthestorm.com CNAME .
+theblaze.com CNAME .
+*.theblaze.com CNAME .
+thefederalist.com CNAME .
+*.thefederalist.com CNAME .
+thegatewaypundit.com CNAME .
+*.thegatewaypundit.com CNAME .
+thenationalpulse.com CNAME .
+*.thenationalpulse.com CNAME .
 thenewamerican.com CNAME .
 *.thenewamerican.com CNAME .
 tkp.at CNAME .
 *.tkp.at CNAME .
+townhall.com CNAME .
+*.townhall.com CNAME .
 ufosightingsdaily.com CNAME .
 *.ufosightingsdaily.com CNAME .
 uncensored.co.nz CNAME .
@@ -96,11 +124,15 @@ uncutnews.ch CNAME .
 *.uncutnews.ch CNAME .
 verdensalt.dk CNAME .
 *.verdensalt.dk CNAME .
+westernjournal.com CNAME .
+*.westernjournal.com CNAME .
 whatdoesitmean.com CNAME .
 *.whatdoesitmean.com CNAME .
 wochenblick.at CNAME .
 *.wochenblick.at CNAME .
 worldtruth.tv CNAME .
 *.worldtruth.tv CNAME .
+yournewswire.com CNAME .
+*.yournewswire.com CNAME .
 zerohedge.com CNAME .
 *.zerohedge.com CNAME .

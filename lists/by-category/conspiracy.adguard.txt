@@ -3,18 +3,22 @@
 # Category: conspiracy
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 47
+# Domains: 63
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||8kun.top^
 ||abundanthope.net^
 ||activistpost.com^
+||americanthinker.com^
 ||ansage.org^
 ||ascensionwithearth.com^
 ||beforeitsnews.com^
+||breitbart.com^
+||conservativetreehouse.com^
 ||coreysdigs.com^
 ||corona-transition.org^
+||dailywire.com^
 ||dinardetectives.com^
 ||dinarrecaps.com^
 ||discernreport.com^
@@ -24,11 +28,16 @@
 ||gaia.com^
 ||globalresearch.ca^
 ||henrymakow.com^
+||infowars.com^
 ||inteldinarchronicles.blogspot.com^
 ||investmentwatchblog.com^
 ||journalistenwatch.com^
 ||legitim.ch^
+||lifesitenews.com^
 ||naturalnews.com^
+||newsmax.com^
+||newspunch.com^
+||oann.com^
 ||operationdisclosureofficial.com^
 ||politikstube.com^
 ||prepareforchange.net^
@@ -44,13 +53,20 @@
 ||sgtreport.com^
 ||slaynews.com^
 ||stillnessinthestorm.com^
+||theblaze.com^
+||thefederalist.com^
+||thegatewaypundit.com^
+||thenationalpulse.com^
 ||thenewamerican.com^
 ||tkp.at^
+||townhall.com^
 ||ufosightingsdaily.com^
 ||uncensored.co.nz^
 ||uncutnews.ch^
 ||verdensalt.dk^
+||westernjournal.com^
 ||whatdoesitmean.com^
 ||wochenblick.at^
 ||worldtruth.tv^
+||yournewswire.com^
 ||zerohedge.com^

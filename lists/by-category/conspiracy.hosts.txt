@@ -3,18 +3,22 @@
 # Category: conspiracy
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 47
+# Domains: 63
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 0.0.0.0 8kun.top
 0.0.0.0 abundanthope.net
 0.0.0.0 activistpost.com
+0.0.0.0 americanthinker.com
 0.0.0.0 ansage.org
 0.0.0.0 ascensionwithearth.com
 0.0.0.0 beforeitsnews.com
+0.0.0.0 breitbart.com
+0.0.0.0 conservativetreehouse.com
 0.0.0.0 coreysdigs.com
 0.0.0.0 corona-transition.org
+0.0.0.0 dailywire.com
 0.0.0.0 dinardetectives.com
 0.0.0.0 dinarrecaps.com
 0.0.0.0 discernreport.com
@@ -24,11 +28,16 @@
 0.0.0.0 gaia.com
 0.0.0.0 globalresearch.ca
 0.0.0.0 henrymakow.com
+0.0.0.0 infowars.com
 0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 journalistenwatch.com
 0.0.0.0 legitim.ch
+0.0.0.0 lifesitenews.com
 0.0.0.0 naturalnews.com
+0.0.0.0 newsmax.com
+0.0.0.0 newspunch.com
+0.0.0.0 oann.com
 0.0.0.0 operationdisclosureofficial.com
 0.0.0.0 politikstube.com
 0.0.0.0 prepareforchange.net
@@ -44,13 +53,20 @@
 0.0.0.0 sgtreport.com
 0.0.0.0 slaynews.com
 0.0.0.0 stillnessinthestorm.com
+0.0.0.0 theblaze.com
+0.0.0.0 thefederalist.com
+0.0.0.0 thegatewaypundit.com
+0.0.0.0 thenationalpulse.com
 0.0.0.0 thenewamerican.com
 0.0.0.0 tkp.at
+0.0.0.0 townhall.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 uncensored.co.nz
 0.0.0.0 uncutnews.ch
 0.0.0.0 verdensalt.dk
+0.0.0.0 westernjournal.com
 0.0.0.0 whatdoesitmean.com
 0.0.0.0 wochenblick.at
 0.0.0.0 worldtruth.tv
+0.0.0.0 yournewswire.com
 0.0.0.0 zerohedge.com
