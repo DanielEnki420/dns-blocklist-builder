@@ -3,14 +3,12 @@
 # Category: farright_intl
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 31
+# Domains: 24
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
-||100percentfedup.com^
 ||americafirstpolicy.com^
 ||amren.com^
-||bigleaguepolitics.com^
 ||churchmilitant.com^
 ||counter-currents.com^
 ||dailystormer.name^
@@ -19,22 +17,17 @@
 ||hannity.com^
 ||infowars.net^
 ||lifezette.com^
-||nationalfile.com^
 ||nationalvanguard.org^
-||neonnettle.com^
 ||occidentaldissent.com^
 ||patriotpulse.net^
 ||pjmedia.com^
 ||radixjournal.com^
-||realamericasvoice.com^
 ||realnews24.com^
 ||redstate.com^
 ||stormfront.org^
 ||takimag.com^
-||thepostmillennial.com^
 ||therightstuff.biz^
 ||tpusa.com^
 ||trumpist.com^
 ||unz.com^
 ||vdare.com^
-||wnd.com^

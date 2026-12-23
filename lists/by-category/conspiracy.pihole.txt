@@ -3,15 +3,17 @@
 # Category: conspiracy
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 60
+# Domains: 67
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
+||100percentfedup.com^
 ||8kun.top^
 ||abundanthope.net^
 ||americanthinker.com^
 ||ansage.org^
 ||ascensionwithearth.com^
+||bigleaguepolitics.com^
 ||breitbart.com^
 ||coreysdigs.com^
 ||corona-transition.org^
@@ -31,7 +33,9 @@
 ||journalistenwatch.com^
 ||legitim.ch^
 ||lifesitenews.com^
+||nationalfile.com^
 ||naturalnews.com^
+||neonnettle.com^
 ||newsmax.com^
 ||newspunch.com^
 ||oann.com^
@@ -43,6 +47,7 @@
 ||qalerts.app^
 ||qanon.pub^
 ||qmap.pub^
+||realamericasvoice.com^
 ||reitschuster.de^
 ||rense.com^
 ||resistthemainstream.com^
@@ -55,6 +60,7 @@
 ||thegatewaypundit.com^
 ||thenationalpulse.com^
 ||thenewamerican.com^
+||thepostmillennial.com^
 ||tkp.at^
 ||townhall.com^
 ||ufosightingsdaily.com^
@@ -63,6 +69,7 @@
 ||verdensalt.dk^
 ||westernjournal.com^
 ||whatdoesitmean.com^
+||wnd.com^
 ||wochenblick.at^
 ||worldtruth.tv^
 ||yournewswire.com^

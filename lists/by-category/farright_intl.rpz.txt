@@ -3,21 +3,17 @@
 ; Category: farright_intl
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 31
+; Domains: 24
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798023596 86400 900 2592000 7200
 @ IN NS localhost.
-100percentfedup.com CNAME .
-*.100percentfedup.com CNAME .
 americafirstpolicy.com CNAME .
 *.americafirstpolicy.com CNAME .
 amren.com CNAME .
 *.amren.com CNAME .
-bigleaguepolitics.com CNAME .
-*.bigleaguepolitics.com CNAME .
 churchmilitant.com CNAME .
 *.churchmilitant.com CNAME .
 counter-currents.com CNAME .
@@ -34,12 +30,8 @@ infowars.net CNAME .
 *.infowars.net CNAME .
 lifezette.com CNAME .
 *.lifezette.com CNAME .
-nationalfile.com CNAME .
-*.nationalfile.com CNAME .
 nationalvanguard.org CNAME .
 *.nationalvanguard.org CNAME .
-neonnettle.com CNAME .
-*.neonnettle.com CNAME .
 occidentaldissent.com CNAME .
 *.occidentaldissent.com CNAME .
 patriotpulse.net CNAME .
@@ -48,8 +40,6 @@ pjmedia.com CNAME .
 *.pjmedia.com CNAME .
 radixjournal.com CNAME .
 *.radixjournal.com CNAME .
-realamericasvoice.com CNAME .
-*.realamericasvoice.com CNAME .
 realnews24.com CNAME .
 *.realnews24.com CNAME .
 redstate.com CNAME .
@@ -58,8 +48,6 @@ stormfront.org CNAME .
 *.stormfront.org CNAME .
 takimag.com CNAME .
 *.takimag.com CNAME .
-thepostmillennial.com CNAME .
-*.thepostmillennial.com CNAME .
 therightstuff.biz CNAME .
 *.therightstuff.biz CNAME .
 tpusa.com CNAME .
@@ -70,5 +58,3 @@ unz.com CNAME .
 *.unz.com CNAME .
 vdare.com CNAME .
 *.vdare.com CNAME .
-wnd.com CNAME .
-*.wnd.com CNAME .
