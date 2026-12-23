@@ -2,9 +2,9 @@
  "schema_version": 1,
  "status": "pass",
  "generated": "2026-12-23",
- "domains": 2581,
+ "domains": 2582,
  "categories": {
-  "rt": 44,
+  "rt": 45,
   "epoch": 27,
   "compact": 37,
   "farright_intl": 31,
@@ -19,8 +19,8 @@
  "profiles": {
   "security-core": 1648,
   "privacy-security": 2298,
-  "editorial": 283,
-  "complete": 2581
+  "editorial": 284,
+  "complete": 2582
  },
  "formats": [
   "hosts.txt",
@@ -50,7 +50,7 @@
   {
    "id": "identical",
    "status": "pass",
-   "message": "2581 domains in all 6 combined formats"
+   "message": "2582 domains in all 6 combined formats"
   },
   {
    "id": "domains",
@@ -70,7 +70,7 @@
   {
    "id": "database",
    "status": "pass",
-   "message": "data/domains.json valid (2581 domains) and equal to the lists"
+   "message": "data/domains.json valid (2582 domains) and equal to the lists"
   }
  ]
 }

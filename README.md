@@ -208,7 +208,7 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 
 | Category | Domains | Description |
 |----------|---------|-------------|
-| 🇷🇺 Russian Propaganda | 44 | RT, Sputnik, TASS, Voice of Europe |
+| 🇷🇺 Russian Propaganda | 45 | RT, Sputnik, TASS, Voice of Europe |
 | 📰 Epoch Times / Falun Gong | 27 | NTD, Epoch Times, The BL, Vision Times |
 | 🇩🇪 Far-right DACH | 37 | Compact, Junge Freiheit, PI-News, AUF1 |
 | 🌍 Far-right International | 31 | Daily Stormer, Stormfront, VDARE |

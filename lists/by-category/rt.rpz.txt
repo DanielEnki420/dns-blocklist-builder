@@ -3,12 +3,12 @@
 ; Category: rt
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 44
+; Domains: 45
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020653 86400 900 2592000 7200
 @ IN NS localhost.
 anna-news.info CNAME .
 *.anna-news.info CNAME .
@@ -92,6 +92,8 @@ tass.ru CNAME .
 *.tass.ru CNAME .
 topwar.ru CNAME .
 *.topwar.ru CNAME .
+tsargrad.tv CNAME .
+*.tsargrad.tv CNAME .
 ukraina.ru CNAME .
 *.ukraina.ru CNAME .
 vesti.ru CNAME .

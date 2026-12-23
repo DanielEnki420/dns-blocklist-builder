@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 283
+; Domains: 284
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020653 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -511,6 +511,8 @@ transition-news.org CNAME .
 *.transition-news.org CNAME .
 trumpist.com CNAME .
 *.trumpist.com CNAME .
+tsargrad.tv CNAME .
+*.tsargrad.tv CNAME .
 tw.epochtimes.com CNAME .
 *.tw.epochtimes.com CNAME .
 ufosightingsdaily.com CNAME .

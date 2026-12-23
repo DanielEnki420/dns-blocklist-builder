@@ -3,7 +3,7 @@
 # Category: rt
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 44
+# Domains: 45
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -48,6 +48,7 @@ svpressa.ru
 tass.com
 tass.ru
 topwar.ru
+tsargrad.tv
 ukraina.ru
 vesti.ru
 warfiles.ru

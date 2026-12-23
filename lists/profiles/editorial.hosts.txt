@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 283
+# Domains: 284
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -258,6 +258,7 @@
 0.0.0.0 tpusa.com
 0.0.0.0 transition-news.org
 0.0.0.0 trumpist.com
+0.0.0.0 tsargrad.tv
 0.0.0.0 tw.epochtimes.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ukcolumn.org

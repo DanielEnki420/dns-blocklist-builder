@@ -3,7 +3,7 @@
 # Category: rt
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 44
+# Domains: 45
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -48,6 +48,7 @@
 0.0.0.0 tass.com
 0.0.0.0 tass.ru
 0.0.0.0 topwar.ru
+0.0.0.0 tsargrad.tv
 0.0.0.0 ukraina.ru
 0.0.0.0 vesti.ru
 0.0.0.0 warfiles.ru
