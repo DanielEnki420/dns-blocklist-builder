@@ -3,27 +3,23 @@
 ; Category: conspiracy
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 63
+; Domains: 60
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020245 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
 @ IN NS localhost.
 8kun.top CNAME .
 *.8kun.top CNAME .
 abundanthope.net CNAME .
 *.abundanthope.net CNAME .
-activistpost.com CNAME .
-*.activistpost.com CNAME .
 americanthinker.com CNAME .
 *.americanthinker.com CNAME .
 ansage.org CNAME .
 *.ansage.org CNAME .
 ascensionwithearth.com CNAME .
 *.ascensionwithearth.com CNAME .
-beforeitsnews.com CNAME .
-*.beforeitsnews.com CNAME .
 breitbart.com CNAME .
 *.breitbart.com CNAME .
 coreysdigs.com CNAME .
@@ -94,8 +90,6 @@ resistthemainstream.com CNAME .
 *.resistthemainstream.com CNAME .
 rumormillnews.com CNAME .
 *.rumormillnews.com CNAME .
-sgtreport.com CNAME .
-*.sgtreport.com CNAME .
 slaynews.com CNAME .
 *.slaynews.com CNAME .
 stillnessinthestorm.com CNAME .

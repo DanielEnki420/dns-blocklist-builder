@@ -3,7 +3,7 @@
 # Category: compact
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 38
+# Domains: 37
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -37,7 +37,6 @@
 ||philosophia-perennis.com^
 ||pi-news.net^
 ||qpress.de^
-||querdenken-711.de^
 ||report24.news^
 ||rubikon.news^
 ||schweizerzeit.ch^

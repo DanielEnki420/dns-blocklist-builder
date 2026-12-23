@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Climate Change Denial
 ; Category: climate_denial
 ; Format: RPZ (BIND9)
-; Generated: 2026-11-30
-; Domains: 26
+; Generated: 2026-12-23
+; Domains: 23
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1795124475 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
 @ IN NS localhost.
 c3headlines.com CNAME .
 *.c3headlines.com CNAME .
@@ -38,14 +38,10 @@ drroyspencer.com CNAME .
 *.drroyspencer.com CNAME .
 eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
-friendsofscience.org CNAME .
-*.friendsofscience.org CNAME .
 heartland.org CNAME .
 *.heartland.org CNAME .
 hockeyschtick.blogspot.com CNAME .
 *.hockeyschtick.blogspot.com CNAME .
-joannenova.com.au CNAME .
-*.joannenova.com.au CNAME .
 notalotofpeopleknowthat.wordpress.com CNAME .
 *.notalotofpeopleknowthat.wordpress.com CNAME .
 notrickszone.com CNAME .
@@ -58,7 +54,5 @@ rclutz.com CNAME .
 *.rclutz.com CNAME .
 realclimatescience.com CNAME .
 *.realclimatescience.com CNAME .
-thegwpf.com CNAME .
-*.thegwpf.com CNAME .
 wattsupwiththat.com CNAME .
 *.wattsupwiththat.com CNAME .

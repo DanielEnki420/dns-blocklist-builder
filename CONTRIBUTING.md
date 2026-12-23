@@ -76,7 +76,8 @@ Keep apart what the category claims:
 - **Proven disinformation** (conspiracy, antivax, climate_denial, epoch): repeated
   false claims documented by fact-checks, not a single error.
 
-A domain whose evidence does not hold is removed by a pull request that says why.
+A domain whose evidence does not hold is removed by a pull request that says why; its
+record moves to [docs/removed-domains.json](docs/removed-domains.json), so that it can be brought back.
 Review one category per pull request; `node --test tests/*.js` checks that a reviewed
 record has `last_reviewed` and that every source has a name and a date.
 

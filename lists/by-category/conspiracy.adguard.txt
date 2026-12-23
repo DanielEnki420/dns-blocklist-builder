@@ -3,17 +3,15 @@
 # Category: conspiracy
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 63
+# Domains: 60
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||8kun.top^
 ||abundanthope.net^
-||activistpost.com^
 ||americanthinker.com^
 ||ansage.org^
 ||ascensionwithearth.com^
-||beforeitsnews.com^
 ||breitbart.com^
 ||coreysdigs.com^
 ||corona-transition.org^
@@ -49,7 +47,6 @@
 ||rense.com^
 ||resistthemainstream.com^
 ||rumormillnews.com^
-||sgtreport.com^
 ||slaynews.com^
 ||stillnessinthestorm.com^
 ||theblaze.com^

@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
 ; Categories: 11
-; Domains: 2605
+; Domains: 2582
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020245 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020653 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -551,8 +551,6 @@ acms.saleseos.com CNAME .
 *.acms.saleseos.com CNAME .
 acrilicoporto.pt CNAME .
 *.acrilicoporto.pt CNAME .
-activistpost.com CNAME .
-*.activistpost.com CNAME .
 activitydocfresh.firebaseapp.com CNAME .
 *.activitydocfresh.firebaseapp.com CNAME .
 ad-server.gulasidorna.se CNAME .
@@ -1201,8 +1199,6 @@ beanpulse.shop CNAME .
 *.beanpulse.shop CNAME .
 becudgelledooecholalic.info CNAME .
 *.becudgelledooecholalic.info CNAME .
-beforeitsnews.com CNAME .
-*.beforeitsnews.com CNAME .
 beinverontrade.com CNAME .
 *.beinverontrade.com CNAME .
 belloneparneve-ai.live CNAME .
@@ -1523,8 +1519,6 @@ class1004.dothome.co.kr CNAME .
 *.class1004.dothome.co.kr CNAME .
 cleanmypc.com CNAME .
 *.cleanmypc.com CNAME .
-clearwisdom.net CNAME .
-*.clearwisdom.net CNAME .
 clickedyclick.com CNAME .
 *.clickedyclick.com CNAME .
 clickfuse.com CNAME .
@@ -1751,8 +1745,6 @@ dcwblida.dz CNAME .
 *.dcwblida.dz CNAME .
 de.9hdxhairs.com CNAME .
 *.de.9hdxhairs.com CNAME .
-de.minghui.org CNAME .
-*.de.minghui.org CNAME .
 de.rt.com CNAME .
 *.de.rt.com CNAME .
 deagroup-ks.com CNAME .
@@ -2001,8 +1993,6 @@ emltrk.com CNAME .
 *.emltrk.com CNAME .
 emxdigital.com CNAME .
 *.emxdigital.com CNAME .
-en.minghui.org CNAME .
-*.en.minghui.org CNAME .
 en.taichuan.com CNAME .
 *.en.taichuan.com CNAME .
 endthevax.com CNAME .
@@ -2033,8 +2023,6 @@ epochtimes.de CNAME .
 *.epochtimes.de CNAME .
 epochtimes.es CNAME .
 *.epochtimes.es CNAME .
-epochtimes.fr CNAME .
-*.epochtimes.fr CNAME .
 epochtimes.it CNAME .
 *.epochtimes.it CNAME .
 epochtimes.jp CNAME .
@@ -2053,8 +2041,6 @@ eqy.link CNAME .
 *.eqy.link CNAME .
 erne.co CNAME .
 *.erne.co CNAME .
-es.minghui.org CNAME .
-*.es.minghui.org CNAME .
 et.educationdynamics.com CNAME .
 *.et.educationdynamics.com CNAME .
 et.nytimes.com CNAME .
@@ -2119,8 +2105,6 @@ fakers.co.jp CNAME .
 *.fakers.co.jp CNAME .
 falsetry.com CNAME .
 *.falsetry.com CNAME .
-falundafa.org CNAME .
-*.falundafa.org CNAME .
 farmhelpersb.com CNAME .
 *.farmhelpersb.com CNAME .
 farmutils.com CNAME .
@@ -2251,8 +2235,6 @@ foxxdentalpbx.mtechli.com CNAME .
 *.foxxdentalpbx.mtechli.com CNAME .
 fpv6dk.elceego.pl CNAME .
 *.fpv6dk.elceego.pl CNAME .
-fr.minghui.org CNAME .
-*.fr.minghui.org CNAME .
 frame-kite.com CNAME .
 *.frame-kite.com CNAME .
 frame97.com CNAME .
@@ -2269,8 +2251,6 @@ freshrelevance.com CNAME .
 *.freshrelevance.com CNAME .
 friendsmeal.cyou CNAME .
 *.friendsmeal.cyou CNAME .
-friendsofscience.org CNAME .
-*.friendsofscience.org CNAME .
 friumectam.lovable.app CNAME .
 *.friumectam.lovable.app CNAME .
 frtyj.com CNAME .
@@ -2531,8 +2511,6 @@ huanqiu.com CNAME .
 *.huanqiu.com CNAME .
 humaneanimalpartner.screenconnect.com CNAME .
 *.humaneanimalpartner.screenconnect.com CNAME .
-humansarefree.com CNAME .
-*.humansarefree.com CNAME .
 huzz-client.com CNAME .
 *.huzz-client.com CNAME .
 hyperbanner.net CNAME .
@@ -2693,8 +2671,6 @@ jinxclothing.com CNAME .
 *.jinxclothing.com CNAME .
 jmqctu.vn-88aa.net CNAME .
 *.jmqctu.vn-88aa.net CNAME .
-joannenova.com.au CNAME .
-*.joannenova.com.au CNAME .
 joetec.net CNAME .
 *.joetec.net CNAME .
 johnmatthewalden.com CNAME .
@@ -2729,8 +2705,6 @@ kameleoon.eu CNAME .
 *.kameleoon.eu CNAME .
 kategoria56543334.pl CNAME .
 *.kategoria56543334.pl CNAME .
-katehon.com CNAME .
-*.katehon.com CNAME .
 kavacanada.ca CNAME .
 *.kavacanada.ca CNAME .
 kavyasourcing.com CNAME .
@@ -3057,8 +3031,6 @@ mikjv2zuc2ct-pages-dev.translate.goog CNAME .
 *.mikjv2zuc2ct-pages-dev.translate.goog CNAME .
 minewhat.com CNAME .
 *.minewhat.com CNAME .
-minghui.org CNAME .
-*.minghui.org CNAME .
 mininews.kpzip.com CNAME .
 *.mininews.kpzip.com CNAME .
 miriamgualda.com.br CNAME .
@@ -3675,8 +3647,6 @@ prpops.com CNAME .
 *.prpops.com CNAME .
 psiodrip.site CNAME .
 *.psiodrip.site CNAME .
-pt.minghui.org CNAME .
-*.pt.minghui.org CNAME .
 ptwkoitwba.shop CNAME .
 *.ptwkoitwba.shop CNAME .
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev CNAME .
@@ -3707,8 +3677,6 @@ pulgarinrealtor.com CNAME .
 *.pulgarinrealtor.com CNAME .
 pulsarvexline.click CNAME .
 *.pulsarvexline.click CNAME .
-pureinsight.org CNAME .
-*.pureinsight.org CNAME .
 purelypulse.media CNAME .
 *.purelypulse.media CNAME .
 pvsa.gxfugy.cn CNAME .
@@ -3755,8 +3723,6 @@ quantum-rise.pro CNAME .
 *.quantum-rise.pro CNAME .
 quartz-opal.com CNAME .
 *.quartz-opal.com CNAME .
-querdenken-711.de CNAME .
-*.querdenken-711.de CNAME .
 questioningcovid.com CNAME .
 *.questioningcovid.com CNAME .
 quiclkq.com CNAME .
@@ -3837,8 +3803,6 @@ realgar-transom.shop CNAME .
 *.realgar-transom.shop CNAME .
 realnews24.com CNAME .
 *.realnews24.com CNAME .
-realnewsrightnow.com CNAME .
-*.realnewsrightnow.com CNAME .
 realtechnetwork.com CNAME .
 *.realtechnetwork.com CNAME .
 realtribune.ru CNAME .
@@ -3893,8 +3857,6 @@ rhythmone.com CNAME .
 *.rhythmone.com CNAME .
 ria.ru CNAME .
 *.ria.ru CNAME .
-riafan.ru CNAME .
-*.riafan.ru CNAME .
 riderspin.com CNAME .
 *.riderspin.com CNAME .
 rightstats.com CNAME .
@@ -4099,8 +4061,6 @@ sgivertise.xyz CNAME .
 *.sgivertise.xyz CNAME .
 sgraturedi.casa CNAME .
 *.sgraturedi.casa CNAME .
-sgtreport.com CNAME .
-*.sgtreport.com CNAME .
 shaderzone.org CNAME .
 *.shaderzone.org CNAME .
 sharethrough.com CNAME .
@@ -4577,8 +4537,6 @@ thegeldronaiupdates.org CNAME .
 *.thegeldronaiupdates.org CNAME .
 thegeneralipsscanner.co CNAME .
 *.thegeneralipsscanner.co CNAME .
-thegwpf.com CNAME .
-*.thegwpf.com CNAME .
 theholidayroads.com CNAME .
 *.theholidayroads.com CNAME .
 thementordirectory.com CNAME .
@@ -4857,8 +4815,6 @@ vaccine-injury.info CNAME .
 *.vaccine-injury.info CNAME .
 vaccinedamage.news CNAME .
 *.vaccinedamage.news CNAME .
-vaccineimpact.com CNAME .
-*.vaccineimpact.com CNAME .
 vaibhavtripathi.in CNAME .
 *.vaibhavtripathi.in CNAME .
 valenzaalpha-aiv.org CNAME .
@@ -5205,8 +5161,6 @@ zerohedge.com CNAME .
 *.zerohedge.com CNAME .
 zhbmusical.com CNAME .
 *.zhbmusical.com CNAME .
-zhengjian.org CNAME .
-*.zhengjian.org CNAME .
 zhigao5191.com CNAME .
 *.zhigao5191.com CNAME .
 zhikey.com CNAME .

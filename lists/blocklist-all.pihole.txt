@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2605
+# Domains: 2582
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -278,7 +278,6 @@ acd.munber.life
 achgut.com
 acms.saleseos.com
 acrilicoporto.pt
-activistpost.com
 activitydocfresh.firebaseapp.com
 ad-server.gulasidorna.se
 ad-space.net
@@ -603,7 +602,6 @@ bdv.bidvertiser.com
 beak.in
 beanpulse.shop
 becudgelledooecholalic.info
-beforeitsnews.com
 beinverontrade.com
 belloneparneve-ai.live
 belstat.nl
@@ -764,7 +762,6 @@ claracontalia-br.com
 clarfondavia.pro
 class1004.dothome.co.kr
 cleanmypc.com
-clearwisdom.net
 clickedyclick.com
 clickfuse.com
 clickhereforcellphones.com
@@ -878,7 +875,6 @@ davidmcgibney.org
 dcrun.co.uk
 dcwblida.dz
 de.9hdxhairs.com
-de.minghui.org
 de.rt.com
 deagroup-ks.com
 dekyrie-entry-gate.base44.app
@@ -1003,7 +999,6 @@ embalageral.hospedagemdesites.ws
 embedone.com
 emltrk.com
 emxdigital.com
-en.minghui.org
 en.taichuan.com
 endthevax.com
 energyfools.com
@@ -1019,7 +1014,6 @@ epochtimes.com.au
 epochtimes.com.br
 epochtimes.de
 epochtimes.es
-epochtimes.fr
 epochtimes.it
 epochtimes.jp
 epochtimes.nl
@@ -1029,7 +1023,6 @@ epochtimes.se
 epochweekly.com
 eqy.link
 erne.co
-es.minghui.org
 et.educationdynamics.com
 et.nytimes.com
 etahub.com
@@ -1062,7 +1055,6 @@ fable-shine.com
 fabric.io
 fakers.co.jp
 falsetry.com
-falundafa.org
 farmhelpersb.com
 farmutils.com
 fcitantibot.pro
@@ -1128,7 +1120,6 @@ fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
 fourwinds10.com
 foxxdentalpbx.mtechli.com
 fpv6dk.elceego.pl
-fr.minghui.org
 frame-kite.com
 frame97.com
 franbond.org
@@ -1137,7 +1128,6 @@ freewheel.com
 freie-sachsen.info
 freshrelevance.com
 friendsmeal.cyou
-friendsofscience.org
 friumectam.lovable.app
 frtyj.com
 frvncou.web.app
@@ -1268,7 +1258,6 @@ hsn.uqhv.net
 htdentshop.com
 huanqiu.com
 humaneanimalpartner.screenconnect.com
-humansarefree.com
 huzz-client.com
 hyperbanner.net
 hypertracker.com
@@ -1349,7 +1338,6 @@ jevuwim.ddnss.org
 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 jinxclothing.com
 jmqctu.vn-88aa.net
-joannenova.com.au
 joetec.net
 johnmatthewalden.com
 journalistenwatch.com
@@ -1367,7 +1355,6 @@ kailywoodl.casa
 kalvexi.shop
 kameleoon.eu
 kategoria56543334.pl
-katehon.com
 kavacanada.ca
 kavyasourcing.com
 kayaktrip.info
@@ -1531,7 +1518,6 @@ microticker.com
 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 mikjv2zuc2ct-pages-dev.translate.goog
 minewhat.com
-minghui.org
 mininews.kpzip.com
 miriamgualda.com.br
 mirror.phantomstealer.st
@@ -1840,7 +1826,6 @@ provechfirme.net
 proximusai.live
 prpops.com
 psiodrip.site
-pt.minghui.org
 ptwkoitwba.shop
 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1856,7 +1841,6 @@ pubmine.com
 puffypull.com
 pulgarinrealtor.com
 pulsarvexline.click
-pureinsight.org
 purelypulse.media
 pvsa.gxfugy.cn
 pxl-mailtracker.com
@@ -1880,7 +1864,6 @@ quantum-ai.app
 quantum-capital.live
 quantum-rise.pro
 quartz-opal.com
-querdenken-711.de
 questioningcovid.com
 quiclkq.com
 quiglyai.net
@@ -1921,7 +1904,6 @@ realamericasvoice.com
 realclimatescience.com
 realgar-transom.shop
 realnews24.com
-realnewsrightnow.com
 realtechnetwork.com
 realtribune.ru
 records.dennisign.se
@@ -1949,7 +1931,6 @@ rg.ru
 rheddh.com
 rhythmone.com
 ria.ru
-riafan.ru
 riderspin.com
 rightstats.com
 ringrchitc.store
@@ -2052,7 +2033,6 @@ sg2-maimai.com
 sgeseducation.com
 sgivertise.xyz
 sgraturedi.casa
-sgtreport.com
 shaderzone.org
 sharethrough.com
 shcmd.cfd
@@ -2291,7 +2271,6 @@ thefederalist.com
 thegatewaypundit.com
 thegeldronaiupdates.org
 thegeneralipsscanner.co
-thegwpf.com
 theholidayroads.com
 thementordirectory.com
 themiamicarwash.com
@@ -2431,7 +2410,6 @@ v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 vaccinationinformationnetwork.com
 vaccine-injury.info
 vaccinedamage.news
-vaccineimpact.com
 vaibhavtripathi.in
 valenzaalpha-aiv.org
 valimoreza-ai.com
@@ -2605,7 +2583,6 @@ zenquri.pro
 zermelo-mavdani-velzuko.pages.dev
 zerohedge.com
 zhbmusical.com
-zhengjian.org
 zhigao5191.com
 zhikey.com
 zinnianame.com

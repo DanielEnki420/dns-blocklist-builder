@@ -3,17 +3,15 @@
 # Category: conspiracy
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 63
+# Domains: 60
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 0.0.0.0 8kun.top
 0.0.0.0 abundanthope.net
-0.0.0.0 activistpost.com
 0.0.0.0 americanthinker.com
 0.0.0.0 ansage.org
 0.0.0.0 ascensionwithearth.com
-0.0.0.0 beforeitsnews.com
 0.0.0.0 breitbart.com
 0.0.0.0 coreysdigs.com
 0.0.0.0 corona-transition.org
@@ -49,7 +47,6 @@
 0.0.0.0 rense.com
 0.0.0.0 resistthemainstream.com
 0.0.0.0 rumormillnews.com
-0.0.0.0 sgtreport.com
 0.0.0.0 slaynews.com
 0.0.0.0 stillnessinthestorm.com
 0.0.0.0 theblaze.com
