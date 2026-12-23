@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 175
+; Domains: 176
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798036092 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798037650 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -297,6 +297,8 @@ theconservativetreehouse.com CNAME .
 *.theconservativetreehouse.com CNAME .
 theepochtimes.com CNAME .
 *.theepochtimes.com CNAME .
+theexpose.uk CNAME .
+*.theexpose.uk CNAME .
 thefederalist.com CNAME .
 *.thefederalist.com CNAME .
 thegatewaypundit.com CNAME .

@@ -3,7 +3,7 @@
 # Category: antivax
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 15
+# Domains: 16
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -20,5 +20,6 @@
 ||mwgfd.org^
 ||nvic.org^
 ||stopworldcontrol.com^
+||theexpose.uk^
 ||ukcolumn.org^
 ||worlddoctorsalliance.com^
