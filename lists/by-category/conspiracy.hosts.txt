@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Conspiracy Theories
 # Category: conspiracy
 # Format: hosts (/etc/hosts)
-# Generated: 2026-11-30
-# Domains: 36
+# Generated: 2026-12-23
+# Domains: 37
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -19,6 +19,7 @@
 0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 fourwinds10.com
 0.0.0.0 gaia.com
+0.0.0.0 globalresearch.ca
 0.0.0.0 henrymakow.com
 0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 investmentwatchblog.com
