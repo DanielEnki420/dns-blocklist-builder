@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 873
+; Domains: 860
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798033948 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798041798 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -666,18 +666,6 @@ better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev CNAME .
 *.better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
-bitcoin-buyer.app CNAME .
-*.bitcoin-buyer.app CNAME .
-bitcoin-evolution.com CNAME .
-*.bitcoin-evolution.com CNAME .
-bitcoin-loophole.io CNAME .
-*.bitcoin-loophole.io CNAME .
-bitcoin-prime.app CNAME .
-*.bitcoin-prime.app CNAME .
-bitcoin-revolution.com CNAME .
-*.bitcoin-revolution.com CNAME .
-bitcoin-up.live CNAME .
-*.bitcoin-up.live CNAME .
 bitfhsoft.pro CNAME .
 *.bitfhsoft.pro CNAME .
 bitmaxair9solution.shop CNAME .
@@ -756,10 +744,6 @@ courierguyzarr.weebly.com CNAME .
 *.courierguyzarr.weebly.com CNAME .
 crowngpt.digital CNAME .
 *.crowngpt.digital CNAME .
-crypto-bank.io CNAME .
-*.crypto-bank.io CNAME .
-crypto-genius.app CNAME .
-*.crypto-genius.app CNAME .
 cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev CNAME .
 *.cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev CNAME .
 daggiricre.cyou CNAME .
@@ -1150,8 +1134,6 @@ nexiabitreich.digital CNAME .
 *.nexiabitreich.digital CNAME .
 nexorksystem.digital CNAME .
 *.nexorksystem.digital CNAME .
-nft-profit.app CNAME .
-*.nft-profit.app CNAME .
 nicarausan.store CNAME .
 *.nicarausan.store CNAME .
 nj-vanwardheater.com CNAME .
@@ -1304,8 +1286,6 @@ prim-clients.com CNAME .
 *.prim-clients.com CNAME .
 print.syniexa.de CNAME .
 *.print.syniexa.de CNAME .
-profit-edge.com CNAME .
-*.profit-edge.com CNAME .
 proud-unit-48e5.orlandohoward834raj2.workers.dev CNAME .
 *.proud-unit-48e5.orlandohoward834raj2.workers.dev CNAME .
 provechfirme.net CNAME .
@@ -1342,8 +1322,6 @@ quantezorio.live CNAME .
 *.quantezorio.live CNAME .
 quantgptv5-click.pages.dev CNAME .
 *.quantgptv5-click.pages.dev CNAME .
-quantum-ai.app CNAME .
-*.quantum-ai.app CNAME .
 quantum-capital.live CNAME .
 *.quantum-capital.live CNAME .
 quantum-rise.pro CNAME .
@@ -1536,8 +1514,6 @@ texebzplav.shop CNAME .
 *.texebzplav.shop CNAME .
 texemxxoxs.click CNAME .
 *.texemxxoxs.click CNAME .
-the-news-spy.com CNAME .
-*.the-news-spy.com CNAME .
 thegeldronaiupdates.org CNAME .
 *.thegeldronaiupdates.org CNAME .
 thrivecapitalbase.com CNAME .
@@ -1572,8 +1548,6 @@ trevlico.cyou CNAME .
 *.trevlico.cyou CNAME .
 truly2-odit29.cfd CNAME .
 *.truly2-odit29.cfd CNAME .
-trust-wallet-support.com CNAME .
-*.trust-wallet-support.com CNAME .
 truteratradesolution.click CNAME .
 *.truteratradesolution.click CNAME .
 truvantamarnoxispulse.com CNAME .

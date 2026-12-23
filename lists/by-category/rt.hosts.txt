@@ -3,26 +3,79 @@
 # Category: rt
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 19
+# Domains: 72
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
+0.0.0.0 1tv.com
+0.0.0.0 1tv.ru
+0.0.0.0 actualidad-rt.com
+0.0.0.0 armeniasputnik.am
 0.0.0.0 baltnews.com
 0.0.0.0 de.rt.com
+0.0.0.0 eadaily.com
+0.0.0.0 esrt.online
+0.0.0.0 esrt.press
 0.0.0.0 fondsk.ru
 0.0.0.0 inotv.rt.com
+0.0.0.0 iz.ru
+0.0.0.0 journal-neo.su
 0.0.0.0 katehon.com
+0.0.0.0 lenta.ru
+0.0.0.0 news-front.su
+0.0.0.0 noticiabrasil.net.br
+0.0.0.0 noticiaslatam.lat
+0.0.0.0 ntv.ru
+0.0.0.0 orientalreview.su
 0.0.0.0 ren.tv
 0.0.0.0 rg.ru
 0.0.0.0 ria.ru
+0.0.0.0 rossiyasegodnya.com
 0.0.0.0 rt.com
+0.0.0.0 rt.rs
+0.0.0.0 rtarabic.com
+0.0.0.0 rtde.life
+0.0.0.0 rtde.live
+0.0.0.0 rtde.me
+0.0.0.0 rtde.site
+0.0.0.0 rtde.team
+0.0.0.0 rtde.tech
+0.0.0.0 rtde.website
+0.0.0.0 rtde.world
+0.0.0.0 rtde.xyz
+0.0.0.0 rtenfrance.tv
+0.0.0.0 rtr-planeta.com
 0.0.0.0 rubaltic.ru
+0.0.0.0 russiatoday.ru
+0.0.0.0 smotrim.ru
+0.0.0.0 southfront.press
+0.0.0.0 spnfa.ir
+0.0.0.0 sputnik-abkhazia.info
+0.0.0.0 sputnik-georgia.com
+0.0.0.0 sputnik-ossetia.com
+0.0.0.0 sputnik-tj.com
 0.0.0.0 sputnik.by
+0.0.0.0 sputnik.kg
+0.0.0.0 sputnik.kz
+0.0.0.0 sputnik.tj
+0.0.0.0 sputnikarabic.ae
 0.0.0.0 sputnikglobe.com
+0.0.0.0 sputniknews-uz.com
+0.0.0.0 sputniknews.africa
+0.0.0.0 sputniknews.cn
 0.0.0.0 sputniknews.com
+0.0.0.0 sputniknews.in
+0.0.0.0 sputniknews.jp
 0.0.0.0 sputniknews.lat
+0.0.0.0 sputniknewslv.com
+0.0.0.0 sputnikportal.rs
+0.0.0.0 strategic-culture.su
+0.0.0.0 swentr.site
 0.0.0.0 tass.com
 0.0.0.0 tass.ru
 0.0.0.0 tsargrad.tv
+0.0.0.0 tvc.ru
+0.0.0.0 tvzvezda.ru
 0.0.0.0 ukraina.ru
 0.0.0.0 vesti.ru
+0.0.0.0 vgtrk.ru

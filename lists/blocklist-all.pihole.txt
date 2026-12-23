@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2490
+# Domains: 2516
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -237,6 +237,8 @@
 ||198-macros.com^
 ||1cftplatforma.digital^
 ||1earthliving.org^
+||1tv.com^
+||1tv.ru^
 ||1wvfp73huh.ufs.sh^
 ||20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev^
 ||22lp1.784bcct.life^
@@ -279,6 +281,7 @@
 ||acms.saleseos.com^
 ||acrilicoporto.pt^
 ||activitydocfresh.firebaseapp.com^
+||actualidad-rt.com^
 ||ad-server.gulasidorna.se^
 ||ad-space.net^
 ||ad.abum.com^
@@ -545,6 +548,7 @@
 ||arditopossedurio.org^
 ||areyouready.co.za^
 ||argon-client.com^
+||armeniasputnik.am^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -622,12 +626,6 @@
 ||bigs.bikershop.biz^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
-||bitcoin-buyer.app^
-||bitcoin-evolution.com^
-||bitcoin-loophole.io^
-||bitcoin-prime.app^
-||bitcoin-revolution.com^
-||bitcoin-up.live^
 ||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
@@ -679,7 +677,6 @@
 ||bright-dividenward.co.uk^
 ||bright.moonlightcodex.us^
 ||brinvora.pro^
-||browser-update.org^
 ||bserail.com^
 ||bt-cmp.link.cam^
 ||btc-melora254.live^
@@ -758,7 +755,6 @@
 ||claracontalia-br.com^
 ||clarfondavia.pro^
 ||class1004.dothome.co.kr^
-||cleanmypc.com^
 ||clickedyclick.com^
 ||clickfuse.com^
 ||clickhereforcellphones.com^
@@ -833,8 +829,6 @@
 ||crmocv.ru^
 ||crowdgravity.com^
 ||crowngpt.digital^
-||crypto-bank.io^
-||crypto-genius.app^
 ||crystalclient.org^
 ||crystalpvp.ru^
 ||crystalpvpclient.com^
@@ -941,7 +935,6 @@
 ||draft-loop.com^
 ||dreamwatchevent.com^
 ||drgenov.com^
-||driverupdate.net^
 ||drpbxlgn92q.alert-notifications.app^
 ||drrobertyoung.com^
 ||drroyspencer.com^
@@ -955,6 +948,7 @@
 ||dxx.fixlow.shop^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||eadaily.com^
 ||eas.almamedia.fi^
 ||easycryptos.org^
 ||easyrentbyowner.com^
@@ -992,6 +986,8 @@
 ||epochtimes.fr^
 ||eqy.link^
 ||erne.co^
+||esrt.online^
+||esrt.press^
 ||et.educationdynamics.com^
 ||et.nytimes.com^
 ||etahub.com^
@@ -1056,7 +1052,6 @@
 ||finzy9-nemo80.sbs^
 ||fipoxoo.com^
 ||fireads.org^
-||firefox-update.org^
 ||firmamentclient.com^
 ||firo.to^
 ||first-security-verden.de^
@@ -1065,7 +1060,6 @@
 ||fisio1-velit24.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
-||fixerrorsnow.com^
 ||fjordsand.com^
 ||fleshlightcash.com^
 ||flexsportpools.com^
@@ -1263,7 +1257,6 @@
 ||interreklame.de^
 ||investmentwatchblog.com^
 ||io-simplswep-apps.wixstudio.com^
-||iolo.com^
 ||ios.qnios.cn^
 ||iperceptions.com^
 ||ipglfsq.top^
@@ -1281,12 +1274,12 @@
 ||itrjn.beauty^
 ||itssprout.com^
 ||iyfbodn.com^
+||iz.ru^
 ||izcle.com^
 ||jads.co^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jasperclient.org^
-||java-update.org^
 ||jbentr.captionedapp.com^
 ||jd-forever.com^
 ||jenniferloeffler.com^
@@ -1298,6 +1291,7 @@
 ||jmqctu.vn-88aa.net^
 ||joetec.net^
 ||johnmatthewalden.com^
+||journal-neo.su^
 ||journalistenwatch.com^
 ||jozefinskiatelje.si^
 ||jsecoin.com^
@@ -1370,6 +1364,7 @@
 ||legaldaily.com.cn^
 ||legitim.ch^
 ||leisureconnecting.com^
+||lenta.ru^
 ||lesoirwarldyq.pro^
 ||liadm.com^
 ||libraryfacts.com^
@@ -1417,7 +1412,6 @@
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
-||mackeeper.com^
 ||madinad.com^
 ||madvertise.de^
 ||magnetise.io^
@@ -1557,6 +1551,7 @@
 ||newkey.co.kr^
 ||newly6-dolore89.cfd^
 ||newnet.qsrch.com^
+||news-front.su^
 ||news.cn^
 ||newsmax.com^
 ||newspunch.com^
@@ -1567,7 +1562,6 @@
 ||nextgenmparivahan.online^
 ||nextgenmparivahan.qpon^
 ||nextlevelagency.com^
-||nft-profit.app^
 ||nicarausan.store^
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
@@ -1581,6 +1575,8 @@
 ||notalotofpeopleknowthat.wordpress.com^
 ||notbak.com^
 ||notenoughupdate.net^
+||noticiabrasil.net.br^
+||noticiaslatam.lat^
 ||notoires-fr.com^
 ||notrickszone.com^
 ||nova-75.com^
@@ -1591,6 +1587,7 @@
 ||nowdiario.click^
 ||ntd.com^
 ||ntdtv.com^
+||ntv.ru^
 ||ntvk1.ru^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
 ||nvic.org^
@@ -1648,6 +1645,7 @@
 ||orderfinalize.icu^
 ||orenthiovector.digital^
 ||orgfeeds.co.zw^
+||orientalreview.su^
 ||oringo-client.com^
 ||oringo-client.net^
 ||ornavkastlund.net^
@@ -1679,7 +1677,6 @@
 ||pay.aqiu6.com^
 ||paycounter.com^
 ||pbterra.com^
-||pcspeedcat.com^
 ||pcupd.com^
 ||peakvestholt.live^
 ||pelamconte.store^
@@ -1760,7 +1757,6 @@
 ||pro-market.net^
 ||procuratio.nu^
 ||profero.com^
-||profit-edge.com^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||programandojuntos.us.tempcloudsite.com^
 ||programattik.com^
@@ -1805,7 +1801,6 @@
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
 ||quantserve.com^
-||quantum-ai.app^
 ||quantum-capital.live^
 ||quantum-rise.pro^
 ||quartz-opal.com^
@@ -1847,7 +1842,6 @@
 ||realtechnetwork.com^
 ||records.dennisign.se^
 ||reifenquick.de^
-||reimage.com^
 ||reitschuster.de^
 ||reklama.mironet.cz^
 ||remote.apcsolutions.tech^
@@ -1887,11 +1881,25 @@
 ||roriverwoodlane.com^
 ||roshade.to^
 ||roshaders.cc^
+||rossiyasegodnya.com^
 ||rotabanner.com^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
 ||rt.com^
+||rt.rs^
+||rtarabic.com^
 ||rtb.gumgum.com^
+||rtde.life^
+||rtde.live^
+||rtde.me^
+||rtde.site^
+||rtde.team^
+||rtde.tech^
+||rtde.website^
+||rtde.world^
+||rtde.xyz^
+||rtenfrance.tv^
+||rtr-planeta.com^
 ||rubaltic.ru^
 ||rubiconproject.com^
 ||rubikon.news^
@@ -1900,6 +1908,7 @@
 ||runelite.cc^
 ||runeliteplus.net^
 ||runewild.org^
+||russiatoday.ru^
 ||ruthaiv.com^
 ||ruvnari.cc^
 ||s.adroll.com^
@@ -2008,10 +2017,10 @@
 ||smart-oferta.sbs^
 ||smartadserver.com^
 ||smartermail.host^
-||smartpcfixer.com^
 ||smetrics.foxnews.com^
 ||smilewanted.com^
 ||smilingdead.com^
+||smotrim.ru^
 ||smoulknhyztra.web.app^
 ||smrtb.com^
 ||smthemebazar.com^
@@ -2035,6 +2044,7 @@
 ||sorvelutic-nl.live^
 ||sourcemirrors.org^
 ||southernalarm.screenconnect.com^
+||southfront.press^
 ||southwindsfineart.com^
 ||sovrn.com^
 ||sp29ct-fenun-biz-ravti-kelro.pages.dev^
@@ -2046,18 +2056,33 @@
 ||specificmedia.co.uk^
 ||specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev^
 ||spectertrades.net^
-||speedupmypc.com^
 ||spellingthoughts.com^
 ||spezialreporte.de^
 ||spgint.com^
 ||spinnaker-js.com^
 ||splice.wtf^
+||spnfa.ir^
 ||spotx.tv^
 ||sprucewillow17.com^
+||sputnik-abkhazia.info^
+||sputnik-georgia.com^
+||sputnik-ossetia.com^
+||sputnik-tj.com^
 ||sputnik.by^
+||sputnik.kg^
+||sputnik.kz^
+||sputnik.tj^
+||sputnikarabic.ae^
 ||sputnikglobe.com^
+||sputniknews-uz.com^
+||sputniknews.africa^
+||sputniknews.cn^
 ||sputniknews.com^
+||sputniknews.in^
+||sputniknews.jp^
 ||sputniknews.lat^
+||sputniknewslv.com^
+||sputnikportal.rs^
 ||spywords.com^
 ||src1.minibai.com^
 ||srrealestate.techzonecam.com^
@@ -2100,6 +2125,7 @@
 ||stitch15.com^
 ||stopworldcontrol.com^
 ||stormfront.org^
+||strategic-culture.su^
 ||streammobs.com^
 ||structuressplash.favornet.com^
 ||studiogioeli.it^
@@ -2120,6 +2146,7 @@
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
 ||swapavoirance-fr.live^
+||swentr.site^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
 ||switchhubapp.click^
@@ -2182,7 +2209,6 @@
 ||texebzplav.shop^
 ||texemxxoxs.click^
 ||tfip87.at^
-||the-news-spy.com^
 ||theadex.com^
 ||thebicyclehut.com^
 ||thebl.com^
@@ -2268,7 +2294,6 @@
 ||truckstomatoes.com^
 ||truehits.net^
 ||truly2-odit29.cfd^
-||trust-wallet-support.com^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
@@ -2280,6 +2305,8 @@
 ||tunnelfiles.sbs^
 ||turn.com^
 ||tuzkohozamvar.net^
+||tvc.ru^
+||tvzvezda.ru^
 ||twitch.tj^
 ||tworzymy.site^
 ||twu-hwt.org^
@@ -2297,7 +2324,6 @@
 ||uncutnews.ch^
 ||undertone.com^
 ||uni.site.je^
-||uniblue.com^
 ||unidentifiedanalytics.web.app^
 ||union.macoms.la^
 ||unionapprenticeship.com^
@@ -2343,6 +2369,7 @@
 ||veryboys.com^
 ||vesti.ru^
 ||vexonmods.shop^
+||vgtrk.ru^
 ||vgtwlrlx.shop^
 ||vidoomy.com^
 ||vigierendoire.com^
@@ -2406,7 +2433,6 @@
 ||winbitbrowser.com^
 ||windo.oss-cn-hongkong.aliyuncs.com^
 ||windomstatetheater.com^
-||windowserrorfixer.com^
 ||windriversfiles.imeitools.com^
 ||windthistle.glazepro.info^
 ||wintricksbanner.googlepages.com^

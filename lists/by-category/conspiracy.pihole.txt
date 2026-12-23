@@ -1,5 +1,5 @@
 # ============================================================
-# DNS Blocklist Builder – Conspiracy Theories
+# DNS Blocklist Builder – Repeated False Claims
 # Category: conspiracy
 # Format: Pi-hole adlist
 # Generated: 2026-12-23

@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 873
+# Domains: 860
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -335,12 +335,6 @@
 0.0.0.0 benmeammin.store
 0.0.0.0 better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev
 0.0.0.0 bisdank.cyou
-0.0.0.0 bitcoin-buyer.app
-0.0.0.0 bitcoin-evolution.com
-0.0.0.0 bitcoin-loophole.io
-0.0.0.0 bitcoin-prime.app
-0.0.0.0 bitcoin-revolution.com
-0.0.0.0 bitcoin-up.live
 0.0.0.0 bitfhsoft.pro
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitnera-ai.com
@@ -380,8 +374,6 @@
 0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 crowngpt.digital
-0.0.0.0 crypto-bank.io
-0.0.0.0 crypto-genius.app
 0.0.0.0 cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev
 0.0.0.0 daggiricre.cyou
 0.0.0.0 davidmcgibney.org
@@ -577,7 +569,6 @@
 0.0.0.0 nexellenergy.com
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
-0.0.0.0 nft-profit.app
 0.0.0.0 nicarausan.store
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 norevanto.com
@@ -654,7 +645,6 @@
 0.0.0.0 postap.qpon
 0.0.0.0 prim-clients.com
 0.0.0.0 print.syniexa.de
-0.0.0.0 profit-edge.com
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
@@ -673,7 +663,6 @@
 0.0.0.0 qelvadriktech.click
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
-0.0.0.0 quantum-ai.app
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
 0.0.0.0 quiglyai.net
@@ -770,7 +759,6 @@
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texebzplav.shop
 0.0.0.0 texemxxoxs.click
-0.0.0.0 the-news-spy.com
 0.0.0.0 thegeldronaiupdates.org
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tickets-sprawnymarketing.com
@@ -788,7 +776,6 @@
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
 0.0.0.0 truly2-odit29.cfd
-0.0.0.0 trust-wallet-support.com
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com

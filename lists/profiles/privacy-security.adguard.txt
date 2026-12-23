@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 2323
+# Domains: 2296
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -609,12 +609,6 @@
 ||bigs.bikershop.biz^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
-||bitcoin-buyer.app^
-||bitcoin-evolution.com^
-||bitcoin-loophole.io^
-||bitcoin-prime.app^
-||bitcoin-revolution.com^
-||bitcoin-up.live^
 ||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
@@ -665,7 +659,6 @@
 ||bright-dividenward.co.uk^
 ||bright.moonlightcodex.us^
 ||brinvora.pro^
-||browser-update.org^
 ||bserail.com^
 ||bt-cmp.link.cam^
 ||btc-melora254.live^
@@ -736,7 +729,6 @@
 ||claracontalia-br.com^
 ||clarfondavia.pro^
 ||class1004.dothome.co.kr^
-||cleanmypc.com^
 ||clickedyclick.com^
 ||clickfuse.com^
 ||clickhereforcellphones.com^
@@ -799,8 +791,6 @@
 ||crmocv.ru^
 ||crowdgravity.com^
 ||crowngpt.digital^
-||crypto-bank.io^
-||crypto-genius.app^
 ||crystalclient.org^
 ||crystalpvp.ru^
 ||crystalpvpclient.com^
@@ -901,7 +891,6 @@
 ||draft-loop.com^
 ||dreamwatchevent.com^
 ||drgenov.com^
-||driverupdate.net^
 ||drpbxlgn92q.alert-notifications.app^
 ||dsp.io^
 ||du-pa-co-online.weebly.com^
@@ -1007,7 +996,6 @@
 ||finzy9-nemo80.sbs^
 ||fipoxoo.com^
 ||fireads.org^
-||firefox-update.org^
 ||firmamentclient.com^
 ||firo.to^
 ||first-security-verden.de^
@@ -1016,7 +1004,6 @@
 ||fisio1-velit24.sbs^
 ||fisio9-nam14.sbs^
 ||fisios4-molestiae29.sbs^
-||fixerrorsnow.com^
 ||fjordsand.com^
 ||fleshlightcash.com^
 ||flexsportpools.com^
@@ -1197,7 +1184,6 @@
 ||internetmarketercenter.com^
 ||interreklame.de^
 ||io-simplswep-apps.wixstudio.com^
-||iolo.com^
 ||ios.qnios.cn^
 ||iperceptions.com^
 ||ipglfsq.top^
@@ -1220,7 +1206,6 @@
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jasperclient.org^
-||java-update.org^
 ||jbentr.captionedapp.com^
 ||jd-forever.com^
 ||jenniferloeffler.com^
@@ -1343,7 +1328,6 @@
 ||m.meta-dm.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
-||mackeeper.com^
 ||madinad.com^
 ||madvertise.de^
 ||magnetise.io^
@@ -1481,7 +1465,6 @@
 ||nextgenmparivahan.online^
 ||nextgenmparivahan.qpon^
 ||nextlevelagency.com^
-||nft-profit.app^
 ||nicarausan.store^
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
@@ -1586,7 +1569,6 @@
 ||pay.aqiu6.com^
 ||paycounter.com^
 ||pbterra.com^
-||pcspeedcat.com^
 ||pcupd.com^
 ||peakvestholt.live^
 ||pelamconte.store^
@@ -1660,7 +1642,6 @@
 ||pro-market.net^
 ||procuratio.nu^
 ||profero.com^
-||profit-edge.com^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||programandojuntos.us.tempcloudsite.com^
 ||programattik.com^
@@ -1700,7 +1681,6 @@
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
 ||quantserve.com^
-||quantum-ai.app^
 ||quantum-capital.live^
 ||quantum-rise.pro^
 ||quartz-opal.com^
@@ -1740,7 +1720,6 @@
 ||realtechnetwork.com^
 ||records.dennisign.se^
 ||reifenquick.de^
-||reimage.com^
 ||reklama.mironet.cz^
 ||remote.apcsolutions.tech^
 ||render-96.com^
@@ -1888,7 +1867,6 @@
 ||smart-oferta.sbs^
 ||smartadserver.com^
 ||smartermail.host^
-||smartpcfixer.com^
 ||smetrics.foxnews.com^
 ||smilewanted.com^
 ||smilingdead.com^
@@ -1926,7 +1904,6 @@
 ||specificmedia.co.uk^
 ||specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev^
 ||spectertrades.net^
-||speedupmypc.com^
 ||spellingthoughts.com^
 ||spezialreporte.de^
 ||spgint.com^
@@ -2050,7 +2027,6 @@
 ||texebzplav.shop^
 ||texemxxoxs.click^
 ||tfip87.at^
-||the-news-spy.com^
 ||theadex.com^
 ||thebicyclehut.com^
 ||thegeldronaiupdates.org^
@@ -2121,7 +2097,6 @@
 ||truckstomatoes.com^
 ||truehits.net^
 ||truly2-odit29.cfd^
-||trust-wallet-support.com^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
@@ -2145,7 +2120,6 @@
 ||umutlukoop.com^
 ||undertone.com^
 ||uni.site.je^
-||uniblue.com^
 ||unidentifiedanalytics.web.app^
 ||union.macoms.la^
 ||unionapprenticeship.com^
@@ -2247,7 +2221,6 @@
 ||winbitbrowser.com^
 ||windo.oss-cn-hongkong.aliyuncs.com^
 ||windomstatetheater.com^
-||windowserrorfixer.com^
 ||windriversfiles.imeitools.com^
 ||windthistle.glazepro.info^
 ||wintricksbanner.googlepages.com^
