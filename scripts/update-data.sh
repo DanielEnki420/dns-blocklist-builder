@@ -6,11 +6,12 @@
 # setup-pi5.sh (DNSBL_CONFIG=<file> for another one).
 #
 #  1. one update at a time: flock on $LOCK_FILE (a second one exits at once)
-#  2. git fetch, then take ONLY lists/ of origin/$BRANCH (git archive): the
+#  2. git fetch, then take ONLY data of origin/$BRANCH, lists/ (git archive): the
 #     code in $INSTALL_DIR stays as it is; that is update-software.sh's job
 #  3. data format newer than this code: stop, say so (Telegram), keep the lists
 #  4. scripts/promote.js: quality gate on the new lists, compared with the live
-#     ones and told how many releases lie between them; only if it passes they
+#     ones and told how many releases lie between them and which domains were
+#     taken out on purpose (docs/removed-domains.json); only if it passes they
 #     replace lists/ (one rename) and become a last-known-good snapshot in
 #     $STATE_DIR/lkg
 #  5. Pi-hole gravity, state file, Prometheus metrics, Telegram
@@ -164,7 +165,11 @@ fi
 
 # ── quality gate, then swap ───────────────────────────────────────────────────
 BEHIND=$(releases_behind)
+# data like the lists, read and never run. Missing or damaged: the limits count
+# every domain that is gone
+git -C "$INSTALL_DIR" show "origin/$BRANCH:docs/removed-domains.json" >"$STAGING/removed-domains.json" 2>/dev/null || true
 if ! node "$INSTALL_DIR/scripts/promote.js" --from "$STAGING/lists" --to "$INSTALL_DIR/lists" --releases "$BEHIND" \
+     --reviewed "$STAGING/removed-domains.json" \
      --lkg "$STATE_DIR/lkg" --keep 10 --no-db --no-zone --run-report "$STATE_DIR/last-gate.json"; then
   log "the new lists failed the quality gate: the previous lists stay"
   write_state rejected "$BEFORE"

@@ -59,6 +59,8 @@ in automatically: the weekly check only tells you, and you apply it yourself:
 ```bash
 sudo /opt/dns-blocklist-builder/scripts/update-software.sh --apply
 ```
+If that ends without a word (installs from before 23 December 2026 with more than ten
+commits waiting), run it again: it stopped before it changed anything.
 Back to the version before the live one (run it again to go back one more; `--list` shows
 the snapshots, `--to ID` picks one):
 ```bash
@@ -279,7 +281,11 @@ least 70 %, at most +50 %) and the domains themselves, per category: at most
 `max_new_per_run` new and at most half removed
 (`gate.max_removed_fraction_per_category`, a category may set its own
 `max_removed_fraction`). A feed that swaps its content while keeping its size is caught
-this way. The report lists added and removed domains per category. The result is in
+this way. A larger change made on purpose needs `--allow-delta` with a reason. A device
+installed with `setup-pi5.sh` applies the same limits to everything that changed since its
+last update. It does not count hand-curated domains that are documented in
+[`docs/removed-domains.json`](docs/removed-domains.json) or that moved to another
+hand-curated category. The automatic categories and the total keep their limits. The report lists added and removed domains per category. The result is in
 [`lists/quality-report.json`](lists/quality-report.json). A refused release is not
 published and the workflow turns red.
 
