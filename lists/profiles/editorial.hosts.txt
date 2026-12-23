@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 261
+# Domains: 236
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -18,7 +18,6 @@
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 americanthinker.com
 0.0.0.0 amren.com
-0.0.0.0 anna-news.info
 0.0.0.0 ansage.org
 0.0.0.0 apolut.net
 0.0.0.0 ascensionwithearth.com
@@ -49,7 +48,6 @@
 0.0.0.0 co2is.life
 0.0.0.0 co2science.org
 0.0.0.0 compact-online.de
-0.0.0.0 cont.ws
 0.0.0.0 coreysdigs.com
 0.0.0.0 corona-blog.net
 0.0.0.0 corona-transition.org
@@ -70,7 +68,6 @@
 0.0.0.0 discernreport.com
 0.0.0.0 drrobertyoung.com
 0.0.0.0 drroyspencer.com
-0.0.0.0 e-news.su
 0.0.0.0 ecns.cn
 0.0.0.0 eike-klima-energie.eu
 0.0.0.0 endthevax.com
@@ -89,7 +86,6 @@
 0.0.0.0 epochtimes.ru
 0.0.0.0 epochtimes.se
 0.0.0.0 epochweekly.com
-0.0.0.0 eurasia.expert
 0.0.0.0 exxpress.at
 0.0.0.0 fondsk.ru
 0.0.0.0 forbiddenknowledgetv.net
@@ -97,7 +93,6 @@
 0.0.0.0 freie-sachsen.info
 0.0.0.0 fulcrumnews.com
 0.0.0.0 gaia.com
-0.0.0.0 geopolitika.news
 0.0.0.0 globalresearch.ca
 0.0.0.0 globaltimes.cn
 0.0.0.0 greenmedinfo.com
@@ -111,11 +106,9 @@
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 huanqiu.com
 0.0.0.0 identitaere-bewegung.at
-0.0.0.0 imperiya.by
 0.0.0.0 impfen-nein-danke.de
 0.0.0.0 impfkritik.de
 0.0.0.0 infokrieg.tv
-0.0.0.0 inforeactor.ru
 0.0.0.0 infowars.com
 0.0.0.0 infowars.net
 0.0.0.0 inotv.rt.com
@@ -123,19 +116,18 @@
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 journalistenwatch.com
 0.0.0.0 jungefreiheit.de
+0.0.0.0 katehon.com
 0.0.0.0 kenfm.de
 0.0.0.0 kla.tv
 0.0.0.0 kopp-verlag.de
 0.0.0.0 legaldaily.com.cn
 0.0.0.0 legitim.ch
-0.0.0.0 life.ru
 0.0.0.0 lifesitenews.com
 0.0.0.0 mercola.com
 0.0.0.0 michael-mannheimer.net
 0.0.0.0 mmnews.de
 0.0.0.0 mod.gov.cn
 0.0.0.0 mwgfd.org
-0.0.0.0 nahnews.org
 0.0.0.0 nationalfile.com
 0.0.0.0 nationalvanguard.org
 0.0.0.0 naturalnews.com
@@ -160,9 +152,7 @@
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 pi-news.net
 0.0.0.0 pladaily.com.cn
-0.0.0.0 polit.info
 0.0.0.0 politikstube.com
-0.0.0.0 politros.com
 0.0.0.0 prepareforchange.net
 0.0.0.0 principia-scientific.com
 0.0.0.0 qagg.news
@@ -177,8 +167,6 @@
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
 0.0.0.0 realnews24.com
-0.0.0.0 realtribune.ru
-0.0.0.0 regnum.ru
 0.0.0.0 reitschuster.de
 0.0.0.0 ren.tv
 0.0.0.0 rense.com
@@ -187,33 +175,21 @@
 0.0.0.0 rg.ru
 0.0.0.0 ria.ru
 0.0.0.0 rt.com
-0.0.0.0 rt.de
-0.0.0.0 rt.fr
-0.0.0.0 rt.uk
 0.0.0.0 rubaltic.ru
 0.0.0.0 rubikon.news
 0.0.0.0 rumormillnews.com
-0.0.0.0 rusnext.ru
-0.0.0.0 rusplt.ru
-0.0.0.0 russia-insider.com
-0.0.0.0 russland.news
-0.0.0.0 rusvesna.su
 0.0.0.0 shine.cn
 0.0.0.0 sixthtone.com
-0.0.0.0 slavyangrad.org
 0.0.0.0 slaynews.com
 0.0.0.0 soundofhope.org
-0.0.0.0 sputnik-news.de
 0.0.0.0 sputnik.by
 0.0.0.0 sputnikglobe.com
 0.0.0.0 sputniknews.com
 0.0.0.0 sputniknews.lat
-0.0.0.0 stalkerzone.org
 0.0.0.0 stdaily.com
 0.0.0.0 stillnessinthestorm.com
 0.0.0.0 stopworldcontrol.com
 0.0.0.0 stormfront.org
-0.0.0.0 svpressa.ru
 0.0.0.0 tagesstimme.com
 0.0.0.0 takungpao.com
 0.0.0.0 tass.com
@@ -255,7 +231,6 @@
 0.0.0.0 visiontimes.com
 0.0.0.0 visiontimes.de
 0.0.0.0 visiontimes.fr
-0.0.0.0 warfiles.ru
 0.0.0.0 wattsupwiththat.com
 0.0.0.0 wenweipo.com
 0.0.0.0 westernjournal.com

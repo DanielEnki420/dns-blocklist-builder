@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2559
+# Domains: 2534
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -512,7 +512,6 @@
 0.0.0.0 amren.com
 0.0.0.0 analytics.algoepico.net
 0.0.0.0 andromacheverra.shop
-0.0.0.0 anna-news.info
 0.0.0.0 annadegismen.com
 0.0.0.0 annlivesley.wixsite.com
 0.0.0.0 annonser.dagbladet.no
@@ -797,7 +796,6 @@
 0.0.0.0 confiant-integrations.net
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
-0.0.0.0 cont.ws
 0.0.0.0 contadores.miarroba.com
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
@@ -966,7 +964,6 @@
 0.0.0.0 dx.fixlow.shop
 0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dynamictrevion.digital
-0.0.0.0 e-news.su
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 eas.almamedia.fi
 0.0.0.0 easycryptos.org
@@ -1023,7 +1020,6 @@
 0.0.0.0 etahub.com
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 eu-adcenter.net
-0.0.0.0 eurasia.expert
 0.0.0.0 eurekster.com
 0.0.0.0 euros4click.de
 0.0.0.0 euywhq.mkaffiliateinc.com
@@ -1149,7 +1145,6 @@
 0.0.0.0 garden-82.com
 0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gealpha.shop
-0.0.0.0 geopolitika.news
 0.0.0.0 geoxsecurity.ro
 0.0.0.0 gestordeconfort.com
 0.0.0.0 gestroom.it
@@ -1270,7 +1265,6 @@
 0.0.0.0 immediate-edge.co
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
-0.0.0.0 imperiya.by
 0.0.0.0 impfen-nein-danke.de
 0.0.0.0 impfkritik.de
 0.0.0.0 indexexchange.com
@@ -1278,7 +1272,6 @@
 0.0.0.0 infokrieg.tv
 0.0.0.0 infolinks.com
 0.0.0.0 infomaker.jp
-0.0.0.0 inforeactor.ru
 0.0.0.0 infowars.com
 0.0.0.0 infowars.net
 0.0.0.0 infrwin.ink
@@ -1348,6 +1341,7 @@
 0.0.0.0 kalvexi.shop
 0.0.0.0 kameleoon.eu
 0.0.0.0 kategoria56543334.pl
+0.0.0.0 katehon.com
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
 0.0.0.0 kayaktrip.info
@@ -1406,7 +1400,6 @@
 0.0.0.0 liadm.com
 0.0.0.0 libraryfacts.com
 0.0.0.0 librecreditance.live
-0.0.0.0 life.ru
 0.0.0.0 lifesitenews.com
 0.0.0.0 ligatus.com
 0.0.0.0 lightcord.net
@@ -1566,7 +1559,6 @@
 0.0.0.0 myvcart.com
 0.0.0.0 n.vs108.com
 0.0.0.0 n7j3kf.lat
-0.0.0.0 nahnews.org
 0.0.0.0 namagil.com
 0.0.0.0 namuvpn.com
 0.0.0.0 nationalfile.com
@@ -1769,9 +1761,7 @@
 0.0.0.0 polarclient.net
 0.0.0.0 polarclient.sbs
 0.0.0.0 polinex.org
-0.0.0.0 polit.info
 0.0.0.0 politikstube.com
-0.0.0.0 politros.com
 0.0.0.0 polyaris-beta.com
 0.0.0.0 popup.msn.com
 0.0.0.0 popupnation.com
@@ -1887,9 +1877,7 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 realnews24.com
 0.0.0.0 realtechnetwork.com
-0.0.0.0 realtribune.ru
 0.0.0.0 records.dennisign.se
-0.0.0.0 regnum.ru
 0.0.0.0 reifenquick.de
 0.0.0.0 reimage.com
 0.0.0.0 reitschuster.de
@@ -1935,9 +1923,6 @@
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
 0.0.0.0 rt.com
-0.0.0.0 rt.de
-0.0.0.0 rt.fr
-0.0.0.0 rt.uk
 0.0.0.0 rtb.gumgum.com
 0.0.0.0 rubaltic.ru
 0.0.0.0 rubiconproject.com
@@ -1947,11 +1932,6 @@
 0.0.0.0 runelite.cc
 0.0.0.0 runeliteplus.net
 0.0.0.0 runewild.org
-0.0.0.0 rusnext.ru
-0.0.0.0 rusplt.ru
-0.0.0.0 russia-insider.com
-0.0.0.0 russland.news
-0.0.0.0 rusvesna.su
 0.0.0.0 ruthaiv.com
 0.0.0.0 ruvnari.cc
 0.0.0.0 s.adroll.com
@@ -2054,7 +2034,6 @@
 0.0.0.0 skyhanni.me
 0.0.0.0 skyhanni.st
 0.0.0.0 skyoceanmod.com
-0.0.0.0 slavyangrad.org
 0.0.0.0 slaynews.com
 0.0.0.0 smart-data-systems.com
 0.0.0.0 smart-futura-ai.live
@@ -2107,7 +2086,6 @@
 0.0.0.0 splice.wtf
 0.0.0.0 spotx.tv
 0.0.0.0 sprucewillow17.com
-0.0.0.0 sputnik-news.de
 0.0.0.0 sputnik.by
 0.0.0.0 sputnikglobe.com
 0.0.0.0 sputniknews.com
@@ -2120,7 +2098,6 @@
 0.0.0.0 stacysublett.com
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 stakato.mom
-0.0.0.0 stalkerzone.org
 0.0.0.0 standardsformentoring.com
 0.0.0.0 star.zcnet.net
 0.0.0.0 starcountry.net
@@ -2174,7 +2151,6 @@
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
-0.0.0.0 svpressa.ru
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
@@ -2446,7 +2422,6 @@
 0.0.0.0 waardex.com
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 walstenmarkets.com
-0.0.0.0 warfiles.ru
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wattsupwiththat.com
 0.0.0.0 wearsilent.com
