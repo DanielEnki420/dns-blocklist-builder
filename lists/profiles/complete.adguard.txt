@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 2497
+# Domains: 2498
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -1015,6 +1015,7 @@
 ||exelonplatformaia.net^
 ||exitfuel.com^
 ||exponential.com^
+||expose-news.com^
 ||extensionscoinbaisus.wixstudio.com^
 ||exxpress.at^
 ||ezi-koapteka.pl^

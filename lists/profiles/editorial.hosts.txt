@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 174
+# Domains: 175
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -58,6 +58,7 @@
 0.0.0.0 epochtimes.com
 0.0.0.0 epochtimes.de
 0.0.0.0 epochtimes.fr
+0.0.0.0 expose-news.com
 0.0.0.0 exxpress.at
 0.0.0.0 fondsk.ru
 0.0.0.0 fourwinds10.com

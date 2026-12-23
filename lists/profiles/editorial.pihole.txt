@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 174
+# Domains: 175
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -58,6 +58,7 @@
 ||epochtimes.com^
 ||epochtimes.de^
 ||epochtimes.fr^
+||expose-news.com^
 ||exxpress.at^
 ||fondsk.ru^
 ||fourwinds10.com^
