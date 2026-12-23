@@ -3,19 +3,22 @@
 # Category: conspiracy
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 37
+# Domains: 47
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||8kun.top^
 ||abundanthope.net^
 ||activistpost.com^
+||ansage.org^
 ||ascensionwithearth.com^
 ||beforeitsnews.com^
 ||coreysdigs.com^
+||corona-transition.org^
 ||dinardetectives.com^
 ||dinarrecaps.com^
 ||discernreport.com^
+||exxpress.at^
 ||forbiddenknowledgetv.net^
 ||fourwinds10.com^
 ||gaia.com^
@@ -23,14 +26,18 @@
 ||henrymakow.com^
 ||inteldinarchronicles.blogspot.com^
 ||investmentwatchblog.com^
+||journalistenwatch.com^
+||legitim.ch^
 ||naturalnews.com^
 ||operationdisclosureofficial.com^
+||politikstube.com^
 ||prepareforchange.net^
 ||prepperwebsite.com^
 ||qagg.news^
 ||qalerts.app^
 ||qanon.pub^
 ||qmap.pub^
+||reitschuster.de^
 ||rense.com^
 ||resistthemainstream.com^
 ||rumormillnews.com^
@@ -38,9 +45,12 @@
 ||slaynews.com^
 ||stillnessinthestorm.com^
 ||thenewamerican.com^
+||tkp.at^
 ||ufosightingsdaily.com^
 ||uncensored.co.nz^
+||uncutnews.ch^
 ||verdensalt.dk^
 ||whatdoesitmean.com^
+||wochenblick.at^
 ||worldtruth.tv^
 ||zerohedge.com^

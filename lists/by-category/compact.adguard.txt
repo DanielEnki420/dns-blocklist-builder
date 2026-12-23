@@ -3,34 +3,29 @@
 # Category: compact
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 48
+# Domains: 38
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||achgut.com^
 ||alles-schallundrauch.blogspot.com^
-||ansage.org^
 ||apolut.net^
 ||auf1.info^
 ||auf1.tv^
 ||blu-news.org^
 ||compact-online.de^
-||corona-transition.org^
 ||demokratischerwiderstand.de^
 ||der-dritte-weg.info^
 ||ef-magazin.de^
 ||eingeschenkt.tv^
-||exxpress.at^
 ||freie-sachsen.info^
 ||heimatkurier.at^
 ||hintergrund.de^
 ||identitaere-bewegung.at^
-||journalistenwatch.com^
 ||jungefreiheit.de^
 ||kenfm.de^
 ||kopp-online.com^
 ||kopp-verlag.de^
-||legitim.ch^
 ||m-online.net^
 ||michael-mannheimer.net^
 ||mmnews.de^
@@ -41,17 +36,12 @@
 ||opposition24.com^
 ||philosophia-perennis.com^
 ||pi-news.net^
-||politikstube.com^
 ||qpress.de^
 ||querdenken-711.de^
-||reitschuster.de^
 ||report24.news^
 ||rubikon.news^
 ||schweizerzeit.ch^
 ||tagesstimme.com^
 ||tichyseinblick.de^
-||tkp.at^
 ||transition-news.org^
-||uncutnews.ch^
 ||unzensuriert.de^
-||wochenblick.at^
