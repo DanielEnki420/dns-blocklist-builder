@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2519
+# Domains: 2521
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -858,6 +858,7 @@
 0.0.0.0 davidmcgibney.org
 0.0.0.0 dcrun.co.uk
 0.0.0.0 dcwblida.dz
+0.0.0.0 de-rt.com
 0.0.0.0 de.9hdxhairs.com
 0.0.0.0 de.rt.com
 0.0.0.0 deagroup-ks.com
@@ -1886,6 +1887,7 @@
 0.0.0.0 rotabanner.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
+0.0.0.0 rt-english.com
 0.0.0.0 rt.com
 0.0.0.0 rt.rs
 0.0.0.0 rtarabic.com

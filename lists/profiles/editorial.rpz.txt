@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 223
+; Domains: 225
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798042503 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798042924 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -95,6 +95,8 @@ dailystormer.name CNAME .
 *.dailystormer.name CNAME .
 dailywire.com CNAME .
 *.dailywire.com CNAME .
+de-rt.com CNAME .
+*.de-rt.com CNAME .
 de.rt.com CNAME .
 *.de.rt.com CNAME .
 der-dritte-weg.info CNAME .
@@ -271,6 +273,8 @@ ria.ru CNAME .
 *.ria.ru CNAME .
 rossiyasegodnya.com CNAME .
 *.rossiyasegodnya.com CNAME .
+rt-english.com CNAME .
+*.rt-english.com CNAME .
 rt.com CNAME .
 *.rt.com CNAME .
 rt.rs CNAME .

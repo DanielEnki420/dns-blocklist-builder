@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 223
+# Domains: 225
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -50,6 +50,7 @@
 0.0.0.0 dailyexpose.uk
 0.0.0.0 dailystormer.name
 0.0.0.0 dailywire.com
+0.0.0.0 de-rt.com
 0.0.0.0 de.rt.com
 0.0.0.0 der-dritte-weg.info
 0.0.0.0 discernreport.com
@@ -138,6 +139,7 @@
 0.0.0.0 rg.ru
 0.0.0.0 ria.ru
 0.0.0.0 rossiyasegodnya.com
+0.0.0.0 rt-english.com
 0.0.0.0 rt.com
 0.0.0.0 rt.rs
 0.0.0.0 rtarabic.com

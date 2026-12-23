@@ -3,7 +3,7 @@
 # Category: rt
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 75
+# Domains: 77
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -13,6 +13,7 @@
 ||arm.sputniknews.ru^
 ||armeniasputnik.am^
 ||baltnews.com^
+||de-rt.com^
 ||de.rt.com^
 ||eadaily.com^
 ||esrt.online^
@@ -32,6 +33,7 @@
 ||rg.ru^
 ||ria.ru^
 ||rossiyasegodnya.com^
+||rt-english.com^
 ||rt.com^
 ||rt.rs^
 ||rtarabic.com^
