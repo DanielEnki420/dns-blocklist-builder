@@ -3,7 +3,7 @@
 # Category: antivax
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 15
+# Domains: 16
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -20,5 +20,6 @@
 0.0.0.0 mwgfd.org
 0.0.0.0 nvic.org
 0.0.0.0 stopworldcontrol.com
+0.0.0.0 theexpose.uk
 0.0.0.0 ukcolumn.org
 0.0.0.0 worlddoctorsalliance.com

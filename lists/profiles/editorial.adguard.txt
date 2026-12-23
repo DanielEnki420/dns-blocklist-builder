@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 175
+# Domains: 176
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -151,6 +151,7 @@
 ||theblaze.com^
 ||theconservativetreehouse.com^
 ||theepochtimes.com^
+||theexpose.uk^
 ||thefederalist.com^
 ||thegatewaypundit.com^
 ||thenationalpulse.com^

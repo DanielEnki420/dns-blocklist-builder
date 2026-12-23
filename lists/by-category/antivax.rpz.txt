@@ -3,12 +3,12 @@
 ; Category: antivax
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 15
+; Domains: 16
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798036092 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798037650 86400 900 2592000 7200
 @ IN NS localhost.
 aerzte-fuer-aufklaerung.de CNAME .
 *.aerzte-fuer-aufklaerung.de CNAME .
@@ -36,6 +36,8 @@ nvic.org CNAME .
 *.nvic.org CNAME .
 stopworldcontrol.com CNAME .
 *.stopworldcontrol.com CNAME .
+theexpose.uk CNAME .
+*.theexpose.uk CNAME .
 ukcolumn.org CNAME .
 *.ukcolumn.org CNAME .
 worlddoctorsalliance.com CNAME .

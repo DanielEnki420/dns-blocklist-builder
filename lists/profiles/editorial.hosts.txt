@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 175
+# Domains: 176
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -151,6 +151,7 @@
 0.0.0.0 theblaze.com
 0.0.0.0 theconservativetreehouse.com
 0.0.0.0 theepochtimes.com
+0.0.0.0 theexpose.uk
 0.0.0.0 thefederalist.com
 0.0.0.0 thegatewaypundit.com
 0.0.0.0 thenationalpulse.com
