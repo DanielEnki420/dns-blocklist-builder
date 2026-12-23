@@ -3,19 +3,17 @@
 # Category: compact
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 13
+# Domains: 11
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 0.0.0.0 auf1.info
 0.0.0.0 auf1.tv
 0.0.0.0 compact-online.de
-0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 der-dritte-weg.info
 0.0.0.0 freie-sachsen.info
 0.0.0.0 heimatkurier.at
 0.0.0.0 identitaere-bewegung.at
-0.0.0.0 jungefreiheit.de
 0.0.0.0 pi-news.net
 0.0.0.0 report24.news
 0.0.0.0 tagesstimme.com

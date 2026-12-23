@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 176
+; Domains: 167
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798037650 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798039004 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -25,8 +25,6 @@ alles-schallundrauch.blogspot.com CNAME .
 *.alles-schallundrauch.blogspot.com CNAME .
 americanthinker.com CNAME .
 *.americanthinker.com CNAME .
-amren.com CNAME .
-*.amren.com CNAME .
 ansage.org CNAME .
 *.ansage.org CNAME .
 apolut.net CNAME .
@@ -85,14 +83,10 @@ dailyexpose.uk CNAME .
 *.dailyexpose.uk CNAME .
 dailystormer.name CNAME .
 *.dailystormer.name CNAME .
-dailystormer.su CNAME .
-*.dailystormer.su CNAME .
 dailywire.com CNAME .
 *.dailywire.com CNAME .
 de.rt.com CNAME .
 *.de.rt.com CNAME .
-demokratischerwiderstand.de CNAME .
-*.demokratischerwiderstand.de CNAME .
 der-dritte-weg.info CNAME .
 *.der-dritte-weg.info CNAME .
 discernreport.com CNAME .
@@ -117,8 +111,6 @@ exxpress.at CNAME .
 *.exxpress.at CNAME .
 fondsk.ru CNAME .
 *.fondsk.ru CNAME .
-fourwinds10.com CNAME .
-*.fourwinds10.com CNAME .
 freie-sachsen.info CNAME .
 *.freie-sachsen.info CNAME .
 gaia.com CNAME .
@@ -153,8 +145,6 @@ investmentwatchblog.com CNAME .
 *.investmentwatchblog.com CNAME .
 journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
-jungefreiheit.de CNAME .
-*.jungefreiheit.de CNAME .
 katehon.com CNAME .
 *.katehon.com CNAME .
 kenfm.de CNAME .
@@ -231,8 +221,6 @@ qmap.pub CNAME .
 *.qmap.pub CNAME .
 qstheory.cn CNAME .
 *.qstheory.cn CNAME .
-radixjournal.com CNAME .
-*.radixjournal.com CNAME .
 realamericasvoice.com CNAME .
 *.realamericasvoice.com CNAME .
 realclimatescience.com CNAME .
@@ -245,8 +233,6 @@ rense.com CNAME .
 *.rense.com CNAME .
 report24.news CNAME .
 *.report24.news CNAME .
-resistthemainstream.com CNAME .
-*.resistthemainstream.com CNAME .
 rg.ru CNAME .
 *.rg.ru CNAME .
 ria.ru CNAME .
@@ -327,14 +313,10 @@ ukcolumn.org CNAME .
 *.ukcolumn.org CNAME .
 ukraina.ru CNAME .
 *.ukraina.ru CNAME .
-uncensored.co.nz CNAME .
-*.uncensored.co.nz CNAME .
 uncutnews.ch CNAME .
 *.uncutnews.ch CNAME .
 unzensuriert.de CNAME .
 *.unzensuriert.de CNAME .
-vdare.com CNAME .
-*.vdare.com CNAME .
 vesti.ru CNAME .
 *.vesti.ru CNAME .
 visiontimes.com CNAME .

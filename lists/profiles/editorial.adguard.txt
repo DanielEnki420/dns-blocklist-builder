@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 176
+# Domains: 167
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -15,7 +15,6 @@
 ||aerzte-fuer-aufklaerung.de^
 ||alles-schallundrauch.blogspot.com^
 ||americanthinker.com^
-||amren.com^
 ||ansage.org^
 ||apolut.net^
 ||auf1.info^
@@ -45,10 +44,8 @@
 ||cri.cn^
 ||dailyexpose.uk^
 ||dailystormer.name^
-||dailystormer.su^
 ||dailywire.com^
 ||de.rt.com^
-||demokratischerwiderstand.de^
 ||der-dritte-weg.info^
 ||discernreport.com^
 ||drrobertyoung.com^
@@ -61,7 +58,6 @@
 ||expose-news.com^
 ||exxpress.at^
 ||fondsk.ru^
-||fourwinds10.com^
 ||freie-sachsen.info^
 ||gaia.com^
 ||globalresearch.ca^
@@ -79,7 +75,6 @@
 ||inotv.rt.com^
 ||investmentwatchblog.com^
 ||journalistenwatch.com^
-||jungefreiheit.de^
 ||katehon.com^
 ||kenfm.de^
 ||kla.tv^
@@ -118,14 +113,12 @@
 ||qanon.pub^
 ||qmap.pub^
 ||qstheory.cn^
-||radixjournal.com^
 ||realamericasvoice.com^
 ||realclimatescience.com^
 ||reitschuster.de^
 ||ren.tv^
 ||rense.com^
 ||report24.news^
-||resistthemainstream.com^
 ||rg.ru^
 ||ria.ru^
 ||rt.com^
@@ -166,10 +159,8 @@
 ||ufosightingsdaily.com^
 ||ukcolumn.org^
 ||ukraina.ru^
-||uncensored.co.nz^
 ||uncutnews.ch^
 ||unzensuriert.de^
-||vdare.com^
 ||vesti.ru^
 ||visiontimes.com^
 ||wattsupwiththat.com^
