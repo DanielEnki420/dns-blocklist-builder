@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 2559
+; Domains: 2534
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798032175 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1019,8 +1019,6 @@ analytics.algoepico.net CNAME .
 *.analytics.algoepico.net CNAME .
 andromacheverra.shop CNAME .
 *.andromacheverra.shop CNAME .
-anna-news.info CNAME .
-*.anna-news.info CNAME .
 annadegismen.com CNAME .
 *.annadegismen.com CNAME .
 annlivesley.wixsite.com CNAME .
@@ -1589,8 +1587,6 @@ conjecturerttozonization.info CNAME .
 *.conjecturerttozonization.info CNAME .
 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev CNAME .
 *.conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev CNAME .
-cont.ws CNAME .
-*.cont.ws CNAME .
 contadores.miarroba.com CNAME .
 *.contadores.miarroba.com CNAME .
 contextweb.com CNAME .
@@ -1927,8 +1923,6 @@ dxx.fixlow.shop CNAME .
 *.dxx.fixlow.shop CNAME .
 dynamictrevion.digital CNAME .
 *.dynamictrevion.digital CNAME .
-e-news.su CNAME .
-*.e-news.su CNAME .
 eabokbeobokok.web.app CNAME .
 *.eabokbeobokok.web.app CNAME .
 eas.almamedia.fi CNAME .
@@ -2041,8 +2035,6 @@ ethamg26system-com.pages.dev CNAME .
 *.ethamg26system-com.pages.dev CNAME .
 eu-adcenter.net CNAME .
 *.eu-adcenter.net CNAME .
-eurasia.expert CNAME .
-*.eurasia.expert CNAME .
 eurekster.com CNAME .
 *.eurekster.com CNAME .
 euros4click.de CNAME .
@@ -2293,8 +2285,6 @@ gboutros.howto.rocks CNAME .
 *.gboutros.howto.rocks CNAME .
 gealpha.shop CNAME .
 *.gealpha.shop CNAME .
-geopolitika.news CNAME .
-*.geopolitika.news CNAME .
 geoxsecurity.ro CNAME .
 *.geoxsecurity.ro CNAME .
 gestordeconfort.com CNAME .
@@ -2535,8 +2525,6 @@ impectorinternational.com CNAME .
 *.impectorinternational.com CNAME .
 imperia243.com CNAME .
 *.imperia243.com CNAME .
-imperiya.by CNAME .
-*.imperiya.by CNAME .
 impfen-nein-danke.de CNAME .
 *.impfen-nein-danke.de CNAME .
 impfkritik.de CNAME .
@@ -2551,8 +2539,6 @@ infolinks.com CNAME .
 *.infolinks.com CNAME .
 infomaker.jp CNAME .
 *.infomaker.jp CNAME .
-inforeactor.ru CNAME .
-*.inforeactor.ru CNAME .
 infowars.com CNAME .
 *.infowars.com CNAME .
 infowars.net CNAME .
@@ -2691,6 +2677,8 @@ kameleoon.eu CNAME .
 *.kameleoon.eu CNAME .
 kategoria56543334.pl CNAME .
 *.kategoria56543334.pl CNAME .
+katehon.com CNAME .
+*.katehon.com CNAME .
 kavacanada.ca CNAME .
 *.kavacanada.ca CNAME .
 kavyasourcing.com CNAME .
@@ -2807,8 +2795,6 @@ libraryfacts.com CNAME .
 *.libraryfacts.com CNAME .
 librecreditance.live CNAME .
 *.librecreditance.live CNAME .
-life.ru CNAME .
-*.life.ru CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
 ligatus.com CNAME .
@@ -3127,8 +3113,6 @@ n.vs108.com CNAME .
 *.n.vs108.com CNAME .
 n7j3kf.lat CNAME .
 *.n7j3kf.lat CNAME .
-nahnews.org CNAME .
-*.nahnews.org CNAME .
 namagil.com CNAME .
 *.namagil.com CNAME .
 namuvpn.com CNAME .
@@ -3533,12 +3517,8 @@ polarclient.sbs CNAME .
 *.polarclient.sbs CNAME .
 polinex.org CNAME .
 *.polinex.org CNAME .
-polit.info CNAME .
-*.polit.info CNAME .
 politikstube.com CNAME .
 *.politikstube.com CNAME .
-politros.com CNAME .
-*.politros.com CNAME .
 polyaris-beta.com CNAME .
 *.polyaris-beta.com CNAME .
 popup.msn.com CNAME .
@@ -3769,12 +3749,8 @@ realnews24.com CNAME .
 *.realnews24.com CNAME .
 realtechnetwork.com CNAME .
 *.realtechnetwork.com CNAME .
-realtribune.ru CNAME .
-*.realtribune.ru CNAME .
 records.dennisign.se CNAME .
 *.records.dennisign.se CNAME .
-regnum.ru CNAME .
-*.regnum.ru CNAME .
 reifenquick.de CNAME .
 *.reifenquick.de CNAME .
 reimage.com CNAME .
@@ -3865,12 +3841,6 @@ royalindiancurryclub.com CNAME .
 *.royalindiancurryclub.com CNAME .
 rt.com CNAME .
 *.rt.com CNAME .
-rt.de CNAME .
-*.rt.de CNAME .
-rt.fr CNAME .
-*.rt.fr CNAME .
-rt.uk CNAME .
-*.rt.uk CNAME .
 rtb.gumgum.com CNAME .
 *.rtb.gumgum.com CNAME .
 rubaltic.ru CNAME .
@@ -3889,16 +3859,6 @@ runeliteplus.net CNAME .
 *.runeliteplus.net CNAME .
 runewild.org CNAME .
 *.runewild.org CNAME .
-rusnext.ru CNAME .
-*.rusnext.ru CNAME .
-rusplt.ru CNAME .
-*.rusplt.ru CNAME .
-russia-insider.com CNAME .
-*.russia-insider.com CNAME .
-russland.news CNAME .
-*.russland.news CNAME .
-rusvesna.su CNAME .
-*.rusvesna.su CNAME .
 ruthaiv.com CNAME .
 *.ruthaiv.com CNAME .
 ruvnari.cc CNAME .
@@ -4103,8 +4063,6 @@ skyhanni.st CNAME .
 *.skyhanni.st CNAME .
 skyoceanmod.com CNAME .
 *.skyoceanmod.com CNAME .
-slavyangrad.org CNAME .
-*.slavyangrad.org CNAME .
 slaynews.com CNAME .
 *.slaynews.com CNAME .
 smart-data-systems.com CNAME .
@@ -4209,8 +4167,6 @@ spotx.tv CNAME .
 *.spotx.tv CNAME .
 sprucewillow17.com CNAME .
 *.sprucewillow17.com CNAME .
-sputnik-news.de CNAME .
-*.sputnik-news.de CNAME .
 sputnik.by CNAME .
 *.sputnik.by CNAME .
 sputnikglobe.com CNAME .
@@ -4235,8 +4191,6 @@ staerkvaekstelse.net CNAME .
 *.staerkvaekstelse.net CNAME .
 stakato.mom CNAME .
 *.stakato.mom CNAME .
-stalkerzone.org CNAME .
-*.stalkerzone.org CNAME .
 standardsformentoring.com CNAME .
 *.standardsformentoring.com CNAME .
 star.zcnet.net CNAME .
@@ -4343,8 +4297,6 @@ sutterpoint.com CNAME .
 *.sutterpoint.com CNAME .
 svirtual.sanviatorperu.edu.pe CNAME .
 *.svirtual.sanviatorperu.edu.pe CNAME .
-svpressa.ru CNAME .
-*.svpressa.ru CNAME .
 swapavoirance-fr.live CNAME .
 *.swapavoirance-fr.live CNAME .
 swiftfusion.tech CNAME .
@@ -4887,8 +4839,6 @@ wagabonpolar.base44.app CNAME .
 *.wagabonpolar.base44.app CNAME .
 walstenmarkets.com CNAME .
 *.walstenmarkets.com CNAME .
-warfiles.ru CNAME .
-*.warfiles.ru CNAME .
 warsawexpo.smarttechempower.de CNAME .
 *.warsawexpo.smarttechempower.de CNAME .
 wattsupwiththat.com CNAME .

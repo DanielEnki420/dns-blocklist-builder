@@ -3,7 +3,7 @@
 # Category: conspiracy
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 76
+# Domains: 77
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -71,6 +71,7 @@
 ||thepostmillennial.com^
 ||tichyseinblick.de^
 ||tkp.at^
+||topwar.ru^
 ||townhall.com^
 ||ufosightingsdaily.com^
 ||uncensored.co.nz^

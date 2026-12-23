@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 2559
+# Domains: 2534
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -512,7 +512,6 @@
 ||amren.com^
 ||analytics.algoepico.net^
 ||andromacheverra.shop^
-||anna-news.info^
 ||annadegismen.com^
 ||annlivesley.wixsite.com^
 ||annonser.dagbladet.no^
@@ -797,7 +796,6 @@
 ||confiant-integrations.net^
 ||conjecturerttozonization.info^
 ||conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev^
-||cont.ws^
 ||contadores.miarroba.com^
 ||contextweb.com^
 ||continentalgroup.net.in^
@@ -966,7 +964,6 @@
 ||dx.fixlow.shop^
 ||dxx.fixlow.shop^
 ||dynamictrevion.digital^
-||e-news.su^
 ||eabokbeobokok.web.app^
 ||eas.almamedia.fi^
 ||easycryptos.org^
@@ -1023,7 +1020,6 @@
 ||etahub.com^
 ||ethamg26system-com.pages.dev^
 ||eu-adcenter.net^
-||eurasia.expert^
 ||eurekster.com^
 ||euros4click.de^
 ||euywhq.mkaffiliateinc.com^
@@ -1149,7 +1145,6 @@
 ||garden-82.com^
 ||gboutros.howto.rocks^
 ||gealpha.shop^
-||geopolitika.news^
 ||geoxsecurity.ro^
 ||gestordeconfort.com^
 ||gestroom.it^
@@ -1270,7 +1265,6 @@
 ||immediate-edge.co^
 ||impectorinternational.com^
 ||imperia243.com^
-||imperiya.by^
 ||impfen-nein-danke.de^
 ||impfkritik.de^
 ||indexexchange.com^
@@ -1278,7 +1272,6 @@
 ||infokrieg.tv^
 ||infolinks.com^
 ||infomaker.jp^
-||inforeactor.ru^
 ||infowars.com^
 ||infowars.net^
 ||infrwin.ink^
@@ -1348,6 +1341,7 @@
 ||kalvexi.shop^
 ||kameleoon.eu^
 ||kategoria56543334.pl^
+||katehon.com^
 ||kavacanada.ca^
 ||kavyasourcing.com^
 ||kayaktrip.info^
@@ -1406,7 +1400,6 @@
 ||liadm.com^
 ||libraryfacts.com^
 ||librecreditance.live^
-||life.ru^
 ||lifesitenews.com^
 ||ligatus.com^
 ||lightcord.net^
@@ -1566,7 +1559,6 @@
 ||myvcart.com^
 ||n.vs108.com^
 ||n7j3kf.lat^
-||nahnews.org^
 ||namagil.com^
 ||namuvpn.com^
 ||nationalfile.com^
@@ -1769,9 +1761,7 @@
 ||polarclient.net^
 ||polarclient.sbs^
 ||polinex.org^
-||polit.info^
 ||politikstube.com^
-||politros.com^
 ||polyaris-beta.com^
 ||popup.msn.com^
 ||popupnation.com^
@@ -1887,9 +1877,7 @@
 ||realgar-transom.shop^
 ||realnews24.com^
 ||realtechnetwork.com^
-||realtribune.ru^
 ||records.dennisign.se^
-||regnum.ru^
 ||reifenquick.de^
 ||reimage.com^
 ||reitschuster.de^
@@ -1935,9 +1923,6 @@
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
 ||rt.com^
-||rt.de^
-||rt.fr^
-||rt.uk^
 ||rtb.gumgum.com^
 ||rubaltic.ru^
 ||rubiconproject.com^
@@ -1947,11 +1932,6 @@
 ||runelite.cc^
 ||runeliteplus.net^
 ||runewild.org^
-||rusnext.ru^
-||rusplt.ru^
-||russia-insider.com^
-||russland.news^
-||rusvesna.su^
 ||ruthaiv.com^
 ||ruvnari.cc^
 ||s.adroll.com^
@@ -2054,7 +2034,6 @@
 ||skyhanni.me^
 ||skyhanni.st^
 ||skyoceanmod.com^
-||slavyangrad.org^
 ||slaynews.com^
 ||smart-data-systems.com^
 ||smart-futura-ai.live^
@@ -2107,7 +2086,6 @@
 ||splice.wtf^
 ||spotx.tv^
 ||sprucewillow17.com^
-||sputnik-news.de^
 ||sputnik.by^
 ||sputnikglobe.com^
 ||sputniknews.com^
@@ -2120,7 +2098,6 @@
 ||stacysublett.com^
 ||staerkvaekstelse.net^
 ||stakato.mom^
-||stalkerzone.org^
 ||standardsformentoring.com^
 ||star.zcnet.net^
 ||starcountry.net^
@@ -2174,7 +2151,6 @@
 ||surveygizmobeacon.s3.amazonaws.com^
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
-||svpressa.ru^
 ||swapavoirance-fr.live^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
@@ -2446,7 +2422,6 @@
 ||waardex.com^
 ||wagabonpolar.base44.app^
 ||walstenmarkets.com^
-||warfiles.ru^
 ||warsawexpo.smarttechempower.de^
 ||wattsupwiththat.com^
 ||wearsilent.com^

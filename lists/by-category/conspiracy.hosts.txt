@@ -3,7 +3,7 @@
 # Category: conspiracy
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 76
+# Domains: 77
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -71,6 +71,7 @@
 0.0.0.0 thepostmillennial.com
 0.0.0.0 tichyseinblick.de
 0.0.0.0 tkp.at
+0.0.0.0 topwar.ru
 0.0.0.0 townhall.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 uncensored.co.nz

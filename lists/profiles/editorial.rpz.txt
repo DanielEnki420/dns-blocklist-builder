@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 261
+; Domains: 236
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798027572 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798032175 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -31,8 +31,6 @@ americanthinker.com CNAME .
 *.americanthinker.com CNAME .
 amren.com CNAME .
 *.amren.com CNAME .
-anna-news.info CNAME .
-*.anna-news.info CNAME .
 ansage.org CNAME .
 *.ansage.org CNAME .
 apolut.net CNAME .
@@ -93,8 +91,6 @@ co2science.org CNAME .
 *.co2science.org CNAME .
 compact-online.de CNAME .
 *.compact-online.de CNAME .
-cont.ws CNAME .
-*.cont.ws CNAME .
 coreysdigs.com CNAME .
 *.coreysdigs.com CNAME .
 corona-blog.net CNAME .
@@ -135,8 +131,6 @@ drrobertyoung.com CNAME .
 *.drrobertyoung.com CNAME .
 drroyspencer.com CNAME .
 *.drroyspencer.com CNAME .
-e-news.su CNAME .
-*.e-news.su CNAME .
 ecns.cn CNAME .
 *.ecns.cn CNAME .
 eike-klima-energie.eu CNAME .
@@ -173,8 +167,6 @@ epochtimes.se CNAME .
 *.epochtimes.se CNAME .
 epochweekly.com CNAME .
 *.epochweekly.com CNAME .
-eurasia.expert CNAME .
-*.eurasia.expert CNAME .
 exxpress.at CNAME .
 *.exxpress.at CNAME .
 fondsk.ru CNAME .
@@ -189,8 +181,6 @@ fulcrumnews.com CNAME .
 *.fulcrumnews.com CNAME .
 gaia.com CNAME .
 *.gaia.com CNAME .
-geopolitika.news CNAME .
-*.geopolitika.news CNAME .
 globalresearch.ca CNAME .
 *.globalresearch.ca CNAME .
 globaltimes.cn CNAME .
@@ -217,16 +207,12 @@ huanqiu.com CNAME .
 *.huanqiu.com CNAME .
 identitaere-bewegung.at CNAME .
 *.identitaere-bewegung.at CNAME .
-imperiya.by CNAME .
-*.imperiya.by CNAME .
 impfen-nein-danke.de CNAME .
 *.impfen-nein-danke.de CNAME .
 impfkritik.de CNAME .
 *.impfkritik.de CNAME .
 infokrieg.tv CNAME .
 *.infokrieg.tv CNAME .
-inforeactor.ru CNAME .
-*.inforeactor.ru CNAME .
 infowars.com CNAME .
 *.infowars.com CNAME .
 infowars.net CNAME .
@@ -241,6 +227,8 @@ journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
 jungefreiheit.de CNAME .
 *.jungefreiheit.de CNAME .
+katehon.com CNAME .
+*.katehon.com CNAME .
 kenfm.de CNAME .
 *.kenfm.de CNAME .
 kla.tv CNAME .
@@ -251,8 +239,6 @@ legaldaily.com.cn CNAME .
 *.legaldaily.com.cn CNAME .
 legitim.ch CNAME .
 *.legitim.ch CNAME .
-life.ru CNAME .
-*.life.ru CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
 mercola.com CNAME .
@@ -265,8 +251,6 @@ mod.gov.cn CNAME .
 *.mod.gov.cn CNAME .
 mwgfd.org CNAME .
 *.mwgfd.org CNAME .
-nahnews.org CNAME .
-*.nahnews.org CNAME .
 nationalfile.com CNAME .
 *.nationalfile.com CNAME .
 nationalvanguard.org CNAME .
@@ -315,12 +299,8 @@ pi-news.net CNAME .
 *.pi-news.net CNAME .
 pladaily.com.cn CNAME .
 *.pladaily.com.cn CNAME .
-polit.info CNAME .
-*.polit.info CNAME .
 politikstube.com CNAME .
 *.politikstube.com CNAME .
-politros.com CNAME .
-*.politros.com CNAME .
 prepareforchange.net CNAME .
 *.prepareforchange.net CNAME .
 principia-scientific.com CNAME .
@@ -349,10 +329,6 @@ realclimatescience.com CNAME .
 *.realclimatescience.com CNAME .
 realnews24.com CNAME .
 *.realnews24.com CNAME .
-realtribune.ru CNAME .
-*.realtribune.ru CNAME .
-regnum.ru CNAME .
-*.regnum.ru CNAME .
 reitschuster.de CNAME .
 *.reitschuster.de CNAME .
 ren.tv CNAME .
@@ -369,40 +345,20 @@ ria.ru CNAME .
 *.ria.ru CNAME .
 rt.com CNAME .
 *.rt.com CNAME .
-rt.de CNAME .
-*.rt.de CNAME .
-rt.fr CNAME .
-*.rt.fr CNAME .
-rt.uk CNAME .
-*.rt.uk CNAME .
 rubaltic.ru CNAME .
 *.rubaltic.ru CNAME .
 rubikon.news CNAME .
 *.rubikon.news CNAME .
 rumormillnews.com CNAME .
 *.rumormillnews.com CNAME .
-rusnext.ru CNAME .
-*.rusnext.ru CNAME .
-rusplt.ru CNAME .
-*.rusplt.ru CNAME .
-russia-insider.com CNAME .
-*.russia-insider.com CNAME .
-russland.news CNAME .
-*.russland.news CNAME .
-rusvesna.su CNAME .
-*.rusvesna.su CNAME .
 shine.cn CNAME .
 *.shine.cn CNAME .
 sixthtone.com CNAME .
 *.sixthtone.com CNAME .
-slavyangrad.org CNAME .
-*.slavyangrad.org CNAME .
 slaynews.com CNAME .
 *.slaynews.com CNAME .
 soundofhope.org CNAME .
 *.soundofhope.org CNAME .
-sputnik-news.de CNAME .
-*.sputnik-news.de CNAME .
 sputnik.by CNAME .
 *.sputnik.by CNAME .
 sputnikglobe.com CNAME .
@@ -411,8 +367,6 @@ sputniknews.com CNAME .
 *.sputniknews.com CNAME .
 sputniknews.lat CNAME .
 *.sputniknews.lat CNAME .
-stalkerzone.org CNAME .
-*.stalkerzone.org CNAME .
 stdaily.com CNAME .
 *.stdaily.com CNAME .
 stillnessinthestorm.com CNAME .
@@ -421,8 +375,6 @@ stopworldcontrol.com CNAME .
 *.stopworldcontrol.com CNAME .
 stormfront.org CNAME .
 *.stormfront.org CNAME .
-svpressa.ru CNAME .
-*.svpressa.ru CNAME .
 tagesstimme.com CNAME .
 *.tagesstimme.com CNAME .
 takungpao.com CNAME .
@@ -505,8 +457,6 @@ visiontimes.de CNAME .
 *.visiontimes.de CNAME .
 visiontimes.fr CNAME .
 *.visiontimes.fr CNAME .
-warfiles.ru CNAME .
-*.warfiles.ru CNAME .
 wattsupwiththat.com CNAME .
 *.wattsupwiththat.com CNAME .
 wenweipo.com CNAME .
