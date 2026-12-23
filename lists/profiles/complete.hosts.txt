@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2605
+# Domains: 2581
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -278,7 +278,6 @@
 0.0.0.0 achgut.com
 0.0.0.0 acms.saleseos.com
 0.0.0.0 acrilicoporto.pt
-0.0.0.0 activistpost.com
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 ad-server.gulasidorna.se
 0.0.0.0 ad-space.net
@@ -603,7 +602,6 @@
 0.0.0.0 beak.in
 0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
-0.0.0.0 beforeitsnews.com
 0.0.0.0 beinverontrade.com
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 belstat.nl
@@ -764,7 +762,6 @@
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
 0.0.0.0 cleanmypc.com
-0.0.0.0 clearwisdom.net
 0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
 0.0.0.0 clickhereforcellphones.com
@@ -878,7 +875,6 @@
 0.0.0.0 dcrun.co.uk
 0.0.0.0 dcwblida.dz
 0.0.0.0 de.9hdxhairs.com
-0.0.0.0 de.minghui.org
 0.0.0.0 de.rt.com
 0.0.0.0 deagroup-ks.com
 0.0.0.0 dekyrie-entry-gate.base44.app
@@ -1003,7 +999,6 @@
 0.0.0.0 embedone.com
 0.0.0.0 emltrk.com
 0.0.0.0 emxdigital.com
-0.0.0.0 en.minghui.org
 0.0.0.0 en.taichuan.com
 0.0.0.0 endthevax.com
 0.0.0.0 energyfools.com
@@ -1019,7 +1014,6 @@
 0.0.0.0 epochtimes.com.br
 0.0.0.0 epochtimes.de
 0.0.0.0 epochtimes.es
-0.0.0.0 epochtimes.fr
 0.0.0.0 epochtimes.it
 0.0.0.0 epochtimes.jp
 0.0.0.0 epochtimes.nl
@@ -1029,7 +1023,6 @@
 0.0.0.0 epochweekly.com
 0.0.0.0 eqy.link
 0.0.0.0 erne.co
-0.0.0.0 es.minghui.org
 0.0.0.0 et.educationdynamics.com
 0.0.0.0 et.nytimes.com
 0.0.0.0 etahub.com
@@ -1062,7 +1055,6 @@
 0.0.0.0 fabric.io
 0.0.0.0 fakers.co.jp
 0.0.0.0 falsetry.com
-0.0.0.0 falundafa.org
 0.0.0.0 farmhelpersb.com
 0.0.0.0 farmutils.com
 0.0.0.0 fcitantibot.pro
@@ -1128,7 +1120,6 @@
 0.0.0.0 fourwinds10.com
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
-0.0.0.0 fr.minghui.org
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 franbond.org
@@ -1137,7 +1128,6 @@
 0.0.0.0 freie-sachsen.info
 0.0.0.0 freshrelevance.com
 0.0.0.0 friendsmeal.cyou
-0.0.0.0 friendsofscience.org
 0.0.0.0 friumectam.lovable.app
 0.0.0.0 frtyj.com
 0.0.0.0 frvncou.web.app
@@ -1268,7 +1258,6 @@
 0.0.0.0 htdentshop.com
 0.0.0.0 huanqiu.com
 0.0.0.0 humaneanimalpartner.screenconnect.com
-0.0.0.0 humansarefree.com
 0.0.0.0 huzz-client.com
 0.0.0.0 hyperbanner.net
 0.0.0.0 hypertracker.com
@@ -1349,7 +1338,6 @@
 0.0.0.0 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 0.0.0.0 jinxclothing.com
 0.0.0.0 jmqctu.vn-88aa.net
-0.0.0.0 joannenova.com.au
 0.0.0.0 joetec.net
 0.0.0.0 johnmatthewalden.com
 0.0.0.0 journalistenwatch.com
@@ -1367,7 +1355,6 @@
 0.0.0.0 kalvexi.shop
 0.0.0.0 kameleoon.eu
 0.0.0.0 kategoria56543334.pl
-0.0.0.0 katehon.com
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
 0.0.0.0 kayaktrip.info
@@ -1531,7 +1518,6 @@
 0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 minewhat.com
-0.0.0.0 minghui.org
 0.0.0.0 mininews.kpzip.com
 0.0.0.0 miriamgualda.com.br
 0.0.0.0 mirror.phantomstealer.st
@@ -1840,7 +1826,6 @@
 0.0.0.0 proximusai.live
 0.0.0.0 prpops.com
 0.0.0.0 psiodrip.site
-0.0.0.0 pt.minghui.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
@@ -1856,7 +1841,6 @@
 0.0.0.0 puffypull.com
 0.0.0.0 pulgarinrealtor.com
 0.0.0.0 pulsarvexline.click
-0.0.0.0 pureinsight.org
 0.0.0.0 purelypulse.media
 0.0.0.0 pvsa.gxfugy.cn
 0.0.0.0 pxl-mailtracker.com
@@ -1880,7 +1864,6 @@
 0.0.0.0 quantum-capital.live
 0.0.0.0 quantum-rise.pro
 0.0.0.0 quartz-opal.com
-0.0.0.0 querdenken-711.de
 0.0.0.0 questioningcovid.com
 0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
@@ -1921,7 +1904,6 @@
 0.0.0.0 realclimatescience.com
 0.0.0.0 realgar-transom.shop
 0.0.0.0 realnews24.com
-0.0.0.0 realnewsrightnow.com
 0.0.0.0 realtechnetwork.com
 0.0.0.0 realtribune.ru
 0.0.0.0 records.dennisign.se
@@ -1949,7 +1931,6 @@
 0.0.0.0 rheddh.com
 0.0.0.0 rhythmone.com
 0.0.0.0 ria.ru
-0.0.0.0 riafan.ru
 0.0.0.0 riderspin.com
 0.0.0.0 rightstats.com
 0.0.0.0 ringrchitc.store
@@ -2052,7 +2033,6 @@
 0.0.0.0 sgeseducation.com
 0.0.0.0 sgivertise.xyz
 0.0.0.0 sgraturedi.casa
-0.0.0.0 sgtreport.com
 0.0.0.0 shaderzone.org
 0.0.0.0 sharethrough.com
 0.0.0.0 shcmd.cfd
@@ -2291,7 +2271,6 @@
 0.0.0.0 thegatewaypundit.com
 0.0.0.0 thegeldronaiupdates.org
 0.0.0.0 thegeneralipsscanner.co
-0.0.0.0 thegwpf.com
 0.0.0.0 theholidayroads.com
 0.0.0.0 thementordirectory.com
 0.0.0.0 themiamicarwash.com
@@ -2375,7 +2354,6 @@
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
 0.0.0.0 tsa-f.webex.com
-0.0.0.0 tsargrad.tv
 0.0.0.0 tsyndicate.com
 0.0.0.0 tunnel-pw.sbs
 0.0.0.0 tunnel-silent.sbs
@@ -2431,7 +2409,6 @@
 0.0.0.0 vaccinationinformationnetwork.com
 0.0.0.0 vaccine-injury.info
 0.0.0.0 vaccinedamage.news
-0.0.0.0 vaccineimpact.com
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 valimoreza-ai.com
@@ -2605,7 +2582,6 @@
 0.0.0.0 zermelo-mavdani-velzuko.pages.dev
 0.0.0.0 zerohedge.com
 0.0.0.0 zhbmusical.com
-0.0.0.0 zhengjian.org
 0.0.0.0 zhigao5191.com
 0.0.0.0 zhikey.com
 0.0.0.0 zinnianame.com

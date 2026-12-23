@@ -3,7 +3,7 @@
 # Category: farright_intl
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 32
+# Domains: 31
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -28,7 +28,6 @@
 ||radixjournal.com^
 ||realamericasvoice.com^
 ||realnews24.com^
-||realnewsrightnow.com^
 ||redstate.com^
 ||stormfront.org^
 ||takimag.com^

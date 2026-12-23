@@ -3,7 +3,7 @@
 # Category: compact
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 38
+# Domains: 37
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -37,7 +37,6 @@
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 pi-news.net
 0.0.0.0 qpress.de
-0.0.0.0 querdenken-711.de
 0.0.0.0 report24.news
 0.0.0.0 rubikon.news
 0.0.0.0 schweizerzeit.ch

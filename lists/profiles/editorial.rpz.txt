@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 307
+; Domains: 283
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020245 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -21,8 +21,6 @@ abundanthope.net CNAME .
 *.abundanthope.net CNAME .
 achgut.com CNAME .
 *.achgut.com CNAME .
-activistpost.com CNAME .
-*.activistpost.com CNAME .
 aerzte-fuer-aufklaerung.de CNAME .
 *.aerzte-fuer-aufklaerung.de CNAME .
 ageofautism.com CNAME .
@@ -49,8 +47,6 @@ auf1.tv CNAME .
 *.auf1.tv CNAME .
 baltnews.com CNAME .
 *.baltnews.com CNAME .
-beforeitsnews.com CNAME .
-*.beforeitsnews.com CNAME .
 bigleaguepolitics.com CNAME .
 *.bigleaguepolitics.com CNAME .
 blu-news.org CNAME .
@@ -81,8 +77,6 @@ chinanews.com.cn CNAME .
 *.chinanews.com.cn CNAME .
 churchmilitant.com CNAME .
 *.churchmilitant.com CNAME .
-clearwisdom.net CNAME .
-*.clearwisdom.net CNAME .
 climate.news CNAME .
 *.climate.news CNAME .
 climateaudit.org CNAME .
@@ -129,8 +123,6 @@ dailystormer.su CNAME .
 *.dailystormer.su CNAME .
 dailywire.com CNAME .
 *.dailywire.com CNAME .
-de.minghui.org CNAME .
-*.de.minghui.org CNAME .
 de.rt.com CNAME .
 *.de.rt.com CNAME .
 demokratischerwiderstand.de CNAME .
@@ -159,8 +151,6 @@ eike-klima-energie.eu CNAME .
 *.eike-klima-energie.eu CNAME .
 eingeschenkt.tv CNAME .
 *.eingeschenkt.tv CNAME .
-en.minghui.org CNAME .
-*.en.minghui.org CNAME .
 endthevax.com CNAME .
 *.endthevax.com CNAME .
 epochtimes.ca CNAME .
@@ -179,8 +169,6 @@ epochtimes.de CNAME .
 *.epochtimes.de CNAME .
 epochtimes.es CNAME .
 *.epochtimes.es CNAME .
-epochtimes.fr CNAME .
-*.epochtimes.fr CNAME .
 epochtimes.it CNAME .
 *.epochtimes.it CNAME .
 epochtimes.jp CNAME .
@@ -195,26 +183,18 @@ epochtimes.se CNAME .
 *.epochtimes.se CNAME .
 epochweekly.com CNAME .
 *.epochweekly.com CNAME .
-es.minghui.org CNAME .
-*.es.minghui.org CNAME .
 eurasia.expert CNAME .
 *.eurasia.expert CNAME .
 exxpress.at CNAME .
 *.exxpress.at CNAME .
-falundafa.org CNAME .
-*.falundafa.org CNAME .
 fondsk.ru CNAME .
 *.fondsk.ru CNAME .
 forbiddenknowledgetv.net CNAME .
 *.forbiddenknowledgetv.net CNAME .
 fourwinds10.com CNAME .
 *.fourwinds10.com CNAME .
-fr.minghui.org CNAME .
-*.fr.minghui.org CNAME .
 freie-sachsen.info CNAME .
 *.freie-sachsen.info CNAME .
-friendsofscience.org CNAME .
-*.friendsofscience.org CNAME .
 fulcrumnews.com CNAME .
 *.fulcrumnews.com CNAME .
 gaia.com CNAME .
@@ -249,8 +229,6 @@ hockeyschtick.blogspot.com CNAME .
 *.hockeyschtick.blogspot.com CNAME .
 huanqiu.com CNAME .
 *.huanqiu.com CNAME .
-humansarefree.com CNAME .
-*.humansarefree.com CNAME .
 identitaere-bewegung.at CNAME .
 *.identitaere-bewegung.at CNAME .
 imperiya.by CNAME .
@@ -273,14 +251,10 @@ inteldinarchronicles.blogspot.com CNAME .
 *.inteldinarchronicles.blogspot.com CNAME .
 investmentwatchblog.com CNAME .
 *.investmentwatchblog.com CNAME .
-joannenova.com.au CNAME .
-*.joannenova.com.au CNAME .
 journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
 jungefreiheit.de CNAME .
 *.jungefreiheit.de CNAME .
-katehon.com CNAME .
-*.katehon.com CNAME .
 kenfm.de CNAME .
 *.kenfm.de CNAME .
 kla.tv CNAME .
@@ -305,8 +279,6 @@ mercola.com CNAME .
 *.mercola.com CNAME .
 michael-mannheimer.net CNAME .
 *.michael-mannheimer.net CNAME .
-minghui.org CNAME .
-*.minghui.org CNAME .
 mmnews.de CNAME .
 *.mmnews.de CNAME .
 mod.gov.cn CNAME .
@@ -387,10 +359,6 @@ prepperwebsite.com CNAME .
 *.prepperwebsite.com CNAME .
 principia-scientific.com CNAME .
 *.principia-scientific.com CNAME .
-pt.minghui.org CNAME .
-*.pt.minghui.org CNAME .
-pureinsight.org CNAME .
-*.pureinsight.org CNAME .
 qagg.news CNAME .
 *.qagg.news CNAME .
 qalerts.app CNAME .
@@ -403,8 +371,6 @@ qpress.de CNAME .
 *.qpress.de CNAME .
 qstheory.cn CNAME .
 *.qstheory.cn CNAME .
-querdenken-711.de CNAME .
-*.querdenken-711.de CNAME .
 questioningcovid.com CNAME .
 *.questioningcovid.com CNAME .
 radii.co CNAME .
@@ -419,8 +385,6 @@ realclimatescience.com CNAME .
 *.realclimatescience.com CNAME .
 realnews24.com CNAME .
 *.realnews24.com CNAME .
-realnewsrightnow.com CNAME .
-*.realnewsrightnow.com CNAME .
 realtribune.ru CNAME .
 *.realtribune.ru CNAME .
 redstate.com CNAME .
@@ -441,8 +405,6 @@ rg.ru CNAME .
 *.rg.ru CNAME .
 ria.ru CNAME .
 *.ria.ru CNAME .
-riafan.ru CNAME .
-*.riafan.ru CNAME .
 rt.com CNAME .
 *.rt.com CNAME .
 rt.de CNAME .
@@ -469,8 +431,6 @@ rusvesna.su CNAME .
 *.rusvesna.su CNAME .
 schweizerzeit.ch CNAME .
 *.schweizerzeit.ch CNAME .
-sgtreport.com CNAME .
-*.sgtreport.com CNAME .
 shine.cn CNAME .
 *.shine.cn CNAME .
 sixthtone.com CNAME .
@@ -527,8 +487,6 @@ thefederalist.com CNAME .
 *.thefederalist.com CNAME .
 thegatewaypundit.com CNAME .
 *.thegatewaypundit.com CNAME .
-thegwpf.com CNAME .
-*.thegwpf.com CNAME .
 thenationalpulse.com CNAME .
 *.thenationalpulse.com CNAME .
 thenewamerican.com CNAME .
@@ -553,8 +511,6 @@ transition-news.org CNAME .
 *.transition-news.org CNAME .
 trumpist.com CNAME .
 *.trumpist.com CNAME .
-tsargrad.tv CNAME .
-*.tsargrad.tv CNAME .
 tw.epochtimes.com CNAME .
 *.tw.epochtimes.com CNAME .
 ufosightingsdaily.com CNAME .
@@ -577,8 +533,6 @@ vaccine-injury.info CNAME .
 *.vaccine-injury.info CNAME .
 vaccinedamage.news CNAME .
 *.vaccinedamage.news CNAME .
-vaccineimpact.com CNAME .
-*.vaccineimpact.com CNAME .
 vaxtruth.org CNAME .
 *.vaxtruth.org CNAME .
 vaxxed.com CNAME .
@@ -623,5 +577,3 @@ yournewswire.com CNAME .
 *.yournewswire.com CNAME .
 zerohedge.com CNAME .
 *.zerohedge.com CNAME .
-zhengjian.org CNAME .
-*.zhengjian.org CNAME .

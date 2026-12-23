@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 307
+# Domains: 283
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -13,7 +13,6 @@
 0.0.0.0 8kun.top
 0.0.0.0 abundanthope.net
 0.0.0.0 achgut.com
-0.0.0.0 activistpost.com
 0.0.0.0 aerzte-fuer-aufklaerung.de
 0.0.0.0 ageofautism.com
 0.0.0.0 alles-schallundrauch.blogspot.com
@@ -27,7 +26,6 @@
 0.0.0.0 auf1.info
 0.0.0.0 auf1.tv
 0.0.0.0 baltnews.com
-0.0.0.0 beforeitsnews.com
 0.0.0.0 bigleaguepolitics.com
 0.0.0.0 blu-news.org
 0.0.0.0 breitbart.com
@@ -43,7 +41,6 @@
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
 0.0.0.0 churchmilitant.com
-0.0.0.0 clearwisdom.net
 0.0.0.0 climate.news
 0.0.0.0 climateaudit.org
 0.0.0.0 climatechangedispatch.com
@@ -67,7 +64,6 @@
 0.0.0.0 dailystormer.name
 0.0.0.0 dailystormer.su
 0.0.0.0 dailywire.com
-0.0.0.0 de.minghui.org
 0.0.0.0 de.rt.com
 0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 der-dritte-weg.info
@@ -82,7 +78,6 @@
 0.0.0.0 ef-magazin.de
 0.0.0.0 eike-klima-energie.eu
 0.0.0.0 eingeschenkt.tv
-0.0.0.0 en.minghui.org
 0.0.0.0 endthevax.com
 0.0.0.0 epochtimes.ca
 0.0.0.0 epochtimes.co.il
@@ -92,7 +87,6 @@
 0.0.0.0 epochtimes.com.br
 0.0.0.0 epochtimes.de
 0.0.0.0 epochtimes.es
-0.0.0.0 epochtimes.fr
 0.0.0.0 epochtimes.it
 0.0.0.0 epochtimes.jp
 0.0.0.0 epochtimes.nl
@@ -100,16 +94,12 @@
 0.0.0.0 epochtimes.ru
 0.0.0.0 epochtimes.se
 0.0.0.0 epochweekly.com
-0.0.0.0 es.minghui.org
 0.0.0.0 eurasia.expert
 0.0.0.0 exxpress.at
-0.0.0.0 falundafa.org
 0.0.0.0 fondsk.ru
 0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 fourwinds10.com
-0.0.0.0 fr.minghui.org
 0.0.0.0 freie-sachsen.info
-0.0.0.0 friendsofscience.org
 0.0.0.0 fulcrumnews.com
 0.0.0.0 gaia.com
 0.0.0.0 geopolitika.news
@@ -127,7 +117,6 @@
 0.0.0.0 hkcd.com
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 huanqiu.com
-0.0.0.0 humansarefree.com
 0.0.0.0 identitaere-bewegung.at
 0.0.0.0 imperiya.by
 0.0.0.0 impfen-nein-danke.de
@@ -139,10 +128,8 @@
 0.0.0.0 inotv.rt.com
 0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 investmentwatchblog.com
-0.0.0.0 joannenova.com.au
 0.0.0.0 journalistenwatch.com
 0.0.0.0 jungefreiheit.de
-0.0.0.0 katehon.com
 0.0.0.0 kenfm.de
 0.0.0.0 kla.tv
 0.0.0.0 kopp-online.com
@@ -155,7 +142,6 @@
 0.0.0.0 m-online.net
 0.0.0.0 mercola.com
 0.0.0.0 michael-mannheimer.net
-0.0.0.0 minghui.org
 0.0.0.0 mmnews.de
 0.0.0.0 mod.gov.cn
 0.0.0.0 multipolar-magazin.de
@@ -196,15 +182,12 @@
 0.0.0.0 prepareforchange.net
 0.0.0.0 prepperwebsite.com
 0.0.0.0 principia-scientific.com
-0.0.0.0 pt.minghui.org
-0.0.0.0 pureinsight.org
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub
 0.0.0.0 qmap.pub
 0.0.0.0 qpress.de
 0.0.0.0 qstheory.cn
-0.0.0.0 querdenken-711.de
 0.0.0.0 questioningcovid.com
 0.0.0.0 radii.co
 0.0.0.0 radixjournal.com
@@ -212,7 +195,6 @@
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
 0.0.0.0 realnews24.com
-0.0.0.0 realnewsrightnow.com
 0.0.0.0 realtribune.ru
 0.0.0.0 redstate.com
 0.0.0.0 regnum.ru
@@ -223,7 +205,6 @@
 0.0.0.0 resistthemainstream.com
 0.0.0.0 rg.ru
 0.0.0.0 ria.ru
-0.0.0.0 riafan.ru
 0.0.0.0 rt.com
 0.0.0.0 rt.de
 0.0.0.0 rt.fr
@@ -237,7 +218,6 @@
 0.0.0.0 russland.news
 0.0.0.0 rusvesna.su
 0.0.0.0 schweizerzeit.ch
-0.0.0.0 sgtreport.com
 0.0.0.0 shine.cn
 0.0.0.0 sixthtone.com
 0.0.0.0 slavyangrad.org
@@ -266,7 +246,6 @@
 0.0.0.0 theepochtimes.com
 0.0.0.0 thefederalist.com
 0.0.0.0 thegatewaypundit.com
-0.0.0.0 thegwpf.com
 0.0.0.0 thenationalpulse.com
 0.0.0.0 thenewamerican.com
 0.0.0.0 thepaper.cn
@@ -279,7 +258,6 @@
 0.0.0.0 tpusa.com
 0.0.0.0 transition-news.org
 0.0.0.0 trumpist.com
-0.0.0.0 tsargrad.tv
 0.0.0.0 tw.epochtimes.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ukcolumn.org
@@ -291,7 +269,6 @@
 0.0.0.0 vaccinationinformationnetwork.com
 0.0.0.0 vaccine-injury.info
 0.0.0.0 vaccinedamage.news
-0.0.0.0 vaccineimpact.com
 0.0.0.0 vaxtruth.org
 0.0.0.0 vaxxed.com
 0.0.0.0 vdare.com
@@ -314,4 +291,3 @@
 0.0.0.0 xuexi.cn
 0.0.0.0 yournewswire.com
 0.0.0.0 zerohedge.com
-0.0.0.0 zhengjian.org

@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Anti-Vax / Medical Disinfo
 # Category: antivax
 # Format: hosts (/etc/hosts)
-# Generated: 2026-11-30
-# Domains: 31
+# Generated: 2026-12-23
+# Domains: 29
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -19,7 +19,6 @@
 0.0.0.0 endthevax.com
 0.0.0.0 greenmedinfo.com
 0.0.0.0 healthimpactnews.com
-0.0.0.0 humansarefree.com
 0.0.0.0 impfen-nein-danke.de
 0.0.0.0 impfkritik.de
 0.0.0.0 infokrieg.tv
@@ -33,7 +32,6 @@
 0.0.0.0 vaccinationinformationnetwork.com
 0.0.0.0 vaccine-injury.info
 0.0.0.0 vaccinedamage.news
-0.0.0.0 vaccineimpact.com
 0.0.0.0 vaxtruth.org
 0.0.0.0 vaxxed.com
 0.0.0.0 whale.to

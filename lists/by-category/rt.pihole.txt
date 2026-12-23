@@ -3,7 +3,7 @@
 # Category: rt
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 47
+# Domains: 44
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -18,7 +18,6 @@ geopolitika.news
 imperiya.by
 inforeactor.ru
 inotv.rt.com
-katehon.com
 life.ru
 nahnews.org
 polit.info
@@ -28,7 +27,6 @@ regnum.ru
 ren.tv
 rg.ru
 ria.ru
-riafan.ru
 rt.com
 rt.de
 rt.fr
@@ -50,7 +48,6 @@ svpressa.ru
 tass.com
 tass.ru
 topwar.ru
-tsargrad.tv
 ukraina.ru
 vesti.ru
 warfiles.ru

@@ -208,14 +208,14 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 
 | Category | Domains | Description |
 |----------|---------|-------------|
-| 🇷🇺 Russian Propaganda | 47 | RT, Sputnik, TASS, Voice of Europe |
-| 📰 Epoch Times / Falun Gong | 38 | NTD, Epoch Times (all languages), Minghui |
-| 🇩🇪 Far-right DACH | 38 | Compact, Junge Freiheit, PI-News, AUF1 |
-| 🌍 Far-right International | 32 | Daily Stormer, Stormfront, VDARE |
-| 🌀 Conspiracy Theories | 63 | InfoWars, Breitbart, NaturalNews, Rense |
-| 💉 Anti-Vax / Medical Disinfo | 31 | Impfkritik, Mercola, CHD, NVIC |
+| 🇷🇺 Russian Propaganda | 44 | RT, Sputnik, TASS, Voice of Europe |
+| 📰 Epoch Times / Falun Gong | 27 | NTD, Epoch Times, The BL, Vision Times |
+| 🇩🇪 Far-right DACH | 37 | Compact, Junge Freiheit, PI-News, AUF1 |
+| 🌍 Far-right International | 31 | Daily Stormer, Stormfront, VDARE |
+| 🌀 Conspiracy Theories | 60 | InfoWars, Breitbart, NaturalNews, Rense |
+| 💉 Anti-Vax / Medical Disinfo | 29 | Impfkritik, Mercola, CHD, NVIC |
 | 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |
-| 🌡️ Climate Denial | 26 | EIKE, Heartland, GWPF, Watts Up |
+| 🌡️ Climate Denial | 23 | EIKE, CFACT, Heartland, Watts Up |
 | 📡 Ad Tracking & Data Brokers | 161 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
 | 🎣 Investment Fraud & Crypto Scam | 820 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
 | 🦠 Malware & Adware Distributors | 314 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |

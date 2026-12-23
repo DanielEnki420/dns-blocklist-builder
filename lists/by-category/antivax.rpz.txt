@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Anti-Vax / Medical Disinfo
 ; Category: antivax
 ; Format: RPZ (BIND9)
-; Generated: 2026-11-30
-; Domains: 31
+; Generated: 2026-12-23
+; Domains: 29
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1795124475 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
 @ IN NS localhost.
 aerzte-fuer-aufklaerung.de CNAME .
 *.aerzte-fuer-aufklaerung.de CNAME .
@@ -34,8 +34,6 @@ greenmedinfo.com CNAME .
 *.greenmedinfo.com CNAME .
 healthimpactnews.com CNAME .
 *.healthimpactnews.com CNAME .
-humansarefree.com CNAME .
-*.humansarefree.com CNAME .
 impfen-nein-danke.de CNAME .
 *.impfen-nein-danke.de CNAME .
 impfkritik.de CNAME .
@@ -62,8 +60,6 @@ vaccine-injury.info CNAME .
 *.vaccine-injury.info CNAME .
 vaccinedamage.news CNAME .
 *.vaccinedamage.news CNAME .
-vaccineimpact.com CNAME .
-*.vaccineimpact.com CNAME .
 vaxtruth.org CNAME .
 *.vaxtruth.org CNAME .
 vaxxed.com CNAME .

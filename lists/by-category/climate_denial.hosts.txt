@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Climate Change Denial
 # Category: climate_denial
 # Format: hosts (/etc/hosts)
-# Generated: 2026-11-30
-# Domains: 26
+# Generated: 2026-12-23
+# Domains: 23
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -21,15 +21,12 @@
 0.0.0.0 co2science.org
 0.0.0.0 drroyspencer.com
 0.0.0.0 eike-klima-energie.eu
-0.0.0.0 friendsofscience.org
 0.0.0.0 heartland.org
 0.0.0.0 hockeyschtick.blogspot.com
-0.0.0.0 joannenova.com.au
 0.0.0.0 notalotofpeopleknowthat.wordpress.com
 0.0.0.0 notrickszone.com
 0.0.0.0 nzcpr.com
 0.0.0.0 principia-scientific.com
 0.0.0.0 rclutz.com
 0.0.0.0 realclimatescience.com
-0.0.0.0 thegwpf.com
 0.0.0.0 wattsupwiththat.com

@@ -2,14 +2,11 @@
 # DNS Blocklist Builder – Epoch Times / Falun Gong
 # Category: epoch
 # Format: AdGuard Home
-# Generated: 2026-11-30
-# Domains: 38
+# Generated: 2026-12-23
+# Domains: 27
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
-||clearwisdom.net^
-||de.minghui.org^
-||en.minghui.org^
 ||epochtimes.ca^
 ||epochtimes.co.il^
 ||epochtimes.co.uk^
@@ -18,7 +15,6 @@
 ||epochtimes.com.br^
 ||epochtimes.de^
 ||epochtimes.es^
-||epochtimes.fr^
 ||epochtimes.it^
 ||epochtimes.jp^
 ||epochtimes.nl^
@@ -26,16 +22,10 @@
 ||epochtimes.ru^
 ||epochtimes.se^
 ||epochweekly.com^
-||es.minghui.org^
-||falundafa.org^
-||fr.minghui.org^
 ||hk.epochtimes.com^
-||minghui.org^
 ||ntd.com^
 ||ntd.tv^
 ||ntdtv.com^
-||pt.minghui.org^
-||pureinsight.org^
 ||soundofhope.org^
 ||thebl.com^
 ||thebl.tv^
@@ -44,4 +34,3 @@
 ||visiontimes.com^
 ||visiontimes.de^
 ||visiontimes.fr^
-||zhengjian.org^

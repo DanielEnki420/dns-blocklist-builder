@@ -3,12 +3,12 @@
 ; Category: farright_intl
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 32
+; Domains: 31
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020106 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -52,8 +52,6 @@ realamericasvoice.com CNAME .
 *.realamericasvoice.com CNAME .
 realnews24.com CNAME .
 *.realnews24.com CNAME .
-realnewsrightnow.com CNAME .
-*.realnewsrightnow.com CNAME .
 redstate.com CNAME .
 *.redstate.com CNAME .
 stormfront.org CNAME .

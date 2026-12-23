@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 307
+# Domains: 283
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -13,7 +13,6 @@
 ||8kun.top^
 ||abundanthope.net^
 ||achgut.com^
-||activistpost.com^
 ||aerzte-fuer-aufklaerung.de^
 ||ageofautism.com^
 ||alles-schallundrauch.blogspot.com^
@@ -27,7 +26,6 @@
 ||auf1.info^
 ||auf1.tv^
 ||baltnews.com^
-||beforeitsnews.com^
 ||bigleaguepolitics.com^
 ||blu-news.org^
 ||breitbart.com^
@@ -43,7 +41,6 @@
 ||chinamil.com.cn^
 ||chinanews.com.cn^
 ||churchmilitant.com^
-||clearwisdom.net^
 ||climate.news^
 ||climateaudit.org^
 ||climatechangedispatch.com^
@@ -67,7 +64,6 @@
 ||dailystormer.name^
 ||dailystormer.su^
 ||dailywire.com^
-||de.minghui.org^
 ||de.rt.com^
 ||demokratischerwiderstand.de^
 ||der-dritte-weg.info^
@@ -82,7 +78,6 @@
 ||ef-magazin.de^
 ||eike-klima-energie.eu^
 ||eingeschenkt.tv^
-||en.minghui.org^
 ||endthevax.com^
 ||epochtimes.ca^
 ||epochtimes.co.il^
@@ -92,7 +87,6 @@
 ||epochtimes.com.br^
 ||epochtimes.de^
 ||epochtimes.es^
-||epochtimes.fr^
 ||epochtimes.it^
 ||epochtimes.jp^
 ||epochtimes.nl^
@@ -100,16 +94,12 @@
 ||epochtimes.ru^
 ||epochtimes.se^
 ||epochweekly.com^
-||es.minghui.org^
 ||eurasia.expert^
 ||exxpress.at^
-||falundafa.org^
 ||fondsk.ru^
 ||forbiddenknowledgetv.net^
 ||fourwinds10.com^
-||fr.minghui.org^
 ||freie-sachsen.info^
-||friendsofscience.org^
 ||fulcrumnews.com^
 ||gaia.com^
 ||geopolitika.news^
@@ -127,7 +117,6 @@
 ||hkcd.com^
 ||hockeyschtick.blogspot.com^
 ||huanqiu.com^
-||humansarefree.com^
 ||identitaere-bewegung.at^
 ||imperiya.by^
 ||impfen-nein-danke.de^
@@ -139,10 +128,8 @@
 ||inotv.rt.com^
 ||inteldinarchronicles.blogspot.com^
 ||investmentwatchblog.com^
-||joannenova.com.au^
 ||journalistenwatch.com^
 ||jungefreiheit.de^
-||katehon.com^
 ||kenfm.de^
 ||kla.tv^
 ||kopp-online.com^
@@ -155,7 +142,6 @@
 ||m-online.net^
 ||mercola.com^
 ||michael-mannheimer.net^
-||minghui.org^
 ||mmnews.de^
 ||mod.gov.cn^
 ||multipolar-magazin.de^
@@ -196,15 +182,12 @@
 ||prepareforchange.net^
 ||prepperwebsite.com^
 ||principia-scientific.com^
-||pt.minghui.org^
-||pureinsight.org^
 ||qagg.news^
 ||qalerts.app^
 ||qanon.pub^
 ||qmap.pub^
 ||qpress.de^
 ||qstheory.cn^
-||querdenken-711.de^
 ||questioningcovid.com^
 ||radii.co^
 ||radixjournal.com^
@@ -212,7 +195,6 @@
 ||realamericasvoice.com^
 ||realclimatescience.com^
 ||realnews24.com^
-||realnewsrightnow.com^
 ||realtribune.ru^
 ||redstate.com^
 ||regnum.ru^
@@ -223,7 +205,6 @@
 ||resistthemainstream.com^
 ||rg.ru^
 ||ria.ru^
-||riafan.ru^
 ||rt.com^
 ||rt.de^
 ||rt.fr^
@@ -237,7 +218,6 @@
 ||russland.news^
 ||rusvesna.su^
 ||schweizerzeit.ch^
-||sgtreport.com^
 ||shine.cn^
 ||sixthtone.com^
 ||slavyangrad.org^
@@ -266,7 +246,6 @@
 ||theepochtimes.com^
 ||thefederalist.com^
 ||thegatewaypundit.com^
-||thegwpf.com^
 ||thenationalpulse.com^
 ||thenewamerican.com^
 ||thepaper.cn^
@@ -279,7 +258,6 @@
 ||tpusa.com^
 ||transition-news.org^
 ||trumpist.com^
-||tsargrad.tv^
 ||tw.epochtimes.com^
 ||ufosightingsdaily.com^
 ||ukcolumn.org^
@@ -291,7 +269,6 @@
 ||vaccinationinformationnetwork.com^
 ||vaccine-injury.info^
 ||vaccinedamage.news^
-||vaccineimpact.com^
 ||vaxtruth.org^
 ||vaxxed.com^
 ||vdare.com^
@@ -314,4 +291,3 @@
 ||xuexi.cn^
 ||yournewswire.com^
 ||zerohedge.com^
-||zhengjian.org^
