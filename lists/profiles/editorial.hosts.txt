@@ -4,14 +4,13 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 190
+# Domains: 174
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 0.0.0.0 100percentfedup.com
 0.0.0.0 81.cn
 0.0.0.0 8kun.top
-0.0.0.0 abundanthope.net
 0.0.0.0 achgut.com
 0.0.0.0 aerzte-fuer-aufklaerung.de
 0.0.0.0 alles-schallundrauch.blogspot.com
@@ -19,7 +18,6 @@
 0.0.0.0 amren.com
 0.0.0.0 ansage.org
 0.0.0.0 apolut.net
-0.0.0.0 ascensionwithearth.com
 0.0.0.0 auf1.info
 0.0.0.0 auf1.tv
 0.0.0.0 baltnews.com
@@ -41,7 +39,6 @@
 0.0.0.0 co2coalition.org
 0.0.0.0 co2science.org
 0.0.0.0 compact-online.de
-0.0.0.0 coreysdigs.com
 0.0.0.0 corona-blog.net
 0.0.0.0 corona-transition.org
 0.0.0.0 counter-currents.com
@@ -53,8 +50,6 @@
 0.0.0.0 de.rt.com
 0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 der-dritte-weg.info
-0.0.0.0 dinardetectives.com
-0.0.0.0 dinarrecaps.com
 0.0.0.0 discernreport.com
 0.0.0.0 drrobertyoung.com
 0.0.0.0 drroyspencer.com
@@ -65,10 +60,8 @@
 0.0.0.0 epochtimes.fr
 0.0.0.0 exxpress.at
 0.0.0.0 fondsk.ru
-0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 fourwinds10.com
 0.0.0.0 freie-sachsen.info
-0.0.0.0 fulcrumnews.com
 0.0.0.0 gaia.com
 0.0.0.0 globalresearch.ca
 0.0.0.0 globaltimes.cn
@@ -82,9 +75,7 @@
 0.0.0.0 huanqiu.com
 0.0.0.0 identitaere-bewegung.at
 0.0.0.0 infowars.com
-0.0.0.0 infowars.net
 0.0.0.0 inotv.rt.com
-0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 journalistenwatch.com
 0.0.0.0 jungefreiheit.de
@@ -113,9 +104,7 @@
 0.0.0.0 ntdtv.com
 0.0.0.0 nvic.org
 0.0.0.0 oann.com
-0.0.0.0 occidentaldissent.com
 0.0.0.0 operationdisclosureofficial.com
-0.0.0.0 patriotpulse.net
 0.0.0.0 people.cn
 0.0.0.0 people.com.cn
 0.0.0.0 philosophia-perennis.com
@@ -131,7 +120,6 @@
 0.0.0.0 radixjournal.com
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
-0.0.0.0 realnews24.com
 0.0.0.0 reitschuster.de
 0.0.0.0 ren.tv
 0.0.0.0 rense.com
@@ -168,22 +156,18 @@
 0.0.0.0 thenewamerican.com
 0.0.0.0 thepaper.cn
 0.0.0.0 thepostmillennial.com
-0.0.0.0 therightstuff.biz
 0.0.0.0 tichyseinblick.de
 0.0.0.0 tkp.at
 0.0.0.0 topwar.ru
 0.0.0.0 townhall.com
-0.0.0.0 trumpist.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
 0.0.0.0 uncensored.co.nz
 0.0.0.0 uncutnews.ch
-0.0.0.0 unz.com
 0.0.0.0 unzensuriert.de
 0.0.0.0 vdare.com
-0.0.0.0 verdensalt.dk
 0.0.0.0 vesti.ru
 0.0.0.0 visiontimes.com
 0.0.0.0 wattsupwiththat.com

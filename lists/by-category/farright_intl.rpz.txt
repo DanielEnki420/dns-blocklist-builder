@@ -3,12 +3,12 @@
 ; Category: farright_intl
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 16
+; Domains: 8
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798023612 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798035698 86400 900 2592000 7200
 @ IN NS localhost.
 amren.com CNAME .
 *.amren.com CNAME .
@@ -18,27 +18,11 @@ dailystormer.name CNAME .
 *.dailystormer.name CNAME .
 dailystormer.su CNAME .
 *.dailystormer.su CNAME .
-fulcrumnews.com CNAME .
-*.fulcrumnews.com CNAME .
-infowars.net CNAME .
-*.infowars.net CNAME .
 nationalvanguard.org CNAME .
 *.nationalvanguard.org CNAME .
-occidentaldissent.com CNAME .
-*.occidentaldissent.com CNAME .
-patriotpulse.net CNAME .
-*.patriotpulse.net CNAME .
 radixjournal.com CNAME .
 *.radixjournal.com CNAME .
-realnews24.com CNAME .
-*.realnews24.com CNAME .
 stormfront.org CNAME .
 *.stormfront.org CNAME .
-therightstuff.biz CNAME .
-*.therightstuff.biz CNAME .
-trumpist.com CNAME .
-*.trumpist.com CNAME .
-unz.com CNAME .
-*.unz.com CNAME .
 vdare.com CNAME .
 *.vdare.com CNAME .

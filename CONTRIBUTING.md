@@ -49,11 +49,11 @@ it. Please:
 
 ## Reviewing the editorial categories
 
-Most domains of the eight hand-curated categories carry no recorded evidence yet. They
-are `"confidence": "unreviewed"`, with no `reason` and no `sources`, and are not filled in
-from memory. A first pass on 23 December 2026, done by an AI assistant that opened every
-source it names, recorded evidence for 79 of 308; what followed and the open cases are in
-[docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md). A domain leaves `unreviewed` only
+Every domain of the eight hand-curated categories carries a `reason` and `sources`. They
+were recorded in a review on 23 December 2026, done by an AI assistant; domains for which it
+found no evidence were archived. How the review went is in
+[docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md). A domain that is added without
+evidence is `"confidence": "unreviewed"`; the evidence is not filled in from memory. A domain leaves `unreviewed` only
 when it has been checked, and the record then says what was checked:
 
 - `reason`: one sentence on what the site does, in neutral words.

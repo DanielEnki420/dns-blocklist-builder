@@ -4,14 +4,13 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 190
+# Domains: 174
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||100percentfedup.com^
 ||81.cn^
 ||8kun.top^
-||abundanthope.net^
 ||achgut.com^
 ||aerzte-fuer-aufklaerung.de^
 ||alles-schallundrauch.blogspot.com^
@@ -19,7 +18,6 @@
 ||amren.com^
 ||ansage.org^
 ||apolut.net^
-||ascensionwithearth.com^
 ||auf1.info^
 ||auf1.tv^
 ||baltnews.com^
@@ -41,7 +39,6 @@
 ||co2coalition.org^
 ||co2science.org^
 ||compact-online.de^
-||coreysdigs.com^
 ||corona-blog.net^
 ||corona-transition.org^
 ||counter-currents.com^
@@ -53,8 +50,6 @@
 ||de.rt.com^
 ||demokratischerwiderstand.de^
 ||der-dritte-weg.info^
-||dinardetectives.com^
-||dinarrecaps.com^
 ||discernreport.com^
 ||drrobertyoung.com^
 ||drroyspencer.com^
@@ -65,10 +60,8 @@
 ||epochtimes.fr^
 ||exxpress.at^
 ||fondsk.ru^
-||forbiddenknowledgetv.net^
 ||fourwinds10.com^
 ||freie-sachsen.info^
-||fulcrumnews.com^
 ||gaia.com^
 ||globalresearch.ca^
 ||globaltimes.cn^
@@ -82,9 +75,7 @@
 ||huanqiu.com^
 ||identitaere-bewegung.at^
 ||infowars.com^
-||infowars.net^
 ||inotv.rt.com^
-||inteldinarchronicles.blogspot.com^
 ||investmentwatchblog.com^
 ||journalistenwatch.com^
 ||jungefreiheit.de^
@@ -113,9 +104,7 @@
 ||ntdtv.com^
 ||nvic.org^
 ||oann.com^
-||occidentaldissent.com^
 ||operationdisclosureofficial.com^
-||patriotpulse.net^
 ||people.cn^
 ||people.com.cn^
 ||philosophia-perennis.com^
@@ -131,7 +120,6 @@
 ||radixjournal.com^
 ||realamericasvoice.com^
 ||realclimatescience.com^
-||realnews24.com^
 ||reitschuster.de^
 ||ren.tv^
 ||rense.com^
@@ -168,22 +156,18 @@
 ||thenewamerican.com^
 ||thepaper.cn^
 ||thepostmillennial.com^
-||therightstuff.biz^
 ||tichyseinblick.de^
 ||tkp.at^
 ||topwar.ru^
 ||townhall.com^
-||trumpist.com^
 ||tsargrad.tv^
 ||ufosightingsdaily.com^
 ||ukcolumn.org^
 ||ukraina.ru^
 ||uncensored.co.nz^
 ||uncutnews.ch^
-||unz.com^
 ||unzensuriert.de^
 ||vdare.com^
-||verdensalt.dk^
 ||vesti.ru^
 ||visiontimes.com^
 ||wattsupwiththat.com^

@@ -3,35 +3,28 @@
 # Category: conspiracy
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 77
+# Domains: 69
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||100percentfedup.com^
 ||8kun.top^
-||abundanthope.net^
 ||achgut.com^
 ||alles-schallundrauch.blogspot.com^
 ||americanthinker.com^
 ||ansage.org^
 ||apolut.net^
-||ascensionwithearth.com^
 ||bigleaguepolitics.com^
 ||breitbart.com^
-||coreysdigs.com^
 ||corona-transition.org^
 ||dailywire.com^
-||dinardetectives.com^
-||dinarrecaps.com^
 ||discernreport.com^
 ||exxpress.at^
-||forbiddenknowledgetv.net^
 ||fourwinds10.com^
 ||gaia.com^
 ||globalresearch.ca^
 ||henrymakow.com^
 ||infowars.com^
-||inteldinarchronicles.blogspot.com^
 ||investmentwatchblog.com^
 ||journalistenwatch.com^
 ||kenfm.de^
@@ -76,7 +69,6 @@
 ||ufosightingsdaily.com^
 ||uncensored.co.nz^
 ||uncutnews.ch^
-||verdensalt.dk^
 ||westernjournal.com^
 ||whatdoesitmean.com^
 ||wnd.com^

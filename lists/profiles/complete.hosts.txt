@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2513
+# Domains: 2497
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -271,7 +271,6 @@
 0.0.0.0 a.xanga.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 abudhabiwinch.com
-0.0.0.0 abundanthope.net
 0.0.0.0 ac.rnm.ca
 0.0.0.0 acc.jiangsujiaxue.com
 0.0.0.0 accettelem.store
@@ -548,7 +547,6 @@
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
 0.0.0.0 arvobrief.com
-0.0.0.0 ascensionwithearth.com
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assentfund.click
@@ -807,7 +805,6 @@
 0.0.0.0 coralinvertia.net
 0.0.0.0 coremetrics.com
 0.0.0.0 coreprotector.org
-0.0.0.0 coreysdigs.com
 0.0.0.0 corona-blog.net
 0.0.0.0 corona-transition.org
 0.0.0.0 correctedcode.com
@@ -889,8 +886,6 @@
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dinamikakargo.com
-0.0.0.0 dinardetectives.com
-0.0.0.0 dinarrecaps.com
 0.0.0.0 directaclick.com
 0.0.0.0 disasoraco.cyou
 0.0.0.0 discernreport.com
@@ -1084,7 +1079,6 @@
 0.0.0.0 flyingmutts.com
 0.0.0.0 fmrio.com
 0.0.0.0 fondsk.ru
-0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 forex-affiliate.net
 0.0.0.0 forge-copper.com
 0.0.0.0 formularz-weryfikacji.top
@@ -1112,7 +1106,6 @@
 0.0.0.0 fucktermedfir.st
 0.0.0.0 fudgegenie.com
 0.0.0.0 fukt.link
-0.0.0.0 fulcrumnews.com
 0.0.0.0 fullstacknir.com
 0.0.0.0 functionalfeather.com
 0.0.0.0 fundpilotaianalisis.pro
@@ -1256,7 +1249,6 @@
 0.0.0.0 infolinks.com
 0.0.0.0 infomaker.jp
 0.0.0.0 infowars.com
-0.0.0.0 infowars.net
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 infrwin.ink
 0.0.0.0 inmobi.com
@@ -1266,7 +1258,6 @@
 0.0.0.0 inspectlet.com
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
-0.0.0.0 inteldinarchronicles.blogspot.com
 0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelligradeeducation.vicentecisnerospub.com
 0.0.0.0 intercyborg.net
@@ -1610,7 +1601,6 @@
 0.0.0.0 oann.com
 0.0.0.0 oascentral.chicagobusiness.com
 0.0.0.0 obsidianmesa.com
-0.0.0.0 occidentaldissent.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
 0.0.0.0 odinclient.st
@@ -1690,7 +1680,6 @@
 0.0.0.0 parchedsofa.com
 0.0.0.0 paretandassociates.screenconnect.com
 0.0.0.0 pasta-rada.ch
-0.0.0.0 patriotpulse.net
 0.0.0.0 pay.aqiu6.com
 0.0.0.0 paycounter.com
 0.0.0.0 pbterra.com
@@ -1860,7 +1849,6 @@
 0.0.0.0 realamericasvoice.com
 0.0.0.0 realclimatescience.com
 0.0.0.0 realgar-transom.shop
-0.0.0.0 realnews24.com
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
 0.0.0.0 reifenquick.de
@@ -2220,7 +2208,6 @@
 0.0.0.0 thepaper.cn
 0.0.0.0 thepostmillennial.com
 0.0.0.0 therapistla.com
-0.0.0.0 therightstuff.biz
 0.0.0.0 thesalons.in
 0.0.0.0 thewavebeats.com
 0.0.0.0 thrivecapitalbase.com
@@ -2286,7 +2273,6 @@
 0.0.0.0 truckstomatoes.com
 0.0.0.0 truehits.net
 0.0.0.0 truly2-odit29.cfd
-0.0.0.0 trumpist.com
 0.0.0.0 trust-wallet-support.com
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
@@ -2324,7 +2310,6 @@
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unishade.cc
 0.0.0.0 unojoin.com
-0.0.0.0 unz.com
 0.0.0.0 unzensuriert.de
 0.0.0.0 upaicdn.xinmei365.com
 0.0.0.0 upchemicals.co.in
@@ -2356,7 +2341,6 @@
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
 0.0.0.0 ventueremi.cyou
-0.0.0.0 verdensalt.dk
 0.0.0.0 vericlick.com
 0.0.0.0 verif.notiificationrep.com
 0.0.0.0 veritasorb.digital

@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2513
+# Domains: 2497
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -271,7 +271,6 @@
 ||a.xanga.com^
 ||a6sa5k.renacermujerhoy.com^
 ||abudhabiwinch.com^
-||abundanthope.net^
 ||ac.rnm.ca^
 ||acc.jiangsujiaxue.com^
 ||accettelem.store^
@@ -548,7 +547,6 @@
 ||areyouready.co.za^
 ||argon-client.com^
 ||arvobrief.com^
-||ascensionwithearth.com^
 ||asistenciabncr-cr.com^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assentfund.click^
@@ -807,7 +805,6 @@
 ||coralinvertia.net^
 ||coremetrics.com^
 ||coreprotector.org^
-||coreysdigs.com^
 ||corona-blog.net^
 ||corona-transition.org^
 ||correctedcode.com^
@@ -889,8 +886,6 @@
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
 ||dinamikakargo.com^
-||dinardetectives.com^
-||dinarrecaps.com^
 ||directaclick.com^
 ||disasoraco.cyou^
 ||discernreport.com^
@@ -1084,7 +1079,6 @@
 ||flyingmutts.com^
 ||fmrio.com^
 ||fondsk.ru^
-||forbiddenknowledgetv.net^
 ||forex-affiliate.net^
 ||forge-copper.com^
 ||formularz-weryfikacji.top^
@@ -1112,7 +1106,6 @@
 ||fucktermedfir.st^
 ||fudgegenie.com^
 ||fukt.link^
-||fulcrumnews.com^
 ||fullstacknir.com^
 ||functionalfeather.com^
 ||fundpilotaianalisis.pro^
@@ -1256,7 +1249,6 @@
 ||infolinks.com^
 ||infomaker.jp^
 ||infowars.com^
-||infowars.net^
 ||infringe-appeal-form-46401.web.app^
 ||infrwin.ink^
 ||inmobi.com^
@@ -1266,7 +1258,6 @@
 ||inspectlet.com^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
-||inteldinarchronicles.blogspot.com^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
 ||intercyborg.net^
@@ -1610,7 +1601,6 @@
 ||oann.com^
 ||oascentral.chicagobusiness.com^
 ||obsidianmesa.com^
-||occidentaldissent.com^
 ||odinclient.com^
 ||odinclient.net^
 ||odinclient.st^
@@ -1690,7 +1680,6 @@
 ||parchedsofa.com^
 ||paretandassociates.screenconnect.com^
 ||pasta-rada.ch^
-||patriotpulse.net^
 ||pay.aqiu6.com^
 ||paycounter.com^
 ||pbterra.com^
@@ -1860,7 +1849,6 @@
 ||realamericasvoice.com^
 ||realclimatescience.com^
 ||realgar-transom.shop^
-||realnews24.com^
 ||realtechnetwork.com^
 ||records.dennisign.se^
 ||reifenquick.de^
@@ -2220,7 +2208,6 @@
 ||thepaper.cn^
 ||thepostmillennial.com^
 ||therapistla.com^
-||therightstuff.biz^
 ||thesalons.in^
 ||thewavebeats.com^
 ||thrivecapitalbase.com^
@@ -2286,7 +2273,6 @@
 ||truckstomatoes.com^
 ||truehits.net^
 ||truly2-odit29.cfd^
-||trumpist.com^
 ||trust-wallet-support.com^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
@@ -2324,7 +2310,6 @@
 ||unionterriensemble.web.app^
 ||unishade.cc^
 ||unojoin.com^
-||unz.com^
 ||unzensuriert.de^
 ||upaicdn.xinmei365.com^
 ||upchemicals.co.in^
@@ -2356,7 +2341,6 @@
 ||velalucratura.org^
 ||veldluxaris.live^
 ||ventueremi.cyou^
-||verdensalt.dk^
 ||vericlick.com^
 ||verif.notiificationrep.com^
 ||veritasorb.digital^
