@@ -9,7 +9,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019551 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019552 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -135,10 +135,10 @@ de.minghui.org CNAME .
 *.de.minghui.org CNAME .
 de.rt.com CNAME .
 *.de.rt.com CNAME .
-demokratischer-widerstand.de CNAME .
-*.demokratischer-widerstand.de CNAME .
-der-dritte-weg.de CNAME .
-*.der-dritte-weg.de CNAME .
+demokratischerwiderstand.de CNAME .
+*.demokratischerwiderstand.de CNAME .
+der-dritte-weg.info CNAME .
+*.der-dritte-weg.info CNAME .
 deswegen.net CNAME .
 *.deswegen.net CNAME .
 dinardetectives.com CNAME .
@@ -253,8 +253,8 @@ huanqiu.com CNAME .
 *.huanqiu.com CNAME .
 humansarefree.com CNAME .
 *.humansarefree.com CNAME .
-identitaere.at CNAME .
-*.identitaere.at CNAME .
+identitaere-bewegung.at CNAME .
+*.identitaere-bewegung.at CNAME .
 imperiya.by CNAME .
 *.imperiya.by CNAME .
 impfen-nein-danke.de CNAME .
@@ -379,8 +379,8 @@ pladaily.com.cn CNAME .
 *.pladaily.com.cn CNAME .
 polit.info CNAME .
 *.polit.info CNAME .
-politikstube.de CNAME .
-*.politikstube.de CNAME .
+politikstube.com CNAME .
+*.politikstube.com CNAME .
 politros.com CNAME .
 *.politros.com CNAME .
 prepareforchange.net CNAME .
@@ -565,8 +565,8 @@ ukraina.ru CNAME .
 *.ukraina.ru CNAME .
 uncensored.co.nz CNAME .
 *.uncensored.co.nz CNAME .
-uncut-news.ch CNAME .
-*.uncut-news.ch CNAME .
+uncutnews.ch CNAME .
+*.uncutnews.ch CNAME .
 unz.com CNAME .
 *.unz.com CNAME .
 unzensuriert.de CNAME .

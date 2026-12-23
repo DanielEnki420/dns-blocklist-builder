@@ -70,8 +70,8 @@
 0.0.0.0 dailywire.com
 0.0.0.0 de.minghui.org
 0.0.0.0 de.rt.com
-0.0.0.0 demokratischer-widerstand.de
-0.0.0.0 der-dritte-weg.de
+0.0.0.0 demokratischerwiderstand.de
+0.0.0.0 der-dritte-weg.info
 0.0.0.0 deswegen.net
 0.0.0.0 dinardetectives.com
 0.0.0.0 dinarrecaps.com
@@ -129,7 +129,7 @@
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 huanqiu.com
 0.0.0.0 humansarefree.com
-0.0.0.0 identitaere.at
+0.0.0.0 identitaere-bewegung.at
 0.0.0.0 imperiya.by
 0.0.0.0 impfen-nein-danke.de
 0.0.0.0 impfkritik.de
@@ -192,7 +192,7 @@
 0.0.0.0 pjmedia.com
 0.0.0.0 pladaily.com.cn
 0.0.0.0 polit.info
-0.0.0.0 politikstube.de
+0.0.0.0 politikstube.com
 0.0.0.0 politros.com
 0.0.0.0 prepareforchange.net
 0.0.0.0 prepperwebsite.com
@@ -285,7 +285,7 @@
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
 0.0.0.0 uncensored.co.nz
-0.0.0.0 uncut-news.ch
+0.0.0.0 uncutnews.ch
 0.0.0.0 unz.com
 0.0.0.0 unzensuriert.de
 0.0.0.0 vaccinationinformationnetwork.com

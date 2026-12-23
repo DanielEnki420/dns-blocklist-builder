@@ -2,7 +2,7 @@
 # DNS Blocklist Builder – Far-Right (DACH)
 # Category: compact
 # Format: hosts (/etc/hosts)
-# Generated: 2026-11-30
+# Generated: 2026-12-23
 # Domains: 48
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
@@ -16,15 +16,15 @@
 0.0.0.0 blu-news.org
 0.0.0.0 compact-online.de
 0.0.0.0 corona-transition.org
-0.0.0.0 demokratischer-widerstand.de
-0.0.0.0 der-dritte-weg.de
+0.0.0.0 demokratischerwiderstand.de
+0.0.0.0 der-dritte-weg.info
 0.0.0.0 ef-magazin.de
 0.0.0.0 eingeschenkt.tv
 0.0.0.0 exxpress.at
 0.0.0.0 freie-sachsen.de
 0.0.0.0 heimatkurier.at
 0.0.0.0 hintergrund.de
-0.0.0.0 identitaere.at
+0.0.0.0 identitaere-bewegung.at
 0.0.0.0 journalistenwatch.com
 0.0.0.0 junge-freiheit.de
 0.0.0.0 kenfm.de
@@ -41,7 +41,7 @@
 0.0.0.0 opposition24.com
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 pi-news.net
-0.0.0.0 politikstube.de
+0.0.0.0 politikstube.com
 0.0.0.0 qpress.de
 0.0.0.0 querdenken-711.de
 0.0.0.0 reitschuster.de
@@ -52,6 +52,6 @@
 0.0.0.0 tichyseinblick.de
 0.0.0.0 tkp.at
 0.0.0.0 transition-news.org
-0.0.0.0 uncut-news.ch
+0.0.0.0 uncutnews.ch
 0.0.0.0 unzensuriert.de
 0.0.0.0 wochenblick.at

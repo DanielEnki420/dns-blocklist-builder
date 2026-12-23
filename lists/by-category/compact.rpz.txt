@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Far-Right (DACH)
 ; Category: compact
 ; Format: RPZ (BIND9)
-; Generated: 2026-11-30
+; Generated: 2026-12-23
 ; Domains: 48
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1795124475 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019552 86400 900 2592000 7200
 @ IN NS localhost.
 achgut.com CNAME .
 *.achgut.com CNAME .
@@ -28,10 +28,10 @@ compact-online.de CNAME .
 *.compact-online.de CNAME .
 corona-transition.org CNAME .
 *.corona-transition.org CNAME .
-demokratischer-widerstand.de CNAME .
-*.demokratischer-widerstand.de CNAME .
-der-dritte-weg.de CNAME .
-*.der-dritte-weg.de CNAME .
+demokratischerwiderstand.de CNAME .
+*.demokratischerwiderstand.de CNAME .
+der-dritte-weg.info CNAME .
+*.der-dritte-weg.info CNAME .
 ef-magazin.de CNAME .
 *.ef-magazin.de CNAME .
 eingeschenkt.tv CNAME .
@@ -44,8 +44,8 @@ heimatkurier.at CNAME .
 *.heimatkurier.at CNAME .
 hintergrund.de CNAME .
 *.hintergrund.de CNAME .
-identitaere.at CNAME .
-*.identitaere.at CNAME .
+identitaere-bewegung.at CNAME .
+*.identitaere-bewegung.at CNAME .
 journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
 junge-freiheit.de CNAME .
@@ -78,8 +78,8 @@ philosophia-perennis.com CNAME .
 *.philosophia-perennis.com CNAME .
 pi-news.net CNAME .
 *.pi-news.net CNAME .
-politikstube.de CNAME .
-*.politikstube.de CNAME .
+politikstube.com CNAME .
+*.politikstube.com CNAME .
 qpress.de CNAME .
 *.qpress.de CNAME .
 querdenken-711.de CNAME .
@@ -100,8 +100,8 @@ tkp.at CNAME .
 *.tkp.at CNAME .
 transition-news.org CNAME .
 *.transition-news.org CNAME .
-uncut-news.ch CNAME .
-*.uncut-news.ch CNAME .
+uncutnews.ch CNAME .
+*.uncutnews.ch CNAME .
 unzensuriert.de CNAME .
 *.unzensuriert.de CNAME .
 wochenblick.at CNAME .

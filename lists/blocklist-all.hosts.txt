@@ -888,10 +888,10 @@
 0.0.0.0 delp-heizungsbau.de
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
-0.0.0.0 demokratischer-widerstand.de
+0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 dentasave.biz
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
-0.0.0.0 der-dritte-weg.de
+0.0.0.0 der-dritte-weg.info
 0.0.0.0 deswegen.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
@@ -1281,7 +1281,7 @@
 0.0.0.0 id-review-case-10004285.firebaseapp.com
 0.0.0.0 id2199785904.sbs
 0.0.0.0 idealadvertising.net
-0.0.0.0 identitaere.at
+0.0.0.0 identitaere-bewegung.at
 0.0.0.0 idevaffiliate.com
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
 0.0.0.0 ilangademolition.co.za
@@ -1801,7 +1801,7 @@
 0.0.0.0 polarclient.sbs
 0.0.0.0 polinex.org
 0.0.0.0 polit.info
-0.0.0.0 politikstube.de
+0.0.0.0 politikstube.com
 0.0.0.0 politros.com
 0.0.0.0 polyaris-beta.com
 0.0.0.0 popup.msn.com
@@ -2398,7 +2398,7 @@
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
 0.0.0.0 uncensored.co.nz
-0.0.0.0 uncut-news.ch
+0.0.0.0 uncutnews.ch
 0.0.0.0 undertone.com
 0.0.0.0 uni.site.je
 0.0.0.0 uniblue.com

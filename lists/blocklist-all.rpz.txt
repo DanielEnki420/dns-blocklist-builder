@@ -9,7 +9,7 @@
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019551 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019552 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1771,14 +1771,14 @@ delta-canvas.com CNAME .
 *.delta-canvas.com CNAME .
 deltaoutline8.com CNAME .
 *.deltaoutline8.com CNAME .
-demokratischer-widerstand.de CNAME .
-*.demokratischer-widerstand.de CNAME .
+demokratischerwiderstand.de CNAME .
+*.demokratischerwiderstand.de CNAME .
 dentasave.biz CNAME .
 *.dentasave.biz CNAME .
 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev CNAME .
 *.depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev CNAME .
-der-dritte-weg.de CNAME .
-*.der-dritte-weg.de CNAME .
+der-dritte-weg.info CNAME .
+*.der-dritte-weg.info CNAME .
 deswegen.net CNAME .
 *.deswegen.net CNAME .
 dev.visualwebsiteoptimizer.com CNAME .
@@ -2557,8 +2557,8 @@ id2199785904.sbs CNAME .
 *.id2199785904.sbs CNAME .
 idealadvertising.net CNAME .
 *.idealadvertising.net CNAME .
-identitaere.at CNAME .
-*.identitaere.at CNAME .
+identitaere-bewegung.at CNAME .
+*.identitaere-bewegung.at CNAME .
 idevaffiliate.com CNAME .
 *.idevaffiliate.com CNAME .
 ihmmkvkaiwnilneauhfn.supabase.co CNAME .
@@ -3597,8 +3597,8 @@ polinex.org CNAME .
 *.polinex.org CNAME .
 polit.info CNAME .
 *.polit.info CNAME .
-politikstube.de CNAME .
-*.politikstube.de CNAME .
+politikstube.com CNAME .
+*.politikstube.com CNAME .
 politros.com CNAME .
 *.politros.com CNAME .
 polyaris-beta.com CNAME .
@@ -4791,8 +4791,8 @@ umutlukoop.com CNAME .
 *.umutlukoop.com CNAME .
 uncensored.co.nz CNAME .
 *.uncensored.co.nz CNAME .
-uncut-news.ch CNAME .
-*.uncut-news.ch CNAME .
+uncutnews.ch CNAME .
+*.uncutnews.ch CNAME .
 undertone.com CNAME .
 *.undertone.com CNAME .
 uni.site.je CNAME .
