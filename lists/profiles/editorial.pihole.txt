@@ -3,8 +3,8 @@
 # Profile: editorial
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: Pi-hole adlist
-# Generated: 2026-11-30
-# Domains: 308
+# Generated: 2026-12-23
+# Domains: 307
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -70,8 +70,8 @@ dailystormer.su
 dailywire.com
 de.minghui.org
 de.rt.com
-demokratischer-widerstand.de
-der-dritte-weg.de
+demokratischerwiderstand.de
+der-dritte-weg.info
 deswegen.net
 dinardetectives.com
 dinarrecaps.com
@@ -109,7 +109,7 @@ fondsk.ru
 forbiddenknowledgetv.net
 fourwinds10.com
 fr.minghui.org
-freie-sachsen.de
+freie-sachsen.info
 friendsofscience.org
 fulcrumnews.com
 gaia.com
@@ -129,7 +129,7 @@ hkcd.com
 hockeyschtick.blogspot.com
 huanqiu.com
 humansarefree.com
-identitaere.at
+identitaere-bewegung.at
 imperiya.by
 impfen-nein-danke.de
 impfkritik.de
@@ -142,7 +142,7 @@ inteldinarchronicles.blogspot.com
 investmentwatchblog.com
 joannenova.com.au
 journalistenwatch.com
-junge-freiheit.de
+jungefreiheit.de
 katehon.com
 kenfm.de
 kla.tv
@@ -192,7 +192,7 @@ pi-news.net
 pjmedia.com
 pladaily.com.cn
 polit.info
-politikstube.de
+politikstube.com
 politros.com
 prepareforchange.net
 prepperwebsite.com
@@ -228,7 +228,6 @@ riafan.ru
 rt.com
 rt.de
 rt.fr
-rt.ru
 rt.uk
 rubaltic.ru
 rubikon.news
@@ -286,7 +285,7 @@ ufosightingsdaily.com
 ukcolumn.org
 ukraina.ru
 uncensored.co.nz
-uncut-news.ch
+uncutnews.ch
 unz.com
 unzensuriert.de
 vaccinationinformationnetwork.com

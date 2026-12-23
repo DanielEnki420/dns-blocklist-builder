@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2606
+# Domains: 2605
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -888,10 +888,10 @@
 0.0.0.0 delp-heizungsbau.de
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
-0.0.0.0 demokratischer-widerstand.de
+0.0.0.0 demokratischerwiderstand.de
 0.0.0.0 dentasave.biz
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
-0.0.0.0 der-dritte-weg.de
+0.0.0.0 der-dritte-weg.info
 0.0.0.0 deswegen.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
@@ -1135,7 +1135,7 @@
 0.0.0.0 franbond.org
 0.0.0.0 freepay.com
 0.0.0.0 freewheel.com
-0.0.0.0 freie-sachsen.de
+0.0.0.0 freie-sachsen.info
 0.0.0.0 freshrelevance.com
 0.0.0.0 friendsmeal.cyou
 0.0.0.0 friendsofscience.org
@@ -1281,7 +1281,7 @@
 0.0.0.0 id-review-case-10004285.firebaseapp.com
 0.0.0.0 id2199785904.sbs
 0.0.0.0 idealadvertising.net
-0.0.0.0 identitaere.at
+0.0.0.0 identitaere-bewegung.at
 0.0.0.0 idevaffiliate.com
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
 0.0.0.0 ilangademolition.co.za
@@ -1360,7 +1360,7 @@
 0.0.0.0 juicyads.me
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
-0.0.0.0 junge-freiheit.de
+0.0.0.0 jungefreiheit.de
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd
@@ -1801,7 +1801,7 @@
 0.0.0.0 polarclient.sbs
 0.0.0.0 polinex.org
 0.0.0.0 polit.info
-0.0.0.0 politikstube.de
+0.0.0.0 politikstube.com
 0.0.0.0 politros.com
 0.0.0.0 polyaris-beta.com
 0.0.0.0 popup.msn.com
@@ -1976,7 +1976,6 @@
 0.0.0.0 rt.com
 0.0.0.0 rt.de
 0.0.0.0 rt.fr
-0.0.0.0 rt.ru
 0.0.0.0 rt.uk
 0.0.0.0 rtb.gumgum.com
 0.0.0.0 rubaltic.ru
@@ -2399,7 +2398,7 @@
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
 0.0.0.0 uncensored.co.nz
-0.0.0.0 uncut-news.ch
+0.0.0.0 uncutnews.ch
 0.0.0.0 undertone.com
 0.0.0.0 uni.site.je
 0.0.0.0 uniblue.com

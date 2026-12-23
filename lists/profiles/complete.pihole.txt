@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
-# Domains: 2606
+# Domains: 2605
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -888,10 +888,10 @@ delivery-dhlswitzerland.web.app
 delp-heizungsbau.de
 delta-canvas.com
 deltaoutline8.com
-demokratischer-widerstand.de
+demokratischerwiderstand.de
 dentasave.biz
 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
-der-dritte-weg.de
+der-dritte-weg.info
 deswegen.net
 dev.visualwebsiteoptimizer.com
 dezcom.com
@@ -1135,7 +1135,7 @@ frame97.com
 franbond.org
 freepay.com
 freewheel.com
-freie-sachsen.de
+freie-sachsen.info
 freshrelevance.com
 friendsmeal.cyou
 friendsofscience.org
@@ -1281,7 +1281,7 @@ icoffeecloud.com
 id-review-case-10004285.firebaseapp.com
 id2199785904.sbs
 idealadvertising.net
-identitaere.at
+identitaere-bewegung.at
 idevaffiliate.com
 ihmmkvkaiwnilneauhfn.supabase.co
 ilangademolition.co.za
@@ -1360,7 +1360,7 @@ jufrali.shop
 juicyads.me
 jumalputty.com
 jumptap.com
-junge-freiheit.de
+jungefreiheit.de
 jysk.outlook-mediagalaxy.shop
 k.iinfo.cz
 k1cq8b.cfd
@@ -1801,7 +1801,7 @@ polarclient.net
 polarclient.sbs
 polinex.org
 polit.info
-politikstube.de
+politikstube.com
 politros.com
 polyaris-beta.com
 popup.msn.com
@@ -1976,7 +1976,6 @@ royalindiancurryclub.com
 rt.com
 rt.de
 rt.fr
-rt.ru
 rt.uk
 rtb.gumgum.com
 rubaltic.ru
@@ -2399,7 +2398,7 @@ ukrainian-queens.com
 ultracloses.space
 umutlukoop.com
 uncensored.co.nz
-uncut-news.ch
+uncutnews.ch
 undertone.com
 uni.site.je
 uniblue.com

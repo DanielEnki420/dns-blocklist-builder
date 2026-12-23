@@ -3,13 +3,13 @@
 ; Profile: editorial
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
-; Generated: 2026-11-30
-; Domains: 308
+; Generated: 2026-12-23
+; Domains: 307
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1796050799 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019636 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -135,10 +135,10 @@ de.minghui.org CNAME .
 *.de.minghui.org CNAME .
 de.rt.com CNAME .
 *.de.rt.com CNAME .
-demokratischer-widerstand.de CNAME .
-*.demokratischer-widerstand.de CNAME .
-der-dritte-weg.de CNAME .
-*.der-dritte-weg.de CNAME .
+demokratischerwiderstand.de CNAME .
+*.demokratischerwiderstand.de CNAME .
+der-dritte-weg.info CNAME .
+*.der-dritte-weg.info CNAME .
 deswegen.net CNAME .
 *.deswegen.net CNAME .
 dinardetectives.com CNAME .
@@ -213,8 +213,8 @@ fourwinds10.com CNAME .
 *.fourwinds10.com CNAME .
 fr.minghui.org CNAME .
 *.fr.minghui.org CNAME .
-freie-sachsen.de CNAME .
-*.freie-sachsen.de CNAME .
+freie-sachsen.info CNAME .
+*.freie-sachsen.info CNAME .
 friendsofscience.org CNAME .
 *.friendsofscience.org CNAME .
 fulcrumnews.com CNAME .
@@ -253,8 +253,8 @@ huanqiu.com CNAME .
 *.huanqiu.com CNAME .
 humansarefree.com CNAME .
 *.humansarefree.com CNAME .
-identitaere.at CNAME .
-*.identitaere.at CNAME .
+identitaere-bewegung.at CNAME .
+*.identitaere-bewegung.at CNAME .
 imperiya.by CNAME .
 *.imperiya.by CNAME .
 impfen-nein-danke.de CNAME .
@@ -279,8 +279,8 @@ joannenova.com.au CNAME .
 *.joannenova.com.au CNAME .
 journalistenwatch.com CNAME .
 *.journalistenwatch.com CNAME .
-junge-freiheit.de CNAME .
-*.junge-freiheit.de CNAME .
+jungefreiheit.de CNAME .
+*.jungefreiheit.de CNAME .
 katehon.com CNAME .
 *.katehon.com CNAME .
 kenfm.de CNAME .
@@ -379,8 +379,8 @@ pladaily.com.cn CNAME .
 *.pladaily.com.cn CNAME .
 polit.info CNAME .
 *.polit.info CNAME .
-politikstube.de CNAME .
-*.politikstube.de CNAME .
+politikstube.com CNAME .
+*.politikstube.com CNAME .
 politros.com CNAME .
 *.politros.com CNAME .
 prepareforchange.net CNAME .
@@ -451,8 +451,6 @@ rt.de CNAME .
 *.rt.de CNAME .
 rt.fr CNAME .
 *.rt.fr CNAME .
-rt.ru CNAME .
-*.rt.ru CNAME .
 rt.uk CNAME .
 *.rt.uk CNAME .
 rubaltic.ru CNAME .
@@ -567,8 +565,8 @@ ukraina.ru CNAME .
 *.ukraina.ru CNAME .
 uncensored.co.nz CNAME .
 *.uncensored.co.nz CNAME .
-uncut-news.ch CNAME .
-*.uncut-news.ch CNAME .
+uncutnews.ch CNAME .
+*.uncutnews.ch CNAME .
 unz.com CNAME .
 *.unz.com CNAME .
 unzensuriert.de CNAME .
