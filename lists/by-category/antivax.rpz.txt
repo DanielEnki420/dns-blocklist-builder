@@ -3,12 +3,12 @@
 ; Category: antivax
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 14
+; Domains: 15
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798034787 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798036092 86400 900 2592000 7200
 @ IN NS localhost.
 aerzte-fuer-aufklaerung.de CNAME .
 *.aerzte-fuer-aufklaerung.de CNAME .
@@ -20,6 +20,8 @@ dailyexpose.uk CNAME .
 *.dailyexpose.uk CNAME .
 drrobertyoung.com CNAME .
 *.drrobertyoung.com CNAME .
+expose-news.com CNAME .
+*.expose-news.com CNAME .
 greenmedinfo.com CNAME .
 *.greenmedinfo.com CNAME .
 healthimpactnews.com CNAME .

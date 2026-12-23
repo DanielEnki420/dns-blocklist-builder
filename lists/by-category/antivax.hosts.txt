@@ -3,7 +3,7 @@
 # Category: antivax
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 14
+# Domains: 15
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -12,6 +12,7 @@
 0.0.0.0 corona-blog.net
 0.0.0.0 dailyexpose.uk
 0.0.0.0 drrobertyoung.com
+0.0.0.0 expose-news.com
 0.0.0.0 greenmedinfo.com
 0.0.0.0 healthimpactnews.com
 0.0.0.0 kla.tv

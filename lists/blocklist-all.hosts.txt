@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2497
+# Domains: 2498
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -1015,6 +1015,7 @@
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
 0.0.0.0 exponential.com
+0.0.0.0 expose-news.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 exxpress.at
 0.0.0.0 ezi-koapteka.pl
