@@ -3,7 +3,7 @@
 # Category: conspiracy
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 67
+# Domains: 66
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -42,7 +42,6 @@
 0.0.0.0 operationdisclosureofficial.com
 0.0.0.0 politikstube.com
 0.0.0.0 prepareforchange.net
-0.0.0.0 prepperwebsite.com
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub

@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2574
+# Domains: 2573
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -1796,7 +1796,6 @@
 ||prchecker.info^
 ||preciosasjoyitas.com.mx^
 ||prepareforchange.net^
-||prepperwebsite.com^
 ||prepstarcenter.com^
 ||press98.com^
 ||prestigeclient.net^

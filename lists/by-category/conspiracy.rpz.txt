@@ -3,12 +3,12 @@
 ; Category: conspiracy
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 67
+; Domains: 66
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798023596 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798025151 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -80,8 +80,6 @@ politikstube.com CNAME .
 *.politikstube.com CNAME .
 prepareforchange.net CNAME .
 *.prepareforchange.net CNAME .
-prepperwebsite.com CNAME .
-*.prepperwebsite.com CNAME .
 qagg.news CNAME .
 *.qagg.news CNAME .
 qalerts.app CNAME .
