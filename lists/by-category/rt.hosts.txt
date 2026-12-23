@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Russian Propaganda
 # Category: rt
 # Format: hosts (/etc/hosts)
-# Generated: 2026-11-30
-# Domains: 49
+# Generated: 2026-12-23
+# Domains: 48
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -33,7 +33,6 @@
 0.0.0.0 rt.com
 0.0.0.0 rt.de
 0.0.0.0 rt.fr
-0.0.0.0 rt.ru
 0.0.0.0 rt.uk
 0.0.0.0 rubaltic.ru
 0.0.0.0 rusnext.ru
