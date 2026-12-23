@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2534
+# Domains: 2515
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -998,21 +998,9 @@
 0.0.0.0 entropyclient.net
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
-0.0.0.0 epochtimes.ca
-0.0.0.0 epochtimes.co.il
-0.0.0.0 epochtimes.co.uk
 0.0.0.0 epochtimes.com
-0.0.0.0 epochtimes.com.au
-0.0.0.0 epochtimes.com.br
 0.0.0.0 epochtimes.de
-0.0.0.0 epochtimes.es
-0.0.0.0 epochtimes.it
-0.0.0.0 epochtimes.jp
-0.0.0.0 epochtimes.nl
-0.0.0.0 epochtimes.pl
-0.0.0.0 epochtimes.ru
-0.0.0.0 epochtimes.se
-0.0.0.0 epochweekly.com
+0.0.0.0 epochtimes.fr
 0.0.0.0 eqy.link
 0.0.0.0 erne.co
 0.0.0.0 et.educationdynamics.com
@@ -1224,7 +1212,6 @@
 0.0.0.0 hits.informer.com
 0.0.0.0 hits.sh
 0.0.0.0 hitstation.nl
-0.0.0.0 hk.epochtimes.com
 0.0.0.0 hkcd.com
 0.0.0.0 hnjgdl.geps.glodon.com
 0.0.0.0 hobobot.net
@@ -1615,7 +1602,6 @@
 0.0.0.0 nowaymail.com
 0.0.0.0 nowdiario.click
 0.0.0.0 ntd.com
-0.0.0.0 ntd.tv
 0.0.0.0 ntdtv.com
 0.0.0.0 ntvk1.ru
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
@@ -2064,7 +2050,6 @@
 0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
-0.0.0.0 soundofhope.org
 0.0.0.0 sourcemirrors.org
 0.0.0.0 southernalarm.screenconnect.com
 0.0.0.0 southwindsfineart.com
@@ -2218,7 +2203,6 @@
 0.0.0.0 theadex.com
 0.0.0.0 thebicyclehut.com
 0.0.0.0 thebl.com
-0.0.0.0 thebl.tv
 0.0.0.0 theblaze.com
 0.0.0.0 theconservativetreehouse.com
 0.0.0.0 theepochtimes.com
@@ -2314,7 +2298,6 @@
 0.0.0.0 tunnelfiles.sbs
 0.0.0.0 turn.com
 0.0.0.0 tuzkohozamvar.net
-0.0.0.0 tw.epochtimes.com
 0.0.0.0 twitch.tj
 0.0.0.0 tworzymy.site
 0.0.0.0 twu-hwt.org
@@ -2402,8 +2385,6 @@
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 visiontimes.com
-0.0.0.0 visiontimes.de
-0.0.0.0 visiontimes.fr
 0.0.0.0 vivads.net
 0.0.0.0 vizyonuniversitesi.com.tr
 0.0.0.0 vizyonuniversitesi.web.tr

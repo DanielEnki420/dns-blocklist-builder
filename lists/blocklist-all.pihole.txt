@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2534
+# Domains: 2515
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -998,21 +998,9 @@
 ||entropyclient.net^
 ||epanpano.com^
 ||epeirenbai.online^
-||epochtimes.ca^
-||epochtimes.co.il^
-||epochtimes.co.uk^
 ||epochtimes.com^
-||epochtimes.com.au^
-||epochtimes.com.br^
 ||epochtimes.de^
-||epochtimes.es^
-||epochtimes.it^
-||epochtimes.jp^
-||epochtimes.nl^
-||epochtimes.pl^
-||epochtimes.ru^
-||epochtimes.se^
-||epochweekly.com^
+||epochtimes.fr^
 ||eqy.link^
 ||erne.co^
 ||et.educationdynamics.com^
@@ -1224,7 +1212,6 @@
 ||hits.informer.com^
 ||hits.sh^
 ||hitstation.nl^
-||hk.epochtimes.com^
 ||hkcd.com^
 ||hnjgdl.geps.glodon.com^
 ||hobobot.net^
@@ -1615,7 +1602,6 @@
 ||nowaymail.com^
 ||nowdiario.click^
 ||ntd.com^
-||ntd.tv^
 ||ntdtv.com^
 ||ntvk1.ru^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
@@ -2064,7 +2050,6 @@
 ||sooyun-hongkong.com.cn^
 ||sorvelutic-de.live^
 ||sorvelutic-nl.live^
-||soundofhope.org^
 ||sourcemirrors.org^
 ||southernalarm.screenconnect.com^
 ||southwindsfineart.com^
@@ -2218,7 +2203,6 @@
 ||theadex.com^
 ||thebicyclehut.com^
 ||thebl.com^
-||thebl.tv^
 ||theblaze.com^
 ||theconservativetreehouse.com^
 ||theepochtimes.com^
@@ -2314,7 +2298,6 @@
 ||tunnelfiles.sbs^
 ||turn.com^
 ||tuzkohozamvar.net^
-||tw.epochtimes.com^
 ||twitch.tj^
 ||tworzymy.site^
 ||twu-hwt.org^
@@ -2402,8 +2385,6 @@
 ||virgin-ai.click^
 ||visam.info^
 ||visiontimes.com^
-||visiontimes.de^
-||visiontimes.fr^
 ||vivads.net^
 ||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^

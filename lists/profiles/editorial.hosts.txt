@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 236
+# Domains: 217
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -71,21 +71,9 @@
 0.0.0.0 ecns.cn
 0.0.0.0 eike-klima-energie.eu
 0.0.0.0 endthevax.com
-0.0.0.0 epochtimes.ca
-0.0.0.0 epochtimes.co.il
-0.0.0.0 epochtimes.co.uk
 0.0.0.0 epochtimes.com
-0.0.0.0 epochtimes.com.au
-0.0.0.0 epochtimes.com.br
 0.0.0.0 epochtimes.de
-0.0.0.0 epochtimes.es
-0.0.0.0 epochtimes.it
-0.0.0.0 epochtimes.jp
-0.0.0.0 epochtimes.nl
-0.0.0.0 epochtimes.pl
-0.0.0.0 epochtimes.ru
-0.0.0.0 epochtimes.se
-0.0.0.0 epochweekly.com
+0.0.0.0 epochtimes.fr
 0.0.0.0 exxpress.at
 0.0.0.0 fondsk.ru
 0.0.0.0 forbiddenknowledgetv.net
@@ -101,7 +89,6 @@
 0.0.0.0 heartland.org
 0.0.0.0 heimatkurier.at
 0.0.0.0 henrymakow.com
-0.0.0.0 hk.epochtimes.com
 0.0.0.0 hkcd.com
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 huanqiu.com
@@ -138,7 +125,6 @@
 0.0.0.0 notalotofpeopleknowthat.wordpress.com
 0.0.0.0 notrickszone.com
 0.0.0.0 ntd.com
-0.0.0.0 ntd.tv
 0.0.0.0 ntdtv.com
 0.0.0.0 nvic.org
 0.0.0.0 nzcpr.com
@@ -181,7 +167,6 @@
 0.0.0.0 shine.cn
 0.0.0.0 sixthtone.com
 0.0.0.0 slaynews.com
-0.0.0.0 soundofhope.org
 0.0.0.0 sputnik.by
 0.0.0.0 sputnikglobe.com
 0.0.0.0 sputniknews.com
@@ -195,7 +180,6 @@
 0.0.0.0 tass.com
 0.0.0.0 tass.ru
 0.0.0.0 thebl.com
-0.0.0.0 thebl.tv
 0.0.0.0 theblaze.com
 0.0.0.0 theconservativetreehouse.com
 0.0.0.0 theepochtimes.com
@@ -212,7 +196,6 @@
 0.0.0.0 townhall.com
 0.0.0.0 trumpist.com
 0.0.0.0 tsargrad.tv
-0.0.0.0 tw.epochtimes.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ukcolumn.org
 0.0.0.0 ukraina.ru
@@ -229,8 +212,6 @@
 0.0.0.0 verdensalt.dk
 0.0.0.0 vesti.ru
 0.0.0.0 visiontimes.com
-0.0.0.0 visiontimes.de
-0.0.0.0 visiontimes.fr
 0.0.0.0 wattsupwiththat.com
 0.0.0.0 wenweipo.com
 0.0.0.0 westernjournal.com
