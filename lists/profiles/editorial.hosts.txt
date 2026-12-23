@@ -109,7 +109,7 @@
 0.0.0.0 forbiddenknowledgetv.net
 0.0.0.0 fourwinds10.com
 0.0.0.0 fr.minghui.org
-0.0.0.0 freie-sachsen.de
+0.0.0.0 freie-sachsen.info
 0.0.0.0 friendsofscience.org
 0.0.0.0 fulcrumnews.com
 0.0.0.0 gaia.com

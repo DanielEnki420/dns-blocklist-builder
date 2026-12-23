@@ -1135,7 +1135,7 @@
 0.0.0.0 franbond.org
 0.0.0.0 freepay.com
 0.0.0.0 freewheel.com
-0.0.0.0 freie-sachsen.de
+0.0.0.0 freie-sachsen.info
 0.0.0.0 freshrelevance.com
 0.0.0.0 friendsmeal.cyou
 0.0.0.0 friendsofscience.org

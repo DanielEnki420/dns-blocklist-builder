@@ -8,7 +8,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019553 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019636 86400 900 2592000 7200
 @ IN NS localhost.
 achgut.com CNAME .
 *.achgut.com CNAME .
@@ -38,8 +38,8 @@ eingeschenkt.tv CNAME .
 *.eingeschenkt.tv CNAME .
 exxpress.at CNAME .
 *.exxpress.at CNAME .
-freie-sachsen.de CNAME .
-*.freie-sachsen.de CNAME .
+freie-sachsen.info CNAME .
+*.freie-sachsen.info CNAME .
 heimatkurier.at CNAME .
 *.heimatkurier.at CNAME .
 hintergrund.de CNAME .

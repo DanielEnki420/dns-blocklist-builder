@@ -21,7 +21,7 @@
 0.0.0.0 ef-magazin.de
 0.0.0.0 eingeschenkt.tv
 0.0.0.0 exxpress.at
-0.0.0.0 freie-sachsen.de
+0.0.0.0 freie-sachsen.info
 0.0.0.0 heimatkurier.at
 0.0.0.0 hintergrund.de
 0.0.0.0 identitaere-bewegung.at

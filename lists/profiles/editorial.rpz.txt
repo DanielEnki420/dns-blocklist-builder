@@ -9,7 +9,7 @@
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019553 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019636 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -213,8 +213,8 @@ fourwinds10.com CNAME .
 *.fourwinds10.com CNAME .
 fr.minghui.org CNAME .
 *.fr.minghui.org CNAME .
-freie-sachsen.de CNAME .
-*.freie-sachsen.de CNAME .
+freie-sachsen.info CNAME .
+*.freie-sachsen.info CNAME .
 friendsofscience.org CNAME .
 *.friendsofscience.org CNAME .
 fulcrumnews.com CNAME .

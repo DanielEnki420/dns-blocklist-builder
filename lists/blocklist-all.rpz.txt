@@ -9,7 +9,7 @@
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798019553 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798019636 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -2265,8 +2265,8 @@ freepay.com CNAME .
 *.freepay.com CNAME .
 freewheel.com CNAME .
 *.freewheel.com CNAME .
-freie-sachsen.de CNAME .
-*.freie-sachsen.de CNAME .
+freie-sachsen.info CNAME .
+*.freie-sachsen.info CNAME .
 freshrelevance.com CNAME .
 *.freshrelevance.com CNAME .
 friendsmeal.cyou CNAME .
