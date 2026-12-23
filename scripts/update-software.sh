@@ -10,6 +10,9 @@
 # After --apply, run setup-pi5.sh again when the commits touch setup-pi5.sh or ops/
 # (it rewrites the systemd units); the script says so.
 set -Eeuo pipefail
+# cron starts with PATH=/usr/bin:/bin, but Pi-hole lives in /usr/local/bin (and
+# node may): without this line a Pi-hole on the host was "not found" every time
+PATH="$PATH:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
 
 CONFIG=${DNSBL_CONFIG:-/etc/default/dns-blocklist-builder}
 # shellcheck source=/dev/null
@@ -55,11 +58,14 @@ old=$(git -C "$INSTALL_DIR" rev-parse HEAD)
 # lists/ is replaced by every data update and differs from HEAD. git needs a
 # clean tree for the merge, but the live lists must stay live (HEAD's copy can be
 # weeks old) and the data update after it must gate against them: keep them aside.
+# "clean" takes away list files HEAD does not know yet (a new category); the merge
+# brings them and refuses to overwrite untracked ones. All of lists/ is in $KEEP.
 KEEP=$(mktemp -d)
 cp -a "$INSTALL_DIR/lists" "$KEEP/lists"
 restore_lists() { rm -rf "$INSTALL_DIR/lists.keep" && cp -a "$KEEP/lists" "$INSTALL_DIR/lists.keep" &&
   rm -rf "$INSTALL_DIR/lists" && mv "$INSTALL_DIR/lists.keep" "$INSTALL_DIR/lists"; }
 if ! { git -C "$INSTALL_DIR" checkout --quiet -- lists/ index.html data/domains.json 2>/dev/null || true; } ||
+   ! git -C "$INSTALL_DIR" clean -fdq -- lists/ ||
    ! git -C "$INSTALL_DIR" merge --ff-only --quiet "origin/$BRANCH"; then
   restore_lists
   rm -rf "$KEEP"

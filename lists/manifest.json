@@ -1,5 +1,5 @@
 {
- "schema_version": 1,
+ "schema_version": 2,
  "generated": "2026-12-23",
  "domains": 2643,
  "categories": {
@@ -68,8 +68,8 @@
    "domains": 2643
   },
   "blocklist-all.dnsmasq.conf": {
-   "sha256": "0c646a5c8a2464e14812f476c3a5219b1f54b21ad5798dde30a244af48bf315d",
-   "bytes": 95625,
+   "sha256": "998f7b4deea6097146047d68639a13a9113d2b59680a1f02399face899f26373",
+   "bytes": 177447,
    "domains": 2643
   },
   "blocklist-all.hosts.txt": {
@@ -98,8 +98,8 @@
    "domains": 31
   },
   "by-category/antivax.dnsmasq.conf": {
-   "sha256": "8d8ea48c9fb07d4a5a8abba047038990145201c49ce4360ea4a91e9c9225a5ca",
-   "bytes": 1463,
+   "sha256": "f929120ce004f682563dc04c03c26440e77ae062c99487321e66052ef8347447",
+   "bytes": 2366,
    "domains": 31
   },
   "by-category/antivax.hosts.txt": {
@@ -128,8 +128,8 @@
    "domains": 32
   },
   "by-category/chinese_state.dnsmasq.conf": {
-   "sha256": "144cf5a0cfa0d33a96103d2f9c3db06d0da52d5262ea2a098d71107205007efe",
-   "bytes": 1330,
+   "sha256": "5a1f1a883f50e896bed531c7f2dc93cc237dfef23bc21652bbb69fb50c3aad28",
+   "bytes": 2091,
    "domains": 32
   },
   "by-category/chinese_state.hosts.txt": {
@@ -158,8 +158,8 @@
    "domains": 26
   },
   "by-category/climate_denial.dnsmasq.conf": {
-   "sha256": "1a74f2718a56e2797928c4e0f53b9ef3a6c85a6f4983e7ceffcf5fdff1caaca4",
-   "bytes": 1342,
+   "sha256": "dbe86bdc49997fe95f944a1dabb3f7d838a1946fe1ee688268a481cf6689688c",
+   "bytes": 2147,
    "domains": 26
   },
   "by-category/climate_denial.hosts.txt": {
@@ -188,8 +188,8 @@
    "domains": 48
   },
   "by-category/compact.dnsmasq.conf": {
-   "sha256": "7d73dc3d6257f87998004c7279f6c39595818cf86724fa6214c6c517e6edff1e",
-   "bytes": 1978,
+   "sha256": "2919457d53344bea8f25380ab9901f85248608c7f5b42ad35d62d94b339fc965",
+   "bytes": 3321,
    "domains": 48
   },
   "by-category/compact.hosts.txt": {
@@ -218,8 +218,8 @@
    "domains": 36
   },
   "by-category/conspiracy.dnsmasq.conf": {
-   "sha256": "5c0f1223d67fe16a3ee920c68c49d64c2b928c2f6e5ac95f8e7c287d810ae92e",
-   "bytes": 1640,
+   "sha256": "cf86b09c873dcfaa23e6b9f4bc91da5345906f7c3b05c808974c4cbc8cee5b44",
+   "bytes": 2699,
    "domains": 36
   },
   "by-category/conspiracy.hosts.txt": {
@@ -248,8 +248,8 @@
    "domains": 38
   },
   "by-category/epoch.dnsmasq.conf": {
-   "sha256": "210d7f065dd2cb608f4f4882db2354f5452cd765f6b6cd3e5a46ffbc9cbc10b4",
-   "bytes": 1595,
+   "sha256": "8ee42f4d1d7925800d3fe027c60ef88978cb4af07ce0d136e82fd2bdb9a86b16",
+   "bytes": 2599,
    "domains": 38
   },
   "by-category/epoch.hosts.txt": {
@@ -278,8 +278,8 @@
    "domains": 48
   },
   "by-category/farright_intl.dnsmasq.conf": {
-   "sha256": "544c3134ed8438f5c3b8535800924ac85b260d7283d594f5d7ff48b15a26c3b9",
-   "bytes": 1999,
+   "sha256": "55061668476e7b401835eeca1e30eb68727773b19ca961fda21a2ca9c74d3202",
+   "bytes": 3348,
    "domains": 48
   },
   "by-category/farright_intl.hosts.txt": {
@@ -308,8 +308,8 @@
    "domains": 767
   },
   "by-category/malware.dnsmasq.conf": {
-   "sha256": "e78d822cff5d55ddb0a0f78a1a97f2cbd30592ed5b1b435fdbce438a913d869f",
-   "bytes": 27340,
+   "sha256": "e1e3bccd50fae05bacb28f265c596c1265a3c77b34cc314df8435be95e4bba91",
+   "bytes": 50372,
    "domains": 767
   },
   "by-category/malware.hosts.txt": {
@@ -338,8 +338,8 @@
    "domains": 918
   },
   "by-category/phishing.dnsmasq.conf": {
-   "sha256": "b5d6763ac7b98bfbc00386726fd1dfbdef303f8e0e2708d3d02f39d1057de163",
-   "bytes": 37424,
+   "sha256": "19a91f8cbe87c3287da249d5598aea614d061e3f382d306bf2e166fe03fc09c7",
+   "bytes": 69783,
    "domains": 918
   },
   "by-category/phishing.hosts.txt": {
@@ -368,8 +368,8 @@
    "domains": 49
   },
   "by-category/rt.dnsmasq.conf": {
-   "sha256": "263e323f414dc8c812b1c821dcdf8653f7b376e6df82f4167d4d725f3bc4c97b",
-   "bytes": 1792,
+   "sha256": "801db82f5d0f3435f89eee673792b69ba9ab481eb312554588cf2d9f02544a6e",
+   "bytes": 2947,
    "domains": 49
   },
   "by-category/rt.hosts.txt": {
@@ -398,8 +398,8 @@
    "domains": 650
   },
   "by-category/tracking.dnsmasq.conf": {
-   "sha256": "3eb6768f8485c82fb8f5cb60bb163961e365213b4c7ae540e01d00fce8e9ed93",
-   "bytes": 21773,
+   "sha256": "3f678a2375f80e6e14a772f64a2f6b71a87ee5f17623bd7ba143b473d5006d13",
+   "bytes": 39825,
    "domains": 650
   },
   "by-category/tracking.hosts.txt": {
@@ -428,8 +428,8 @@
    "domains": 2643
   },
   "profiles/complete.dnsmasq.conf": {
-   "sha256": "ac897dbd8618e03563fe79dcf2b7d92e27ccca9accee2f269b2892a6bc3bbcf2",
-   "bytes": 95699,
+   "sha256": "570dcccf3cf08699ce149fb3411c9cd0122f5544d197cac3a7b5d6a88fbd011e",
+   "bytes": 177521,
    "domains": 2643
   },
   "profiles/complete.hosts.txt": {
@@ -458,8 +458,8 @@
    "domains": 308
   },
   "profiles/editorial.dnsmasq.conf": {
-   "sha256": "53c88845a40a1dde4ba84b83bffc7bf62f67f4be443955f5b78d6d5166aacf77",
-   "bytes": 10425,
+   "sha256": "a12096e7a91a3e9096d6d2e71b5fa3be8f0027b508fd3d8282c0249f5c06bdb2",
+   "bytes": 18804,
    "domains": 308
   },
   "profiles/editorial.hosts.txt": {
@@ -488,8 +488,8 @@
    "domains": 2335
   },
   "profiles/privacy-security.dnsmasq.conf": {
-   "sha256": "9740b58e21bcf4922b0c7782ddf29a497a7a9a9ed0f91fbd0b1f5a3a143524c7",
-   "bytes": 85640,
+   "sha256": "a65587e39ad7209d7a1e15fc01fc4fc7f7e093ba797e26ebef1f5e8fae2fcaff",
+   "bytes": 159083,
    "domains": 2335
   },
   "profiles/privacy-security.hosts.txt": {
@@ -518,8 +518,8 @@
    "domains": 1685
   },
   "profiles/security-core.dnsmasq.conf": {
-   "sha256": "bb311f63c9c9fd4d010c786b9885805756bd255830e6d1631a449f49f453ed27",
-   "bytes": 64320,
+   "sha256": "404392b51408df4b372b476b4c44440863f0f82bc7024d8f053794f365f229ee",
+   "bytes": 119711,
    "domains": 1685
   },
   "profiles/security-core.hosts.txt": {

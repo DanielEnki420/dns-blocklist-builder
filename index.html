@@ -234,7 +234,7 @@ const I18N={
   pt:{title:'DNS Blocklist Builder',sub:'dnsmasq · hosts · Pi-hole · RPZ',catLabel:'Escolher categorias',fmtLabel:'Formato',statsLabel:'Estatísticas',prevLabel:'Pré-visualização',empty:'← Escolha uma categoria',dl:'Baixar blocklist',copy:'Copiar para área de transferência',copied:'Copiado!',all:'Selecionar tudo',none:'Nenhum',sd:'Domínios',sc:'Categorias',sl:'Linhas',issueTitle:'Sugerir um domínio',issueDesc:'Conhece um domínio em falta? Abra uma Issue no GitHub!',issueBtn:'Abrir Issue no GitHub',footer:'Open Source · Código sob licença MIT · Contribuições bem-vindas',footerLic:'Licenças das listas',analyticsToggle:'📊 Ajude com estatísticas de uso anônimas (opcional, desativado por padrão)'},
 };
 
-// DATA:BEGIN (generated from data/domains.json by scripts/build.js - do not edit by hand)
+// DATA:BEGIN (generated from data/domains.json by scripts/build-web.js - do not edit by hand)
 const CATS=[
   {"id":"rt","color":"#f85149","bg":"#3d1a1a","name":{"de":"Russische Propaganda","en":"Russian Propaganda","it":"Propaganda russa","es":"Propaganda rusa","fr":"Propagande russe","pt":"Propaganda russa"},"desc":{"de":"RT, Sputnik, TASS, Russia Today, Voice of Europe","en":"RT, Sputnik, TASS, Russia Today, Voice of Europe","it":"RT, Sputnik, TASS, Russia Today","es":"RT, Sputnik, TASS, Russia Today","fr":"RT, Sputnik, TASS, Russia Today","pt":"RT, Sputnik, TASS, Russia Today"},"domains":["anna-news.info","baltnews.com","cont.ws","de.rt.com","e-news.su","eurasia.expert","fondsk.ru","geopolitika.news","globalresearch.ca","imperiya.by","inforeactor.ru","inotv.rt.com","katehon.com","life.ru","nahnews.org","polit.info","politros.com","realtribune.ru","regnum.ru","ren.tv","rg.ru","ria.ru","riafan.ru","rt.com","rt.de","rt.fr","rt.ru","rt.uk","rubaltic.ru","rusnext.ru","rusplt.ru","russia-insider.com","russland.news","rusvesna.su","slavyangrad.org","sputnik-news.de","sputnik.by","sputnikglobe.com","sputniknews.com","sputniknews.lat","stalkerzone.org","svpressa.ru","tass.com","tass.ru","topwar.ru","tsargrad.tv","ukraina.ru","vesti.ru","warfiles.ru"]},
   {"id":"epoch","color":"#d29922","bg":"#2d2008","name":{"de":"Epoch Times / Falun Gong","en":"Epoch Times / Falun Gong","it":"Epoch Times / Falun Gong","es":"Epoch Times / Falun Gong","fr":"Epoch Times / Falun Gong","pt":"Epoch Times / Falun Gong"},"desc":{"de":"NTD, Epoch Times, The BL, Shen Yun","en":"NTD, Epoch Times, The BL, Shen Yun","it":"NTD, Epoch Times, The BL","es":"NTD, Epoch Times, The BL","fr":"NTD, Epoch Times, The BL","pt":"NTD, Epoch Times, The BL"},"domains":["clearwisdom.net","de.minghui.org","en.minghui.org","epochtimes.ca","epochtimes.co.il","epochtimes.co.uk","epochtimes.com","epochtimes.com.au","epochtimes.com.br","epochtimes.de","epochtimes.es","epochtimes.fr","epochtimes.it","epochtimes.jp","epochtimes.nl","epochtimes.pl","epochtimes.ru","epochtimes.se","epochweekly.com","es.minghui.org","falundafa.org","fr.minghui.org","hk.epochtimes.com","minghui.org","ntd.com","ntd.tv","ntdtv.com","pt.minghui.org","pureinsight.org","soundofhope.org","thebl.com","thebl.tv","theepochtimes.com","tw.epochtimes.com","visiontimes.com","visiontimes.de","visiontimes.fr","zhengjian.org"]},
@@ -251,7 +251,7 @@ const CATS=[
 // DATA:END
 
 const FMTS=[
-  {id:'dnsmasq',label:'dnsmasq',desc:'.conf · OpenWrt/Xiaomi',ext:'conf',fn:(d)=>`address=/${d}/0.0.0.0`},
+  {id:'dnsmasq',label:'dnsmasq',desc:'.conf · OpenWrt/Xiaomi',ext:'conf',fn:(d)=>`address=/${d}/0.0.0.0\naddress=/${d}/::`},
   {id:'hosts',label:'hosts',desc:'/etc/hosts · Universal',ext:'txt',fn:(d)=>`0.0.0.0 ${d}`},
   {id:'pihole',label:'Pi-hole',desc:'Adlist · Plain domains',ext:'txt',fn:(d)=>d},
   {id:'rpz',label:'RPZ Zone',desc:'BIND9 · Response Policy',ext:'txt',fn:(d)=>`${d} CNAME .\n*.${d} CNAME .`,c:';',zone:true},
@@ -318,7 +318,6 @@ function setLang(l){
   document.getElementById('t-issue-btn').textContent=t.issueBtn;
   document.getElementById('t-footer').textContent=t.footer;
   document.getElementById('t-footer-lic').textContent=t.footerLic;
-  document.getElementById('t-empty').textContent=t.empty;
   document.getElementById('t-analytics-toggle').textContent=t.analyticsToggle;
   renderCats();
   renderPreview();
@@ -382,13 +381,14 @@ function renderPreview(){
   const domains=getDomains();
   document.getElementById('s-d').textContent=domains.length;
   document.getElementById('s-c').textContent=sel.length;
-  document.getElementById('s-l').textContent=getContent().split('\n').length||0;
+  const content=getContent();
+  document.getElementById('s-l').textContent=content?content.split('\n').length:0;
   const prev=document.getElementById('preview');
   if(!domains.length){
     prev.innerHTML=`<div class="preview-empty" id="t-empty">${I18N[lang].empty}</div>`;
     return;
   }
-  const html=getContent().split('\n').map(l=>{
+  const html=content.split('\n').map(l=>{
     if(l.startsWith(fmt.c||'#'))return`<span class="c-cmt">${esc(l)}</span>`;
     if(l.startsWith('address=')||l.startsWith('0.0.0.0')||l.startsWith('||')||l.startsWith('local-zone'))return`<span class="c-dom">${esc(l)}</span>`;
     if(l.trim())return`<span class="c-key">${esc(l)}</span>`;
@@ -414,9 +414,8 @@ function download(){
   URL.revokeObjectURL(u);
   track('blocklist_downloaded');
   const btn=document.getElementById('t-dl');
-  const orig=btn.textContent;
   btn.textContent='✓ Downloaded!';
-  setTimeout(()=>btn.textContent=orig,2000);
+  setTimeout(()=>btn.textContent=I18N[lang].dl,2000);
 }
 
 function copyClip(){

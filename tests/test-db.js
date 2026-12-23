@@ -64,6 +64,23 @@ test('the file is canonical: one domain per line, sorted, and saving changes not
   assert.deepEqual(names, [...names].sort());
 });
 
+test('dead_domains: one line each, sorted, checked, and absent when empty', () => {
+  const db = valid();
+  db.dead_domains = [{ domain: 'z-dead.net', since: '2026-12-01' }, { domain: 'a-dead.net', since: '2026-12-02' }];
+  const text = dbm.serialize(db);
+  assert.match(text, /\n    \{"domain":"a-dead\.net","since":"2026-12-02"\},\n    \{"domain":"z-dead\.net","since":"2026-12-01"\}\n  \],\n  "domains": \[/);
+  assert.equal(dbm.serialize(JSON.parse(text)), text);
+  assert.deepEqual(dbm.validate(db, { now: today }), []);
+  assert.match(probs(valid(), x => { x.dead_domains = [{ domain: 'a-dead.net' }]; }).join(), /dead_domains/);
+  db.dead_domains = [];
+  assert.doesNotMatch(dbm.serialize(db), /dead_domains/);
+});
+
+test('the marker in index.html names a script that exists', () => {
+  const [, script] = dbm.BEGIN.match(/by (\S+)/);
+  assert.ok(fs.existsSync(path.join(root, script)), script);
+});
+
 test('no eval, new Function or vm in the pipeline or the web tool', () => {
   const files = ['index.html', 'fetch-domains.js', 'generate-lists.js', 'bot-listener.js', ...fs.readdirSync(path.join(root, 'lib')).map(f => 'lib/' + f),
     ...fs.readdirSync(path.join(root, 'scripts')).filter(f => f.endsWith('.js')).map(f => 'scripts/' + f)];

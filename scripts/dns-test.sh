@@ -6,6 +6,10 @@
 # the editorial part of the complete list), DNS_TEST_REFERENCE (resolver that proves a sample exists, default
 # 1.1.1.1), STATE_DIR, METRICS_FILE (empty: no metrics).
 set -uo pipefail
+# cron starts with PATH=/usr/bin:/bin, but Pi-hole lives in /usr/local/bin (and
+# node may): without this line a Pi-hole on the host was "not found" every time
+PATH="$PATH:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+
 CONFIG=${DNSBL_CONFIG:-/etc/default/dns-blocklist-builder}
 # shellcheck source=/dev/null
 [ -f "$CONFIG" ] && . "$CONFIG"

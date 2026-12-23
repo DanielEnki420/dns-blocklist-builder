@@ -92,6 +92,15 @@ sudo node /opt/dns-blocklist-builder/scripts/rollback.js --lkg /var/lib/dns-bloc
      --lists /opt/dns-blocklist-builder/lists --no-db [--to ID]  # roll back
 ```
 
+Without `--to` it goes back to the version before the live one; run it again to go back one
+more. The lists that were live are saved first (`state before the rollback saved as …`):
+`--to` that ID undoes the rollback.
+
+The gate on the Pi allows for missed updates: it counts the releases between the live and
+the new lists and multiplies the limits for new and removed domains. The limits against a
+collapse (less than 70 % of the domains, a category halved) stay the same however many
+releases were missed.
+
 Known limits of this path are listed in `docs/AUDIT-2026-12-02.md`:
 
 - it does not take the update lock;

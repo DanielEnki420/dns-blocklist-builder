@@ -1,5 +1,5 @@
 {
-  "about": "Update schedule, caps and expiry per automatic category, and the limits of the quality gate (delta: per category at most max_new_per_run new domains and at most max_removed_fraction of the previous domains removed, compared domain by domain; a category may set its own max_removed_fraction). dns_cleanup.max_removed_fraction is the default share of a category's automatic domains the DNS cleanup may remove at once; dns_max_removed_fraction in a category overrides it (phishing domains die within days). The schedule itself lives in .github/workflows/update-lists.yml; a test keeps the two in step.",
+  "about": "Update schedule, caps and expiry per automatic category, and the limits of the quality gate (delta: per category at most max_new_per_run new domains and at most max_removed_fraction of the previous domains removed, compared domain by domain; a category may set its own max_removed_fraction). dns_cleanup.max_removed_fraction is the default share of a category's automatic domains the DNS cleanup may remove at once; dns_max_removed_fraction in a category overrides it (phishing domains die within days). retry_dead_after_days: how long a name that was NXDOMAIN (removed by the cleanup, or already dead as a candidate) is not taken from the sources again; max_new_lookups_per_run: candidates checked per category and run. The schedule itself lives in .github/workflows/update-lists.yml; a test keeps the two in step.",
   "categories": {
     "phishing": { "schedule": "every 6 hours", "max_new_per_run": 25,  "expire_after_days": 7,  "expire_min_missed_runs": 8, "dns_max_removed_fraction": 0.5 },
     "malware":  { "schedule": "daily",         "max_new_per_run": 100, "expire_after_days": 30, "expire_min_missed_runs": 5, "dns_max_removed_fraction": 0.25 },
@@ -17,6 +17,8 @@
     "resolvers": ["1.1.1.1", "8.8.8.8"],
     "strikes_to_remove": 3,
     "min_hours_between_strikes": 12,
-    "max_removed_fraction": 0.05
+    "max_removed_fraction": 0.05,
+    "retry_dead_after_days": 14,
+    "max_new_lookups_per_run": 500
   }
 }

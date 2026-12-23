@@ -111,7 +111,7 @@ test('the footer links to the license notes and is set in every language', () =>
   assert.ok(link, 'no link with id t-footer-lic in the footer');
   assert.match(link[0], /href="https:\/\/github\.com\/DanielEnki420\/dns-blocklist-builder#license"/);
   const set = {};
-  const doc = { documentElement: {}, querySelectorAll: () => [],
+  const doc = { documentElement: {}, querySelectorAll: () => [],   // every id exists here; the next tests are stricter
     getElementById: id => (set[id] ||= { textContent: '', childNodes: [{}] }) };
   const ctx = vm.createContext({ I18N, document: doc, track() {}, renderCats() {}, renderPreview() {}, lang: '' });
   vm.runInContext(grab(/function setLang\(l\)\{[\s\S]*?\n\}/, 'setLang'), ctx);
@@ -121,4 +121,51 @@ test('the footer links to the license notes and is set in every language', () =>
     assert.equal(set['t-footer'].textContent, I18N[l].footer, `${l}: footer not set`);
     assert.match(I18N[l].footer, /MIT/, `${l}: footer does not mention MIT`);
   }
+});
+
+// page - the whole script of index.html on a document that behaves like the real
+// one: only ids that are in the HTML (or in an innerHTML set since) exist, all
+// others are null. With a stand-in that answers every id, setLang passed although
+// it crashed on #t-empty as soon as a category was selected.
+function page() {
+  const html = src.replace(/<script[\s\S]*<\/script>/, '');
+  const ids = new Map(), timers = [];
+  const el = () => {
+    let inner = '';
+    return { textContent: '', childNodes: [{}], classList: { add() {}, remove() {}, toggle() {} }, setAttribute() {}, click() {},
+      own: [], get innerHTML() { return inner; },
+      set innerHTML(v) { inner = v; for (const i of this.own) ids.delete(i); this.own = [...v.matchAll(/ id="([^"]+)"/g)].map(m => m[1]); for (const i of this.own) ids.set(i, el()); } };
+  };
+  for (const [, id] of html.matchAll(/ id="([^"]+)"/g)) ids.set(id, el());
+  const doc = { documentElement: {}, head: { appendChild() {} }, getElementById: id => ids.get(id) ?? null, querySelectorAll: () => [], createElement: el };
+  const ctx = vm.createContext({ document: doc, window: {}, localStorage: { getItem: () => null, setItem() {} }, navigator: {},
+    Blob: class {}, URL: { createObjectURL: () => 'blob:x', revokeObjectURL() {} }, setTimeout: f => timers.push(f), alert() {} });
+  vm.runInContext(src.match(/<script>([\s\S]*)<\/script>/)[1], ctx);
+  return { ctx, ids, timers, text: id => ids.get(id).textContent };
+}
+
+test('the language can be changed with and without a selected category', () => {
+  const p = page();
+  const cat = I18N => p.ids.get('cats').innerHTML.includes(I18N);
+  const rt = box.CATS.find(c => c.id === 'rt');
+  for (const l of LANGS) { p.ctx.setLang(l); assert.ok(p.ids.get('preview').innerHTML.includes(I18N[l].empty), `${l}: hint in the empty preview`); }
+  p.ctx.toggleCat('rt');
+  for (const l of LANGS) { p.ctx.setLang(l); assert.ok(cat(rt.name[l].replace(/&/g, '&amp;')), `${l}: the categories stayed in the old language`); }
+  p.ctx.selectNone();
+  assert.ok(p.ids.get('preview').innerHTML.includes(I18N.pt.empty));
+});
+
+test('nothing selected means 0 lines, not 1', () => {
+  const p = page();
+  assert.equal(p.text('s-l'), 0);
+  p.ctx.toggleCat('rt');
+  assert.equal(p.text('s-l'), p.ctx.getContent().split('\n').length);
+});
+
+test('the download button gets its label back after two quick clicks', () => {
+  const p = page();
+  p.ctx.setLang('en'); p.ctx.toggleCat('rt');
+  p.ctx.download(); p.ctx.download();
+  for (const f of p.timers.splice(0)) f();
+  assert.equal(p.text('t-dl'), I18N.en.dl);
 });
