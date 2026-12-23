@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 220
+# Domains: 223
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -20,6 +20,7 @@
 ||americanthinker.com^
 ||ansage.org^
 ||apolut.net^
+||arm.sputniknews.ru^
 ||armeniasputnik.am^
 ||auf1.info^
 ||auf1.tv^
@@ -155,6 +156,7 @@
 ||rubikon.news^
 ||rumormillnews.com^
 ||russiatoday.ru^
+||sarabic.ae^
 ||shine.cn^
 ||sixthtone.com^
 ||slaynews.com^
@@ -178,6 +180,7 @@
 ||sputniknews.in^
 ||sputniknews.jp^
 ||sputniknews.lat^
+||sputniknews.uz^
 ||sputniknewslv.com^
 ||sputnikportal.rs^
 ||stdaily.com^

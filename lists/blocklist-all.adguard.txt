@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2516
+# Domains: 2519
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -548,6 +548,7 @@
 ||arditopossedurio.org^
 ||areyouready.co.za^
 ||argon-client.com^
+||arm.sputniknews.ru^
 ||armeniasputnik.am^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
@@ -1927,6 +1928,7 @@
 ||samrathalcabs.com^
 ||samsungads.com^
 ||sanghyun.nfile.net^
+||sarabic.ae^
 ||sarah2442.github.io^
 ||sashumohan.com^
 ||satinmaple4.com^
@@ -2081,6 +2083,7 @@
 ||sputniknews.in^
 ||sputniknews.jp^
 ||sputniknews.lat^
+||sputniknews.uz^
 ||sputniknewslv.com^
 ||sputnikportal.rs^
 ||spywords.com^

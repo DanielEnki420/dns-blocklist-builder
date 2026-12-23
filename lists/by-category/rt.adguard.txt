@@ -3,13 +3,14 @@
 # Category: rt
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 72
+# Domains: 75
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 ||1tv.com^
 ||1tv.ru^
 ||actualidad-rt.com^
+||arm.sputniknews.ru^
 ||armeniasputnik.am^
 ||baltnews.com^
 ||de.rt.com^
@@ -47,6 +48,7 @@
 ||rtr-planeta.com^
 ||rubaltic.ru^
 ||russiatoday.ru^
+||sarabic.ae^
 ||smotrim.ru^
 ||southfront.press^
 ||spnfa.ir^
@@ -67,6 +69,7 @@
 ||sputniknews.in^
 ||sputniknews.jp^
 ||sputniknews.lat^
+||sputniknews.uz^
 ||sputniknewslv.com^
 ||sputnikportal.rs^
 ||strategic-culture.su^

@@ -225,7 +225,7 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 
 | Category | Domains | Description |
 |----------|---------|-------------|
-| 🇷🇺 Russian Propaganda | 72 | RT and Sputnik with their mirror addresses, TASS, Channel One, NTV, Izvestia, SouthFront |
+| 🇷🇺 Russian Propaganda | 75 | RT and Sputnik with their mirror addresses, TASS, Channel One, NTV, Izvestia, SouthFront |
 | 📰 Epoch Times / Falun Gong | 8 | NTD, Epoch Times, The BL, Vision Times |
 | 🇩🇪 Far-right DACH | 11 | Compact, PI-News, AUF1, Heimatkurier |
 | 🌍 Far-right International | 4 | Daily Stormer, Stormfront, National Vanguard |

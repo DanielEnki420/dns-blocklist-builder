@@ -3,13 +3,14 @@
 # Category: rt
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 72
+# Domains: 75
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
 0.0.0.0 1tv.com
 0.0.0.0 1tv.ru
 0.0.0.0 actualidad-rt.com
+0.0.0.0 arm.sputniknews.ru
 0.0.0.0 armeniasputnik.am
 0.0.0.0 baltnews.com
 0.0.0.0 de.rt.com
@@ -47,6 +48,7 @@
 0.0.0.0 rtr-planeta.com
 0.0.0.0 rubaltic.ru
 0.0.0.0 russiatoday.ru
+0.0.0.0 sarabic.ae
 0.0.0.0 smotrim.ru
 0.0.0.0 southfront.press
 0.0.0.0 spnfa.ir
@@ -67,6 +69,7 @@
 0.0.0.0 sputniknews.in
 0.0.0.0 sputniknews.jp
 0.0.0.0 sputniknews.lat
+0.0.0.0 sputniknews.uz
 0.0.0.0 sputniknewslv.com
 0.0.0.0 sputnikportal.rs
 0.0.0.0 strategic-culture.su

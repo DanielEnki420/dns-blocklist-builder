@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 220
+; Domains: 223
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798041798 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798042503 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -35,6 +35,8 @@ ansage.org CNAME .
 *.ansage.org CNAME .
 apolut.net CNAME .
 *.apolut.net CNAME .
+arm.sputniknews.ru CNAME .
+*.arm.sputniknews.ru CNAME .
 armeniasputnik.am CNAME .
 *.armeniasputnik.am CNAME .
 auf1.info CNAME .
@@ -305,6 +307,8 @@ rumormillnews.com CNAME .
 *.rumormillnews.com CNAME .
 russiatoday.ru CNAME .
 *.russiatoday.ru CNAME .
+sarabic.ae CNAME .
+*.sarabic.ae CNAME .
 shine.cn CNAME .
 *.shine.cn CNAME .
 sixthtone.com CNAME .
@@ -351,6 +355,8 @@ sputniknews.jp CNAME .
 *.sputniknews.jp CNAME .
 sputniknews.lat CNAME .
 *.sputniknews.lat CNAME .
+sputniknews.uz CNAME .
+*.sputniknews.uz CNAME .
 sputniknewslv.com CNAME .
 *.sputniknewslv.com CNAME .
 sputnikportal.rs CNAME .

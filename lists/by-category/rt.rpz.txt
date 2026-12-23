@@ -3,12 +3,12 @@
 ; Category: rt
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 72
+; Domains: 75
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798041798 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798042503 86400 900 2592000 7200
 @ IN NS localhost.
 1tv.com CNAME .
 *.1tv.com CNAME .
@@ -16,6 +16,8 @@ $TTL 3600
 *.1tv.ru CNAME .
 actualidad-rt.com CNAME .
 *.actualidad-rt.com CNAME .
+arm.sputniknews.ru CNAME .
+*.arm.sputniknews.ru CNAME .
 armeniasputnik.am CNAME .
 *.armeniasputnik.am CNAME .
 baltnews.com CNAME .
@@ -90,6 +92,8 @@ rubaltic.ru CNAME .
 *.rubaltic.ru CNAME .
 russiatoday.ru CNAME .
 *.russiatoday.ru CNAME .
+sarabic.ae CNAME .
+*.sarabic.ae CNAME .
 smotrim.ru CNAME .
 *.smotrim.ru CNAME .
 southfront.press CNAME .
@@ -130,6 +134,8 @@ sputniknews.jp CNAME .
 *.sputniknews.jp CNAME .
 sputniknews.lat CNAME .
 *.sputniknews.lat CNAME .
+sputniknews.uz CNAME .
+*.sputniknews.uz CNAME .
 sputniknewslv.com CNAME .
 *.sputniknewslv.com CNAME .
 sputnikportal.rs CNAME .

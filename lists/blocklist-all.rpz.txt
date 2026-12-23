@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
 ; Categories: 11
-; Domains: 2516
+; Domains: 2519
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798041798 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798042503 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1091,6 +1091,8 @@ areyouready.co.za CNAME .
 *.areyouready.co.za CNAME .
 argon-client.com CNAME .
 *.argon-client.com CNAME .
+arm.sputniknews.ru CNAME .
+*.arm.sputniknews.ru CNAME .
 armeniasputnik.am CNAME .
 *.armeniasputnik.am CNAME .
 arvobrief.com CNAME .
@@ -3849,6 +3851,8 @@ samsungads.com CNAME .
 *.samsungads.com CNAME .
 sanghyun.nfile.net CNAME .
 *.sanghyun.nfile.net CNAME .
+sarabic.ae CNAME .
+*.sarabic.ae CNAME .
 sarah2442.github.io CNAME .
 *.sarah2442.github.io CNAME .
 sashumohan.com CNAME .
@@ -4157,6 +4161,8 @@ sputniknews.jp CNAME .
 *.sputniknews.jp CNAME .
 sputniknews.lat CNAME .
 *.sputniknews.lat CNAME .
+sputniknews.uz CNAME .
+*.sputniknews.uz CNAME .
 sputniknewslv.com CNAME .
 *.sputniknewslv.com CNAME .
 sputnikportal.rs CNAME .

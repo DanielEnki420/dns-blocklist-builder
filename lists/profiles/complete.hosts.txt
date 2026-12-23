@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 2516
+# Domains: 2519
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -548,6 +548,7 @@
 0.0.0.0 arditopossedurio.org
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
+0.0.0.0 arm.sputniknews.ru
 0.0.0.0 armeniasputnik.am
 0.0.0.0 arvobrief.com
 0.0.0.0 asistenciabncr-cr.com
@@ -1927,6 +1928,7 @@
 0.0.0.0 samrathalcabs.com
 0.0.0.0 samsungads.com
 0.0.0.0 sanghyun.nfile.net
+0.0.0.0 sarabic.ae
 0.0.0.0 sarah2442.github.io
 0.0.0.0 sashumohan.com
 0.0.0.0 satinmaple4.com
@@ -2081,6 +2083,7 @@
 0.0.0.0 sputniknews.in
 0.0.0.0 sputniknews.jp
 0.0.0.0 sputniknews.lat
+0.0.0.0 sputniknews.uz
 0.0.0.0 sputniknewslv.com
 0.0.0.0 sputnikportal.rs
 0.0.0.0 spywords.com
