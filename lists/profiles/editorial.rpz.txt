@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 284
+; Domains: 276
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020653 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798023612 86400 900 2592000 7200
 @ IN NS localhost.
 100percentfedup.com CNAME .
 *.100percentfedup.com CNAME .
@@ -27,8 +27,6 @@ ageofautism.com CNAME .
 *.ageofautism.com CNAME .
 alles-schallundrauch.blogspot.com CNAME .
 *.alles-schallundrauch.blogspot.com CNAME .
-americafirstpolicy.com CNAME .
-*.americafirstpolicy.com CNAME .
 americanthinker.com CNAME .
 *.americanthinker.com CNAME .
 amren.com CNAME .
@@ -75,8 +73,6 @@ chinamil.com.cn CNAME .
 *.chinamil.com.cn CNAME .
 chinanews.com.cn CNAME .
 *.chinanews.com.cn CNAME .
-churchmilitant.com CNAME .
-*.churchmilitant.com CNAME .
 climate.news CNAME .
 *.climate.news CNAME .
 climateaudit.org CNAME .
@@ -209,8 +205,6 @@ greenmedinfo.com CNAME .
 *.greenmedinfo.com CNAME .
 guancha.cn CNAME .
 *.guancha.cn CNAME .
-hannity.com CNAME .
-*.hannity.com CNAME .
 healthimpactnews.com CNAME .
 *.healthimpactnews.com CNAME .
 heartland.org CNAME .
@@ -271,8 +265,6 @@ life.ru CNAME .
 *.life.ru CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
-lifezette.com CNAME .
-*.lifezette.com CNAME .
 m-online.net CNAME .
 *.m-online.net CNAME .
 mercola.com CNAME .
@@ -343,8 +335,6 @@ philosophia-perennis.com CNAME .
 *.philosophia-perennis.com CNAME .
 pi-news.net CNAME .
 *.pi-news.net CNAME .
-pjmedia.com CNAME .
-*.pjmedia.com CNAME .
 pladaily.com.cn CNAME .
 *.pladaily.com.cn CNAME .
 polit.info CNAME .
@@ -387,8 +377,6 @@ realnews24.com CNAME .
 *.realnews24.com CNAME .
 realtribune.ru CNAME .
 *.realtribune.ru CNAME .
-redstate.com CNAME .
-*.redstate.com CNAME .
 regnum.ru CNAME .
 *.regnum.ru CNAME .
 reitschuster.de CNAME .
@@ -465,8 +453,6 @@ svpressa.ru CNAME .
 *.svpressa.ru CNAME .
 tagesstimme.com CNAME .
 *.tagesstimme.com CNAME .
-takimag.com CNAME .
-*.takimag.com CNAME .
 takungpao.com CNAME .
 *.takungpao.com CNAME .
 tass.com CNAME .
@@ -505,8 +491,6 @@ topwar.ru CNAME .
 *.topwar.ru CNAME .
 townhall.com CNAME .
 *.townhall.com CNAME .
-tpusa.com CNAME .
-*.tpusa.com CNAME .
 transition-news.org CNAME .
 *.transition-news.org CNAME .
 trumpist.com CNAME .

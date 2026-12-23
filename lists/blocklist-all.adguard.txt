@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-23
 # Categories: 11
-# Domains: 2582
+# Domains: 2574
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -508,7 +508,6 @@
 ||amazon-adsystem.com^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
-||americafirstpolicy.com^
 ||americanthinker.com^
 ||amren.com^
 ||analytics.algoepico.net^
@@ -755,7 +754,6 @@
 ||chocolate-ilove.sbs^
 ||chromesex64.oss-cn-hongkong.aliyuncs.com^
 ||churchinmanila.org^
-||churchmilitant.com^
 ||cjlog.com^
 ||cl.ssouy.com^
 ||claracontalia-br.com^
@@ -1211,7 +1209,6 @@
 ||hana.by^
 ||hanasrmt.ca^
 ||handyfireman.com^
-||hannity.com^
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
@@ -1416,7 +1413,6 @@
 ||librecreditance.live^
 ||life.ru^
 ||lifesitenews.com^
-||lifezette.com^
 ||ligatus.com^
 ||lightcord.net^
 ||lighteatery.com^
@@ -1761,7 +1757,6 @@
 ||pippio.com^
 ||pizzaclient.org^
 ||pizzaserviceeuropa-schwabischhall.de^
-||pjmedia.com^
 ||pjsn.hi2.ro^
 ||pl-0i4w-pkobiznes-firma.mozesz.net^
 ||pl-124897a45.sbs^
@@ -1907,7 +1902,6 @@
 ||realtechnetwork.com^
 ||realtribune.ru^
 ||records.dennisign.se^
-||redstate.com^
 ||regnum.ru^
 ||reifenquick.de^
 ||reimage.com^
@@ -2211,7 +2205,6 @@
 ||tacticalabsx.shop^
 ||tagesstimme.com^
 ||take-care.africa^
-||takimag.com^
 ||takungpao.com^
 ||tampaslope.store^
 ||tanscarattorneys.co.tz^
@@ -2315,7 +2308,6 @@
 ||tpaohisseleri.pro^
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tpp.om-stock.com^
-||tpusa.com^
 ||track.anchorfree.com^
 ||track.contently.com^
 ||track.dws.com^

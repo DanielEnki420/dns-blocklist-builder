@@ -3,13 +3,15 @@
 ; Category: conspiracy
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
-; Domains: 60
+; Domains: 67
 ; License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020488 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798023596 86400 900 2592000 7200
 @ IN NS localhost.
+100percentfedup.com CNAME .
+*.100percentfedup.com CNAME .
 8kun.top CNAME .
 *.8kun.top CNAME .
 abundanthope.net CNAME .
@@ -20,6 +22,8 @@ ansage.org CNAME .
 *.ansage.org CNAME .
 ascensionwithearth.com CNAME .
 *.ascensionwithearth.com CNAME .
+bigleaguepolitics.com CNAME .
+*.bigleaguepolitics.com CNAME .
 breitbart.com CNAME .
 *.breitbart.com CNAME .
 coreysdigs.com CNAME .
@@ -58,8 +62,12 @@ legitim.ch CNAME .
 *.legitim.ch CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
+nationalfile.com CNAME .
+*.nationalfile.com CNAME .
 naturalnews.com CNAME .
 *.naturalnews.com CNAME .
+neonnettle.com CNAME .
+*.neonnettle.com CNAME .
 newsmax.com CNAME .
 *.newsmax.com CNAME .
 newspunch.com CNAME .
@@ -82,6 +90,8 @@ qanon.pub CNAME .
 *.qanon.pub CNAME .
 qmap.pub CNAME .
 *.qmap.pub CNAME .
+realamericasvoice.com CNAME .
+*.realamericasvoice.com CNAME .
 reitschuster.de CNAME .
 *.reitschuster.de CNAME .
 rense.com CNAME .
@@ -106,6 +116,8 @@ thenationalpulse.com CNAME .
 *.thenationalpulse.com CNAME .
 thenewamerican.com CNAME .
 *.thenewamerican.com CNAME .
+thepostmillennial.com CNAME .
+*.thepostmillennial.com CNAME .
 tkp.at CNAME .
 *.tkp.at CNAME .
 townhall.com CNAME .
@@ -122,6 +134,8 @@ westernjournal.com CNAME .
 *.westernjournal.com CNAME .
 whatdoesitmean.com CNAME .
 *.whatdoesitmean.com CNAME .
+wnd.com CNAME .
+*.wnd.com CNAME .
 wochenblick.at CNAME .
 *.wochenblick.at CNAME .
 worldtruth.tv CNAME .

@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 284
+# Domains: 276
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -16,7 +16,6 @@
 0.0.0.0 aerzte-fuer-aufklaerung.de
 0.0.0.0 ageofautism.com
 0.0.0.0 alles-schallundrauch.blogspot.com
-0.0.0.0 americafirstpolicy.com
 0.0.0.0 americanthinker.com
 0.0.0.0 amren.com
 0.0.0.0 anna-news.info
@@ -40,7 +39,6 @@
 0.0.0.0 chinafocus.com
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
-0.0.0.0 churchmilitant.com
 0.0.0.0 climate.news
 0.0.0.0 climateaudit.org
 0.0.0.0 climatechangedispatch.com
@@ -107,7 +105,6 @@
 0.0.0.0 globaltimes.cn
 0.0.0.0 greenmedinfo.com
 0.0.0.0 guancha.cn
-0.0.0.0 hannity.com
 0.0.0.0 healthimpactnews.com
 0.0.0.0 heartland.org
 0.0.0.0 heimatkurier.at
@@ -138,7 +135,6 @@
 0.0.0.0 legitim.ch
 0.0.0.0 life.ru
 0.0.0.0 lifesitenews.com
-0.0.0.0 lifezette.com
 0.0.0.0 m-online.net
 0.0.0.0 mercola.com
 0.0.0.0 michael-mannheimer.net
@@ -174,7 +170,6 @@
 0.0.0.0 people.com.cn
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 pi-news.net
-0.0.0.0 pjmedia.com
 0.0.0.0 pladaily.com.cn
 0.0.0.0 polit.info
 0.0.0.0 politikstube.com
@@ -196,7 +191,6 @@
 0.0.0.0 realclimatescience.com
 0.0.0.0 realnews24.com
 0.0.0.0 realtribune.ru
-0.0.0.0 redstate.com
 0.0.0.0 regnum.ru
 0.0.0.0 reitschuster.de
 0.0.0.0 ren.tv
@@ -235,7 +229,6 @@
 0.0.0.0 stormfront.org
 0.0.0.0 svpressa.ru
 0.0.0.0 tagesstimme.com
-0.0.0.0 takimag.com
 0.0.0.0 takungpao.com
 0.0.0.0 tass.com
 0.0.0.0 tass.ru
@@ -255,7 +248,6 @@
 0.0.0.0 tkp.at
 0.0.0.0 topwar.ru
 0.0.0.0 townhall.com
-0.0.0.0 tpusa.com
 0.0.0.0 transition-news.org
 0.0.0.0 trumpist.com
 0.0.0.0 tsargrad.tv
