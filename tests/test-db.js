@@ -31,12 +31,24 @@ test('the database keeps the 11 categories, 6 languages and the migrated 2275 do
 
 test('legacy hand-curated domains carry no invented evidence', () => {
   const hand = valid().domains.filter(r => r.origin === 'hand' && !r.last_reviewed);
-  assert.ok(hand.length > 300);
+  assert.ok(hand.length > 0);
   for (const r of hand) {
     assert.deepEqual(r.sources, [], r.domain);
     assert.equal(r.reason, null, r.domain);
     assert.equal(r.confidence, 'unreviewed', r.domain);
     assert.equal(r.last_reviewed, null, r.domain);
+  }
+});
+
+test('a reviewed hand-curated domain says why it is listed and which page says so', () => {
+  const reviewed = valid().domains.filter(r => r.origin === 'hand' && r.last_reviewed);
+  assert.ok(reviewed.length > 0);
+  for (const r of reviewed) {
+    assert.ok(r.reason, `${r.domain}: no reason`);
+    assert.notEqual(r.confidence, 'unreviewed', r.domain);
+    assert.ok(r.sources.length >= (r.confidence === 'high' ? 2 : 1), `${r.domain}: ${r.confidence} with ${r.sources.length} source(s)`);
+    for (const s of r.sources) assert.match(s.url || '', /^https:\/\/[^\s@]+$/, `${r.domain}: ${s.name}`);
+    assert.equal(new Set(r.sources.map(s => s.url)).size, r.sources.length, `${r.domain}: the same page twice`);
   }
 });
 

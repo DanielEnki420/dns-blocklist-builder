@@ -74,7 +74,11 @@ async function serve(routes, hits = {}, port = 0) {
 // atTestClock DB - the tests run at the fixed TODAY, but the real database
 // carries the dates of the last scheduled update. A date after TODAY would
 // "lie in the future" and make every run refuse to write, so it is set back.
+// What the live runs remember (dead_domains, short_sources) is dropped: a test
+// says itself which names are dead and which sources are short.
 function atTestClock(db) {
+  delete db.dead_domains;
+  delete db.short_sources;
   for (const r of db.domains) {
     for (const k of ['first_seen', 'last_seen', 'last_reviewed']) if (r[k] && r[k] > TODAY) r[k] = TODAY;
     for (const s of r.sources || []) if (s.seen > TODAY) s.seen = TODAY;
