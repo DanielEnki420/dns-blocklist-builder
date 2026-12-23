@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-23
-# Domains: 276
+# Domains: 275
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -175,7 +175,6 @@
 0.0.0.0 politikstube.com
 0.0.0.0 politros.com
 0.0.0.0 prepareforchange.net
-0.0.0.0 prepperwebsite.com
 0.0.0.0 principia-scientific.com
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
