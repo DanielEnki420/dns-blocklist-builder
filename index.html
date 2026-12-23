@@ -253,7 +253,7 @@ const CATS=[
 const FMTS=[
   {id:'dnsmasq',label:'dnsmasq',desc:'.conf · OpenWrt/Xiaomi',ext:'conf',fn:(d)=>`address=/${d}/0.0.0.0\naddress=/${d}/::`},
   {id:'hosts',label:'hosts',desc:'/etc/hosts · Universal',ext:'txt',fn:(d)=>`0.0.0.0 ${d}`},
-  {id:'pihole',label:'Pi-hole',desc:'Adlist · Plain domains',ext:'txt',fn:(d)=>d},
+  {id:'pihole',label:'Pi-hole',desc:'Adlist · with subdomains',ext:'txt',fn:(d)=>`||${d}^`},
   {id:'rpz',label:'RPZ Zone',desc:'BIND9 · Response Policy',ext:'txt',fn:(d)=>`${d} CNAME .\n*.${d} CNAME .`,c:';',zone:true},
   {id:'adguard',label:'AdGuard',desc:'Home · Filter rules',ext:'txt',fn:(d)=>`||${d}^`},
   {id:'unbound',label:'Unbound',desc:'local-zone blocked',ext:'conf',fn:(d)=>`local-zone: "${d}." static`},

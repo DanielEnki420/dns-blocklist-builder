@@ -158,6 +158,14 @@ serves the latest list that passed the quality gate:
 ```
 https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder/main/lists/blocklist-all.pihole.txt
 ```
+Every line has the form `||domain^`, which blocks the domain and all its subdomains. This
+needs Pi-hole FTL 5.22 or newer; with an older version use `lists/blocklist-all.hosts.txt`.
+Until 23 December 2026 the file had plain names. Pi-hole takes those literally, so `rt.com`
+was blocked but `www.rt.com` was not. If you subscribe already, updating gravity is enough.
+
+If a subdomain is blocked that you need, allow exactly that name in Pi-hole (Domains →
+Allow); the rest stays blocked.
+
 Only some categories? Use a profile from [`lists/profiles/`](lists/profiles/) or the files
 in [`lists/by-category/`](lists/by-category/), or pick them in the tool and download the result.
 
@@ -198,6 +206,8 @@ the RPZ files had no SOA record and absolute names, so BIND could not use them.
 # Append to your hosts file ("sudo cat … >> /etc/hosts" fails: the redirect runs without sudo)
 cat blocklist_*.txt | sudo tee -a /etc/hosts >/dev/null
 ```
+A hosts file has no wildcards: it blocks exactly the listed names, not their subdomains
+(`rt.com`, but not `www.rt.com`). All other formats block both.
 
 ## Categories
 

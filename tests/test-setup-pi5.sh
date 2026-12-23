@@ -171,6 +171,21 @@ node -e '
 same "the update runs through" "$(update pihole)" 0
 has "  ... and is reported although the count is the same" "$log/curl.log" "1 domains added, ➖ 1 removed"
 
+echo "data update, live lists still in format 2 (plain names for Pi-hole)"
+# the new form of a line, "||d^", is no new domain: neither for the gate nor for the message
+fresh
+node -e '
+  const fs = require("fs"), path = require("path"), lists = process.argv[1] + "/lists/", m = JSON.parse(fs.readFileSync(lists + "manifest.json", "utf8"));
+  for (const f of Object.keys(m.files).filter(f => f.endsWith(".pihole.txt"))) {
+    const t = fs.readFileSync(lists + f, "utf8").replace(/^\|\|(.*)\^$/gm, "$1"); fs.writeFileSync(lists + f, t);
+    m.files[f].sha256 = require("crypto").createHash("sha256").update(t).digest("hex");
+  }
+  m.schema_version = 2; fs.writeFileSync(lists + "manifest.json", JSON.stringify(m));' "$tmp/inst"
+same "the install starts with plain names" "$(grep -c '^||' "$tmp/inst/lists/blocklist-all.pihole.txt")" 0
+same "the update runs through" "$(update pihole)" 0
+same "  ... and the lists are upstream's" "$(lists_like "$tmp/inst" "$tmp/up")" same
+has "  ... and only the one domain that is gone is reported" "$log/curl.log" "➖ 1 domains removed"
+
 echo "data update, several releases missed"
 # +20 phishing domains in each of four releases, at most 25 per release: together
 # more than the gate allows for one. It refused this, and with it every later update.

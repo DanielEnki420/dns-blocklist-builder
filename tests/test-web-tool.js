@@ -71,6 +71,16 @@ test('the RPZ download is the same zone as the generated RPZ file', () => {
   } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 });
 
+// Pi-hole takes a plain name literally: until 23 Dec 2026 the download and the lists
+// blocked rt.com but not www.rt.com. Both copies of every format must agree.
+test('the tool and the generated lists write the same line for a domain', () => {
+  for (const f of require('../lib/formats').FORMATS) {
+    const id = f.ext.split('.')[0], web = box.FMTS.find(x => x.id === id);
+    assert.equal(web.fn('rt.com'), f.fn('rt.com'), id);
+  }
+  assert.equal(box.FMTS.find(x => x.id === 'pihole').fn('rt.com'), '||rt.com^');
+});
+
 test('the preview shows the RPZ comments as comments', () => {
   run('rpz');
   box.renderPreview();

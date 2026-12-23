@@ -52,8 +52,9 @@ send_telegram() {
     --data-urlencode "parse_mode=HTML" -o /dev/null || true
 }
 
-# domains - the live list, sorted; count_domains - how many
-domains() { { grep '^[^#[:space:]]' "$PIHOLE_LIST" 2>/dev/null || true; } | LC_ALL=C sort; }
+# domains - the live list, sorted; count_domains - how many. The bare names: lists
+# before schema 3 have "d", later ones "||d^", and a new format is no new domain
+domains() { { grep '^[^#[:space:]]' "$PIHOLE_LIST" 2>/dev/null || true; } | sed -e 's/^||//' -e 's/\^$//' | LC_ALL=C sort; }
 count_domains() { domains | wc -l | tr -d ' '; }
 
 # releases_behind - how many published releases the live lists are behind

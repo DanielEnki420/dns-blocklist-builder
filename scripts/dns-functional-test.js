@@ -110,7 +110,8 @@ function stableFilter(dbFile, today = Date.now()) {
   return ok;
 }
 function samples(listsDir, n, profile, dbFile = path.join(listsDir, '..', 'data', 'domains.json')) {
-  const pick = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(l => l && !/^[#!;]/.test(l)) : null;
+  // "||d^" is the format since lists schema 3, a plain "d" the one before
+  const pick = f => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(l => l && !/^[#!;]/.test(l)).map(l => l.replace(/^\|\||\^$/g, '')) : null;
   let pool;
   if (profile) {
     if (!/^[a-z0-9-]+$/.test(profile)) throw new Error(`profile: not a profile id: ${profile}`);
