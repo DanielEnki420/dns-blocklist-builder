@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial
 # Format: AdGuard Home
 # Generated: 2026-12-23
-# Domains: 284
+# Domains: 276
 # License: MIT, see https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -16,7 +16,6 @@
 ||aerzte-fuer-aufklaerung.de^
 ||ageofautism.com^
 ||alles-schallundrauch.blogspot.com^
-||americafirstpolicy.com^
 ||americanthinker.com^
 ||amren.com^
 ||anna-news.info^
@@ -40,7 +39,6 @@
 ||chinafocus.com^
 ||chinamil.com.cn^
 ||chinanews.com.cn^
-||churchmilitant.com^
 ||climate.news^
 ||climateaudit.org^
 ||climatechangedispatch.com^
@@ -107,7 +105,6 @@
 ||globaltimes.cn^
 ||greenmedinfo.com^
 ||guancha.cn^
-||hannity.com^
 ||healthimpactnews.com^
 ||heartland.org^
 ||heimatkurier.at^
@@ -138,7 +135,6 @@
 ||legitim.ch^
 ||life.ru^
 ||lifesitenews.com^
-||lifezette.com^
 ||m-online.net^
 ||mercola.com^
 ||michael-mannheimer.net^
@@ -174,7 +170,6 @@
 ||people.com.cn^
 ||philosophia-perennis.com^
 ||pi-news.net^
-||pjmedia.com^
 ||pladaily.com.cn^
 ||polit.info^
 ||politikstube.com^
@@ -196,7 +191,6 @@
 ||realclimatescience.com^
 ||realnews24.com^
 ||realtribune.ru^
-||redstate.com^
 ||regnum.ru^
 ||reitschuster.de^
 ||ren.tv^
@@ -235,7 +229,6 @@
 ||stormfront.org^
 ||svpressa.ru^
 ||tagesstimme.com^
-||takimag.com^
 ||takungpao.com^
 ||tass.com^
 ||tass.ru^
@@ -255,7 +248,6 @@
 ||tkp.at^
 ||topwar.ru^
 ||townhall.com^
-||tpusa.com^
 ||transition-news.org^
 ||trumpist.com^
 ||tsargrad.tv^

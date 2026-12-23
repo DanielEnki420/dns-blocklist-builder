@@ -221,7 +221,7 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 | 🇷🇺 Russian Propaganda | 45 | RT, Sputnik, TASS, Voice of Europe |
 | 📰 Epoch Times / Falun Gong | 27 | NTD, Epoch Times, The BL, Vision Times |
 | 🇩🇪 Far-right DACH | 37 | Compact, Junge Freiheit, PI-News, AUF1 |
-| 🌍 Far-right International | 24 | Daily Stormer, Stormfront, VDARE |
+| 🌍 Far-right International | 16 | Daily Stormer, Stormfront, VDARE |
 | 🌀 Conspiracy Theories | 67 | InfoWars, Breitbart, NaturalNews, Rense |
 | 💉 Anti-Vax / Medical Disinfo | 29 | Impfkritik, Mercola, CHD, NVIC |
 | 🇨🇳 Chinese State Media | 32 | CGTN, Xinhua, China Daily, Global Times |

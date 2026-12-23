@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-23
 ; Categories: 11
-; Domains: 2582
+; Domains: 2574
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798020653 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798023611 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1011,8 +1011,6 @@ amazonwebmailhosting.s3.us-east-1.amazonaws.com CNAME .
 *.amazonwebmailhosting.s3.us-east-1.amazonaws.com CNAME .
 amcchina.com CNAME .
 *.amcchina.com CNAME .
-americafirstpolicy.com CNAME .
-*.americafirstpolicy.com CNAME .
 americanthinker.com CNAME .
 *.americanthinker.com CNAME .
 amren.com CNAME .
@@ -1505,8 +1503,6 @@ chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 *.chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 churchinmanila.org CNAME .
 *.churchinmanila.org CNAME .
-churchmilitant.com CNAME .
-*.churchmilitant.com CNAME .
 cjlog.com CNAME .
 *.cjlog.com CNAME .
 cl.ssouy.com CNAME .
@@ -2417,8 +2413,6 @@ hanasrmt.ca CNAME .
 *.hanasrmt.ca CNAME .
 handyfireman.com CNAME .
 *.handyfireman.com CNAME .
-hannity.com CNAME .
-*.hannity.com CNAME .
 happynewyearhehe.com CNAME .
 *.happynewyearhehe.com CNAME .
 hasalltalent.com CNAME .
@@ -2827,8 +2821,6 @@ life.ru CNAME .
 *.life.ru CNAME .
 lifesitenews.com CNAME .
 *.lifesitenews.com CNAME .
-lifezette.com CNAME .
-*.lifezette.com CNAME .
 ligatus.com CNAME .
 *.ligatus.com CNAME .
 lightcord.net CNAME .
@@ -3517,8 +3509,6 @@ pizzaclient.org CNAME .
 *.pizzaclient.org CNAME .
 pizzaserviceeuropa-schwabischhall.de CNAME .
 *.pizzaserviceeuropa-schwabischhall.de CNAME .
-pjmedia.com CNAME .
-*.pjmedia.com CNAME .
 pjsn.hi2.ro CNAME .
 *.pjsn.hi2.ro CNAME .
 pl-0i4w-pkobiznes-firma.mozesz.net CNAME .
@@ -3809,8 +3799,6 @@ realtribune.ru CNAME .
 *.realtribune.ru CNAME .
 records.dennisign.se CNAME .
 *.records.dennisign.se CNAME .
-redstate.com CNAME .
-*.redstate.com CNAME .
 regnum.ru CNAME .
 *.regnum.ru CNAME .
 reifenquick.de CNAME .
@@ -4417,8 +4405,6 @@ tagesstimme.com CNAME .
 *.tagesstimme.com CNAME .
 take-care.africa CNAME .
 *.take-care.africa CNAME .
-takimag.com CNAME .
-*.takimag.com CNAME .
 takungpao.com CNAME .
 *.takungpao.com CNAME .
 tampaslope.store CNAME .
@@ -4625,8 +4611,6 @@ tpaoyatirimplatformu-pro.pages.dev CNAME .
 *.tpaoyatirimplatformu-pro.pages.dev CNAME .
 tpp.om-stock.com CNAME .
 *.tpp.om-stock.com CNAME .
-tpusa.com CNAME .
-*.tpusa.com CNAME .
 track.anchorfree.com CNAME .
 *.track.anchorfree.com CNAME .
 track.contently.com CNAME .
