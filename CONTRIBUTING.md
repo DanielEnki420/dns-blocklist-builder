@@ -52,7 +52,7 @@ it. Please:
 Most domains of the eight hand-curated categories carry no recorded evidence yet. They
 are `"confidence": "unreviewed"`, with no `reason` and no `sources`, and are not filled in
 from memory. A first pass on 23 December 2026, done by an AI assistant that opened every
-source it names, recorded evidence for 79 of 308 and lists the open cases:
+source it names, recorded evidence for 79 of 308; what followed and the open cases are in
 [docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md). A domain leaves `unreviewed` only
 when it has been checked, and the record then says what was checked:
 
