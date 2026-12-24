@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-21
-# Domains: 650
+# Generated: 2026-12-24
+# Domains: 643
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -31,7 +31,6 @@
 0.0.0.0 ad.nwt.cz
 0.0.0.0 ad.usatoday.com
 0.0.0.0 ad.wz.cz
-0.0.0.0 ad.xiaomi.com
 0.0.0.0 ad.xrea.com
 0.0.0.0 ad1.kde.cz
 0.0.0.0 ad2.iinfo.cz
@@ -98,17 +97,13 @@
 0.0.0.0 ads.ipowerweb.com
 0.0.0.0 ads.kompass.com
 0.0.0.0 ads.massinfra.nl
-0.0.0.0 ads.mcafee.com
 0.0.0.0 ads.medienhaus.de
-0.0.0.0 ads.mgnetwork.com
 0.0.0.0 ads.newgrounds.com
-0.0.0.0 ads.nj.com
 0.0.0.0 ads.nordichardware.se
 0.0.0.0 ads.nzcity.co.nz
 0.0.0.0 ads.ole.com
 0.0.0.0 ads.pinterest.com
 0.0.0.0 ads.recoletos.es
-0.0.0.0 ads.space.com
 0.0.0.0 ads.tmcs.net
 0.0.0.0 ads.townhall.com
 0.0.0.0 ads.virtual-nights.com
@@ -194,7 +189,6 @@
 0.0.0.0 banners.freett.com
 0.0.0.0 banners.iq.pl
 0.0.0.0 banners.resultonline.com
-0.0.0.0 banners.thomsonlocal.com
 0.0.0.0 bdv.bidvertiser.com
 0.0.0.0 belstat.nl
 0.0.0.0 bidclix.com
@@ -449,7 +443,6 @@
 0.0.0.0 newnet.qsrch.com
 0.0.0.0 nowaymail.com
 0.0.0.0 ntvk1.ru
-0.0.0.0 oascentral.chicagobusiness.com
 0.0.0.0 offerforge.com
 0.0.0.0 offshoregeology.com
 0.0.0.0 ogury.com

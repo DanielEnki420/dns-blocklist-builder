@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Ad Tracking & Data Brokers
 ; Category: tracking
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-21
-; Domains: 650
+; Generated: 2026-12-24
+; Domains: 643
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1797846789 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798104223 86400 900 2592000 7200
 @ IN NS localhost.
 180searchassistant.com CNAME .
 *.180searchassistant.com CNAME .
@@ -58,8 +58,6 @@ ad.usatoday.com CNAME .
 *.ad.usatoday.com CNAME .
 ad.wz.cz CNAME .
 *.ad.wz.cz CNAME .
-ad.xiaomi.com CNAME .
-*.ad.xiaomi.com CNAME .
 ad.xrea.com CNAME .
 *.ad.xrea.com CNAME .
 ad1.kde.cz CNAME .
@@ -192,16 +190,10 @@ ads.kompass.com CNAME .
 *.ads.kompass.com CNAME .
 ads.massinfra.nl CNAME .
 *.ads.massinfra.nl CNAME .
-ads.mcafee.com CNAME .
-*.ads.mcafee.com CNAME .
 ads.medienhaus.de CNAME .
 *.ads.medienhaus.de CNAME .
-ads.mgnetwork.com CNAME .
-*.ads.mgnetwork.com CNAME .
 ads.newgrounds.com CNAME .
 *.ads.newgrounds.com CNAME .
-ads.nj.com CNAME .
-*.ads.nj.com CNAME .
 ads.nordichardware.se CNAME .
 *.ads.nordichardware.se CNAME .
 ads.nzcity.co.nz CNAME .
@@ -212,8 +204,6 @@ ads.pinterest.com CNAME .
 *.ads.pinterest.com CNAME .
 ads.recoletos.es CNAME .
 *.ads.recoletos.es CNAME .
-ads.space.com CNAME .
-*.ads.space.com CNAME .
 ads.tmcs.net CNAME .
 *.ads.tmcs.net CNAME .
 ads.townhall.com CNAME .
@@ -384,8 +374,6 @@ banners.iq.pl CNAME .
 *.banners.iq.pl CNAME .
 banners.resultonline.com CNAME .
 *.banners.resultonline.com CNAME .
-banners.thomsonlocal.com CNAME .
-*.banners.thomsonlocal.com CNAME .
 bdv.bidvertiser.com CNAME .
 *.bdv.bidvertiser.com CNAME .
 belstat.nl CNAME .
@@ -894,8 +882,6 @@ nowaymail.com CNAME .
 *.nowaymail.com CNAME .
 ntvk1.ru CNAME .
 *.ntvk1.ru CNAME .
-oascentral.chicagobusiness.com CNAME .
-*.oascentral.chicagobusiness.com CNAME .
 offerforge.com CNAME .
 *.offerforge.com CNAME .
 offshoregeology.com CNAME .

@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: AdGuard Home
-# Generated: 2026-12-21
-# Domains: 650
+# Generated: 2026-12-24
+# Domains: 643
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -31,7 +31,6 @@
 ||ad.nwt.cz^
 ||ad.usatoday.com^
 ||ad.wz.cz^
-||ad.xiaomi.com^
 ||ad.xrea.com^
 ||ad1.kde.cz^
 ||ad2.iinfo.cz^
@@ -98,17 +97,13 @@
 ||ads.ipowerweb.com^
 ||ads.kompass.com^
 ||ads.massinfra.nl^
-||ads.mcafee.com^
 ||ads.medienhaus.de^
-||ads.mgnetwork.com^
 ||ads.newgrounds.com^
-||ads.nj.com^
 ||ads.nordichardware.se^
 ||ads.nzcity.co.nz^
 ||ads.ole.com^
 ||ads.pinterest.com^
 ||ads.recoletos.es^
-||ads.space.com^
 ||ads.tmcs.net^
 ||ads.townhall.com^
 ||ads.virtual-nights.com^
@@ -194,7 +189,6 @@
 ||banners.freett.com^
 ||banners.iq.pl^
 ||banners.resultonline.com^
-||banners.thomsonlocal.com^
 ||bdv.bidvertiser.com^
 ||belstat.nl^
 ||bidclix.com^
@@ -449,7 +443,6 @@
 ||newnet.qsrch.com^
 ||nowaymail.com^
 ||ntvk1.ru^
-||oascentral.chicagobusiness.com^
 ||offerforge.com^
 ||offshoregeology.com^
 ||ogury.com^
