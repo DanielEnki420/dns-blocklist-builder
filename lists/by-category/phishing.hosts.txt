@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-24
-# Domains: 860
+# Domains: 885
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -261,6 +261,7 @@
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.pl-oferta749929.shop
+0.0.0.0 alebilet.pl91zc841.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 allegro-interbank-facebookddhl.ph
@@ -307,6 +308,7 @@
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assentfund.click
 0.0.0.0 atendimentosenioraqui.online
+0.0.0.0 atpartlvip.shop
 0.0.0.0 aubreehjkgeraldine.pages.dev
 0.0.0.0 auctisfin.com
 0.0.0.0 aurilinebtc82trade.com
@@ -329,6 +331,7 @@
 0.0.0.0 bitnera-ai.com
 0.0.0.0 bittomorena.pro
 0.0.0.0 blockhcair.github.io
+0.0.0.0 bnpbancoit.web.app
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bov-signin.web.app
 0.0.0.0 bradesco.atualize-acesso.click
@@ -390,6 +393,7 @@
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 dshshd.com
 0.0.0.0 du-pa-co-online.weebly.com
+0.0.0.0 dunecliffshale.bond
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
@@ -407,6 +411,7 @@
 0.0.0.0 enovira.shop
 0.0.0.0 eobuwie-eu.one
 0.0.0.0 epeirenbai.online
+0.0.0.0 essorprime.app
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everydayvista.com
@@ -466,7 +471,10 @@
 0.0.0.0 halkidiki-realestate.gr
 0.0.0.0 hallaremarkets.com
 0.0.0.0 hamiltonuae.com
+0.0.0.0 hannahiokamoto.pages.dev
 0.0.0.0 haveningry-au.pro
+0.0.0.0 havensgand.shop
+0.0.0.0 homlaokazjes.shop
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hsgaoxcs.my.id
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
@@ -474,6 +482,7 @@
 0.0.0.0 id2199785904.sbs
 0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 immediate-edge.co
+0.0.0.0 immediateluminaryaiplatform.digital
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
@@ -481,12 +490,14 @@
 0.0.0.0 intercyborg.net
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
+0.0.0.0 ioontrinsically.info
 0.0.0.0 ipglfsq.top
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
 0.0.0.0 isabelline-soutache.shop
 0.0.0.0 isostradio.store
+0.0.0.0 izkavo.shop
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jbentr.captionedapp.com
@@ -529,6 +540,7 @@
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 logromandatoro.com
 0.0.0.0 losadi-lasono.info
+0.0.0.0 lucentrixpro-nl.live
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m5trce.mkaffiliateinc.com
@@ -553,6 +565,7 @@
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 mx-flow.de
 0.0.0.0 myworkspacefax.myclickfunnels.com
+0.0.0.0 nasmel.com
 0.0.0.0 nest-trad.com
 0.0.0.0 netflix.gr.com
 0.0.0.0 netflixyuanchuangn.pages.dev
@@ -634,6 +647,7 @@
 0.0.0.0 postap.qpon
 0.0.0.0 poweredbyvr.com
 0.0.0.0 prim-clients.com
+0.0.0.0 primehubcenter.sbs
 0.0.0.0 print.syniexa.de
 0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
@@ -643,6 +657,7 @@
 0.0.0.0 psyathon.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
+0.0.0.0 pub-4486d1ae602946729b3a7cb64e2433ac.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
@@ -669,6 +684,7 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reportnowdump.info
+0.0.0.0 reproductor-prueba.tlabcontrol.com
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 retw22.com
@@ -685,8 +701,10 @@
 0.0.0.0 sarah2442.github.io
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 scandalinen.live
+0.0.0.0 segelrendiheim.net
 0.0.0.0 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 0.0.0.0 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
+0.0.0.0 septicwoodlandpark.com
 0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 sesja-9f7l-pkobiznes-firma.lapaxe.com
@@ -721,6 +739,7 @@
 0.0.0.0 stckfxequity.shop
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 sterkebetalholm-nl.live
+0.0.0.0 storestable.online
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 sugsynosuite.site
 0.0.0.0 suitapp-ensite.wixstudio.com
@@ -769,8 +788,11 @@
 0.0.0.0 traveqinorux.pro
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
+0.0.0.0 trexonvia.com
 0.0.0.0 trilhocaudalio.store
+0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly8-repellendus38.cfd
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
@@ -787,6 +809,7 @@
 0.0.0.0 unikalnyplsk.site
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
+0.0.0.0 unityxprofit.net
 0.0.0.0 uphold-en.zapier.app
 0.0.0.0 urachattic.casa
 0.0.0.0 urbancityoutlet.shop
@@ -847,6 +870,7 @@
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
+0.0.0.0 wydarzenia-ai.live
 0.0.0.0 x-com.help
 0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop
 0.0.0.0 xnchsyd.co
@@ -867,3 +891,4 @@
 0.0.0.0 zinnianame.com
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev
+0.0.0.0 zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev

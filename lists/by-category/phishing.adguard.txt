@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-24
-# Domains: 860
+# Domains: 885
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -261,6 +261,7 @@
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.dk-oferta98234912.cyou^
 ||alebilet.pl-oferta749929.shop^
+||alebilet.pl91zc841.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||allegro-interbank-facebookddhl.ph^
@@ -307,6 +308,7 @@
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assentfund.click^
 ||atendimentosenioraqui.online^
+||atpartlvip.shop^
 ||aubreehjkgeraldine.pages.dev^
 ||auctisfin.com^
 ||aurilinebtc82trade.com^
@@ -329,6 +331,7 @@
 ||bitnera-ai.com^
 ||bittomorena.pro^
 ||blockhcair.github.io^
+||bnpbancoit.web.app^
 ||bostonrelocationcenter.com^
 ||bov-signin.web.app^
 ||bradesco.atualize-acesso.click^
@@ -390,6 +393,7 @@
 ||drpbxlgn92q.alert-notifications.app^
 ||dshshd.com^
 ||du-pa-co-online.weebly.com^
+||dunecliffshale.bond^
 ||duranepoli.pro^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
@@ -407,6 +411,7 @@
 ||enovira.shop^
 ||eobuwie-eu.one^
 ||epeirenbai.online^
+||essorprime.app^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
 ||everydayvista.com^
@@ -466,7 +471,10 @@
 ||halkidiki-realestate.gr^
 ||hallaremarkets.com^
 ||hamiltonuae.com^
+||hannahiokamoto.pages.dev^
 ||haveningry-au.pro^
+||havensgand.shop^
+||homlaokazjes.shop^
 ||hregafitep.lovable.app^
 ||hsgaoxcs.my.id^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
@@ -474,6 +482,7 @@
 ||id2199785904.sbs^
 ||idwiyp.thelowendtheoryfilm.com^
 ||immediate-edge.co^
+||immediateluminaryaiplatform.digital^
 ||infringe-appeal-form-46401.web.app^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
@@ -481,12 +490,14 @@
 ||intercyborg.net^
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
+||ioontrinsically.info^
 ||ipglfsq.top^
 ||ironcredmere.org^
 ||irpo812029.help^
 ||irresasnor.store^
 ||isabelline-soutache.shop^
 ||isostradio.store^
+||izkavo.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jbentr.captionedapp.com^
@@ -529,6 +540,7 @@
 ||localnewsmatrix.com^
 ||logromandatoro.com^
 ||losadi-lasono.info^
+||lucentrixpro-nl.live^
 ||lxuety.online^
 ||lymmfyjd.com^
 ||m5trce.mkaffiliateinc.com^
@@ -553,6 +565,7 @@
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
 ||mx-flow.de^
 ||myworkspacefax.myclickfunnels.com^
+||nasmel.com^
 ||nest-trad.com^
 ||netflix.gr.com^
 ||netflixyuanchuangn.pages.dev^
@@ -634,6 +647,7 @@
 ||postap.qpon^
 ||poweredbyvr.com^
 ||prim-clients.com^
+||primehubcenter.sbs^
 ||print.syniexa.de^
 ||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
@@ -643,6 +657,7 @@
 ||psyathon.org^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
+||pub-4486d1ae602946729b3a7cb64e2433ac.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
 ||pub-883d90efa66242589b7b9354054a8b3b.r2.dev^
 ||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
@@ -669,6 +684,7 @@
 ||realgar-transom.shop^
 ||registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev^
 ||reportnowdump.info^
+||reproductor-prueba.tlabcontrol.com^
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
 ||retw22.com^
@@ -685,8 +701,10 @@
 ||sarah2442.github.io^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
+||segelrendiheim.net^
 ||selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev^
 ||selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev^
+||septicwoodlandpark.com^
 ||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||sesja-9f7l-pkobiznes-firma.lapaxe.com^
@@ -721,6 +739,7 @@
 ||stckfxequity.shop^
 ||stellar-cannoli-26c75a.netlify.app^
 ||sterkebetalholm-nl.live^
+||storestable.online^
 ||structuressplash.favornet.com^
 ||sugsynosuite.site^
 ||suitapp-ensite.wixstudio.com^
@@ -769,8 +788,11 @@
 ||traveqinorux.pro^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
+||trexonvia.com^
 ||trilhocaudalio.store^
+||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
+||truly8-repellendus38.cfd^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
@@ -787,6 +809,7 @@
 ||unikalnyplsk.site^
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
+||unityxprofit.net^
 ||uphold-en.zapier.app^
 ||urachattic.casa^
 ||urbancityoutlet.shop^
@@ -847,6 +870,7 @@
 ||www.stussy-polska.pl^
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
+||wydarzenia-ai.live^
 ||x-com.help^
 ||xn--albilet-b9a.pl-oferta57423598.shop^
 ||xnchsyd.co^
@@ -867,3 +891,4 @@
 ||zinnianame.com^
 ||zlatnariznavana.net^
 ||zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev^
+||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^

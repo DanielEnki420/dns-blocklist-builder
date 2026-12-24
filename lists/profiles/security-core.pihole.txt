@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-24
-# Domains: 1638
+# Domains: 1663
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -295,6 +295,7 @@
 ||alebilet.com-numerbiletu9328131231.sbs^
 ||alebilet.dk-oferta98234912.cyou^
 ||alebilet.pl-oferta749929.shop^
+||alebilet.pl91zc841.cyou^
 ||alebilet.pl91zx726nu.cyou^
 ||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
@@ -364,6 +365,7 @@
 ||atasapka.com.tr^
 ||atendimentosenioraqui.online^
 ||atomicplanets.cc^
+||atpartlvip.shop^
 ||attach.66rpg.com^
 ||aubreehjkgeraldine.pages.dev^
 ||auctisfin.com^
@@ -418,6 +420,7 @@
 ||bmdcompany.com^
 ||bnet-api.playm8ru.win^
 ||bnet.playm8ru.win^
+||bnpbancoit.web.app^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
 ||boowellness.screenconnect.com^
@@ -615,6 +618,7 @@
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
 ||duelvalenza.it^
+||dunecliffshale.bond^
 ||duranepoli.pro^
 ||dw7ibk87023bonus.top^
 ||dx.fixlow.shop^
@@ -647,6 +651,7 @@
 ||eobuwie-eu.one^
 ||epanpano.com^
 ||epeirenbai.online^
+||essorprime.app^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
 ||everydayvista.com^
@@ -771,10 +776,12 @@
 ||hamiltonuae.com^
 ||hana.by^
 ||hanasrmt.ca^
+||hannahiokamoto.pages.dev^
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
 ||haveningry-au.pro^
+||havensgand.shop^
 ||hewadexchange.com^
 ||hhautoinvestment.co.tz^
 ||higreens.co.in^
@@ -783,6 +790,7 @@
 ||hnjgdl.geps.glodon.com^
 ||hobobot.net^
 ||home-client-stetament.online^
+||homlaokazjes.shop^
 ||horizonlauncher.net^
 ||horno-rafelet.es^
 ||host-195-103-203-106.business.telecomitalia.it^
@@ -806,6 +814,7 @@
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||immediate-edge.co^
+||immediateluminaryaiplatform.digital^
 ||impectorinternational.com^
 ||imperia243.com^
 ||infomaker.jp^
@@ -820,6 +829,7 @@
 ||intercyborg.net^
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
+||ioontrinsically.info^
 ||ios.qnios.cn^
 ||ipglfsq.top^
 ||ircftp.net^
@@ -831,6 +841,7 @@
 ||isostradio.store^
 ||itco.pe^
 ||itssprout.com^
+||izkavo.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jasperclient.org^
@@ -914,6 +925,7 @@
 ||londonairportstransfer.co.uk^
 ||losadi-lasono.info^
 ||loty.website^
+||lucentrixpro-nl.live^
 ||luizmatoso.com.br^
 ||lumacrea.com^
 ||luminexclient.net^
@@ -996,6 +1008,7 @@
 ||n.vs108.com^
 ||namagil.com^
 ||namuvpn.com^
+||nasmel.com^
 ||nb1d5v.com^
 ||ncxps.com^
 ||nebulaclient.co^
@@ -1142,6 +1155,7 @@
 ||prepstarcenter.com^
 ||prestigeclient.net^
 ||prim-clients.com^
+||primehubcenter.sbs^
 ||print.syniexa.de^
 ||procuratio.nu^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
@@ -1156,6 +1170,7 @@
 ||psyathon.org^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
+||pub-4486d1ae602946729b3a7cb64e2433ac.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
 ||pub-883d90efa66242589b7b9354054a8b3b.r2.dev^
 ||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
@@ -1213,6 +1228,7 @@
 ||reifenquick.de^
 ||remote.apcsolutions.tech^
 ||reportnowdump.info^
+||reproductor-prueba.tlabcontrol.com^
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
 ||reshow35.com^
@@ -1267,9 +1283,11 @@
 ||sec.dashabi.in^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
+||segelrendiheim.net^
 ||selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev^
 ||selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev^
 ||semencepourlavie.org^
+||septicwoodlandpark.com^
 ||seputartuban.com^
 ||sermazade-app.shop^
 ||server.toeicswt.co.kr^
@@ -1371,6 +1389,7 @@
 ||stepupnetworks.com^
 ||sterkebetalholm-nl.live^
 ||stitch15.com^
+||storestable.online^
 ||streammobs.com^
 ||structuressplash.favornet.com^
 ||studiogioeli.it^
@@ -1472,10 +1491,13 @@
 ||trek40.com^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
+||trexonvia.com^
 ||trilhocaudalio.store^
 ||trip98.at^
 ||trtmyanmar.com^
+||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
+||truly8-repellendus38.cfd^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
@@ -1501,6 +1523,7 @@
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
 ||unishade.cc^
+||unityxprofit.net^
 ||unojoin.com^
 ||upaicdn.xinmei365.com^
 ||upchemicals.co.in^
@@ -1604,6 +1627,7 @@
 ||www.stussy-polska.pl^
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
+||wydarzenia-ai.live^
 ||x-com.help^
 ||xenon.studio^
 ||xenonclient.com^
@@ -1645,4 +1669,5 @@
 ||zinnianame.com^
 ||zlatnariznavana.net^
 ||zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev^
+||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^
 ||zuawjtuceszhrdvkgsrd.supabase.co^

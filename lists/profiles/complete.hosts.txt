@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-24
-# Domains: 2506
+# Domains: 2531
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -455,6 +455,7 @@
 0.0.0.0 alebilet.com-numerbiletu9328131231.sbs
 0.0.0.0 alebilet.dk-oferta98234912.cyou
 0.0.0.0 alebilet.pl-oferta749929.shop
+0.0.0.0 alebilet.pl91zc841.cyou
 0.0.0.0 alebilet.pl91zx726nu.cyou
 0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 alineeleuterio.com.br
@@ -547,6 +548,7 @@
 0.0.0.0 atendimentosenioraqui.online
 0.0.0.0 athena-ads.wikia.com
 0.0.0.0 atomicplanets.cc
+0.0.0.0 atpartlvip.shop
 0.0.0.0 attach.66rpg.com
 0.0.0.0 aubreehjkgeraldine.pages.dev
 0.0.0.0 auctisfin.com
@@ -637,6 +639,7 @@
 0.0.0.0 bmdcompany.com
 0.0.0.0 bnet-api.playm8ru.win
 0.0.0.0 bnet.playm8ru.win
+0.0.0.0 bnpbancoit.web.app
 0.0.0.0 bonboncraft.com
 0.0.0.0 book.rollingvideogames.com
 0.0.0.0 boowellness.screenconnect.com
@@ -929,6 +932,7 @@
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
 0.0.0.0 duelvalenza.it
+0.0.0.0 dunecliffshale.bond
 0.0.0.0 duranepoli.pro
 0.0.0.0 dw7ibk87023bonus.top
 0.0.0.0 dx.fixlow.shop
@@ -977,6 +981,7 @@
 0.0.0.0 erne.co
 0.0.0.0 esrt.online
 0.0.0.0 esrt.press
+0.0.0.0 essorprime.app
 0.0.0.0 et.educationdynamics.com
 0.0.0.0 et.nytimes.com
 0.0.0.0 etahub.com
@@ -1157,10 +1162,12 @@
 0.0.0.0 hana.by
 0.0.0.0 hanasrmt.ca
 0.0.0.0 handyfireman.com
+0.0.0.0 hannahiokamoto.pages.dev
 0.0.0.0 happynewyearhehe.com
 0.0.0.0 hasalltalent.com
 0.0.0.0 haven-post.com
 0.0.0.0 haveningry-au.pro
+0.0.0.0 havensgand.shop
 0.0.0.0 hbb.afl.rakuten.co.jp
 0.0.0.0 healthimpactnews.com
 0.0.0.0 heartland.org
@@ -1185,6 +1192,7 @@
 0.0.0.0 hockeyschtick.blogspot.com
 0.0.0.0 home-client-stetament.online
 0.0.0.0 homepageking.de
+0.0.0.0 homlaokazjes.shop
 0.0.0.0 horizonlauncher.net
 0.0.0.0 horno-rafelet.es
 0.0.0.0 host-195-103-203-106.business.telecomitalia.it
@@ -1219,6 +1227,7 @@
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
+0.0.0.0 immediateluminaryaiplatform.digital
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 indexexchange.com
@@ -1244,6 +1253,7 @@
 0.0.0.0 interreklame.de
 0.0.0.0 investmentwatchblog.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
+0.0.0.0 ioontrinsically.info
 0.0.0.0 ios.qnios.cn
 0.0.0.0 iperceptions.com
 0.0.0.0 ipglfsq.top
@@ -1263,6 +1273,7 @@
 0.0.0.0 iyfbodn.com
 0.0.0.0 iz.ru
 0.0.0.0 izcle.com
+0.0.0.0 izkavo.shop
 0.0.0.0 jads.co
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
@@ -1386,6 +1397,7 @@
 0.0.0.0 losadi-lasono.info
 0.0.0.0 lotame.com
 0.0.0.0 loty.website
+0.0.0.0 lucentrixpro-nl.live
 0.0.0.0 lucidmedia.com
 0.0.0.0 luckyorange.com
 0.0.0.0 luizmatoso.com.br
@@ -1518,6 +1530,7 @@
 0.0.0.0 n.vs108.com
 0.0.0.0 namagil.com
 0.0.0.0 namuvpn.com
+0.0.0.0 nasmel.com
 0.0.0.0 nationalfile.com
 0.0.0.0 nationalvanguard.org
 0.0.0.0 naturalnews.com
@@ -1731,6 +1744,7 @@
 0.0.0.0 pricklydebt.com
 0.0.0.0 prideproms.com
 0.0.0.0 prim-clients.com
+0.0.0.0 primehubcenter.sbs
 0.0.0.0 primetime.net
 0.0.0.0 principia-scientific.com
 0.0.0.0 print.syniexa.de
@@ -1752,6 +1766,7 @@
 0.0.0.0 psyathon.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
+0.0.0.0 pub-4486d1ae602946729b3a7cb64e2433ac.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
@@ -1834,6 +1849,7 @@
 0.0.0.0 rense.com
 0.0.0.0 report24.news
 0.0.0.0 reportnowdump.info
+0.0.0.0 reproductor-prueba.tlabcontrol.com
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 reshow35.com
@@ -1932,12 +1948,14 @@
 0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
 0.0.0.0 sedoparking.com
+0.0.0.0 segelrendiheim.net
 0.0.0.0 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 0.0.0.0 selectivesummer.com
 0.0.0.0 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
 0.0.0.0 semasio.net
 0.0.0.0 semencepourlavie.org
 0.0.0.0 sendmepixel.com
+0.0.0.0 septicwoodlandpark.com
 0.0.0.0 seputartuban.com
 0.0.0.0 sermazade-app.shop
 0.0.0.0 servedbyadbutler.com
@@ -2107,6 +2125,7 @@
 0.0.0.0 stillnessinthestorm.com
 0.0.0.0 stitch15.com
 0.0.0.0 stopworldcontrol.com
+0.0.0.0 storestable.online
 0.0.0.0 stormfront.org
 0.0.0.0 strategic-culture.su
 0.0.0.0 streammobs.com
@@ -2271,6 +2290,7 @@
 0.0.0.0 trendcounter.com
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
+0.0.0.0 trexonvia.com
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
 0.0.0.0 trilhocaudalio.store
@@ -2280,7 +2300,9 @@
 0.0.0.0 trtmyanmar.com
 0.0.0.0 truckstomatoes.com
 0.0.0.0 truehits.net
+0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly8-repellendus38.cfd
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
@@ -2318,6 +2340,7 @@
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unishade.cc
+0.0.0.0 unityxprofit.net
 0.0.0.0 unojoin.com
 0.0.0.0 unzensuriert.de
 0.0.0.0 upaicdn.xinmei365.com
@@ -2452,6 +2475,7 @@
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
+0.0.0.0 wydarzenia-ai.live
 0.0.0.0 x-com.help
 0.0.0.0 xapads.com
 0.0.0.0 xdrig.com
@@ -2513,4 +2537,5 @@
 0.0.0.0 zion-telemetry.api.cnn.io
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev
+0.0.0.0 zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
