@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-23
+# Generated: 2026-12-24
 # Categories: 11
-# Domains: 2546
+# Domains: 2565
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -475,6 +475,7 @@
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
+0.0.0.0 allegro.id2893422.shop
 0.0.0.0 allegro.irqkategoria32342341.sbs
 0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pl-4337382.sbs
@@ -532,6 +533,7 @@
 0.0.0.0 api.wipmania.net
 0.0.0.0 apk.penpalapp.me
 0.0.0.0 apka1.mewin.cc
+0.0.0.0 apogee-dexlink-platform.com
 0.0.0.0 apolut.net
 0.0.0.0 app-analytics-v2.snapchat.com
 0.0.0.0 app.appzcvb.com
@@ -558,7 +560,6 @@
 0.0.0.0 assets1.exgfnetwork.com
 0.0.0.0 assoc-amazon.com
 0.0.0.0 astenterprises.com.pk
-0.0.0.0 astmata.info
 0.0.0.0 aswpsdkus.com
 0.0.0.0 atasapka.com.tr
 0.0.0.0 atendimentosenioraqui.online
@@ -684,6 +685,7 @@
 0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-melora254.live
 0.0.0.0 btc-sincello.live
+0.0.0.0 btcdaltros32.com
 0.0.0.0 btcunitary177v-ai.com
 0.0.0.0 btrll.com
 0.0.0.0 bullseye.backbeatmedia.com
@@ -791,7 +793,9 @@
 0.0.0.0 compuserviceonline.com.br
 0.0.0.0 conexionfuturo.com
 0.0.0.0 confiant-integrations.net
+0.0.0.0 confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev
 0.0.0.0 conjecturerttozonization.info
+0.0.0.0 connect-ledgecdn.wixstudio.com
 0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
 0.0.0.0 contadores.miarroba.com
 0.0.0.0 contextweb.com
@@ -840,7 +844,6 @@
 0.0.0.0 curiousmetal.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 customad.cnn.com
-0.0.0.0 cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev
 0.0.0.0 cutting-edge.in
 0.0.0.0 d.14yaa.com
 0.0.0.0 d.kpzip.com
@@ -937,6 +940,7 @@
 0.0.0.0 download.tg1101.com
 0.0.0.0 download2.huduntech.com
 0.0.0.0 draft-loop.com
+0.0.0.0 drakefundelis.net
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
 0.0.0.0 drpbxlgn92q.alert-notifications.app
@@ -979,6 +983,7 @@
 0.0.0.0 embalageral.hospedagemdesites.ws
 0.0.0.0 embedone.com
 0.0.0.0 emltrk.com
+0.0.0.0 emp-online-sales.shop
 0.0.0.0 emxdigital.com
 0.0.0.0 en.taichuan.com
 0.0.0.0 energyfools.com
@@ -1007,12 +1012,11 @@
 0.0.0.0 everesttech.net
 0.0.0.0 everydayvista.com
 0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
-0.0.0.0 evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev
-0.0.0.0 exazmcs.com
 0.0.0.0 exchange-it.com
 0.0.0.0 exelator.com
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
+0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
 0.0.0.0 exponential.com
 0.0.0.0 expose-news.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
@@ -1093,6 +1097,7 @@
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 franbond.org
+0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 freepay.com
 0.0.0.0 freewheel.com
 0.0.0.0 freie-sachsen.info
@@ -1219,6 +1224,7 @@
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hs-analytics.net
 0.0.0.0 hseda.com
+0.0.0.0 hsgaoxcs.my.id
 0.0.0.0 hskstrading.com
 0.0.0.0 hsn.uqhv.net
 0.0.0.0 htdentshop.com
@@ -1307,6 +1313,7 @@
 0.0.0.0 juicyads.me
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
+0.0.0.0 juristconsult.services
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 k1cq8b.cfd
@@ -1418,6 +1425,7 @@
 0.0.0.0 lumen-ivory.com
 0.0.0.0 luminexclient.net
 0.0.0.0 luminouspower.com.pk
+0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
@@ -1527,6 +1535,7 @@
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 muteknife.com
+0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 mwgfd.org
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
@@ -1538,6 +1547,7 @@
 0.0.0.0 mysura.it
 0.0.0.0 mytop-in.net
 0.0.0.0 myvcart.com
+0.0.0.0 myworkspacefax.myclickfunnels.com
 0.0.0.0 n.vs108.com
 0.0.0.0 n7j3kf.lat
 0.0.0.0 namagil.com
@@ -1555,6 +1565,7 @@
 0.0.0.0 net-killer.cameraddns.net
 0.0.0.0 net.zongkun.cc
 0.0.0.0 netflix.gr.com
+0.0.0.0 netflixyuanchuangn.pages.dev
 0.0.0.0 netpool.netbookia.net
 0.0.0.0 netshelter.net
 0.0.0.0 neuralprofit.net
@@ -1684,6 +1695,7 @@
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 palharesinformatica.com.br
 0.0.0.0 panlivo.shop
+0.0.0.0 paqydorixy.com
 0.0.0.0 parchedsofa.com
 0.0.0.0 paretandassociates.screenconnect.com
 0.0.0.0 pasta-rada.ch
@@ -1838,6 +1850,7 @@
 0.0.0.0 randamira-ro.com
 0.0.0.0 rankchamp.de
 0.0.0.0 ranking-hits.de
+0.0.0.0 rannedisco.rest
 0.0.0.0 rapidcounter.com
 0.0.0.0 raster15.com
 0.0.0.0 ravennaguadagivonai-it.live
@@ -1859,6 +1872,7 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
+0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reifenquick.de
 0.0.0.0 reitschuster.de
 0.0.0.0 reklama.mironet.cz
@@ -1875,6 +1889,7 @@
 0.0.0.0 responsiveads.com
 0.0.0.0 retw22.com
 0.0.0.0 reutilizemais.co.mz
+0.0.0.0 review-d4b2d.web.app
 0.0.0.0 reyden-x.com
 0.0.0.0 rg.ru
 0.0.0.0 rheddh.com
@@ -1974,7 +1989,6 @@
 0.0.0.0 semasio.net
 0.0.0.0 semencepourlavie.org
 0.0.0.0 sendmepixel.com
-0.0.0.0 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
 0.0.0.0 seputartuban.com
 0.0.0.0 sermazade-app.shop
 0.0.0.0 servedbyadbutler.com
@@ -2012,6 +2026,7 @@
 0.0.0.0 sk-comtel.com
 0.0.0.0 skellig-capithorn.net
 0.0.0.0 skolazasisanjepasa.com
+0.0.0.0 skryptonite-pl.cc
 0.0.0.0 skx47.link
 0.0.0.0 skyblock-addons.com
 0.0.0.0 skyblock-addons.org
@@ -2332,6 +2347,7 @@
 0.0.0.0 twitch.tj
 0.0.0.0 tworzymy.site
 0.0.0.0 twu-hwt.org
+0.0.0.0 tzedralkurtrade.com
 0.0.0.0 udarvenek.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ugby1uh.eu.cc
@@ -2345,6 +2361,7 @@
 0.0.0.0 umutlukoop.com
 0.0.0.0 uncutnews.ch
 0.0.0.0 undertone.com
+0.0.0.0 uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev
 0.0.0.0 unhaisomeg.store
 0.0.0.0 uni.site.je
 0.0.0.0 unidentifiedanalytics.web.app
@@ -2392,6 +2409,7 @@
 0.0.0.0 vervewireless.com
 0.0.0.0 veryboys.com
 0.0.0.0 vesti.ru
+0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vexonmods.shop
 0.0.0.0 vgtrk.ru
 0.0.0.0 vgtwlrlx.shop
@@ -2492,7 +2510,6 @@
 0.0.0.0 www.tanasi.shop
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
-0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
 0.0.0.0 xapads.com
 0.0.0.0 xdrig.com
@@ -2509,6 +2526,7 @@
 0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop
 0.0.0.0 xn--on3b15m2lco2u.com
 0.0.0.0 xn--yh4bx88a.com
+0.0.0.0 xnchsyd.co
 0.0.0.0 xoveniq.org
 0.0.0.0 xpu.samsungelectronics.com
 0.0.0.0 xshop.com.tr
@@ -2552,5 +2570,6 @@
 0.0.0.0 zinnianame.com
 0.0.0.0 zion-telemetry.api.cnn.io
 0.0.0.0 zlatnariznavana.net
+0.0.0.0 zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
 0.0.0.0 zvirugdoko-austria.sbs

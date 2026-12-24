@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-23
-# Domains: 885
+# Generated: 2026-12-24
+# Domains: 904
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -275,6 +275,7 @@
 0.0.0.0 allegro.309238h75.shop
 0.0.0.0 allegro.5909f2s8rezerwacja.top
 0.0.0.0 allegro.85818521.click
+0.0.0.0 allegro.id2893422.shop
 0.0.0.0 allegro.irqkategoria32342341.sbs
 0.0.0.0 allegro.oferta8597.click
 0.0.0.0 allegro.pl-4337382.sbs
@@ -310,6 +311,7 @@
 0.0.0.0 andromacheverra.shop
 0.0.0.0 annlivesley.wixsite.com
 0.0.0.0 apartsbook.pl
+0.0.0.0 apogee-dexlink-platform.com
 0.0.0.0 apps-ledgrr-live.wixstudio.com
 0.0.0.0 apricotquaycorner.shop
 0.0.0.0 arditopossedurio.org
@@ -317,7 +319,6 @@
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assentfund.click
-0.0.0.0 astmata.info
 0.0.0.0 atendimentosenioraqui.online
 0.0.0.0 aubreehjkgeraldine.pages.dev
 0.0.0.0 auctisfin.com
@@ -353,6 +354,7 @@
 0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-melora254.live
 0.0.0.0 btc-sincello.live
+0.0.0.0 btcdaltros32.com
 0.0.0.0 btcunitary177v-ai.com
 0.0.0.0 bzmufhqtybi.firebaseapp.com
 0.0.0.0 c31kcg.quantumfuturedev.buzz
@@ -370,13 +372,14 @@
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 comizcepha.store
 0.0.0.0 conexionfuturo.com
+0.0.0.0 confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev
 0.0.0.0 conjecturerttozonization.info
+0.0.0.0 connect-ledgecdn.wixstudio.com
 0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
 0.0.0.0 coralinvertia.net
 0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 crowngpt.digital
-0.0.0.0 cute-cyan-tgde9w0k-dp3ujekt4bu0.edgeone.dev
 0.0.0.0 daggiricre.cyou
 0.0.0.0 davidmcgibney.org
 0.0.0.0 de.9hdxhairs.com
@@ -399,6 +402,7 @@
 0.0.0.0 domachetendi3.web.app
 0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
+0.0.0.0 drakefundelis.net
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 dshshd.com
 0.0.0.0 du-pa-co-online.weebly.com
@@ -414,6 +418,7 @@
 0.0.0.0 elegant-frock.shop
 0.0.0.0 eliteqai.org
 0.0.0.0 eloreance.net
+0.0.0.0 emp-online-sales.shop
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 epeirenbai.online
@@ -422,9 +427,8 @@
 0.0.0.0 evadidispi.cyou
 0.0.0.0 everydayvista.com
 0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
-0.0.0.0 evisa-rop-gov-oman-track-yuor-dph5yyaqly5l.edgeone.dev
-0.0.0.0 exazmcs.com
 0.0.0.0 exelonplatformaia.net
+0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 ezi-koapteka.pl
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
@@ -458,6 +462,7 @@
 0.0.0.0 fortirendovanz.pro
 0.0.0.0 fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
 0.0.0.0 fpv6dk.elceego.pl
+0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 friendsmeal.cyou
 0.0.0.0 friumectam.lovable.app
@@ -483,6 +488,7 @@
 0.0.0.0 hamiltonuae.com
 0.0.0.0 haveningry-au.pro
 0.0.0.0 hregafitep.lovable.app
+0.0.0.0 hsgaoxcs.my.id
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 id-review-case-10004285.firebaseapp.com
 0.0.0.0 id2199785904.sbs
@@ -509,6 +515,7 @@
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
 0.0.0.0 jufrali.shop
+0.0.0.0 juristconsult.services
 0.0.0.0 jysk.outlook-mediagalaxy.shop
 0.0.0.0 k1cq8b.cfd
 0.0.0.0 kailywoodl.casa
@@ -547,6 +554,7 @@
 0.0.0.0 logromandatoro.com
 0.0.0.0 losadi-lasono.info
 0.0.0.0 ltzxsfr.bond
+0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
@@ -568,10 +576,13 @@
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
+0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 mx-flow.de
+0.0.0.0 myworkspacefax.myclickfunnels.com
 0.0.0.0 n7j3kf.lat
 0.0.0.0 nest-trad.com
 0.0.0.0 netflix.gr.com
+0.0.0.0 netflixyuanchuangn.pages.dev
 0.0.0.0 neuralprofit.net
 0.0.0.0 neustrade.com
 0.0.0.0 neuvefondvrac.digital
@@ -622,6 +633,7 @@
 0.0.0.0 oylumex.live
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 panlivo.shop
+0.0.0.0 paqydorixy.com
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
 0.0.0.0 pelletgroup48.com
@@ -687,14 +699,17 @@
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 randamira-ro.com
+0.0.0.0 rannedisco.rest
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 realgar-transom.shop
+0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 rentixai-updates.org
 0.0.0.0 reportnowdump.info
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 retw22.com
+0.0.0.0 review-d4b2d.web.app
 0.0.0.0 ringrchitc.store
 0.0.0.0 ritualsonline.shop
 0.0.0.0 riznacnik-hr.com
@@ -710,7 +725,6 @@
 0.0.0.0 scuffers-uk.top
 0.0.0.0 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 0.0.0.0 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
-0.0.0.0 senior-pink-siib5dul-dpw4kp6l2nbu.edgeone.dev
 0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 sesja-9f7l-pkobiznes-firma.lapaxe.com
@@ -720,6 +734,7 @@
 0.0.0.0 simoningag.store
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 skellig-capithorn.net
+0.0.0.0 skryptonite-pl.cc
 0.0.0.0 smart-futura-ai.live
 0.0.0.0 smart-oferta.sbs
 0.0.0.0 smilingdead.com
@@ -798,12 +813,14 @@
 0.0.0.0 truvantamarnoxisventure.com
 0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tworzymy.site
+0.0.0.0 tzedralkurtrade.com
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ugg-eur.com
 0.0.0.0 uk-aldi.glimmerthicket.shop
 0.0.0.0 ukmister.net
 0.0.0.0 ultracloses.space
+0.0.0.0 uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev
 0.0.0.0 unhaisomeg.store
 0.0.0.0 unikalnyplsk.site
 0.0.0.0 unionapprenticeship.com
@@ -826,6 +843,7 @@
 0.0.0.0 verif.notiificationrep.com
 0.0.0.0 veritasorb.digital
 0.0.0.0 veroflux.site
+0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vgtwlrlx.shop
 0.0.0.0 vigierendoire.com
 0.0.0.0 vinted.etnie-okazje6271392.shop
@@ -872,9 +890,9 @@
 0.0.0.0 www.tanasi.shop
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
-0.0.0.0 wyxbf.com
 0.0.0.0 x-com.help
 0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop
+0.0.0.0 xnchsyd.co
 0.0.0.0 xoveniq.org
 0.0.0.0 xuvrel.click
 0.0.0.0 xwprdter.shop
@@ -891,4 +909,5 @@
 0.0.0.0 zhbmusical.com
 0.0.0.0 zinnianame.com
 0.0.0.0 zlatnariznavana.net
+0.0.0.0 zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev
 0.0.0.0 zvirugdoko-austria.sbs
