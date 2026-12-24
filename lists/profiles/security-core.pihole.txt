@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-24
-# Domains: 1613
+# Domains: 1638
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -252,6 +252,7 @@
 ||6ae7d77987027fb6113ab10c.imgix.net^
 ||6sim.vip^
 ||74u4cv.veralefufepiro.info^
+||8668912.club^
 ||8862768766-miejsca.storage.googleapis.com^
 ||888.kkkkwb.com^
 ||9ubzya.info^
@@ -316,6 +317,7 @@
 ||allegro.wicreset.pl^
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.aukcja522.shop^
+||allegrolokalnie.dawdaw.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
@@ -355,6 +357,7 @@
 ||argon-client.com^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
+||asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assentfund.click^
 ||astenterprises.com.pk^
@@ -480,6 +483,7 @@
 ||checkfivem.com^
 ||cheetoclient.com^
 ||chenwangqiao.com^
+||chey-luxe-platform-pro.pages.dev^
 ||chi.or.kr^
 ||chiptune.com^
 ||chivukuvuku.com^
@@ -640,6 +644,7 @@
 ||eng-suiteap.wixstudio.com^
 ||enovira.shop^
 ||entropyclient.net^
+||eobuwie-eu.one^
 ||epanpano.com^
 ||epeirenbai.online^
 ||ethamg26system-com.pages.dev^
@@ -692,10 +697,12 @@
 ||flexsportpools.com^
 ||floppaclient.com^
 ||fluidfilm.bg^
+||flutterkin.vercel.app^
 ||fluxtrion.info^
 ||flyingmutts.com^
 ||fmrio.com^
 ||forge-copper.com^
+||form.nawpxp.com^
 ||formularz-weryfikacji.top^
 ||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
@@ -711,6 +718,7 @@
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||frelkdlasmna.cloudaccess.host^
 ||friendsmeal.cyou^
+||frightened-coffee-esxclyqp-dpmociyo9b6c.edgeone.dev^
 ||friumectam.lovable.app^
 ||frvncou.web.app^
 ||fucktermedfir.st^
@@ -735,6 +743,7 @@
 ||get.activiated.win^
 ||gewinnekta.live^
 ||gistgithub.live^
+||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
 ||glaum-totch.shop^
 ||globalbank.us^
 ||globaloneassist.com^
@@ -792,6 +801,7 @@
 ||icoffeecloud.com^
 ||id-review-case-10004285.firebaseapp.com^
 ||id2199785904.sbs^
+||idwiyp.thelowendtheoryfilm.com^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
@@ -816,6 +826,7 @@
 ||ironcredmere.org^
 ||irpo812029.help^
 ||irresasnor.store^
+||isabelline-soutache.shop^
 ||isiore.com.co^
 ||isostradio.store^
 ||itco.pe^
@@ -892,6 +903,7 @@
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||livinginpurpose.co.za^
+||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
@@ -1028,9 +1040,11 @@
 ||odinclient.net^
 ||odinclient.st^
 ||odinmod.net^
+||oferta4920175402.com^
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||ojang.pe.kr^
+||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||okhan.net^
 ||oknoplastik.sk^
 ||old.bullydog.com^
@@ -1138,10 +1152,12 @@
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
+||prtyujk.firebaseapp.com^
 ||psyathon.org^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
+||pub-883d90efa66242589b7b9354054a8b3b.r2.dev^
 ||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
@@ -1170,6 +1186,7 @@
 ||qwe.santa-clara-1.storage.gcore.dev^
 ||qwer.santa-clara-1.storage.gcore.dev^
 ||qwyg9j.gans-law.com^
+||raahbord.org^
 ||radium-client.net^
 ||ralimo.shop^
 ||ramiadison.cyou^
@@ -1224,6 +1241,8 @@
 ||runewild.org^
 ||ruthaiv.com^
 ||ruvnari.cc^
+||rwetadfopniyg.lovable.app^
+||rz5a0h.0571zkfk.com^
 ||s53.eu^
 ||s6k.hypstock.info^
 ||saf-oil.ru^
@@ -1343,6 +1362,7 @@
 ||static.ilclock.com^
 ||static.topxgun.com^
 ||static.youdm.cn^
+||stationnement-antai-gouv-infractions.g-stav.eu^
 ||stckfxequity.shop^
 ||stdown.dinju.com^
 ||stellar-cannoli-26c75a.netlify.app^
@@ -1420,6 +1440,7 @@
 ||thrivecapitalbase.com^
 ||tiacreation.club^
 ||tickets-sprawnymarketing.com^
+||tilby.forum^
 ||tip83.at^
 ||tip85.at^
 ||tip87.at^
@@ -1444,12 +1465,14 @@
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tpp.om-stock.com^
 ||tradegpt-es.live^
+||tradeprofiting.net^
 ||tradova.live^
 ||transparenciacanaa.com.br^
 ||traveqinorux.pro^
 ||trek40.com^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
+||trilhocaudalio.store^
 ||trip98.at^
 ||trtmyanmar.com^
 ||truly2-odit29.cfd^
@@ -1496,6 +1519,7 @@
 ||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
+||valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev^
 ||valimoreza-ai.com^
 ||valutorretrade.com^
 ||vasterendesse.com^
@@ -1610,6 +1634,7 @@
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zamilgroups.com^
+||zaneklumetrixonsynergy.com^
 ||zbvision.com^
 ||zenlihoving.shop^
 ||zenquri.pro^

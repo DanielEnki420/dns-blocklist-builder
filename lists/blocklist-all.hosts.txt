@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-24
 # Categories: 11
-# Domains: 2481
+# Domains: 2506
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -259,6 +259,7 @@
 0.0.0.0 6sim.vip
 0.0.0.0 74u4cv.veralefufepiro.info
 0.0.0.0 81.cn
+0.0.0.0 8668912.club
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 888.kkkkwb.com
 0.0.0.0 8kun.top
@@ -476,6 +477,7 @@
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.aukcja522.shop
+0.0.0.0 allegrolokalnie.dawdaw.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
@@ -534,6 +536,7 @@
 0.0.0.0 armeniasputnik.am
 0.0.0.0 arvobrief.com
 0.0.0.0 asistenciabncr-cr.com
+0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assentfund.click
 0.0.0.0 assets1.exgfnetwork.com
@@ -719,6 +722,7 @@
 0.0.0.0 cheetoclient.com
 0.0.0.0 chenwangqiao.com
 0.0.0.0 cherriescare.com
+0.0.0.0 chey-luxe-platform-pro.pages.dev
 0.0.0.0 chi.or.kr
 0.0.0.0 childrenshealthdefense.org
 0.0.0.0 chinadaily.com.cn
@@ -963,6 +967,7 @@
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 entropyclient.net
+0.0.0.0 eobuwie-eu.one
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
 0.0.0.0 epochtimes.com
@@ -1044,12 +1049,14 @@
 0.0.0.0 floppaclient.com
 0.0.0.0 fluidfilm.bg
 0.0.0.0 flurry.com
+0.0.0.0 flutterkin.vercel.app
 0.0.0.0 fluxtrion.info
 0.0.0.0 flyingmutts.com
 0.0.0.0 fmrio.com
 0.0.0.0 fondsk.ru
 0.0.0.0 forex-affiliate.net
 0.0.0.0 forge-copper.com
+0.0.0.0 form.nawpxp.com
 0.0.0.0 formularz-weryfikacji.top
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forspeed.onlinedown.net
@@ -1069,6 +1076,7 @@
 0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 freshrelevance.com
 0.0.0.0 friendsmeal.cyou
+0.0.0.0 frightened-coffee-esxclyqp-dpmociyo9b6c.edgeone.dev
 0.0.0.0 friumectam.lovable.app
 0.0.0.0 frtyj.com
 0.0.0.0 frvncou.web.app
@@ -1103,6 +1111,7 @@
 0.0.0.0 getmyads.com
 0.0.0.0 gewinnekta.live
 0.0.0.0 gistgithub.live
+0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
 0.0.0.0 glaum-totch.shop
 0.0.0.0 globalbank.us
 0.0.0.0 globalismedia.com
@@ -1205,6 +1214,7 @@
 0.0.0.0 idealadvertising.net
 0.0.0.0 identitaere-bewegung.at
 0.0.0.0 idevaffiliate.com
+0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
@@ -1243,6 +1253,7 @@
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
+0.0.0.0 isabelline-soutache.shop
 0.0.0.0 isiore.com.co
 0.0.0.0 isostradio.store
 0.0.0.0 itco.pe
@@ -1361,6 +1372,7 @@
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 liveintent.com
 0.0.0.0 livinginpurpose.co.za
+0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
@@ -1572,12 +1584,14 @@
 0.0.0.0 odinclient.net
 0.0.0.0 odinclient.st
 0.0.0.0 odinmod.net
+0.0.0.0 oferta4920175402.com
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
 0.0.0.0 offerforge.com
 0.0.0.0 offshoregeology.com
 0.0.0.0 ogury.com
 0.0.0.0 ojang.pe.kr
+0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 okhan.net
 0.0.0.0 oknoplastik.sk
 0.0.0.0 old.bullydog.com
@@ -1734,10 +1748,12 @@
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
 0.0.0.0 prpops.com
+0.0.0.0 prtyujk.firebaseapp.com
 0.0.0.0 psyathon.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
+0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -1779,6 +1795,7 @@
 0.0.0.0 qwer.santa-clara-1.storage.gcore.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 r2.visualwebsiteoptimizer.com
+0.0.0.0 raahbord.org
 0.0.0.0 radium-client.net
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
@@ -1879,6 +1896,8 @@
 0.0.0.0 russiatoday.ru
 0.0.0.0 ruthaiv.com
 0.0.0.0 ruvnari.cc
+0.0.0.0 rwetadfopniyg.lovable.app
+0.0.0.0 rz5a0h.0571zkfk.com
 0.0.0.0 s.adroll.com
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s53.eu
@@ -2069,6 +2088,7 @@
 0.0.0.0 static.itrack.it
 0.0.0.0 static.topxgun.com
 0.0.0.0 static.youdm.cn
+0.0.0.0 stationnement-antai-gouv-infractions.g-stav.eu
 0.0.0.0 statistik-gallup.net
 0.0.0.0 stats.blogger.com
 0.0.0.0 stats.townnews.com
@@ -2197,6 +2217,7 @@
 0.0.0.0 tiacreation.club
 0.0.0.0 tichyseinblick.de
 0.0.0.0 tickets-sprawnymarketing.com
+0.0.0.0 tilby.forum
 0.0.0.0 tip83.at
 0.0.0.0 tip85.at
 0.0.0.0 tip87.at
@@ -2238,6 +2259,7 @@
 0.0.0.0 tracking22.com
 0.0.0.0 trackmysales.com
 0.0.0.0 tradegpt-es.live
+0.0.0.0 tradeprofiting.net
 0.0.0.0 tradova.live
 0.0.0.0 trafficleader.com
 0.0.0.0 trafficshop.com
@@ -2251,6 +2273,7 @@
 0.0.0.0 trevlico.cyou
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
+0.0.0.0 trilhocaudalio.store
 0.0.0.0 trip98.at
 0.0.0.0 triplelift.com
 0.0.0.0 trkweb.clinch.co
@@ -2316,6 +2339,7 @@
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 vaibhavtripathi.in
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valueclick.com
 0.0.0.0 valutorretrade.com
@@ -2472,6 +2496,7 @@
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zamilgroups.com
+0.0.0.0 zaneklumetrixonsynergy.com
 0.0.0.0 zangocash.com
 0.0.0.0 zanox-affiliate.de
 0.0.0.0 zanox.com

@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-24
-# Domains: 835
+# Domains: 860
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -235,6 +235,7 @@
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 74u4cv.veralefufepiro.info
+0.0.0.0 8668912.club
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 9ubzya.info
 0.0.0.0 a-q-software.com
@@ -280,6 +281,7 @@
 0.0.0.0 allegro.swsws.skin
 0.0.0.0 allegrolokalnie.555455ip.top
 0.0.0.0 allegrolokalnie.aukcja522.shop
+0.0.0.0 allegrolokalnie.dawdaw.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.letnie-okazje97432761.cyou
@@ -301,6 +303,7 @@
 0.0.0.0 arditopossedurio.org
 0.0.0.0 arvobrief.com
 0.0.0.0 asistenciabncr-cr.com
+0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assentfund.click
 0.0.0.0 atendimentosenioraqui.online
@@ -347,6 +350,7 @@
 0.0.0.0 carpuswealth.com
 0.0.0.0 cethub.com
 0.0.0.0 cf99a7.yl029.com
+0.0.0.0 chey-luxe-platform-pro.pages.dev
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 claracontalia-br.com
@@ -401,6 +405,7 @@
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 enovira.shop
+0.0.0.0 eobuwie-eu.one
 0.0.0.0 epeirenbai.online
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
@@ -428,6 +433,8 @@
 0.0.0.0 fipoxoo.com
 0.0.0.0 fisio0-quis95.sbs
 0.0.0.0 fisio1-velit24.sbs
+0.0.0.0 flutterkin.vercel.app
+0.0.0.0 form.nawpxp.com
 0.0.0.0 formularz-weryfikacji.top
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forterichvere-fr.com
@@ -438,6 +445,7 @@
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 friendsmeal.cyou
+0.0.0.0 frightened-coffee-esxclyqp-dpmociyo9b6c.edgeone.dev
 0.0.0.0 friumectam.lovable.app
 0.0.0.0 frvncou.web.app
 0.0.0.0 fundpilotaianalisis.pro
@@ -445,6 +453,7 @@
 0.0.0.0 furniupliving.com
 0.0.0.0 gealpha.shop
 0.0.0.0 gewinnekta.live
+0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
 0.0.0.0 glaum-totch.shop
 0.0.0.0 globaltraderscorporation.net
 0.0.0.0 goldqueen.net
@@ -463,6 +472,7 @@
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 id-review-case-10004285.firebaseapp.com
 0.0.0.0 id2199785904.sbs
+0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 immediate-edge.co
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 inpolst.2j1ka2d.click
@@ -475,6 +485,7 @@
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
+0.0.0.0 isabelline-soutache.shop
 0.0.0.0 isostradio.store
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
@@ -512,6 +523,7 @@
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
+0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 localnewsmatrix.com
@@ -559,8 +571,10 @@
 0.0.0.0 nowdiario.click
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 obsidianmesa.com
+0.0.0.0 oferta4920175402.com
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
+0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.171328482-wszystkie.shop
 0.0.0.0 olx.dk-fk8128gc.sbs
@@ -625,10 +639,12 @@
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
 0.0.0.0 proximusai.live
+0.0.0.0 prtyujk.firebaseapp.com
 0.0.0.0 psyathon.org
 0.0.0.0 ptwkoitwba.shop
 0.0.0.0 pub-0a634125d0bc49c4b256782bbc553fae.r2.dev
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
+0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
@@ -643,6 +659,7 @@
 0.0.0.0 quiglyai.net
 0.0.0.0 qvantaro-digital.pages.dev
 0.0.0.0 qwyg9j.gans-law.com
+0.0.0.0 raahbord.org
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 randamira-ro.com
@@ -662,6 +679,8 @@
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 ruvnari.cc
+0.0.0.0 rwetadfopniyg.lovable.app
+0.0.0.0 rz5a0h.0571zkfk.com
 0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev
 0.0.0.0 sarah2442.github.io
 0.0.0.0 sawmumkis.firebaseapp.com
@@ -698,6 +717,7 @@
 0.0.0.0 stardexnexovumlydynamics.com
 0.0.0.0 starkkapholm.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 stationnement-antai-gouv-infractions.g-stav.eu
 0.0.0.0 stckfxequity.shop
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 sterkebetalholm-nl.live
@@ -733,6 +753,7 @@
 0.0.0.0 thegeldronaiupdates.org
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tickets-sprawnymarketing.com
+0.0.0.0 tilby.forum
 0.0.0.0 tiptayatirimlar.net
 0.0.0.0 tiwofiana8.web.app
 0.0.0.0 topperformancetc.info
@@ -743,10 +764,12 @@
 0.0.0.0 tpaohisseleri.pro
 0.0.0.0 tpaoyatirimplatformu-pro.pages.dev
 0.0.0.0 tradegpt-es.live
+0.0.0.0 tradeprofiting.net
 0.0.0.0 tradova.live
 0.0.0.0 traveqinorux.pro
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
+0.0.0.0 trilhocaudalio.store
 0.0.0.0 truly2-odit29.cfd
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
@@ -773,6 +796,7 @@
 0.0.0.0 uvv36gsbdd.cfd
 0.0.0.0 uyotrasel.click
 0.0.0.0 valenzaalpha-aiv.org
+0.0.0.0 valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valutorretrade.com
 0.0.0.0 vasterendesse.com
@@ -835,6 +859,7 @@
 0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
+0.0.0.0 zaneklumetrixonsynergy.com
 0.0.0.0 zenlihoving.shop
 0.0.0.0 zenquri.pro
 0.0.0.0 zermelo-mavdani-velzuko.pages.dev

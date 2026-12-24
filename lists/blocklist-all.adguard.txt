@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-24
 # Categories: 11
-# Domains: 2481
+# Domains: 2506
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -259,6 +259,7 @@
 ||6sim.vip^
 ||74u4cv.veralefufepiro.info^
 ||81.cn^
+||8668912.club^
 ||8862768766-miejsca.storage.googleapis.com^
 ||888.kkkkwb.com^
 ||8kun.top^
@@ -476,6 +477,7 @@
 ||allegro.wicreset.pl^
 ||allegrolokalnie.555455ip.top^
 ||allegrolokalnie.aukcja522.shop^
+||allegrolokalnie.dawdaw.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.letnie-okazje97432761.cyou^
@@ -534,6 +536,7 @@
 ||armeniasputnik.am^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
+||asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assentfund.click^
 ||assets1.exgfnetwork.com^
@@ -719,6 +722,7 @@
 ||cheetoclient.com^
 ||chenwangqiao.com^
 ||cherriescare.com^
+||chey-luxe-platform-pro.pages.dev^
 ||chi.or.kr^
 ||childrenshealthdefense.org^
 ||chinadaily.com.cn^
@@ -963,6 +967,7 @@
 ||eng-suiteap.wixstudio.com^
 ||enovira.shop^
 ||entropyclient.net^
+||eobuwie-eu.one^
 ||epanpano.com^
 ||epeirenbai.online^
 ||epochtimes.com^
@@ -1044,12 +1049,14 @@
 ||floppaclient.com^
 ||fluidfilm.bg^
 ||flurry.com^
+||flutterkin.vercel.app^
 ||fluxtrion.info^
 ||flyingmutts.com^
 ||fmrio.com^
 ||fondsk.ru^
 ||forex-affiliate.net^
 ||forge-copper.com^
+||form.nawpxp.com^
 ||formularz-weryfikacji.top^
 ||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
@@ -1069,6 +1076,7 @@
 ||frelkdlasmna.cloudaccess.host^
 ||freshrelevance.com^
 ||friendsmeal.cyou^
+||frightened-coffee-esxclyqp-dpmociyo9b6c.edgeone.dev^
 ||friumectam.lovable.app^
 ||frtyj.com^
 ||frvncou.web.app^
@@ -1103,6 +1111,7 @@
 ||getmyads.com^
 ||gewinnekta.live^
 ||gistgithub.live^
+||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
 ||glaum-totch.shop^
 ||globalbank.us^
 ||globalismedia.com^
@@ -1205,6 +1214,7 @@
 ||idealadvertising.net^
 ||identitaere-bewegung.at^
 ||idevaffiliate.com^
+||idwiyp.thelowendtheoryfilm.com^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
@@ -1243,6 +1253,7 @@
 ||ironcredmere.org^
 ||irpo812029.help^
 ||irresasnor.store^
+||isabelline-soutache.shop^
 ||isiore.com.co^
 ||isostradio.store^
 ||itco.pe^
@@ -1361,6 +1372,7 @@
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||liveintent.com^
 ||livinginpurpose.co.za^
+||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
@@ -1572,12 +1584,14 @@
 ||odinclient.net^
 ||odinclient.st^
 ||odinmod.net^
+||oferta4920175402.com^
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||offerforge.com^
 ||offshoregeology.com^
 ||ogury.com^
 ||ojang.pe.kr^
+||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||okhan.net^
 ||oknoplastik.sk^
 ||old.bullydog.com^
@@ -1734,10 +1748,12 @@
 ||provechfirme.net^
 ||proximusai.live^
 ||prpops.com^
+||prtyujk.firebaseapp.com^
 ||psyathon.org^
 ||ptwkoitwba.shop^
 ||pub-0a634125d0bc49c4b256782bbc553fae.r2.dev^
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
+||pub-883d90efa66242589b7b9354054a8b3b.r2.dev^
 ||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
@@ -1779,6 +1795,7 @@
 ||qwer.santa-clara-1.storage.gcore.dev^
 ||qwyg9j.gans-law.com^
 ||r2.visualwebsiteoptimizer.com^
+||raahbord.org^
 ||radium-client.net^
 ||ralimo.shop^
 ||ramiadison.cyou^
@@ -1879,6 +1896,8 @@
 ||russiatoday.ru^
 ||ruthaiv.com^
 ||ruvnari.cc^
+||rwetadfopniyg.lovable.app^
+||rz5a0h.0571zkfk.com^
 ||s.adroll.com^
 ||s.onlinharshmadia.com^
 ||s53.eu^
@@ -2069,6 +2088,7 @@
 ||static.itrack.it^
 ||static.topxgun.com^
 ||static.youdm.cn^
+||stationnement-antai-gouv-infractions.g-stav.eu^
 ||statistik-gallup.net^
 ||stats.blogger.com^
 ||stats.townnews.com^
@@ -2197,6 +2217,7 @@
 ||tiacreation.club^
 ||tichyseinblick.de^
 ||tickets-sprawnymarketing.com^
+||tilby.forum^
 ||tip83.at^
 ||tip85.at^
 ||tip87.at^
@@ -2238,6 +2259,7 @@
 ||tracking22.com^
 ||trackmysales.com^
 ||tradegpt-es.live^
+||tradeprofiting.net^
 ||tradova.live^
 ||trafficleader.com^
 ||trafficshop.com^
@@ -2251,6 +2273,7 @@
 ||trevlico.cyou^
 ||trialfire.com^
 ||tribalfusion.com^
+||trilhocaudalio.store^
 ||trip98.at^
 ||triplelift.com^
 ||trkweb.clinch.co^
@@ -2316,6 +2339,7 @@
 ||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
 ||vaibhavtripathi.in^
 ||valenzaalpha-aiv.org^
+||valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev^
 ||valimoreza-ai.com^
 ||valueclick.com^
 ||valutorretrade.com^
@@ -2472,6 +2496,7 @@
 ||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zamilgroups.com^
+||zaneklumetrixonsynergy.com^
 ||zangocash.com^
 ||zanox-affiliate.de^
 ||zanox.com^
