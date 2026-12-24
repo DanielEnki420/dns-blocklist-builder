@@ -1,7 +1,7 @@
 # 🛡️ DNS Blocklist Builder
 
-> Generate DNS blocklists against disinformation, state propaganda and sites that repeatedly spread false claims,
-> and against trackers, scams and malware.
+> DNS blocklists against state propaganda, extremist sites and sites that repeatedly spread false claims,
+> and against trackers, scams and malware. Subscribe to a ready-made list or pick your categories in the web tool.
 > No tracking by default (anonymous usage stats only if you switch them on).
 > No dependencies. Works offline.
 
@@ -9,13 +9,24 @@
 
 ---
 
+## Quick start
+
+**Pi-hole:** add this URL as a list and update gravity (details and smaller lists: [Pi-hole](#pi-hole)).
+```
+https://raw.githubusercontent.com/DanielEnki420/dns-blocklist-builder/main/lists/blocklist-all.pihole.txt
+```
+**Other systems:** [AdGuard Home](#adguard-home), [dnsmasq / OpenWrt](#xiaomi--openwrt-dnsmasq),
+[BIND](#bind-9-rpz), [hosts file](#etchosts-any-system), or the
+[web tool](https://danielenki420.github.io/dns-blocklist-builder/) to put your own list together.
+
 ## Features
 
-- **11 categories** – eight curated by hand (Russian propaganda, Epoch Times/Falun Gong, Far-right DACH, Far-right International, Repeated false claims, Anti-vax, Chinese state media, Climate denial) and three filled from public lists (Ad tracking & data brokers, Investment fraud & crypto scams, Malware & adware)
+- **About 2,500 domains in 11 categories** – eight curated by hand (Russian propaganda, Epoch Times/Falun Gong, Far-right DACH, Far-right International, Repeated false claims, Anti-vax, Chinese state media, Climate change denial) and three filled from public lists (Ad tracking & data brokers, Investment fraud & crypto scams, Malware & adware)
+- **A reason and a source for every hand-picked domain** – open to read in [`data/domains.json`](data/domains.json), see [Evidence](#evidence-for-the-hand-curated-domains)
 - **6 formats** – dnsmasq, hosts file, Pi-hole, AdGuard Home, Unbound, RPZ Zone
 - **6 languages** – DE, EN, IT, ES, FR, PT
 - **4 profiles** – Security Core, Privacy & Security, Editorial Filter, Complete Protection (ready-made files in [`lists/profiles/`](lists/profiles/))
-- **More than 2,000 domains**: phishing updated every 6 hours, malware daily, tracking weekly; every release passes an automatic quality gate first
+- **Automatic updates** – phishing scheduled every 6 hours, malware daily, tracking weekly; every release passes a quality gate first
 - **Zero dependencies** – pure HTML/CSS/JS, works offline
 - **Open Source** – MIT License, contributions welcome
 
@@ -97,8 +108,8 @@ When an update changes the lists you get a Telegram message like:
 ```
 🛡 Blocklist updated
 ➕ 100 domains added, ➖ 25 removed
-📊 Total: 1003 domains
-📅 2026-11-16 03:00 UTC
+📊 Total: 2565 domains
+📅 2026-12-24 06:08 UTC
 ✅ Pi-hole gravity refreshed
 ```
 
@@ -181,9 +192,9 @@ in [`lists/by-category/`](lists/by-category/), or pick them in the tool and down
 Every profile exists in all six formats.
 
 **Already using Hagezi or StevenBlack?** Then the automatic categories add little. On a Pi-hole
-with StevenBlack, Hagezi Pro and Hagezi TIF Medium, on 23 December 2026 those lists already
-had all 650 tracking domains, 712 of 800 malware domains and 477 of 873 phishing domains, but
-none of the 167 editorial ones. The Editorial Filter is enough there; duplicates do no harm in
+with StevenBlack, Hagezi Pro and Hagezi TIF Medium, on 24 December 2026 those lists already
+had all 650 tracking domains, 718 of 786 malware domains and 569 of 904 phishing domains, but
+none of the 225 editorial ones. The Editorial Filter is enough there; duplicates do no harm in
 Pi-hole, they only add nothing.
 
 ### AdGuard Home
@@ -219,7 +230,7 @@ A hosts file has no wildcards: it blocks exactly the listed names, not their sub
 
 ## Categories
 
-Counts as of 23 December 2026; the automatic categories change daily. The
+Counts as of 24 December 2026; the automatic categories change daily. The
 current number is in the header of every file in `lists/` (`# Domains: …`) and in
 [`lists/manifest.json`](lists/manifest.json).
 
@@ -232,9 +243,9 @@ current number is in the header of every file in `lists/` (`# Domains: …`) and
 | 🌀 Repeated False Claims | 66 | sites with several claims that fact-checkers rated as false or misleading, and conspiracy sites: InfoWars, Breitbart, NaturalNews, Rense |
 | 💉 Anti-Vax / Medical Disinfo | 16 | Mercola, CHD, NVIC, UK Column |
 | 🇨🇳 Chinese State Media | 25 | CGTN, Xinhua, China Daily, Global Times |
-| 🌡️ Climate Denial | 18 | EIKE, CFACT, Heartland, Watts Up |
+| 🌡️ Climate Change Denial | 18 | EIKE, CFACT, Heartland, Watts Up |
 | 📡 Ad Tracking & Data Brokers | 650 | ads and trackers from yoyo.org that Hagezi Multi Light (or Disconnect) also lists; weekly, up to 100 new per run |
-| 🎣 Investment Fraud & Crypto Scam | 860 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
+| 🎣 Investment Fraud & Crypto Scam | 904 | from Phishing Army; every 6 hours, up to 25 new per run (see the limits below) |
 | 🦠 Malware & Adware Distributors | 786 | URLhaus hosts that are online (via malware-filter), confirmed by Hagezi's threat feeds; daily, up to 100 new per run |
 
 The eight editorial categories are curated by hand. The last three are filled
@@ -264,15 +275,35 @@ sample, not phishing protection; for that, subscribe to a dedicated feed (for ex
 HaGeZi's Threat Intelligence Feeds) next to these lists. The category name describes
 the intent ("investment fraud & crypto scam"); the source is a general phishing list.
 
+### Evidence for the hand-curated domains
+
+Each of the 225 domains in the eight hand-curated categories has a one-sentence reason, at
+least one source and a confidence level in [`data/domains.json`](data/domains.json):
+
+| Confidence | Domains | Meaning |
+|---|---|---|
+| `high` | 107 | two independent sources |
+| `medium` | 110 | one solid source |
+| `low` | 8 | thin evidence, kept on purpose and marked as such |
+
+What counts as evidence depends on the category: state ownership or editorial control for the
+Russian and Chinese outlets, a classification by an authority or a court for the far-right
+ones, repeated false claims found by fact-checkers for the others.
+
+- **Who checked:** an AI assistant, at the maintainer's request, in December 2026. It is not an
+  expert review. The log is in [docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md).
+- **What was taken out:** domains without enough evidence are archived with the reason in
+  [`docs/removed-domains.json`](docs/removed-domains.json).
+- **What is missing:** the lists are not complete. RT and Sputnik in particular change their
+  addresses often, so a new one can be reachable until it is added.
+
 ### Where the data lives and how a release is checked
 
 Every domain is a record in [`data/domains.json`](data/domains.json): category, whether
 it was added by hand or by the update, its sources (name, URL, when seen), reason,
-first and last seen, last reviewed, and confidence. Domains that existed before
-30 November 2026 started without sources and reason (none were recorded then) and with
-the confidence `unreviewed`, until they have been checked against sources. For every
-domain added by hand this is done ([docs/REVIEW-2026-12-23.md](docs/REVIEW-2026-12-23.md)). `index.html` gets its
-data from this file ([`scripts/build-web.js`](scripts/build-web.js)).
+first and last seen, last reviewed, and confidence. A test refuses a domain added by hand
+that has no source. `index.html` gets its data from this file
+([`scripts/build-web.js`](scripts/build-web.js)).
 
 [`scripts/publish.js`](scripts/publish.js) builds all files and runs the quality gate
 ([`lib/gate.js`](lib/gate.js)) before anything is published. It reads every file back
@@ -290,7 +321,8 @@ this way. A larger change made on purpose needs `--allow-delta` with a reason. A
 installed with `setup-pi5.sh` applies the same limits to everything that changed since its
 last update. It does not count hand-curated domains that are documented in
 [`docs/removed-domains.json`](docs/removed-domains.json) or that moved to another
-hand-curated category. The automatic categories and the total keep their limits. The report lists added and removed domains per category. The result is in
+hand-curated category. The automatic categories and the total keep their limits. The
+result, with the added and removed domains per category, is in
 [`lists/quality-report.json`](lists/quality-report.json). A refused release is not
 published and the workflow turns red.
 
@@ -328,9 +360,13 @@ bash tests/test-setup-pi5.sh
 
 ## Note on editorial choices
 
-This tool reflects a specific editorial stance: blocking sites that systematically spread disinformation, state propaganda, or scientifically discredited content. It is not intended to block all conservative or alternative media – only sources with a demonstrated history of deliberate disinformation.
+The hand-curated categories are an editorial choice, and you decide whether to use them: each
+one can be left out, and Security Core and Privacy & Security contain none of them. A
+political opinion is no reason for an entry, whether conservative, left-wing or alternative.
+What counts is the evidence described [above](#evidence-for-the-hand-curated-domains), which
+shows what a site published or who controls it, not what its authors intended.
 
-If you disagree with a categorization, please open an Issue to discuss.
+If you disagree with an entry, please open an issue and say why.
 
 ## License
 

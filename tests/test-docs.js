@@ -65,6 +65,26 @@ test('the README names the cleanup limits of config/policy.json', () => {
   assert.ok(text.includes(`for ${p.dns_cleanup.retry_dead_after_days} days`), 'retry_dead_after_days');
 });
 
+// The README said "none of the 167 editorial ones" when there were 225. Automatic
+// categories change daily, so only the numbers that change by hand are checked.
+test('the README has the current numbers of the hand-curated categories', () => {
+  const dbm = require('../lib/db');
+  const db = dbm.load();
+  const text = read('README.md').replace(/\s+/g, ' ');
+  const auto = ['tracking', 'phishing', 'malware'];
+  const hand = db.domains.filter(d => !auto.includes(d.category));
+  const key = name => name.toLowerCase().replace(/[^a-z]/g, '').slice(0, 8);
+  const rows = [...read('README.md').matchAll(/^\| [^\x00-\x7f]\S* (.+?) \| (\d+) \|/gm)].map(m => [key(m[1]), Number(m[2])]);
+  const want = dbm.webCats(db).filter(c => !auto.includes(c.id))
+    .map(c => [key(c.name.en), hand.filter(d => d.category === c.id).length]);
+  assert.equal(want.length, 8);
+  assert.deepEqual(rows.slice(0, 8), want);
+  assert.ok(text.includes(`Each of the ${hand.length} domains`), `total ${hand.length}`);
+  assert.ok(text.includes(`none of the ${hand.length} editorial ones`), `overlap ${hand.length}`);
+  for (const level of ['high', 'medium', 'low'])
+    assert.ok(text.includes(`| \`${level}\` | ${hand.filter(d => d.confidence === level).length} |`), level);
+});
+
 test('allowlist.txt points to the file the hand-curated domains live in', () => {
   assert.match(read('allowlist.txt').replace(/\n# ?/g, ' '), /removed in data\/domains\.json by hand/);
 });
