@@ -2,13 +2,13 @@
 ; DNS Blocklist Builder – Ad Tracking & Data Brokers
 ; Category: tracking
 ; Format: RPZ (BIND9)
-; Generated: 2026-12-24
-; Domains: 643
+; Generated: 2026-12-25
+; Domains: 641
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798104223 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798191133 86400 900 2592000 7200
 @ IN NS localhost.
 180searchassistant.com CNAME .
 *.180searchassistant.com CNAME .
@@ -52,8 +52,6 @@ ad.musicmatch.com CNAME .
 *.ad.musicmatch.com CNAME .
 ad.nachtagenten.de CNAME .
 *.ad.nachtagenten.de CNAME .
-ad.nwt.cz CNAME .
-*.ad.nwt.cz CNAME .
 ad.usatoday.com CNAME .
 *.ad.usatoday.com CNAME .
 ad.wz.cz CNAME .
@@ -104,8 +102,6 @@ adimages.been.com CNAME .
 *.adimages.been.com CNAME .
 adimages.homestore.com CNAME .
 *.adimages.homestore.com CNAME .
-adimages.omroepzeeland.nl CNAME .
-*.adimages.omroepzeeland.nl CNAME .
 adingo.jp CNAME .
 *.adingo.jp CNAME .
 adjug.com CNAME .

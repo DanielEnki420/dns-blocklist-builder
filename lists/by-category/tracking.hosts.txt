@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Ad Tracking & Data Brokers
 # Category: tracking
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-24
-# Domains: 643
+# Generated: 2026-12-25
+# Domains: 641
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -28,7 +28,6 @@
 0.0.0.0 ad.jetsoftware.com
 0.0.0.0 ad.musicmatch.com
 0.0.0.0 ad.nachtagenten.de
-0.0.0.0 ad.nwt.cz
 0.0.0.0 ad.usatoday.com
 0.0.0.0 ad.wz.cz
 0.0.0.0 ad.xrea.com
@@ -54,7 +53,6 @@
 0.0.0.0 adhub.media
 0.0.0.0 adimages.been.com
 0.0.0.0 adimages.homestore.com
-0.0.0.0 adimages.omroepzeeland.nl
 0.0.0.0 adingo.jp
 0.0.0.0 adjug.com
 0.0.0.0 adk2.com
