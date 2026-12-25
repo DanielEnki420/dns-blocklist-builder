@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-24
-# Domains: 1663
+# Generated: 2026-12-25
+# Domains: 1680
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -270,7 +270,6 @@
 ||addizbusca.store^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addwets.top^
-||adishitech.pages.dev^
 ||admin.byte.in.ua^
 ||adnanrahim.co^
 ||adsvertcheckcl.com^
@@ -335,6 +334,7 @@
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
+||aneoosthesia.info^
 ||annadegismen.com^
 ||annlivesley.wixsite.com^
 ||antibotchecker.pro^
@@ -400,7 +400,6 @@
 ||beoauto.alexion.rs^
 ||best.obs.cn-sz1.ctyun.cn^
 ||bestdog.cfd^
-||better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev^
 ||bhenchod.rabinda-sarobar.online^
 ||bigs.bikershop.biz^
 ||bisdank.cyou^
@@ -434,11 +433,13 @@
 ||breezeclient.org^
 ||brelzunki.net^
 ||bremasor.com^
+||bretatib.web.app^
 ||briannacorporation.com^
 ||bridge73.com^
 ||bridgeroad.maverickpreviews.com^
 ||bright-dividenward.co.uk^
 ||bright.moonlightcodex.us^
+||brightvaro.shop^
 ||brinvora.pro^
 ||bronze58.com^
 ||bserail.com^
@@ -473,6 +474,7 @@
 ||cdn.xiaoduoai.com^
 ||cedih.com^
 ||celebratingseniors.net^
+||centersstretch.litknit.com^
 ||ceramicasaosebastiao.com.br^
 ||cethub.com^
 ||cf99a7.yl029.com^
@@ -536,12 +538,14 @@
 ||cube-60.com^
 ||curiumreborn.phantomstealer.st^
 ||cutting-edge.in^
+||cyclic.sh^
 ||d.14yaa.com^
 ||d.kpzip.com^
 ||d.wanyouxi7.com^
 ||d2v3ds9n0260ed.cloudfront.net^
 ||d3cciiowg5l3jx.cloudfront.net^
 ||daggiricre.cyou^
+||dakloun.firebaseapp.com^
 ||dallaswebserv.com^
 ||damiancollier.com^
 ||dashijie2026.oss-ap-southeast-7.aliyuncs.com^
@@ -582,6 +586,7 @@
 ||dnlstic.eu.cc^
 ||dnlvilr.buzz^
 ||dobrywyborxkplochwila.site^
+||doktor-42.pages.dev^
 ||dokumenten-zustellung.com^
 ||domachetendi3.web.app^
 ||domainmob.com^
@@ -632,7 +637,9 @@
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
+||edgeone-hf2bmy5w-dp5xwz14us0m.edgeone.dev^
 ||educacom.com.br^
+||educational-blush-ooupnjp2.edgeone.dev^
 ||egg-dpqkwz9sw88g.edgeone.dev^
 ||ehrhfgbed.sbs^
 ||eidoss.mx^
@@ -641,6 +648,7 @@
 ||elisans.novayonetim.com^
 ||eliteqai.org^
 ||eloreance.net^
+||eltrummoxiswarecloud.com^
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
 ||emp-online-sales.shop^
@@ -677,6 +685,7 @@
 ||fern46.com^
 ||ferveurplacoire.net^
 ||fgtc0o5k.cyou^
+||fgvwfa.shop^
 ||file.blackint3.com^
 ||file.uhsea.com^
 ||filerit.com^
@@ -750,6 +759,7 @@
 ||gistgithub.live^
 ||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
 ||glaum-totch.shop^
+||glazkapitonisai.com^
 ||globalbank.us^
 ||globaloneassist.com^
 ||globaltraderscorporation.net^
@@ -762,6 +772,7 @@
 ||greenf.alexion.rs^
 ||groverudder12.com^
 ||growthpoint.co.tz^
+||grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev^
 ||gsports.info^
 ||guaitcimer.online^
 ||gutschein-heute.com^
@@ -832,6 +843,7 @@
 ||ioontrinsically.info^
 ||ios.qnios.cn^
 ||ipglfsq.top^
+||ipoutcomes.com^
 ||ircftp.net^
 ||ironcredmere.org^
 ||irpo812029.help^
@@ -859,6 +871,7 @@
 ||jufrali.shop^
 ||jumalputty.com^
 ||juristconsult.services^
+||jyskdeal.shop^
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
@@ -898,6 +911,7 @@
 ||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
 ||larpcity-download.com^
 ||lawfirm.paperbirdtech.com^
+||laxizentovexotavo.click^
 ||lb1vso.sbs^
 ||ld-me.sbs^
 ||leap-bronze.com^
@@ -935,6 +949,7 @@
 ||m-parivahannxtgen.org^
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
+||m.whcore.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
 ||mahlazkikadyalo.blogspot.com^
@@ -944,6 +959,7 @@
 ||makemewin.club^
 ||malupieng.com.br^
 ||mamabearcoffee.com^
+||mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||mandarin.net.au^
 ||maple30.com^
@@ -1062,7 +1078,6 @@
 ||oknoplastik.sk^
 ||old.bullydog.com^
 ||old.umcl.us^
-||olx-82725800.gp47.com^
 ||olx.171328482-wszystkie.shop^
 ||olx.dk-fk8128gc.sbs^
 ||olx.ofep23891.shop^
@@ -1092,9 +1107,8 @@
 ||ossapp.suning.com^
 ||outlook4-de.weebly.com^
 ||outpost.co.ke^
-||overall-azure-l9dhrfal-dpsy9jp08ssd.edgeone.dev^
+||owala-butelka.pl^
 ||oxcssscomm.weebly.com^
-||oyear.dragme.com^
 ||oylumex.live^
 ||oys0ro.static.otenet.gr^
 ||oz-courses.com^
@@ -1157,6 +1171,7 @@
 ||prim-clients.com^
 ||primehubcenter.sbs^
 ||print.syniexa.de^
+||priskkak264.eu.cc^
 ||procuratio.nu^
 ||profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev^
 ||programandojuntos.us.tempcloudsite.com^
@@ -1349,6 +1364,7 @@
 ||solidariteitwelvaart.net^
 ||solucita-ya.lovable.app^
 ||solvavermburg.shop^
+||sommelorwealth-be.com^
 ||soniamart.com^
 ||sooyun-hongkong.com.cn^
 ||sorvelutic-de.live^
@@ -1418,6 +1434,7 @@
 ||tanscarattorneys.co.tz^
 ||tapestryoftruth.com^
 ||tapruno.shop^
+||tarios.africa^
 ||tariralodevaden.sbs^
 ||tarnfundvane.online^
 ||tartaklegnica.pl^
@@ -1441,12 +1458,12 @@
 ||tengfeidn.cn^
 ||tenis-team-km.com^
 ||tenutaaurelia.live^
+||tereqazxwp.beer^
 ||tessboost.info^
 ||test.lbcdelivery.com^
 ||test.peperoncinochepassione.it^
 ||test4-dpxwhpzsosk2.edgeone.dev^
 ||tewznvqlka.shop^
-||texebzplav.shop^
 ||texemxxoxs.click^
 ||tfip87.at^
 ||thegeldronaiupdates.org^
@@ -1586,7 +1603,6 @@
 ||website.mypetapp.co.za^
 ||weco2.oss-me-east-1.aliyuncs.com^
 ||wegrowcoaching.com^
-||welcome-global-fvqepoj2-dpn77ls446c9.edgeone.dev^
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
@@ -1608,8 +1624,8 @@
 ||wirespacep.site^
 ||wittenhorst.eu^
 ||wolphone.net^
-||wonderland-dpumd0w6vr5q.edgeone.dev^
 ||worldpulseiq.pro^
+||wp73jw.webwave.dev^
 ||wtsvzt.click^
 ||wurstclient.org^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
@@ -1671,3 +1687,4 @@
 ||zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev^
 ||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^
 ||zuawjtuceszhrdvkgsrd.supabase.co^
+||zynelopattern.click^

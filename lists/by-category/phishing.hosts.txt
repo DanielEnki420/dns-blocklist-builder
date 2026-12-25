@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-24
-# Domains: 885
+# Generated: 2026-12-25
+# Domains: 902
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -245,7 +245,6 @@
 0.0.0.0 addizbusca.store
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 addwets.top
-0.0.0.0 adishitech.pages.dev
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-bot-iplex.com
 0.0.0.0 ai-nexork.com
@@ -296,6 +295,7 @@
 0.0.0.0 allmediasuppliesinc.com
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
+0.0.0.0 aneoosthesia.info
 0.0.0.0 annlivesley.wixsite.com
 0.0.0.0 apartsbook.pl
 0.0.0.0 apogee-dexlink-platform.com
@@ -324,7 +324,6 @@
 0.0.0.0 becudgelledooecholalic.info
 0.0.0.0 beinverontrade.com
 0.0.0.0 belloneparneve-ai.live
-0.0.0.0 better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitfhsoft.pro
 0.0.0.0 bitmaxair9solution.shop
@@ -337,7 +336,9 @@
 0.0.0.0 bradesco.atualize-acesso.click
 0.0.0.0 brelzunki.net
 0.0.0.0 bremasor.com
+0.0.0.0 bretatib.web.app
 0.0.0.0 bright-dividenward.co.uk
+0.0.0.0 brightvaro.shop
 0.0.0.0 brinvora.pro
 0.0.0.0 bt-cmp.link.cam
 0.0.0.0 btc-melora254.live
@@ -351,6 +352,7 @@
 0.0.0.0 calyptra.pro
 0.0.0.0 carmine-sandals.shop
 0.0.0.0 carpuswealth.com
+0.0.0.0 centersstretch.litknit.com
 0.0.0.0 cethub.com
 0.0.0.0 cf99a7.yl029.com
 0.0.0.0 chey-luxe-platform-pro.pages.dev
@@ -369,7 +371,9 @@
 0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 crowngpt.digital
+0.0.0.0 cyclic.sh
 0.0.0.0 daggiricre.cyou
+0.0.0.0 dakloun.firebaseapp.com
 0.0.0.0 davidmcgibney.org
 0.0.0.0 de.9hdxhairs.com
 0.0.0.0 dekyrie-entry-gate.base44.app
@@ -386,6 +390,7 @@
 0.0.0.0 dnlstic.eu.cc
 0.0.0.0 dnlvilr.buzz
 0.0.0.0 dobrywyborxkplochwila.site
+0.0.0.0 doktor-42.pages.dev
 0.0.0.0 domachetendi3.web.app
 0.0.0.0 doralumind.shop
 0.0.0.0 doriomavuel.info
@@ -401,11 +406,14 @@
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
+0.0.0.0 edgeone-hf2bmy5w-dp5xwz14us0m.edgeone.dev
+0.0.0.0 educational-blush-ooupnjp2.edgeone.dev
 0.0.0.0 egg-dpqkwz9sw88g.edgeone.dev
 0.0.0.0 ehrhfgbed.sbs
 0.0.0.0 elegant-frock.shop
 0.0.0.0 eliteqai.org
 0.0.0.0 eloreance.net
+0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 enovira.shop
@@ -426,6 +434,7 @@
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 ferveurplacoire.net
 0.0.0.0 fgtc0o5k.cyou
+0.0.0.0 fgvwfa.shop
 0.0.0.0 finanzadigitale.pro
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finlab4-eligendi70.sbs
@@ -460,10 +469,12 @@
 0.0.0.0 gewinnekta.live
 0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
 0.0.0.0 glaum-totch.shop
+0.0.0.0 glazkapitonisai.com
 0.0.0.0 globaltraderscorporation.net
 0.0.0.0 goldqueen.net
 0.0.0.0 grandepargence.com
 0.0.0.0 greekdispatch.digital
+0.0.0.0 grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev
 0.0.0.0 gsports.info
 0.0.0.0 guaitcimer.online
 0.0.0.0 gyromsmode.casa
@@ -492,6 +503,7 @@
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
 0.0.0.0 ipglfsq.top
+0.0.0.0 ipoutcomes.com
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
 0.0.0.0 irresasnor.store
@@ -508,6 +520,7 @@
 0.0.0.0 johnmatthewalden.com
 0.0.0.0 jufrali.shop
 0.0.0.0 juristconsult.services
+0.0.0.0 jyskdeal.shop
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kajuaru-uedingunoaide.com
 0.0.0.0 kalvexi.shop
@@ -525,6 +538,7 @@
 0.0.0.0 kzcixk.com
 0.0.0.0 larg-profitarian.pro
 0.0.0.0 large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev
+0.0.0.0 laxizentovexotavo.click
 0.0.0.0 lb1vso.sbs
 0.0.0.0 ledgeranity.cloud
 0.0.0.0 ledgior-live.weebly.com
@@ -543,10 +557,12 @@
 0.0.0.0 lucentrixpro-nl.live
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
+0.0.0.0 m.whcore.com
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 m6qx5pt.skin
 0.0.0.0 mahlazkikadyalo.blogspot.com
 0.0.0.0 maisonettea.vip
+0.0.0.0 mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 mebledfgesign.shop
 0.0.0.0 medicine-archive.pl
@@ -588,7 +604,6 @@
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
 0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
-0.0.0.0 olx-82725800.gp47.com
 0.0.0.0 olx.171328482-wszystkie.shop
 0.0.0.0 olx.dk-fk8128gc.sbs
 0.0.0.0 olx.ofep23891.shop
@@ -608,9 +623,8 @@
 0.0.0.0 orderfinalize.icu
 0.0.0.0 ornavkastlund.net
 0.0.0.0 outlook4-de.weebly.com
-0.0.0.0 overall-azure-l9dhrfal-dpsy9jp08ssd.edgeone.dev
+0.0.0.0 owala-butelka.pl
 0.0.0.0 oxcssscomm.weebly.com
-0.0.0.0 oyear.dragme.com
 0.0.0.0 oylumex.live
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 panlivo.shop
@@ -649,6 +663,7 @@
 0.0.0.0 prim-clients.com
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 print.syniexa.de
+0.0.0.0 priskkak264.eu.cc
 0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
@@ -723,6 +738,7 @@
 0.0.0.0 solidariteitwelvaart.net
 0.0.0.0 solucita-ya.lovable.app
 0.0.0.0 solvavermburg.shop
+0.0.0.0 sommelorwealth-be.com
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
@@ -750,6 +766,7 @@
 0.0.0.0 tacticalabsx.shop
 0.0.0.0 tampaslope.store
 0.0.0.0 tapruno.shop
+0.0.0.0 tarios.africa
 0.0.0.0 tariralodevaden.sbs
 0.0.0.0 tarnfundvane.online
 0.0.0.0 tatto-travel.com
@@ -764,10 +781,10 @@
 0.0.0.0 televelpro.club
 0.0.0.0 tendeengro.rest
 0.0.0.0 tenutaaurelia.live
+0.0.0.0 tereqazxwp.beer
 0.0.0.0 tessboost.info
 0.0.0.0 test4-dpxwhpzsosk2.edgeone.dev
 0.0.0.0 tewznvqlka.shop
-0.0.0.0 texebzplav.shop
 0.0.0.0 texemxxoxs.click
 0.0.0.0 thegeldronaiupdates.org
 0.0.0.0 thrivecapitalbase.com
@@ -844,7 +861,6 @@
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
-0.0.0.0 welcome-global-fvqepoj2-dpn77ls446c9.edgeone.dev
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
@@ -853,8 +869,8 @@
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wirespacep.site
 0.0.0.0 wolphone.net
-0.0.0.0 wonderland-dpumd0w6vr5q.edgeone.dev
 0.0.0.0 worldpulseiq.pro
+0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wtsvzt.click
 0.0.0.0 www.bosepolska.pl
 0.0.0.0 www.brt-asv.eu.cc
@@ -892,3 +908,4 @@
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev
 0.0.0.0 zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev
+0.0.0.0 zynelopattern.click

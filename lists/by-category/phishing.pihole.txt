@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-24
-# Domains: 885
+# Generated: 2026-12-25
+# Domains: 902
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -245,7 +245,6 @@
 ||addizbusca.store^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addwets.top^
-||adishitech.pages.dev^
 ||ahoystack.com^
 ||ai-bot-iplex.com^
 ||ai-nexork.com^
@@ -296,6 +295,7 @@
 ||allmediasuppliesinc.com^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
+||aneoosthesia.info^
 ||annlivesley.wixsite.com^
 ||apartsbook.pl^
 ||apogee-dexlink-platform.com^
@@ -324,7 +324,6 @@
 ||becudgelledooecholalic.info^
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
-||better-scarlet-je2kikyc-dpmsgo150pu7.edgeone.dev^
 ||bisdank.cyou^
 ||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
@@ -337,7 +336,9 @@
 ||bradesco.atualize-acesso.click^
 ||brelzunki.net^
 ||bremasor.com^
+||bretatib.web.app^
 ||bright-dividenward.co.uk^
+||brightvaro.shop^
 ||brinvora.pro^
 ||bt-cmp.link.cam^
 ||btc-melora254.live^
@@ -351,6 +352,7 @@
 ||calyptra.pro^
 ||carmine-sandals.shop^
 ||carpuswealth.com^
+||centersstretch.litknit.com^
 ||cethub.com^
 ||cf99a7.yl029.com^
 ||chey-luxe-platform-pro.pages.dev^
@@ -369,7 +371,9 @@
 ||corvidventures.net^
 ||courierguyzarr.weebly.com^
 ||crowngpt.digital^
+||cyclic.sh^
 ||daggiricre.cyou^
+||dakloun.firebaseapp.com^
 ||davidmcgibney.org^
 ||de.9hdxhairs.com^
 ||dekyrie-entry-gate.base44.app^
@@ -386,6 +390,7 @@
 ||dnlstic.eu.cc^
 ||dnlvilr.buzz^
 ||dobrywyborxkplochwila.site^
+||doktor-42.pages.dev^
 ||domachetendi3.web.app^
 ||doralumind.shop^
 ||doriomavuel.info^
@@ -401,11 +406,14 @@
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
+||edgeone-hf2bmy5w-dp5xwz14us0m.edgeone.dev^
+||educational-blush-ooupnjp2.edgeone.dev^
 ||egg-dpqkwz9sw88g.edgeone.dev^
 ||ehrhfgbed.sbs^
 ||elegant-frock.shop^
 ||eliteqai.org^
 ||eloreance.net^
+||eltrummoxiswarecloud.com^
 ||emp-online-sales.shop^
 ||eng-suiteap.wixstudio.com^
 ||enovira.shop^
@@ -426,6 +434,7 @@
 ||fd1c90.lovessparkle.com^
 ||ferveurplacoire.net^
 ||fgtc0o5k.cyou^
+||fgvwfa.shop^
 ||finanzadigitale.pro^
 ||finlab3-voluptatem34.com^
 ||finlab4-eligendi70.sbs^
@@ -460,10 +469,12 @@
 ||gewinnekta.live^
 ||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
 ||glaum-totch.shop^
+||glazkapitonisai.com^
 ||globaltraderscorporation.net^
 ||goldqueen.net^
 ||grandepargence.com^
 ||greekdispatch.digital^
+||grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev^
 ||gsports.info^
 ||guaitcimer.online^
 ||gyromsmode.casa^
@@ -492,6 +503,7 @@
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
 ||ipglfsq.top^
+||ipoutcomes.com^
 ||ironcredmere.org^
 ||irpo812029.help^
 ||irresasnor.store^
@@ -508,6 +520,7 @@
 ||johnmatthewalden.com^
 ||jufrali.shop^
 ||juristconsult.services^
+||jyskdeal.shop^
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
@@ -525,6 +538,7 @@
 ||kzcixk.com^
 ||larg-profitarian.pro^
 ||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
+||laxizentovexotavo.click^
 ||lb1vso.sbs^
 ||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
@@ -543,10 +557,12 @@
 ||lucentrixpro-nl.live^
 ||lxuety.online^
 ||lymmfyjd.com^
+||m.whcore.com^
 ||m5trce.mkaffiliateinc.com^
 ||m6qx5pt.skin^
 ||mahlazkikadyalo.blogspot.com^
 ||maisonettea.vip^
+||mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||mebledfgesign.shop^
 ||medicine-archive.pl^
@@ -588,7 +604,6 @@
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
-||olx-82725800.gp47.com^
 ||olx.171328482-wszystkie.shop^
 ||olx.dk-fk8128gc.sbs^
 ||olx.ofep23891.shop^
@@ -608,9 +623,8 @@
 ||orderfinalize.icu^
 ||ornavkastlund.net^
 ||outlook4-de.weebly.com^
-||overall-azure-l9dhrfal-dpsy9jp08ssd.edgeone.dev^
+||owala-butelka.pl^
 ||oxcssscomm.weebly.com^
-||oyear.dragme.com^
 ||oylumex.live^
 ||pakaz-id32849.eu.cc^
 ||panlivo.shop^
@@ -649,6 +663,7 @@
 ||prim-clients.com^
 ||primehubcenter.sbs^
 ||print.syniexa.de^
+||priskkak264.eu.cc^
 ||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
@@ -723,6 +738,7 @@
 ||solidariteitwelvaart.net^
 ||solucita-ya.lovable.app^
 ||solvavermburg.shop^
+||sommelorwealth-be.com^
 ||sorvelutic-de.live^
 ||sorvelutic-nl.live^
 ||sp29ct-fenun-biz-ravti-kelro.pages.dev^
@@ -750,6 +766,7 @@
 ||tacticalabsx.shop^
 ||tampaslope.store^
 ||tapruno.shop^
+||tarios.africa^
 ||tariralodevaden.sbs^
 ||tarnfundvane.online^
 ||tatto-travel.com^
@@ -764,10 +781,10 @@
 ||televelpro.club^
 ||tendeengro.rest^
 ||tenutaaurelia.live^
+||tereqazxwp.beer^
 ||tessboost.info^
 ||test4-dpxwhpzsosk2.edgeone.dev^
 ||tewznvqlka.shop^
-||texebzplav.shop^
 ||texemxxoxs.click^
 ||thegeldronaiupdates.org^
 ||thrivecapitalbase.com^
@@ -844,7 +861,6 @@
 ||wagabonpolar.base44.app^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
-||welcome-global-fvqepoj2-dpn77ls446c9.edgeone.dev^
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
@@ -853,8 +869,8 @@
 ||windthistle.glazepro.info^
 ||wirespacep.site^
 ||wolphone.net^
-||wonderland-dpumd0w6vr5q.edgeone.dev^
 ||worldpulseiq.pro^
+||wp73jw.webwave.dev^
 ||wtsvzt.click^
 ||www.bosepolska.pl^
 ||www.brt-asv.eu.cc^
@@ -892,3 +908,4 @@
 ||zlatnariznavana.net^
 ||zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev^
 ||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^
+||zynelopattern.click^
