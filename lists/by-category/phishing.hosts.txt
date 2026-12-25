@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-25
-# Domains: 857
+# Domains: 882
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -237,6 +237,7 @@
 0.0.0.0 74u4cv.veralefufepiro.info
 0.0.0.0 8668912.club
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
+0.0.0.0 8942737822-doradztwo.storage.googleapis.com
 0.0.0.0 9ubzya.info
 0.0.0.0 a-q-software.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
@@ -310,6 +311,7 @@
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitnera-ai.com
 0.0.0.0 bittomorena.pro
+0.0.0.0 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev
 0.0.0.0 blockhcair.github.io
 0.0.0.0 bnpbancoit.web.app
 0.0.0.0 bostonrelocationcenter.com
@@ -334,6 +336,7 @@
 0.0.0.0 carmine-sandals.shop
 0.0.0.0 carpuswealth.com
 0.0.0.0 centersstretch.litknit.com
+0.0.0.0 certificado.vouserpai.com.br
 0.0.0.0 cethub.com
 0.0.0.0 cf99a7.yl029.com
 0.0.0.0 chey-luxe-platform-pro.pages.dev
@@ -351,6 +354,7 @@
 0.0.0.0 coralinvertia.net
 0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
+0.0.0.0 credito-pichincha-seguro-facil.lovable.app
 0.0.0.0 crowngpt.digital
 0.0.0.0 cyclic.sh
 0.0.0.0 cytadelaskarbur.net
@@ -374,12 +378,14 @@
 0.0.0.0 drakefundelis.net
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 druvani.shop
+0.0.0.0 dseulm.shop
 0.0.0.0 dshshd.com
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dunecliffshale.bond
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
+0.0.0.0 easying-f7b8c.web.app
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
@@ -409,6 +415,7 @@
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 fgtc0o5k.cyou
 0.0.0.0 fgvwfa.shop
+0.0.0.0 fikolorew.com
 0.0.0.0 finanzadigitale.pro
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finmanage.live
@@ -422,8 +429,10 @@
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortirendovanz.pro
+0.0.0.0 fortksa.com
 0.0.0.0 fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
 0.0.0.0 fpv6dk.elceego.pl
+0.0.0.0 franolonyx.click
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 friendsmeal.cyou
@@ -433,6 +442,7 @@
 0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
+0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gealpha.shop
 0.0.0.0 gewinnekta.live
 0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
@@ -459,6 +469,7 @@
 0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediateluminaryaiplatform.digital
+0.0.0.0 index-page-redirect-2kbe.bolt.host
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
@@ -489,6 +500,7 @@
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kajuaru-uedingunoaide.com
 0.0.0.0 kalvexi.shop
+0.0.0.0 kaweled.top
 0.0.0.0 kayit-oi.pro
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
@@ -511,6 +523,7 @@
 0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
 0.0.0.0 lesoirwarldyq.pro
 0.0.0.0 librecreditance.live
+0.0.0.0 liquidspace.ng
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
@@ -542,6 +555,7 @@
 0.0.0.0 movingbtrades.net
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
+0.0.0.0 murflek.shop
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 mx-flow.de
@@ -564,6 +578,7 @@
 0.0.0.0 norvethorne.org
 0.0.0.0 notoires-fr.com
 0.0.0.0 nowdiario.click
+0.0.0.0 nowe-08-07-26.click
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
@@ -577,6 +592,7 @@
 0.0.0.0 olx.pl-oferta04842855.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omega-banking.pages.dev
+0.0.0.0 onkomuzyk.pages.dev
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
 0.0.0.0 ornavkastlund.net
@@ -620,6 +636,7 @@
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 print.syniexa.de
 0.0.0.0 priskkak264.eu.cc
+0.0.0.0 promoticashie0.com
 0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
@@ -647,10 +664,12 @@
 0.0.0.0 qvantaro-digital.pages.dev
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 raahbord.org
+0.0.0.0 ragocuu.com
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 randamira-ro.com
 0.0.0.0 rannedisco.rest
+0.0.0.0 rassadormi.casa
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 realgar-transom.shop
@@ -666,6 +685,7 @@
 0.0.0.0 riznacnik-hr.com
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
+0.0.0.0 rqqnohhi.shop
 0.0.0.0 ruvnari.cc
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
@@ -673,6 +693,7 @@
 0.0.0.0 sarah2442.github.io
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 scandalinen.live
+0.0.0.0 scompscarr.store
 0.0.0.0 segelrendiheim.net
 0.0.0.0 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 0.0.0.0 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
@@ -691,6 +712,8 @@
 0.0.0.0 smilingdead.com
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 snerventos.casa
+0.0.0.0 sognnfr.web.app
+0.0.0.0 soleinvestivoai.com
 0.0.0.0 solidariteitwelvaart-digital.pages.dev
 0.0.0.0 solidariteitwelvaart.net
 0.0.0.0 solucita-ya.lovable.app
@@ -713,6 +736,7 @@
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 storestable.online
+0.0.0.0 strovemontcapitalcanada-ai.com
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 sugsynosuite.site
 0.0.0.0 suitapp-ensite.wixstudio.com
@@ -835,6 +859,7 @@
 0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
+0.0.0.0 www.perpetualmotioninc.com
 0.0.0.0 www.prime-gamma-eight.vercel.app
 0.0.0.0 www.rovencrest-ai.com
 0.0.0.0 www.shacksign.com

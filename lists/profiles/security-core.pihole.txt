@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-25
-# Domains: 1636
+# Domains: 1661
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -255,6 +255,7 @@
 ||8668912.club^
 ||8862768766-miejsca.storage.googleapis.com^
 ||888.kkkkwb.com^
+||8942737822-doradztwo.storage.googleapis.com^
 ||9ubzya.info^
 ||a-q-software.com^
 ||a.lvhuiming.com^
@@ -391,6 +392,7 @@
 ||bitnera-ai.com^
 ||bittomorena.pro^
 ||bkktech-thai.com^
+||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
 ||blankeyeo.com^
 ||blessdayservices.org^
 ||blinuxshell.ir^
@@ -458,6 +460,7 @@
 ||celebratingseniors.net^
 ||centersstretch.litknit.com^
 ||ceramicasaosebastiao.com.br^
+||certificado.vouserpai.com.br^
 ||cethub.com^
 ||cf99a7.yl029.com^
 ||cfs10.blog.daum.net^
@@ -508,6 +511,7 @@
 ||cpofficial.com^
 ||cqintzfep6rw6jc9.public.blob.vercel-storage.com^
 ||crazywickedaddiction.com^
+||credito-pichincha-seguro-facil.lovable.app^
 ||cresvin.com^
 ||crm.lanhsin.eu^
 ||crmocv.ru^
@@ -599,6 +603,7 @@
 ||drgenov.com^
 ||drpbxlgn92q.alert-notifications.app^
 ||druvani.shop^
+||dseulm.shop^
 ||dshshd.com^
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
@@ -611,6 +616,7 @@
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
 ||easycryptos.org^
+||easying-f7b8c.web.app^
 ||easyrentbyowner.com^
 ||ebullientlife.in^
 ||ecvk5p.odcinek86.forum^
@@ -662,6 +668,7 @@
 ||fern46.com^
 ||fgtc0o5k.cyou^
 ||fgvwfa.shop^
+||fikolorew.com^
 ||file.blackint3.com^
 ||file.uhsea.com^
 ||filerit.com^
@@ -693,12 +700,14 @@
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
+||fortksa.com^
 ||fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev^
 ||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
 ||frame-kite.com^
 ||frame97.com^
 ||franbond.org^
+||franolonyx.click^
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||frelkdlasmna.cloudaccess.host^
 ||friendsmeal.cyou^
@@ -719,6 +728,7 @@
 ||gamefiledown.com^
 ||gaode11223.oss-ap-southeast-7.aliyuncs.com^
 ||garden-82.com^
+||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gboutros.howto.rocks^
 ||gealpha.shop^
 ||geoxsecurity.ro^
@@ -797,6 +807,7 @@
 ||immediateluminaryaiplatform.digital^
 ||impectorinternational.com^
 ||imperia243.com^
+||index-page-redirect-2kbe.bolt.host^
 ||infomaker.jp^
 ||infringe-appeal-form-46401.web.app^
 ||infrwin.ink^
@@ -848,6 +859,7 @@
 ||kamaikendraapk.com.in^
 ||kavacanada.ca^
 ||kavyasourcing.com^
+||kaweled.top^
 ||kayit-oi.pro^
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
@@ -895,6 +907,7 @@
 ||lightcord.net^
 ||lindnerelektroanlagen.de^
 ||linenquill.com^
+||liquidspace.ng^
 ||lish.li^
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
@@ -981,6 +994,7 @@
 ||multi-roblox.cc^
 ||multiroblx.com^
 ||munihuacho.gob.pe^
+||murflek.shop^
 ||muse-rakuten-zoom-slides.pages.dev^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
 ||mx-flow.de^
@@ -1034,6 +1048,7 @@
 ||nova-client.st^
 ||novasms.com.mx^
 ||nowdiario.click^
+||nowe-08-07-26.click^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
@@ -1057,6 +1072,7 @@
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
 ||onfiltre.com.tr^
+||onkomuzyk.pages.dev^
 ||onmobile.co.za^
 ||openprojecto.store^
 ||opsecmod.st^
@@ -1138,6 +1154,7 @@
 ||programandojuntos.us.tempcloudsite.com^
 ||programloader.click^
 ||projetodegente.com^
+||promoticashie0.com^
 ||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
@@ -1180,11 +1197,13 @@
 ||qwyg9j.gans-law.com^
 ||raahbord.org^
 ||radium-client.net^
+||ragocuu.com^
 ||ralimo.shop^
 ||ramiadison.cyou^
 ||ramirex.ro^
 ||randamira-ro.com^
 ||rannedisco.rest^
+||rassadormi.casa^
 ||raster15.com^
 ||ravennaguadagivonai-it.live^
 ||razao.pt^
@@ -1225,6 +1244,7 @@
 ||roshade.to^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
+||rqqnohhi.shop^
 ||runelight.net^
 ||runelite.cc^
 ||runeliteplus.net^
@@ -1250,6 +1270,7 @@
 ||scandalinen.live^
 ||schemaleap1.com^
 ||scoala1gherla.ro^
+||scompscarr.store^
 ||scope68.com^
 ||scrroeder.com^
 ||sdnau254.com^
@@ -1318,6 +1339,8 @@
 ||softdl.360tpcdn.com^
 ||softdl2.360tpcdn.com^
 ||softdl4.360.cn^
+||sognnfr.web.app^
+||soleinvestivoai.com^
 ||solidariteitwelvaart-digital.pages.dev^
 ||solidariteitwelvaart.net^
 ||solucita-ya.lovable.app^
@@ -1365,6 +1388,7 @@
 ||stitch15.com^
 ||storestable.online^
 ||streammobs.com^
+||strovemontcapitalcanada-ai.com^
 ||structuressplash.favornet.com^
 ||studiogioeli.it^
 ||studiologosstp.it^
@@ -1593,6 +1617,7 @@
 ||www.loftbedexport.com^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
+||www.perpetualmotioninc.com^
 ||www.prime-gamma-eight.vercel.app^
 ||www.rovencrest-ai.com^
 ||www.shacksign.com^

@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-25
-# Domains: 1636
+# Domains: 1661
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -255,6 +255,7 @@
 0.0.0.0 8668912.club
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 888.kkkkwb.com
+0.0.0.0 8942737822-doradztwo.storage.googleapis.com
 0.0.0.0 9ubzya.info
 0.0.0.0 a-q-software.com
 0.0.0.0 a.lvhuiming.com
@@ -391,6 +392,7 @@
 0.0.0.0 bitnera-ai.com
 0.0.0.0 bittomorena.pro
 0.0.0.0 bkktech-thai.com
+0.0.0.0 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev
 0.0.0.0 blankeyeo.com
 0.0.0.0 blessdayservices.org
 0.0.0.0 blinuxshell.ir
@@ -458,6 +460,7 @@
 0.0.0.0 celebratingseniors.net
 0.0.0.0 centersstretch.litknit.com
 0.0.0.0 ceramicasaosebastiao.com.br
+0.0.0.0 certificado.vouserpai.com.br
 0.0.0.0 cethub.com
 0.0.0.0 cf99a7.yl029.com
 0.0.0.0 cfs10.blog.daum.net
@@ -508,6 +511,7 @@
 0.0.0.0 cpofficial.com
 0.0.0.0 cqintzfep6rw6jc9.public.blob.vercel-storage.com
 0.0.0.0 crazywickedaddiction.com
+0.0.0.0 credito-pichincha-seguro-facil.lovable.app
 0.0.0.0 cresvin.com
 0.0.0.0 crm.lanhsin.eu
 0.0.0.0 crmocv.ru
@@ -599,6 +603,7 @@
 0.0.0.0 drgenov.com
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 druvani.shop
+0.0.0.0 dseulm.shop
 0.0.0.0 dshshd.com
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
@@ -611,6 +616,7 @@
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 easycryptos.org
+0.0.0.0 easying-f7b8c.web.app
 0.0.0.0 easyrentbyowner.com
 0.0.0.0 ebullientlife.in
 0.0.0.0 ecvk5p.odcinek86.forum
@@ -662,6 +668,7 @@
 0.0.0.0 fern46.com
 0.0.0.0 fgtc0o5k.cyou
 0.0.0.0 fgvwfa.shop
+0.0.0.0 fikolorew.com
 0.0.0.0 file.blackint3.com
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
@@ -693,12 +700,14 @@
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortirendovanz.pro
+0.0.0.0 fortksa.com
 0.0.0.0 fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 franbond.org
+0.0.0.0 franolonyx.click
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 friendsmeal.cyou
@@ -719,6 +728,7 @@
 0.0.0.0 gamefiledown.com
 0.0.0.0 gaode11223.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 garden-82.com
+0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gealpha.shop
 0.0.0.0 geoxsecurity.ro
@@ -797,6 +807,7 @@
 0.0.0.0 immediateluminaryaiplatform.digital
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
+0.0.0.0 index-page-redirect-2kbe.bolt.host
 0.0.0.0 infomaker.jp
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 infrwin.ink
@@ -848,6 +859,7 @@
 0.0.0.0 kamaikendraapk.com.in
 0.0.0.0 kavacanada.ca
 0.0.0.0 kavyasourcing.com
+0.0.0.0 kaweled.top
 0.0.0.0 kayit-oi.pro
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
@@ -895,6 +907,7 @@
 0.0.0.0 lightcord.net
 0.0.0.0 lindnerelektroanlagen.de
 0.0.0.0 linenquill.com
+0.0.0.0 liquidspace.ng
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
@@ -981,6 +994,7 @@
 0.0.0.0 multi-roblox.cc
 0.0.0.0 multiroblx.com
 0.0.0.0 munihuacho.gob.pe
+0.0.0.0 murflek.shop
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 mx-flow.de
@@ -1034,6 +1048,7 @@
 0.0.0.0 nova-client.st
 0.0.0.0 novasms.com.mx
 0.0.0.0 nowdiario.click
+0.0.0.0 nowe-08-07-26.click
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
@@ -1057,6 +1072,7 @@
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omega-banking.pages.dev
 0.0.0.0 onfiltre.com.tr
+0.0.0.0 onkomuzyk.pages.dev
 0.0.0.0 onmobile.co.za
 0.0.0.0 openprojecto.store
 0.0.0.0 opsecmod.st
@@ -1138,6 +1154,7 @@
 0.0.0.0 programandojuntos.us.tempcloudsite.com
 0.0.0.0 programloader.click
 0.0.0.0 projetodegente.com
+0.0.0.0 promoticashie0.com
 0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
 0.0.0.0 provechfirme.net
@@ -1180,11 +1197,13 @@
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 raahbord.org
 0.0.0.0 radium-client.net
+0.0.0.0 ragocuu.com
 0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
 0.0.0.0 randamira-ro.com
 0.0.0.0 rannedisco.rest
+0.0.0.0 rassadormi.casa
 0.0.0.0 raster15.com
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 razao.pt
@@ -1225,6 +1244,7 @@
 0.0.0.0 roshade.to
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
+0.0.0.0 rqqnohhi.shop
 0.0.0.0 runelight.net
 0.0.0.0 runelite.cc
 0.0.0.0 runeliteplus.net
@@ -1250,6 +1270,7 @@
 0.0.0.0 scandalinen.live
 0.0.0.0 schemaleap1.com
 0.0.0.0 scoala1gherla.ro
+0.0.0.0 scompscarr.store
 0.0.0.0 scope68.com
 0.0.0.0 scrroeder.com
 0.0.0.0 sdnau254.com
@@ -1318,6 +1339,8 @@
 0.0.0.0 softdl.360tpcdn.com
 0.0.0.0 softdl2.360tpcdn.com
 0.0.0.0 softdl4.360.cn
+0.0.0.0 sognnfr.web.app
+0.0.0.0 soleinvestivoai.com
 0.0.0.0 solidariteitwelvaart-digital.pages.dev
 0.0.0.0 solidariteitwelvaart.net
 0.0.0.0 solucita-ya.lovable.app
@@ -1365,6 +1388,7 @@
 0.0.0.0 stitch15.com
 0.0.0.0 storestable.online
 0.0.0.0 streammobs.com
+0.0.0.0 strovemontcapitalcanada-ai.com
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 studiogioeli.it
 0.0.0.0 studiologosstp.it
@@ -1593,6 +1617,7 @@
 0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.ope-143109.pro
 0.0.0.0 www.pasaz.shop
+0.0.0.0 www.perpetualmotioninc.com
 0.0.0.0 www.prime-gamma-eight.vercel.app
 0.0.0.0 www.rovencrest-ai.com
 0.0.0.0 www.shacksign.com

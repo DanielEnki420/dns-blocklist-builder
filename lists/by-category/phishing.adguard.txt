@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-25
-# Domains: 857
+# Domains: 882
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -237,6 +237,7 @@
 ||74u4cv.veralefufepiro.info^
 ||8668912.club^
 ||8862768766-miejsca.storage.googleapis.com^
+||8942737822-doradztwo.storage.googleapis.com^
 ||9ubzya.info^
 ||a-q-software.com^
 ||a6sa5k.renacermujerhoy.com^
@@ -310,6 +311,7 @@
 ||bitmaxair9solution.shop^
 ||bitnera-ai.com^
 ||bittomorena.pro^
+||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
 ||blockhcair.github.io^
 ||bnpbancoit.web.app^
 ||bostonrelocationcenter.com^
@@ -334,6 +336,7 @@
 ||carmine-sandals.shop^
 ||carpuswealth.com^
 ||centersstretch.litknit.com^
+||certificado.vouserpai.com.br^
 ||cethub.com^
 ||cf99a7.yl029.com^
 ||chey-luxe-platform-pro.pages.dev^
@@ -351,6 +354,7 @@
 ||coralinvertia.net^
 ||corvidventures.net^
 ||courierguyzarr.weebly.com^
+||credito-pichincha-seguro-facil.lovable.app^
 ||crowngpt.digital^
 ||cyclic.sh^
 ||cytadelaskarbur.net^
@@ -374,12 +378,14 @@
 ||drakefundelis.net^
 ||drpbxlgn92q.alert-notifications.app^
 ||druvani.shop^
+||dseulm.shop^
 ||dshshd.com^
 ||du-pa-co-online.weebly.com^
 ||dunecliffshale.bond^
 ||duranepoli.pro^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||easying-f7b8c.web.app^
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
@@ -409,6 +415,7 @@
 ||fd1c90.lovessparkle.com^
 ||fgtc0o5k.cyou^
 ||fgvwfa.shop^
+||fikolorew.com^
 ||finanzadigitale.pro^
 ||finlab3-voluptatem34.com^
 ||finmanage.live^
@@ -422,8 +429,10 @@
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
+||fortksa.com^
 ||fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev^
 ||fpv6dk.elceego.pl^
+||franolonyx.click^
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||frelkdlasmna.cloudaccess.host^
 ||friendsmeal.cyou^
@@ -433,6 +442,7 @@
 ||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
+||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gealpha.shop^
 ||gewinnekta.live^
 ||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
@@ -459,6 +469,7 @@
 ||idwiyp.thelowendtheoryfilm.com^
 ||immediate-edge.co^
 ||immediateluminaryaiplatform.digital^
+||index-page-redirect-2kbe.bolt.host^
 ||infringe-appeal-form-46401.web.app^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
@@ -489,6 +500,7 @@
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
+||kaweled.top^
 ||kayit-oi.pro^
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
@@ -511,6 +523,7 @@
 ||left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev^
 ||lesoirwarldyq.pro^
 ||librecreditance.live^
+||liquidspace.ng^
 ||lish.li^
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
@@ -542,6 +555,7 @@
 ||movingbtrades.net^
 ||msgvpop.wixsite.com^
 ||mt8743-53e1d.web.app^
+||murflek.shop^
 ||muse-rakuten-zoom-slides.pages.dev^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
 ||mx-flow.de^
@@ -564,6 +578,7 @@
 ||norvethorne.org^
 ||notoires-fr.com^
 ||nowdiario.click^
+||nowe-08-07-26.click^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
@@ -577,6 +592,7 @@
 ||olx.pl-oferta04842855.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
+||onkomuzyk.pages.dev^
 ||openprojecto.store^
 ||orbistack.site^
 ||ornavkastlund.net^
@@ -620,6 +636,7 @@
 ||primehubcenter.sbs^
 ||print.syniexa.de^
 ||priskkak264.eu.cc^
+||promoticashie0.com^
 ||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
@@ -647,10 +664,12 @@
 ||qvantaro-digital.pages.dev^
 ||qwyg9j.gans-law.com^
 ||raahbord.org^
+||ragocuu.com^
 ||ralimo.shop^
 ||ramiadison.cyou^
 ||randamira-ro.com^
 ||rannedisco.rest^
+||rassadormi.casa^
 ||ravennaguadagivonai-it.live^
 ||rconinatpon.lovable.app^
 ||realgar-transom.shop^
@@ -666,6 +685,7 @@
 ||riznacnik-hr.com^
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
+||rqqnohhi.shop^
 ||ruvnari.cc^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
@@ -673,6 +693,7 @@
 ||sarah2442.github.io^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
+||scompscarr.store^
 ||segelrendiheim.net^
 ||selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev^
 ||selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev^
@@ -691,6 +712,8 @@
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||snerventos.casa^
+||sognnfr.web.app^
+||soleinvestivoai.com^
 ||solidariteitwelvaart-digital.pages.dev^
 ||solidariteitwelvaart.net^
 ||solucita-ya.lovable.app^
@@ -713,6 +736,7 @@
 ||stellar-cannoli-26c75a.netlify.app^
 ||sterkebetalholm-nl.live^
 ||storestable.online^
+||strovemontcapitalcanada-ai.com^
 ||structuressplash.favornet.com^
 ||sugsynosuite.site^
 ||suitapp-ensite.wixstudio.com^
@@ -835,6 +859,7 @@
 ||www.loftbedexport.com^
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
+||www.perpetualmotioninc.com^
 ||www.prime-gamma-eight.vercel.app^
 ||www.rovencrest-ai.com^
 ||www.shacksign.com^
