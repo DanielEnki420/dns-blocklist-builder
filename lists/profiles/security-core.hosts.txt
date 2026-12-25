@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-25
-# Domains: 1611
+# Domains: 1636
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -289,12 +289,14 @@
 0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
+0.0.0.0 allegro.1029h843h.shop
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.id2893422.shop
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
+0.0.0.0 allegro.pl-oferta47524.click
 0.0.0.0 allegro.pl-ogloszezenie12489187.shop
 0.0.0.0 allegro.safasdws.top
 0.0.0.0 allegro.wicreset.pl
@@ -351,6 +353,7 @@
 0.0.0.0 auctisfin.com
 0.0.0.0 audicontadores.com
 0.0.0.0 auntieschaikhana.co.uk
+0.0.0.0 auntrixcipherai.com
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 aurinmovia.net
 0.0.0.0 auroralinkplatform.com
@@ -518,6 +521,7 @@
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 cutting-edge.in
 0.0.0.0 cyclic.sh
+0.0.0.0 cytadelaskarbur.net
 0.0.0.0 d.14yaa.com
 0.0.0.0 d.kpzip.com
 0.0.0.0 d.wanyouxi7.com
@@ -594,6 +598,7 @@
 0.0.0.0 dreamwatchevent.com
 0.0.0.0 drgenov.com
 0.0.0.0 drpbxlgn92q.alert-notifications.app
+0.0.0.0 druvani.shop
 0.0.0.0 dshshd.com
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
@@ -818,6 +823,7 @@
 0.0.0.0 itco.pe
 0.0.0.0 itssprout.com
 0.0.0.0 izkavo.shop
+0.0.0.0 jaldemu.shop
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jasperclient.org
@@ -845,6 +851,7 @@
 0.0.0.0 kayit-oi.pro
 0.0.0.0 keenledgeriment.net
 0.0.0.0 keepuexternal.maxxecom.com
+0.0.0.0 keldravo.shop
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 khavar.com
 0.0.0.0 kimyen.net
@@ -892,12 +899,14 @@
 0.0.0.0 lit-software-services.firebaseapp.com
 0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 livinginpurpose.co.za
+0.0.0.0 ll48868584.cn
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 lol.businesstour.net
+0.0.0.0 lolawendell133rls1-183.workers.dev
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 losadi-lasono.info
@@ -949,6 +958,7 @@
 0.0.0.0 mm2027.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 mmns.oss-me-east-1.aliyuncs.com
 0.0.0.0 mnurlogistics.az
+0.0.0.0 modigborsvik.com
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moganstvo-rastic.live
 0.0.0.0 mogimall.com
@@ -1011,6 +1021,7 @@
 0.0.0.0 noammaddons.org
 0.0.0.0 noamskyblock.com
 0.0.0.0 noithaticon.vn
+0.0.0.0 nordiqopl.com
 0.0.0.0 norevanto.com
 0.0.0.0 norvenvault.live
 0.0.0.0 norvethorne.org
@@ -1024,6 +1035,7 @@
 0.0.0.0 novasms.com.mx
 0.0.0.0 nowdiario.click
 0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
+0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
@@ -1068,6 +1080,7 @@
 0.0.0.0 panlivo.shop
 0.0.0.0 paqydorixy.com
 0.0.0.0 paretandassociates.screenconnect.com
+0.0.0.0 particumbre-ai.net
 0.0.0.0 pasta-rada.ch
 0.0.0.0 pay.aqiu6.com
 0.0.0.0 pcupd.com
@@ -1112,6 +1125,7 @@
 0.0.0.0 postap.qpon
 0.0.0.0 postelnini.mk
 0.0.0.0 poweredbyvr.com
+0.0.0.0 praviavextorai.com
 0.0.0.0 preciosasjoyitas.com.mx
 0.0.0.0 prepstarcenter.com
 0.0.0.0 prestigeclient.net
@@ -1150,6 +1164,7 @@
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 qqwwaa.tos-cn-hongkong.volces.com
+0.0.0.0 quantemarismax.sbs
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantum-capital.live
@@ -1334,6 +1349,7 @@
 0.0.0.0 starcountry.net
 0.0.0.0 stardexnexovumlydynamics.com
 0.0.0.0 starkkapholm.com
+0.0.0.0 startin-monpaycdn.wixstudio.com
 0.0.0.0 startingiotrexio.wixstudio.com
 0.0.0.0 static.filecr.com
 0.0.0.0 static.ilclock.com
@@ -1388,6 +1404,7 @@
 0.0.0.0 tebyatirim.org
 0.0.0.0 tecunonline.com
 0.0.0.0 tehnomag.rs
+0.0.0.0 teilpragur.net
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
@@ -1395,6 +1412,7 @@
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
 0.0.0.0 televelpro.club
+0.0.0.0 telexdelux.help
 0.0.0.0 tendeengro.rest
 0.0.0.0 tengfeidn.cn
 0.0.0.0 tenis-team-km.com
@@ -1413,6 +1431,7 @@
 0.0.0.0 themiamicarwash.com
 0.0.0.0 thenewslib.com
 0.0.0.0 thesalons.in
+0.0.0.0 thexylmedunqoravel.com
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tiacreation.club
 0.0.0.0 tickets-sprawnymarketing.com
@@ -1487,6 +1506,7 @@
 0.0.0.0 urbancityoutlet.shop
 0.0.0.0 urbanpro.mycpanel.rs
 0.0.0.0 urbnfarm.com
+0.0.0.0 urbotrade.com
 0.0.0.0 urlnote.cn
 0.0.0.0 usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev
 0.0.0.0 utparral.edu.mx
@@ -1533,6 +1553,7 @@
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wearsilent.com
+0.0.0.0 webcontent-general-16cc.2600713026.workers.dev
 0.0.0.0 websenorllc.com
 0.0.0.0 website.mypetapp.co.za
 0.0.0.0 weco2.oss-me-east-1.aliyuncs.com
@@ -1547,6 +1568,7 @@
 0.0.0.0 wielixclient.com
 0.0.0.0 wielixclient.net
 0.0.0.0 williamhomespace.com
+0.0.0.0 wimegeunlei.click
 0.0.0.0 win-download.org
 0.0.0.0 win.down.55kantu.com
 0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com
@@ -1565,6 +1587,7 @@
 0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.busanopen.org
+0.0.0.0 www.dcbiu.shop
 0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
 0.0.0.0 www.loftbedexport.com
@@ -1572,6 +1595,7 @@
 0.0.0.0 www.pasaz.shop
 0.0.0.0 www.prime-gamma-eight.vercel.app
 0.0.0.0 www.rovencrest-ai.com
+0.0.0.0 www.shacksign.com
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
@@ -1611,6 +1635,7 @@
 0.0.0.0 zenquri.pro
 0.0.0.0 zermelo-mavdani-velzuko.pages.dev
 0.0.0.0 zhbmusical.com
+0.0.0.0 zhcn-event-kaiyunsports.com
 0.0.0.0 zhigao5191.com
 0.0.0.0 zhikey.com
 0.0.0.0 zinnianame.com

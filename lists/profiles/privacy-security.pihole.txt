@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-25
-# Domains: 2252
+# Domains: 2277
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -439,12 +439,14 @@
 ||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
+||allegro.1029h843h.shop^
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
 ||allegro.id2893422.shop^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
+||allegro.pl-oferta47524.click^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.safasdws.top^
 ||allegro.wicreset.pl^
@@ -518,6 +520,7 @@
 ||auctisfin.com^
 ||audicontadores.com^
 ||auntieschaikhana.co.uk^
+||auntrixcipherai.com^
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
@@ -768,6 +771,7 @@
 ||customad.cnn.com^
 ||cutting-edge.in^
 ||cyclic.sh^
+||cytadelaskarbur.net^
 ||d.14yaa.com^
 ||d.kpzip.com^
 ||d.wanyouxi7.com^
@@ -857,6 +861,7 @@
 ||dreamwatchevent.com^
 ||drgenov.com^
 ||drpbxlgn92q.alert-notifications.app^
+||druvani.shop^
 ||dshshd.com^
 ||dsp.io^
 ||du-pa-co-online.weebly.com^
@@ -1173,6 +1178,7 @@
 ||izcle.com^
 ||izkavo.shop^
 ||jads.co^
+||jaldemu.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jasperclient.org^
@@ -1206,6 +1212,7 @@
 ||kayit-oi.pro^
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
+||keldravo.shop^
 ||kelvaroqzindarel.com^
 ||khavar.com^
 ||kickoffo.site^
@@ -1273,6 +1280,7 @@
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
 ||liveintent.com^
 ||livinginpurpose.co.za^
+||ll48868584.cn^
 ||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
@@ -1281,6 +1289,7 @@
 ||log.btopenworld.com^
 ||logsss.com^
 ||lol.businesstour.net^
+||lolawendell133rls1-183.workers.dev^
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
 ||losadi-lasono.info^
@@ -1367,6 +1376,7 @@
 ||moatads.com^
 ||mobclix.com^
 ||mobileanalytics.us-east-1.amazonaws.com^
+||modigborsvik.com^
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
 ||mogimall.com^
@@ -1443,6 +1453,7 @@
 ||noammaddons.org^
 ||noamskyblock.com^
 ||noithaticon.vn^
+||nordiqopl.com^
 ||norevanto.com^
 ||norvenvault.live^
 ||norvethorne.org^
@@ -1458,6 +1469,7 @@
 ||nowdiario.click^
 ||ntvk1.ru^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
+||oakbridgeliving.com^
 ||obsidianmesa.com^
 ||odinclient.com^
 ||odinclient.net^
@@ -1522,6 +1534,7 @@
 ||paqydorixy.com^
 ||parchedsofa.com^
 ||paretandassociates.screenconnect.com^
+||particumbre-ai.net^
 ||pasta-rada.ch^
 ||pay.aqiu6.com^
 ||paycounter.com^
@@ -1580,6 +1593,7 @@
 ||postap.qpon^
 ||postelnini.mk^
 ||poweredbyvr.com^
+||praviavextorai.com^
 ||prchecker.info^
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
@@ -1633,6 +1647,7 @@
 ||qiniuyunxz.yxflzs.com^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
+||quantemarismax.sbs^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
 ||quantserve.com^
@@ -1877,6 +1892,7 @@
 ||stardexnexovumlydynamics.com^
 ||starffa.com^
 ||starkkapholm.com^
+||startin-monpaycdn.wixstudio.com^
 ||startingiotrexio.wixstudio.com^
 ||stat-track.com^
 ||stat.cliche.se^
@@ -1959,6 +1975,7 @@
 ||tecunonline.com^
 ||teenrevenue.com^
 ||tehnomag.rs^
+||teilpragur.net^
 ||telecisxsu.love^
 ||telecorexo.help^
 ||teleevatex.club^
@@ -1966,6 +1983,7 @@
 ||teleshadoi.help^
 ||teletlnexs.beer^
 ||televelpro.club^
+||telexdelux.help^
 ||tendeengro.rest^
 ||tengfeidn.cn^
 ||tenis-team-km.com^
@@ -1989,6 +2007,7 @@
 ||therapistla.com^
 ||thesalons.in^
 ||thewavebeats.com^
+||thexylmedunqoravel.com^
 ||thrivecapitalbase.com^
 ||tiacreation.club^
 ||tickets-sprawnymarketing.com^
@@ -2094,6 +2113,7 @@
 ||urbancityoutlet.shop^
 ||urbanpro.mycpanel.rs^
 ||urbnfarm.com^
+||urbotrade.com^
 ||urlcash.net^
 ||urlnote.cn^
 ||usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev^
@@ -2151,6 +2171,7 @@
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||wearsilent.com^
+||webcontent-general-16cc.2600713026.workers.dev^
 ||webcounter.cz^
 ||webcounter.goweb.de^
 ||websenorllc.com^
@@ -2169,6 +2190,7 @@
 ||wielixclient.com^
 ||wielixclient.net^
 ||williamhomespace.com^
+||wimegeunlei.click^
 ||win-download.org^
 ||win.down.55kantu.com^
 ||windo.oss-cn-hongkong.aliyuncs.com^
@@ -2190,6 +2212,7 @@
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
 ||www.busanopen.org^
+||www.dcbiu.shop^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
@@ -2197,6 +2220,7 @@
 ||www.pasaz.shop^
 ||www.prime-gamma-eight.vercel.app^
 ||www.rovencrest-ai.com^
+||www.shacksign.com^
 ||www.stussy-polska.pl^
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
@@ -2251,6 +2275,7 @@
 ||zenquri.pro^
 ||zermelo-mavdani-velzuko.pages.dev^
 ||zhbmusical.com^
+||zhcn-event-kaiyunsports.com^
 ||zhigao5191.com^
 ||zhikey.com^
 ||zinnianame.com^

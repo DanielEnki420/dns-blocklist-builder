@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-25
-# Domains: 832
+# Domains: 857
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -254,12 +254,14 @@
 ||alebilet.pl91zc841.cyou^
 ||alebilet.pl92838282.shop^
 ||allegro-interbank-facebookddhl.ph^
+||allegro.1029h843h.shop^
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
 ||allegro.id2893422.shop^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
+||allegro.pl-oferta47524.click^
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.safasdws.top^
 ||allegrolokalnie.aukcja522.shop^
@@ -290,6 +292,7 @@
 ||atpartlvip.shop^
 ||aubreehjkgeraldine.pages.dev^
 ||auctisfin.com^
+||auntrixcipherai.com^
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
@@ -350,6 +353,7 @@
 ||courierguyzarr.weebly.com^
 ||crowngpt.digital^
 ||cyclic.sh^
+||cytadelaskarbur.net^
 ||dakloun.firebaseapp.com^
 ||davidmcgibney.org^
 ||de.9hdxhairs.com^
@@ -369,6 +373,7 @@
 ||doriomavuel.info^
 ||drakefundelis.net^
 ||drpbxlgn92q.alert-notifications.app^
+||druvani.shop^
 ||dshshd.com^
 ||du-pa-co-online.weebly.com^
 ||dunecliffshale.bond^
@@ -469,6 +474,7 @@
 ||isabelline-soutache.shop^
 ||isostradio.store^
 ||izkavo.shop^
+||jaldemu.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jbentr.captionedapp.com^
@@ -486,6 +492,7 @@
 ||kayit-oi.pro^
 ||keenledgeriment.net^
 ||keepuexternal.maxxecom.com^
+||keldravo.shop^
 ||kelvaroqzindarel.com^
 ||kneyinvrd.study^
 ||konyakutuharf.net^
@@ -507,10 +514,12 @@
 ||lish.li^
 ||lit-software-services.firebaseapp.com^
 ||little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev^
+||ll48868584.cn^
 ||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||localnewsmatrix.com^
+||lolawendell133rls1-183.workers.dev^
 ||losadi-lasono.info^
 ||lucentrixpro-nl.live^
 ||lxuety.online^
@@ -526,6 +535,7 @@
 ||metafb-jhyeins.firebaseapp.com^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
+||modigborsvik.com^
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
 ||motufondura.pro^
@@ -548,12 +558,14 @@
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
 ||nj-vanwardheater.com^
+||nordiqopl.com^
 ||norevanto.com^
 ||norvenvault.live^
 ||norvethorne.org^
 ||notoires-fr.com^
 ||nowdiario.click^
 ||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
+||oakbridgeliving.com^
 ||obsidianmesa.com^
 ||oferta4920175402.com^
 ||oferta792341.shop^
@@ -575,6 +587,7 @@
 ||pakaz-id32849.eu.cc^
 ||panlivo.shop^
 ||paqydorixy.com^
+||particumbre-ai.net^
 ||peakvestholt.live^
 ||pelamconte.store^
 ||pelletgroup48.com^
@@ -602,6 +615,7 @@
 ||possecircu.store^
 ||postap.qpon^
 ||poweredbyvr.com^
+||praviavextorai.com^
 ||prim-clients.com^
 ||primehubcenter.sbs^
 ||print.syniexa.de^
@@ -624,6 +638,7 @@
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
 ||qelvadriktech.click^
+||quantemarismax.sbs^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
 ||quantum-capital.live^
@@ -692,6 +707,7 @@
 ||standardsformentoring.com^
 ||stardexnexovumlydynamics.com^
 ||starkkapholm.com^
+||startin-monpaycdn.wixstudio.com^
 ||startingiotrexio.wixstudio.com^
 ||stationnement-antai-gouv-infractions.g-stav.eu^
 ||stellar-cannoli-26c75a.netlify.app^
@@ -712,6 +728,7 @@
 ||tatto-travel.com^
 ||taxonepath.digital^
 ||tebyatirim.org^
+||teilpragur.net^
 ||telecisxsu.love^
 ||telecorexo.help^
 ||teleevatex.club^
@@ -719,6 +736,7 @@
 ||teleshadoi.help^
 ||teletlnexs.beer^
 ||televelpro.club^
+||telexdelux.help^
 ||tendeengro.rest^
 ||tenutaaurelia.live^
 ||tereqazxwp.beer^
@@ -726,6 +744,7 @@
 ||test4-dpxwhpzsosk2.edgeone.dev^
 ||tewznvqlka.shop^
 ||texemxxoxs.click^
+||thexylmedunqoravel.com^
 ||thrivecapitalbase.com^
 ||tickets-sprawnymarketing.com^
 ||tilby.forum^
@@ -767,6 +786,7 @@
 ||urachattic.casa^
 ||urbancityoutlet.shop^
 ||urbnfarm.com^
+||urbotrade.com^
 ||urlnote.cn^
 ||usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev^
 ||uvv36gsbdd.cfd^
@@ -793,11 +813,13 @@
 ||wagabonpolar.base44.app^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
+||webcontent-general-16cc.2600713026.workers.dev^
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
 ||whatsappz-5tn.pages.dev^
 ||williamhomespace.com^
+||wimegeunlei.click^
 ||windthistle.glazepro.info^
 ||wirespacep.site^
 ||wolphone.net^
@@ -807,6 +829,7 @@
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
 ||www.busanopen.org^
+||www.dcbiu.shop^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
@@ -814,6 +837,7 @@
 ||www.pasaz.shop^
 ||www.prime-gamma-eight.vercel.app^
 ||www.rovencrest-ai.com^
+||www.shacksign.com^
 ||www.stussy-polska.pl^
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
@@ -834,6 +858,7 @@
 ||zenquri.pro^
 ||zermelo-mavdani-velzuko.pages.dev^
 ||zhbmusical.com^
+||zhcn-event-kaiyunsports.com^
 ||zinnianame.com^
 ||zlatnariznavana.net^
 ||zonal-scarlet-i4osuo8x-dp460hpo3xi8.edgeone.dev^
