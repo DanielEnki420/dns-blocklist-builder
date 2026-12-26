@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-25
-# Domains: 1661
+# Generated: 2026-12-26
+# Domains: 1670
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -36,7 +36,6 @@
 ||03avtd.weebly.com^
 ||03fwbvcx.shop^
 ||03n3uol.pages.dev^
-||03nlvk-3xo43-lut5i-lu9-n95ug.pages.dev^
 ||041lx-lixo2.f8wvpb.sbs^
 ||0435363wwe6237.weebly.com^
 ||0465kk.com^
@@ -229,7 +228,6 @@
 ||188tyesy.vercel.app^
 ||189tyesy.vercel.app^
 ||18tllktok.xyz^
-||1906ttttttt.com^
 ||1907453.my.id^
 ||190tyesy.vercel.app^
 ||198-macros.com^
@@ -321,6 +319,7 @@
 ||aneoosthesia.info^
 ||annadegismen.com^
 ||annlivesley.wixsite.com^
+||ansmedtraininginstitute.com^
 ||antibotchecker.pro^
 ||anubis-client.net^
 ||anubisclient.net^
@@ -434,6 +433,7 @@
 ||btcunitary177v-ai.com^
 ||bundle.kpzip.com^
 ||buruujtech.com^
+||buscarmi-icloud.app^
 ||bvmatqnam.com.vn^
 ||bzmufhqtybi.firebaseapp.com^
 ||c2.hostcon.st^
@@ -550,10 +550,12 @@
 ||deltaoutline8.com^
 ||dentasave.biz^
 ||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
+||desmoinesiaseamlessgutters.com^
 ||dezcom.com^
 ||dh.1121103.xyz^
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
+||dhlgajin.eu.cc^
 ||dinamikakargo.com^
 ||disk.accord1key.cn^
 ||displsfrom.casa^
@@ -619,6 +621,7 @@
 ||easying-f7b8c.web.app^
 ||easyrentbyowner.com^
 ||ebullientlife.in^
+||ecert.am^
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
@@ -666,7 +669,6 @@
 ||fd2.eu^
 ||fdstat.vip^
 ||fern46.com^
-||fgtc0o5k.cyou^
 ||fgvwfa.shop^
 ||fikolorew.com^
 ||file.blackint3.com^
@@ -701,7 +703,6 @@
 ||fortezcapitoriaai.digital^
 ||fortirendovanz.pro^
 ||fortksa.com^
-||fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev^
 ||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
 ||frame-kite.com^
@@ -731,6 +732,7 @@
 ||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gboutros.howto.rocks^
 ||gealpha.shop^
+||gennarodvlaw.pages.dev^
 ||geoxsecurity.ro^
 ||gestordeconfort.com^
 ||gestroom.it^
@@ -746,6 +748,7 @@
 ||goldqueen.net^
 ||goodlandfp.com^
 ||goto.stnts.com^
+||gowenze.com^
 ||goxlr.ai^
 ||grandepargence.com^
 ||greekdispatch.digital^
@@ -754,6 +757,7 @@
 ||growthpoint.co.tz^
 ||grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev^
 ||gsports.info^
+||gtvinerti.com^
 ||gutschein-heute.com^
 ||gxd.bgplay.cn^
 ||gyromsmode.casa^
@@ -885,8 +889,7 @@
 ||kuphela.com.mx^
 ||kurocat.net^
 ||kuvrothelx-ai.live^
-||kysonisagoon-dpqybt0tn5c5.edgeone.dev^
-||kzcixk.com^
+||l7l73t.etap38.garden^
 ||lahoreshoes.com^
 ||lake-90.com^
 ||landonirwin.com^
@@ -929,6 +932,7 @@
 ||lumacrea.com^
 ||luminexclient.net^
 ||luminouspower.com.pk^
+||luquno.pro^
 ||lxuety.online^
 ||lymmfyjd.com^
 ||m-parivahannxtgen.org^
@@ -1049,7 +1053,6 @@
 ||novasms.com.mx^
 ||nowdiario.click^
 ||nowe-08-07-26.click^
-||nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
 ||odinclient.com^
@@ -1099,6 +1102,7 @@
 ||particumbre-ai.net^
 ||pasta-rada.ch^
 ||pay.aqiu6.com^
+||paycore-confirmation44232.casa^
 ||pcupd.com^
 ||peakvestholt.live^
 ||pelamconte.store^
@@ -1115,7 +1119,6 @@
 ||photonix-sigma.net^
 ||pictureurl.com^
 ||pizzaclient.org^
-||pizzaserviceeuropa-schwabischhall.de^
 ||pjsn.hi2.ro^
 ||pl-glurvextopinai.net^
 ||pl-mobywatel.me^
@@ -1175,6 +1178,7 @@
 ||pulsarvexline.click^
 ||purelypulse.media^
 ||pvsa.gxfugy.cn^
+||pws-intl.com^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
 ||qelvadriktech.click^
@@ -1206,6 +1210,7 @@
 ||rassadormi.casa^
 ||raster15.com^
 ||ravennaguadagivonai-it.live^
+||ravolizio-it.net^
 ||razao.pt^
 ||rbxaim.cc^
 ||rbxmulti.at^
@@ -1264,6 +1269,7 @@
 ||samrathalcabs.com^
 ||sanghyun.nfile.net^
 ||sarah2442.github.io^
+||sascucom.gr.com^
 ||satinmaple4.com^
 ||sawmumkis.firebaseapp.com^
 ||sc.syiml.com^
@@ -1278,8 +1284,6 @@
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
 ||segelrendiheim.net^
-||selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev^
-||selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev^
 ||semencepourlavie.org^
 ||septicwoodlandpark.com^
 ||seputartuban.com^
@@ -1303,6 +1307,7 @@
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
+||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
 ||sinoper-pantoufle.shop^
 ||sk-comtel.com^
 ||skellig-capithorn.net^
@@ -1350,6 +1355,7 @@
 ||sooyun-hongkong.com.cn^
 ||sorvelutic-de.live^
 ||sorvelutic-nl.live^
+||soundaccruverance.store^
 ||sourcemirrors.org^
 ||southernalarm.screenconnect.com^
 ||southwindsfineart.com^
@@ -1365,6 +1371,7 @@
 ||src1.minibai.com^
 ||srrealestate.techzonecam.com^
 ||srsorvete.com.br^
+||stabilkapital.live^
 ||stacysublett.com^
 ||staerkvaekstelse.net^
 ||standardsformentoring.com^
@@ -1392,6 +1399,7 @@
 ||structuressplash.favornet.com^
 ||studiogioeli.it^
 ||studiologosstp.it^
+||submmprojectgoddams.info^
 ||sudariocontabilidade.com.br^
 ||sugarfreedcup.co.za^
 ||sugarfreedcupcake.co.za^
@@ -1399,6 +1407,8 @@
 ||suitapp-ensite.wixstudio.com^
 ||sultanaexecutive.com^
 ||supenshophot.shop^
+||support-auth-network-login.web.app^
+||support-portal.vu^
 ||support.clz.kr^
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
@@ -1445,7 +1455,6 @@
 ||tessboost.info^
 ||test.lbcdelivery.com^
 ||test.peperoncinochepassione.it^
-||test4-dpxwhpzsosk2.edgeone.dev^
 ||tewznvqlka.shop^
 ||texemxxoxs.click^
 ||tfip87.at^
@@ -1475,6 +1484,7 @@
 ||toolshare.com.tr^
 ||toosilky.com^
 ||top8onlinegame.com^
+||toravelysai-fr.com^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townlifejournal.live^
@@ -1495,6 +1505,7 @@
 ||trtmyanmar.com^
 ||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
+||truly7-qui48.cfd^
 ||truly8-repellendus38.cfd^
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
@@ -1531,7 +1542,6 @@
 ||urbanpro.mycpanel.rs^
 ||urbnfarm.com^
 ||urbotrade.com^
-||urlnote.cn^
 ||usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev^
 ||utparral.edu.mx^
 ||uvv36gsbdd.cfd^
@@ -1585,7 +1595,6 @@
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
-||whatsappz-5tn.pages.dev^
 ||wicreset.online^
 ||wicresetconnect.com^
 ||widexenmexico.com.mx^
@@ -1603,7 +1612,6 @@
 ||wirespacep.site^
 ||wittenhorst.eu^
 ||wolphone.net^
-||worldpulseiq.pro^
 ||wp73jw.webwave.dev^
 ||wtsvzt.click^
 ||wurstclient.org^
@@ -1625,6 +1633,7 @@
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wydarzenia-ai.live^
+||x0fs1t.webwave.dev^
 ||xenon.studio^
 ||xenonclient.com^
 ||xfer.micasoft.co^
@@ -1632,7 +1641,6 @@
 ||xinwenlook.com^
 ||xmods.co^
 ||xmods.vg^
-||xn--albilet-b9a.pl-oferta57423598.shop^
 ||xn--on3b15m2lco2u.com^
 ||xn--yh4bx88a.com^
 ||xnchsyd.co^
@@ -1645,6 +1653,7 @@
 ||yarnawharf.digital^
 ||ybgctdtbzvgpdxjivafy.supabase.co^
 ||yektamehr.com^
+||yellow-frame-menagerie.lovable.app^
 ||yifayiapp.oss-cn-hongkong.aliyuncs.com^
 ||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^
 ||yostrendz.org^
@@ -1653,12 +1662,12 @@
 ||ysemtntwu.top^
 ||ytxfbj.com^
 ||zagran423.eu.cc^
+||zakuparnia.shop^
 ||zamilgroups.com^
 ||zaneklumetrixonsynergy.com^
 ||zbvision.com^
 ||zenlihoving.shop^
 ||zenquri.pro^
-||zermelo-mavdani-velzuko.pages.dev^
 ||zhbmusical.com^
 ||zhcn-event-kaiyunsports.com^
 ||zhigao5191.com^

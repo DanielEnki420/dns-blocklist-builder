@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-25
+# Generated: 2026-12-26
 # Categories: 11
-# Domains: 2527
+# Domains: 2536
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -36,7 +36,6 @@
 0.0.0.0 03avtd.weebly.com
 0.0.0.0 03fwbvcx.shop
 0.0.0.0 03n3uol.pages.dev
-0.0.0.0 03nlvk-3xo43-lut5i-lu9-n95ug.pages.dev
 0.0.0.0 041lx-lixo2.f8wvpb.sbs
 0.0.0.0 0435363wwe6237.weebly.com
 0.0.0.0 0465kk.com
@@ -231,7 +230,6 @@
 0.0.0.0 188tyesy.vercel.app
 0.0.0.0 189tyesy.vercel.app
 0.0.0.0 18tllktok.xyz
-0.0.0.0 1906ttttttt.com
 0.0.0.0 1907453.my.id
 0.0.0.0 190tyesy.vercel.app
 0.0.0.0 198-macros.com
@@ -488,6 +486,7 @@
 0.0.0.0 annonser.dagbladet.no
 0.0.0.0 annoyedairport.com
 0.0.0.0 ansage.org
+0.0.0.0 ansmedtraininginstitute.com
 0.0.0.0 antibotchecker.pro
 0.0.0.0 anubis-client.net
 0.0.0.0 anubisclient.net
@@ -656,6 +655,7 @@
 0.0.0.0 bullseye.backbeatmedia.com
 0.0.0.0 bundle.kpzip.com
 0.0.0.0 buruujtech.com
+0.0.0.0 buscarmi-icloud.app
 0.0.0.0 buysellads.com
 0.0.0.0 buzzonclick.com
 0.0.0.0 bvmatqnam.com.vn
@@ -847,11 +847,13 @@
 0.0.0.0 dentasave.biz
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 der-dritte-weg.info
+0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 dev.visualwebsiteoptimizer.com
 0.0.0.0 dezcom.com
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
+0.0.0.0 dhlgajin.eu.cc
 0.0.0.0 dinamikakargo.com
 0.0.0.0 directaclick.com
 0.0.0.0 discernreport.com
@@ -934,6 +936,7 @@
 0.0.0.0 easyrentbyowner.com
 0.0.0.0 ebayadvertising.com
 0.0.0.0 ebullientlife.in
+0.0.0.0 ecert.am
 0.0.0.0 eclicks.deliveroo.com
 0.0.0.0 ecns.cn
 0.0.0.0 ecvk5p.odcinek86.forum
@@ -1011,7 +1014,6 @@
 0.0.0.0 fdstat.vip
 0.0.0.0 feedbackresearch.com
 0.0.0.0 fern46.com
-0.0.0.0 fgtc0o5k.cyou
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
 0.0.0.0 file.blackint3.com
@@ -1053,7 +1055,6 @@
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortirendovanz.pro
 0.0.0.0 fortksa.com
-0.0.0.0 fortunate-ivory-6tzj9j2e-dptm9ld1l0q3.edgeone.dev
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 frame-kite.com
@@ -1094,6 +1095,7 @@
 0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gealpha.shop
+0.0.0.0 gennarodvlaw.pages.dev
 0.0.0.0 geoxsecurity.ro
 0.0.0.0 gestordeconfort.com
 0.0.0.0 gestroom.it
@@ -1123,6 +1125,7 @@
 0.0.0.0 googleanalytics.com
 0.0.0.0 googlesyndication.com
 0.0.0.0 goto.stnts.com
+0.0.0.0 gowenze.com
 0.0.0.0 goxlr.ai
 0.0.0.0 gp.dejanews.com
 0.0.0.0 grandepargence.com
@@ -1135,6 +1138,7 @@
 0.0.0.0 growthpoint.co.tz
 0.0.0.0 grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev
 0.0.0.0 gsports.info
+0.0.0.0 gtvinerti.com
 0.0.0.0 gutschein-heute.com
 0.0.0.0 gxd.bgplay.cn
 0.0.0.0 gyromsmode.casa
@@ -1334,8 +1338,7 @@
 0.0.0.0 kuphela.com.mx
 0.0.0.0 kurocat.net
 0.0.0.0 kuvrothelx-ai.live
-0.0.0.0 kysonisagoon-dpqybt0tn5c5.edgeone.dev
-0.0.0.0 kzcixk.com
+0.0.0.0 l7l73t.etap38.garden
 0.0.0.0 lahoreshoes.com
 0.0.0.0 lake-90.com
 0.0.0.0 landonirwin.com
@@ -1401,6 +1404,7 @@
 0.0.0.0 lumacrea.com
 0.0.0.0 luminexclient.net
 0.0.0.0 luminouspower.com.pk
+0.0.0.0 luquno.pro
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m-parivahannxtgen.org
@@ -1589,7 +1593,6 @@
 0.0.0.0 ntdtv.com
 0.0.0.0 ntv.ru
 0.0.0.0 ntvk1.ru
-0.0.0.0 nuclear-ivory-puzc4xtq-dpedko0lnapi.edgeone.dev
 0.0.0.0 nvic.org
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 oann.com
@@ -1663,6 +1666,7 @@
 0.0.0.0 particumbre-ai.net
 0.0.0.0 pasta-rada.ch
 0.0.0.0 pay.aqiu6.com
+0.0.0.0 paycore-confirmation44232.casa
 0.0.0.0 paycounter.com
 0.0.0.0 pbterra.com
 0.0.0.0 pcupd.com
@@ -1692,7 +1696,6 @@
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pippio.com
 0.0.0.0 pizzaclient.org
-0.0.0.0 pizzaserviceeuropa-schwabischhall.de
 0.0.0.0 pjsn.hi2.ro
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-mobywatel.me
@@ -1774,6 +1777,7 @@
 0.0.0.0 pulsarvexline.click
 0.0.0.0 purelypulse.media
 0.0.0.0 pvsa.gxfugy.cn
+0.0.0.0 pws-intl.com
 0.0.0.0 pxl-mailtracker.com
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
@@ -1816,6 +1820,7 @@
 0.0.0.0 rassadormi.casa
 0.0.0.0 raster15.com
 0.0.0.0 ravennaguadagivonai-it.live
+0.0.0.0 ravolizio-it.net
 0.0.0.0 rayjump.com
 0.0.0.0 razao.pt
 0.0.0.0 rbxaim.cc
@@ -1922,6 +1927,7 @@
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sarabic.ae
 0.0.0.0 sarah2442.github.io
+0.0.0.0 sascucom.gr.com
 0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 sbird.xyz
@@ -1941,9 +1947,7 @@
 0.0.0.0 sec.xiaoshabi.nl
 0.0.0.0 sedoparking.com
 0.0.0.0 segelrendiheim.net
-0.0.0.0 selective-scarlet-zovnljun-dpx755lsgfpy.edgeone.dev
 0.0.0.0 selectivesummer.com
-0.0.0.0 selfish-salmon-goyktvpp-dpomamu54lnk.edgeone.dev
 0.0.0.0 semasio.net
 0.0.0.0 semencepourlavie.org
 0.0.0.0 sendmepixel.com
@@ -1977,6 +1981,7 @@
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
+0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
 0.0.0.0 sinoa.com
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 sixthtone.com
@@ -2037,6 +2042,7 @@
 0.0.0.0 sooyun-hongkong.com.cn
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
+0.0.0.0 soundaccruverance.store
 0.0.0.0 sourcemirrors.org
 0.0.0.0 southernalarm.screenconnect.com
 0.0.0.0 southfront.press
@@ -2084,6 +2090,7 @@
 0.0.0.0 srrealestate.techzonecam.com
 0.0.0.0 srsorvete.com.br
 0.0.0.0 sskzlabs.com
+0.0.0.0 stabilkapital.live
 0.0.0.0 stacysublett.com
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 standardsformentoring.com
@@ -2128,6 +2135,7 @@
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 studiogioeli.it
 0.0.0.0 studiologosstp.it
+0.0.0.0 submmprojectgoddams.info
 0.0.0.0 sudariocontabilidade.com.br
 0.0.0.0 sugarfreedcup.co.za
 0.0.0.0 sugarfreedcupcake.co.za
@@ -2139,6 +2147,8 @@
 0.0.0.0 superclix.de
 0.0.0.0 supersonicads.com
 0.0.0.0 supertop100.com
+0.0.0.0 support-auth-network-login.web.app
+0.0.0.0 support-portal.vu
 0.0.0.0 support.clz.kr
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
 0.0.0.0 sutterpoint.com
@@ -2203,7 +2213,6 @@
 0.0.0.0 tessboost.info
 0.0.0.0 test.lbcdelivery.com
 0.0.0.0 test.peperoncinochepassione.it
-0.0.0.0 test4-dpxwhpzsosk2.edgeone.dev
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfip87.at
@@ -2256,6 +2265,7 @@
 0.0.0.0 toplist.cz
 0.0.0.0 toplistcity.com
 0.0.0.0 topwar.ru
+0.0.0.0 toravelysai-fr.com
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townhall.com
@@ -2298,6 +2308,7 @@
 0.0.0.0 truehits.net
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly8-repellendus38.cfd
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
@@ -2349,7 +2360,6 @@
 0.0.0.0 urbnfarm.com
 0.0.0.0 urbotrade.com
 0.0.0.0 urlcash.net
-0.0.0.0 urlnote.cn
 0.0.0.0 usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev
 0.0.0.0 utparral.edu.mx
 0.0.0.0 uvv36gsbdd.cfd
@@ -2423,7 +2433,6 @@
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 westernjournal.com
 0.0.0.0 whatdoesitmean.com
-0.0.0.0 whatsappz-5tn.pages.dev
 0.0.0.0 wickedreports.com
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
@@ -2446,7 +2455,6 @@
 0.0.0.0 wochenblick.at
 0.0.0.0 wolphone.net
 0.0.0.0 worlddoctorsalliance.com
-0.0.0.0 worldpulseiq.pro
 0.0.0.0 worldrealize.com
 0.0.0.0 worldtruth.tv
 0.0.0.0 wp73jw.webwave.dev
@@ -2471,6 +2479,7 @@
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wydarzenia-ai.live
+0.0.0.0 x0fs1t.webwave.dev
 0.0.0.0 xapads.com
 0.0.0.0 xdrig.com
 0.0.0.0 xenon.studio
@@ -2483,7 +2492,6 @@
 0.0.0.0 xiti.com
 0.0.0.0 xmods.co
 0.0.0.0 xmods.vg
-0.0.0.0 xn--albilet-b9a.pl-oferta57423598.shop
 0.0.0.0 xn--on3b15m2lco2u.com
 0.0.0.0 xn--yh4bx88a.com
 0.0.0.0 xnchsyd.co
@@ -2501,6 +2509,7 @@
 0.0.0.0 yarnawharf.digital
 0.0.0.0 ybgctdtbzvgpdxjivafy.supabase.co
 0.0.0.0 yektamehr.com
+0.0.0.0 yellow-frame-menagerie.lovable.app
 0.0.0.0 yieldads.com
 0.0.0.0 yieldmo.com
 0.0.0.0 yifayiapp.oss-cn-hongkong.aliyuncs.com
@@ -2513,6 +2522,7 @@
 0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
+0.0.0.0 zakuparnia.shop
 0.0.0.0 zamilgroups.com
 0.0.0.0 zaneklumetrixonsynergy.com
 0.0.0.0 zangocash.com
@@ -2522,7 +2532,6 @@
 0.0.0.0 zemanta.com
 0.0.0.0 zenlihoving.shop
 0.0.0.0 zenquri.pro
-0.0.0.0 zermelo-mavdani-velzuko.pages.dev
 0.0.0.0 zerohedge.com
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhcn-event-kaiyunsports.com
