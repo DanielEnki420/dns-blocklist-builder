@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-26
 # Categories: 11
-# Domains: 2536
+# Domains: 2587
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -330,6 +330,7 @@
 0.0.0.0 admanager.btopenworld.com
 0.0.0.0 admarketplace.net
 0.0.0.0 admin.byte.in.ua
+0.0.0.0 admin.gmm.pw
 0.0.0.0 admob.com
 0.0.0.0 adnanrahim.co
 0.0.0.0 adnet.biz
@@ -403,7 +404,6 @@
 0.0.0.0 adspredictiv.com
 0.0.0.0 adsrvr.org
 0.0.0.0 adstub.net
-0.0.0.0 adsvertcheckcl.com
 0.0.0.0 adsys.townnews.com
 0.0.0.0 adt598.com
 0.0.0.0 adtimizer.co
@@ -437,13 +437,10 @@
 0.0.0.0 aktinafm.net
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
-0.0.0.0 aldi.snowspark.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldiuk-market.cylentris.com
-0.0.0.0 aldiuk.ciprolab.shop
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl91zc841.cyou
-0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
 0.0.0.0 allegro.1029h843h.shop
@@ -469,6 +466,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allendostmen.com
+0.0.0.0 allergenqr.co.uk
 0.0.0.0 alles-schallundrauch.blogspot.com
 0.0.0.0 allmediasuppliesinc.com
 0.0.0.0 alphonso.tv
@@ -492,6 +490,7 @@
 0.0.0.0 anubisclient.net
 0.0.0.0 anvil13.com
 0.0.0.0 apartsbook.pl
+0.0.0.0 api-v2.muzavpn.top
 0.0.0.0 api.affiliations.site
 0.0.0.0 api.wipmania.net
 0.0.0.0 apk.maarifnucore.biz.id
@@ -592,7 +591,6 @@
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
-0.0.0.0 bitfhsoft.pro
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
 0.0.0.0 bitnera-ai.com
@@ -685,6 +683,7 @@
 0.0.0.0 cctv.com
 0.0.0.0 cdaonline.com.ar
 0.0.0.0 cdn.branch.io
+0.0.0.0 cdn.etbs.store
 0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.gomlab.com
 0.0.0.0 cdn.xiaoduoai.com
@@ -746,6 +745,7 @@
 0.0.0.0 cloudflareinsights.com
 0.0.0.0 clubdetiroelpicarcho.com
 0.0.0.0 cn.unionlever.com
+0.0.0.0 cnc.calis.exchange
 0.0.0.0 co2coalition.org
 0.0.0.0 co2science.org
 0.0.0.0 coalmerchants.com
@@ -763,6 +763,7 @@
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
 0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
+0.0.0.0 console.calis.host
 0.0.0.0 contadores.miarroba.com
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
@@ -779,6 +780,7 @@
 0.0.0.0 corvidventures.net
 0.0.0.0 corz-client.net
 0.0.0.0 corzclient.cc
+0.0.0.0 corzclient.org
 0.0.0.0 count.rin.ru
 0.0.0.0 counter-currents.com
 0.0.0.0 counter.mojgorod.ru
@@ -849,11 +851,13 @@
 0.0.0.0 der-dritte-weg.info
 0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 dev.visualwebsiteoptimizer.com
+0.0.0.0 dex.cali-corp.cv
 0.0.0.0 dezcom.com
 0.0.0.0 dh.1121103.xyz
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dhlgajin.eu.cc
+0.0.0.0 dialer.calis.exchange
 0.0.0.0 dinamikakargo.com
 0.0.0.0 directaclick.com
 0.0.0.0 discernreport.com
@@ -864,7 +868,6 @@
 0.0.0.0 distillery.wistia.com
 0.0.0.0 distilltable.com
 0.0.0.0 distrdisch.store
-0.0.0.0 dkupteraz.shop
 0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.2345.com
 0.0.0.0 dl.dzqzd.com
@@ -906,7 +909,6 @@
 0.0.0.0 download.kaobeitu.com
 0.0.0.0 download.pdf00.cn
 0.0.0.0 download.pdf00.com
-0.0.0.0 download.tg1101.com
 0.0.0.0 download2.huduntech.com
 0.0.0.0 draft-loop.com
 0.0.0.0 drakefundelis.net
@@ -948,7 +950,6 @@
 0.0.0.0 egg-dpqkwz9sw88g.edgeone.dev
 0.0.0.0 eidoss.mx
 0.0.0.0 eike-klima-energie.eu
-0.0.0.0 electri.billregulator.com
 0.0.0.0 elegant-frock.shop
 0.0.0.0 elisans.novayonetim.com
 0.0.0.0 eliteqai.org
@@ -1059,7 +1060,6 @@
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
-0.0.0.0 franbond.org
 0.0.0.0 franolonyx.click
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 freepay.com
@@ -1078,6 +1078,7 @@
 0.0.0.0 fullstacknir.com
 0.0.0.0 functionalfeather.com
 0.0.0.0 fundpilotaianalisis.pro
+0.0.0.0 funny-map.org
 0.0.0.0 funnymap.org
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
@@ -1106,6 +1107,7 @@
 0.0.0.0 gewinnekta.live
 0.0.0.0 gistgithub.live
 0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
+0.0.0.0 glasspulse.net
 0.0.0.0 glaum-totch.shop
 0.0.0.0 glazkapitonisai.com
 0.0.0.0 globalbank.us
@@ -1230,6 +1232,7 @@
 0.0.0.0 infowars.com
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 infrwin.ink
+0.0.0.0 inkember2.com
 0.0.0.0 inmobi.com
 0.0.0.0 inner-active.com
 0.0.0.0 inotv.rt.com
@@ -1306,6 +1309,7 @@
 0.0.0.0 kaweled.top
 0.0.0.0 kayit-oi.pro
 0.0.0.0 keenledgeriment.net
+0.0.0.0 keepthecut.co.uk
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 keldravo.shop
 0.0.0.0 kelvaroqzindarel.com
@@ -1363,9 +1367,9 @@
 0.0.0.0 liadm.com
 0.0.0.0 libraryfacts.com
 0.0.0.0 librecreditance.live
+0.0.0.0 lifeofarebel.com
 0.0.0.0 lifesitenews.com
 0.0.0.0 ligatus.com
-0.0.0.0 lightcord.net
 0.0.0.0 lighteatery.com
 0.0.0.0 lijit.com
 0.0.0.0 lindnerelektroanlagen.de
@@ -1418,6 +1422,28 @@
 0.0.0.0 mahlazkikadyalo.blogspot.com
 0.0.0.0 maidforyou1985.com
 0.0.0.0 mail-ads.google.com
+0.0.0.0 mail.collectors-box.store
+0.0.0.0 mail.eaglesgear.shop
+0.0.0.0 mail.etbs.store
+0.0.0.0 mail.japanpokemon.shop
+0.0.0.0 mail.jerseyreplicas.shop
+0.0.0.0 mail.nflcards.shop
+0.0.0.0 mail.nflrestock.store
+0.0.0.0 mail.nflsunday.shop
+0.0.0.0 mail.one-piece.live
+0.0.0.0 mail.one-piece.sbs
+0.0.0.0 mail.pokemonetb.shop
+0.0.0.0 mail.pokemonetb.store
+0.0.0.0 mail.portablespeakers.shop
+0.0.0.0 mail.psagrading.shop
+0.0.0.0 mail.realmadridkit.shop
+0.0.0.0 mail.receivergloves.shop
+0.0.0.0 mail.sanrioplush.shop
+0.0.0.0 mail.sealedtcg.shop
+0.0.0.0 mail.silksongmerch.shop
+0.0.0.0 mail.sleevesandbinders.shop
+0.0.0.0 mail.tailgatesupplies.shop
+0.0.0.0 mail.takeaway.wtf
 0.0.0.0 mail1.mycollege.com.my
 0.0.0.0 maisonettea.vip
 0.0.0.0 makemewin.club
@@ -1506,10 +1532,8 @@
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 mtree.com
 0.0.0.0 mtrtb.com
-0.0.0.0 muaw.downfa.cn
 0.0.0.0 muledo.com
 0.0.0.0 multi-roblox.cc
-0.0.0.0 multiroblx.com
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 murflek.shop
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
@@ -1525,6 +1549,7 @@
 0.0.0.0 mystat.pl
 0.0.0.0 mystcore-client.com
 0.0.0.0 mysura.it
+0.0.0.0 mytenders-confirmation.com
 0.0.0.0 mytop-in.net
 0.0.0.0 myvcart.com
 0.0.0.0 myworkspacefax.myclickfunnels.com
@@ -1572,6 +1597,7 @@
 0.0.0.0 noithaticon.vn
 0.0.0.0 nordiqopl.com
 0.0.0.0 norevanto.com
+0.0.0.0 northernvirginiaeyeassociates.com
 0.0.0.0 norvenvault.live
 0.0.0.0 norvethorne.org
 0.0.0.0 nossl.segfault.net
@@ -1597,6 +1623,7 @@
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 oann.com
 0.0.0.0 obsidianmesa.com
+0.0.0.0 odin-mod.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
 0.0.0.0 odinclient.st
@@ -1605,6 +1632,7 @@
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
 0.0.0.0 offerforge.com
+0.0.0.0 office.calis.services
 0.0.0.0 offshoregeology.com
 0.0.0.0 ogury.com
 0.0.0.0 ojang.pe.kr
@@ -1640,7 +1668,6 @@
 0.0.0.0 oringo-client.com
 0.0.0.0 oringo-client.net
 0.0.0.0 ornavkastlund.net
-0.0.0.0 oss-asdhiuhnsdwudsad.com
 0.0.0.0 ossapp.suning.com
 0.0.0.0 ota.cartrawler.com
 0.0.0.0 outbrain.com
@@ -1681,7 +1708,6 @@
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 people.cn
 0.0.0.0 people.com.cn
-0.0.0.0 pepcortexatom-app.digital
 0.0.0.0 percentmobile.com
 0.0.0.0 perfectaudience.com
 0.0.0.0 perfiliate.com
@@ -1689,6 +1715,7 @@
 0.0.0.0 personelsecme.com
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 philosophia-perennis.com
+0.0.0.0 phonemod.net
 0.0.0.0 phontesystem.com
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pi-news.net
@@ -1784,7 +1811,6 @@
 0.0.0.0 qagg.news
 0.0.0.0 qalerts.app
 0.0.0.0 qanon.pub
-0.0.0.0 qelvadriktech.click
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qmap.pub
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
@@ -1825,6 +1851,7 @@
 0.0.0.0 razao.pt
 0.0.0.0 rbxaim.cc
 0.0.0.0 rbxmulti.at
+0.0.0.0 rbxmulti.cv
 0.0.0.0 rbxnexus.pro
 0.0.0.0 rbxnexus.to
 0.0.0.0 rbxo.net
@@ -1905,13 +1932,13 @@
 0.0.0.0 runelight.net
 0.0.0.0 runelite.cc
 0.0.0.0 runeliteplus.net
-0.0.0.0 runewild.org
 0.0.0.0 russiatoday.ru
 0.0.0.0 ruthaiv.com
 0.0.0.0 ruvnari.cc
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
 0.0.0.0 s.adroll.com
+0.0.0.0 s.grea2t.cfd
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s53.eu
 0.0.0.0 s6k.hypstock.info
@@ -1978,6 +2005,7 @@
 0.0.0.0 shrillspoon.com
 0.0.0.0 shwe5.com
 0.0.0.0 siedle-balkan.com
+0.0.0.0 sigmaclient.net
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
@@ -2009,6 +2037,7 @@
 0.0.0.0 skyhanni.st
 0.0.0.0 skyhanniskyblock.com
 0.0.0.0 skyoceanmod.com
+0.0.0.0 slayermacroskyblock.com
 0.0.0.0 slaynews.com
 0.0.0.0 smart-data-systems.com
 0.0.0.0 smart-futura-ai.live
@@ -2022,6 +2051,7 @@
 0.0.0.0 smrtb.com
 0.0.0.0 smthemebazar.com
 0.0.0.0 snerventos.casa
+0.0.0.0 snik.alanyagrill.xyz
 0.0.0.0 socialspark.com
 0.0.0.0 soft.110route.com
 0.0.0.0 soft.wsyhn.com
@@ -2115,17 +2145,16 @@
 0.0.0.0 stats.townnews.com
 0.0.0.0 stats.wordpress.com
 0.0.0.0 stats.wp.com
+0.0.0.0 status.calis.exchange
+0.0.0.0 status.calis.host
 0.0.0.0 statxpress.com
 0.0.0.0 stdaily.com
 0.0.0.0 stdown.dinju.com
 0.0.0.0 steelhouse.com
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
-0.0.0.0 stellaspicy.com
-0.0.0.0 stellaspicy.org
 0.0.0.0 stepupnetworks.com
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stillnessinthestorm.com
-0.0.0.0 stitch15.com
 0.0.0.0 stopworldcontrol.com
 0.0.0.0 storestable.online
 0.0.0.0 stormfront.org
@@ -2211,8 +2240,6 @@
 0.0.0.0 tenutaaurelia.live
 0.0.0.0 tereqazxwp.beer
 0.0.0.0 tessboost.info
-0.0.0.0 test.lbcdelivery.com
-0.0.0.0 test.peperoncinochepassione.it
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texemxxoxs.click
 0.0.0.0 tfip87.at
@@ -2302,6 +2329,7 @@
 0.0.0.0 trilhocaudalio.store
 0.0.0.0 trip98.at
 0.0.0.0 triplelift.com
+0.0.0.0 tripscan.info
 0.0.0.0 trkweb.clinch.co
 0.0.0.0 trtmyanmar.com
 0.0.0.0 truckstomatoes.com
@@ -2313,6 +2341,7 @@
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
+0.0.0.0 trx1.lol
 0.0.0.0 tsa-f.webex.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 tsyndicate.com
@@ -2326,6 +2355,28 @@
 0.0.0.0 tworzymy.site
 0.0.0.0 twu-hwt.org
 0.0.0.0 tzedralkurtrade.com
+0.0.0.0 u.collectors-box.store
+0.0.0.0 u.eaglesgear.shop
+0.0.0.0 u.etbs.store
+0.0.0.0 u.japanpokemon.shop
+0.0.0.0 u.jerseyreplicas.shop
+0.0.0.0 u.nflcards.shop
+0.0.0.0 u.nflrestock.store
+0.0.0.0 u.nflsunday.shop
+0.0.0.0 u.one-piece.live
+0.0.0.0 u.one-piece.sbs
+0.0.0.0 u.pokemonetb.shop
+0.0.0.0 u.pokemonetb.store
+0.0.0.0 u.portablespeakers.shop
+0.0.0.0 u.psagrading.shop
+0.0.0.0 u.realmadridkit.shop
+0.0.0.0 u.receivergloves.shop
+0.0.0.0 u.sanrioplush.shop
+0.0.0.0 u.sealedtcg.shop
+0.0.0.0 u.silksongmerch.shop
+0.0.0.0 u.sleevesandbinders.shop
+0.0.0.0 u.tailgatesupplies.shop
+0.0.0.0 u.takeaway.wtf
 0.0.0.0 udarvenek.com
 0.0.0.0 ufosightingsdaily.com
 0.0.0.0 ugby1uh.eu.cc
@@ -2403,6 +2454,7 @@
 0.0.0.0 vizyonuniversitesi.web.tr
 0.0.0.0 vlamwaardiek.net
 0.0.0.0 vodkalauncher.com
+0.0.0.0 voice.calis.exchange
 0.0.0.0 vpn-online-free.click
 0.0.0.0 vrajras.com
 0.0.0.0 vreloprinosin.net
@@ -2438,7 +2490,6 @@
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
 0.0.0.0 wielixclient.com
-0.0.0.0 wielixclient.net
 0.0.0.0 williamhomespace.com
 0.0.0.0 wimegeunlei.click
 0.0.0.0 win-download.org

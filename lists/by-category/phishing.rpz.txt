@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-26
-; Domains: 891
+; Domains: 884
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798264557 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798275927 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -486,20 +486,14 @@ ai-nexork.com CNAME .
 *.ai-nexork.com CNAME .
 aktinafm.net CNAME .
 *.aktinafm.net CNAME .
-aldi.snowspark.shop CNAME .
-*.aldi.snowspark.shop CNAME .
 aldieu.celvionselect.shop CNAME .
 *.aldieu.celvionselect.shop CNAME .
 aldiuk-market.cylentris.com CNAME .
 *.aldiuk-market.cylentris.com CNAME .
-aldiuk.ciprolab.shop CNAME .
-*.aldiuk.ciprolab.shop CNAME .
 alebilet.pl-oferta749929.shop CNAME .
 *.alebilet.pl-oferta749929.shop CNAME .
 alebilet.pl91zc841.cyou CNAME .
 *.alebilet.pl91zc841.cyou CNAME .
-alebilet.pl92838282.shop CNAME .
-*.alebilet.pl92838282.shop CNAME .
 allegro-interbank-facebookddhl.ph CNAME .
 *.allegro-interbank-facebookddhl.ph CNAME .
 allegro.1029h843h.shop CNAME .
@@ -608,8 +602,6 @@ belloneparneve-ai.live CNAME .
 *.belloneparneve-ai.live CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
-bitfhsoft.pro CNAME .
-*.bitfhsoft.pro CNAME .
 bitmaxair9solution.shop CNAME .
 *.bitmaxair9solution.shop CNAME .
 bitnera-ai.com CNAME .
@@ -736,8 +728,6 @@ displsfrom.casa CNAME .
 *.displsfrom.casa CNAME .
 distrdisch.store CNAME .
 *.distrdisch.store CNAME .
-dkupteraz.shop CNAME .
-*.dkupteraz.shop CNAME .
 dlairevoi.net CNAME .
 *.dlairevoi.net CNAME .
 dnlstic.eu.cc CNAME .
@@ -1224,8 +1214,6 @@ penky.shop CNAME .
 *.penky.shop CNAME .
 pensiotrade.com CNAME .
 *.pensiotrade.com CNAME .
-pepcortexatom-app.digital CNAME .
-*.pepcortexatom-app.digital CNAME .
 personalfinance-guard.live CNAME .
 *.personalfinance-guard.live CNAME .
 personelsecme.com CNAME .
@@ -1312,8 +1300,6 @@ pyygis.ppma.pl CNAME .
 *.pyygis.ppma.pl CNAME .
 q3qtyo.qpon CNAME .
 *.q3qtyo.qpon CNAME .
-qelvadriktech.click CNAME .
-*.qelvadriktech.click CNAME .
 quantemarismax.sbs CNAME .
 *.quantemarismax.sbs CNAME .
 quantezorio.live CNAME .

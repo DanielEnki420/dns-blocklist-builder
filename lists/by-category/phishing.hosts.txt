@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-26
-# Domains: 891
+# Domains: 884
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -245,13 +245,10 @@
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-nexork.com
 0.0.0.0 aktinafm.net
-0.0.0.0 aldi.snowspark.shop
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldiuk-market.cylentris.com
-0.0.0.0 aldiuk.ciprolab.shop
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl91zc841.cyou
-0.0.0.0 alebilet.pl92838282.shop
 0.0.0.0 allegro-interbank-facebookddhl.ph
 0.0.0.0 allegro.1029h843h.shop
 0.0.0.0 allegro.120102g4o.beer
@@ -306,7 +303,6 @@
 0.0.0.0 beinverontrade.com
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 bisdank.cyou
-0.0.0.0 bitfhsoft.pro
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitnera-ai.com
 0.0.0.0 bittomorena.pro
@@ -370,7 +366,6 @@
 0.0.0.0 dhlgajin.eu.cc
 0.0.0.0 displsfrom.casa
 0.0.0.0 distrdisch.store
-0.0.0.0 dkupteraz.shop
 0.0.0.0 dlairevoi.net
 0.0.0.0 dnlstic.eu.cc
 0.0.0.0 doktor-42.pages.dev
@@ -614,7 +609,6 @@
 0.0.0.0 penfed.at
 0.0.0.0 penky.shop
 0.0.0.0 pensiotrade.com
-0.0.0.0 pepcortexatom-app.digital
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
 0.0.0.0 phontesystem.com
@@ -658,7 +652,6 @@
 0.0.0.0 pws-intl.com
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
-0.0.0.0 qelvadriktech.click
 0.0.0.0 quantemarismax.sbs
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev

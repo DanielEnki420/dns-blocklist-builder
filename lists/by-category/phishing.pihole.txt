@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-26
-# Domains: 891
+# Domains: 884
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -245,13 +245,10 @@
 ||ahoystack.com^
 ||ai-nexork.com^
 ||aktinafm.net^
-||aldi.snowspark.shop^
 ||aldieu.celvionselect.shop^
 ||aldiuk-market.cylentris.com^
-||aldiuk.ciprolab.shop^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl91zc841.cyou^
-||alebilet.pl92838282.shop^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.1029h843h.shop^
 ||allegro.120102g4o.beer^
@@ -306,7 +303,6 @@
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
 ||bisdank.cyou^
-||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
 ||bitnera-ai.com^
 ||bittomorena.pro^
@@ -370,7 +366,6 @@
 ||dhlgajin.eu.cc^
 ||displsfrom.casa^
 ||distrdisch.store^
-||dkupteraz.shop^
 ||dlairevoi.net^
 ||dnlstic.eu.cc^
 ||doktor-42.pages.dev^
@@ -614,7 +609,6 @@
 ||penfed.at^
 ||penky.shop^
 ||pensiotrade.com^
-||pepcortexatom-app.digital^
 ||personalfinance-guard.live^
 ||personelsecme.com^
 ||phontesystem.com^
@@ -658,7 +652,6 @@
 ||pws-intl.com^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
-||qelvadriktech.click^
 ||quantemarismax.sbs^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^

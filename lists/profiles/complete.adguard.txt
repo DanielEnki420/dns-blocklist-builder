@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-26
-# Domains: 2536
+# Domains: 2587
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -330,6 +330,7 @@
 ||admanager.btopenworld.com^
 ||admarketplace.net^
 ||admin.byte.in.ua^
+||admin.gmm.pw^
 ||admob.com^
 ||adnanrahim.co^
 ||adnet.biz^
@@ -403,7 +404,6 @@
 ||adspredictiv.com^
 ||adsrvr.org^
 ||adstub.net^
-||adsvertcheckcl.com^
 ||adsys.townnews.com^
 ||adt598.com^
 ||adtimizer.co^
@@ -437,13 +437,10 @@
 ||aktinafm.net^
 ||alarmline.com.br^
 ||alaseeldates.com^
-||aldi.snowspark.shop^
 ||aldieu.celvionselect.shop^
 ||aldiuk-market.cylentris.com^
-||aldiuk.ciprolab.shop^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl91zc841.cyou^
-||alebilet.pl92838282.shop^
 ||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.1029h843h.shop^
@@ -469,6 +466,7 @@
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl01.rest^
 ||allendostmen.com^
+||allergenqr.co.uk^
 ||alles-schallundrauch.blogspot.com^
 ||allmediasuppliesinc.com^
 ||alphonso.tv^
@@ -492,6 +490,7 @@
 ||anubisclient.net^
 ||anvil13.com^
 ||apartsbook.pl^
+||api-v2.muzavpn.top^
 ||api.affiliations.site^
 ||api.wipmania.net^
 ||apk.maarifnucore.biz.id^
@@ -592,7 +591,6 @@
 ||bigs.bikershop.biz^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
-||bitfhsoft.pro^
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
 ||bitnera-ai.com^
@@ -685,6 +683,7 @@
 ||cctv.com^
 ||cdaonline.com.ar^
 ||cdn.branch.io^
+||cdn.etbs.store^
 ||cdn.file6.goodid.com^
 ||cdn.gomlab.com^
 ||cdn.xiaoduoai.com^
@@ -746,6 +745,7 @@
 ||cloudflareinsights.com^
 ||clubdetiroelpicarcho.com^
 ||cn.unionlever.com^
+||cnc.calis.exchange^
 ||co2coalition.org^
 ||co2science.org^
 ||coalmerchants.com^
@@ -763,6 +763,7 @@
 ||conjecturerttozonization.info^
 ||connect-ledgecdn.wixstudio.com^
 ||conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev^
+||console.calis.host^
 ||contadores.miarroba.com^
 ||contextweb.com^
 ||continentalgroup.net.in^
@@ -779,6 +780,7 @@
 ||corvidventures.net^
 ||corz-client.net^
 ||corzclient.cc^
+||corzclient.org^
 ||count.rin.ru^
 ||counter-currents.com^
 ||counter.mojgorod.ru^
@@ -849,11 +851,13 @@
 ||der-dritte-weg.info^
 ||desmoinesiaseamlessgutters.com^
 ||dev.visualwebsiteoptimizer.com^
+||dex.cali-corp.cv^
 ||dezcom.com^
 ||dh.1121103.xyz^
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
 ||dhlgajin.eu.cc^
+||dialer.calis.exchange^
 ||dinamikakargo.com^
 ||directaclick.com^
 ||discernreport.com^
@@ -864,7 +868,6 @@
 ||distillery.wistia.com^
 ||distilltable.com^
 ||distrdisch.store^
-||dkupteraz.shop^
 ||dl.1003b.56a.com^
 ||dl.2345.com^
 ||dl.dzqzd.com^
@@ -906,7 +909,6 @@
 ||download.kaobeitu.com^
 ||download.pdf00.cn^
 ||download.pdf00.com^
-||download.tg1101.com^
 ||download2.huduntech.com^
 ||draft-loop.com^
 ||drakefundelis.net^
@@ -948,7 +950,6 @@
 ||egg-dpqkwz9sw88g.edgeone.dev^
 ||eidoss.mx^
 ||eike-klima-energie.eu^
-||electri.billregulator.com^
 ||elegant-frock.shop^
 ||elisans.novayonetim.com^
 ||eliteqai.org^
@@ -1059,7 +1060,6 @@
 ||fpv6dk.elceego.pl^
 ||frame-kite.com^
 ||frame97.com^
-||franbond.org^
 ||franolonyx.click^
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||freepay.com^
@@ -1078,6 +1078,7 @@
 ||fullstacknir.com^
 ||functionalfeather.com^
 ||fundpilotaianalisis.pro^
+||funny-map.org^
 ||funnymap.org^
 ||furniavelo.com^
 ||furniupliving.com^
@@ -1106,6 +1107,7 @@
 ||gewinnekta.live^
 ||gistgithub.live^
 ||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
+||glasspulse.net^
 ||glaum-totch.shop^
 ||glazkapitonisai.com^
 ||globalbank.us^
@@ -1230,6 +1232,7 @@
 ||infowars.com^
 ||infringe-appeal-form-46401.web.app^
 ||infrwin.ink^
+||inkember2.com^
 ||inmobi.com^
 ||inner-active.com^
 ||inotv.rt.com^
@@ -1306,6 +1309,7 @@
 ||kaweled.top^
 ||kayit-oi.pro^
 ||keenledgeriment.net^
+||keepthecut.co.uk^
 ||keepuexternal.maxxecom.com^
 ||keldravo.shop^
 ||kelvaroqzindarel.com^
@@ -1363,9 +1367,9 @@
 ||liadm.com^
 ||libraryfacts.com^
 ||librecreditance.live^
+||lifeofarebel.com^
 ||lifesitenews.com^
 ||ligatus.com^
-||lightcord.net^
 ||lighteatery.com^
 ||lijit.com^
 ||lindnerelektroanlagen.de^
@@ -1418,6 +1422,28 @@
 ||mahlazkikadyalo.blogspot.com^
 ||maidforyou1985.com^
 ||mail-ads.google.com^
+||mail.collectors-box.store^
+||mail.eaglesgear.shop^
+||mail.etbs.store^
+||mail.japanpokemon.shop^
+||mail.jerseyreplicas.shop^
+||mail.nflcards.shop^
+||mail.nflrestock.store^
+||mail.nflsunday.shop^
+||mail.one-piece.live^
+||mail.one-piece.sbs^
+||mail.pokemonetb.shop^
+||mail.pokemonetb.store^
+||mail.portablespeakers.shop^
+||mail.psagrading.shop^
+||mail.realmadridkit.shop^
+||mail.receivergloves.shop^
+||mail.sanrioplush.shop^
+||mail.sealedtcg.shop^
+||mail.silksongmerch.shop^
+||mail.sleevesandbinders.shop^
+||mail.tailgatesupplies.shop^
+||mail.takeaway.wtf^
 ||mail1.mycollege.com.my^
 ||maisonettea.vip^
 ||makemewin.club^
@@ -1506,10 +1532,8 @@
 ||mt8743-53e1d.web.app^
 ||mtree.com^
 ||mtrtb.com^
-||muaw.downfa.cn^
 ||muledo.com^
 ||multi-roblox.cc^
-||multiroblx.com^
 ||munihuacho.gob.pe^
 ||murflek.shop^
 ||muse-rakuten-zoom-slides.pages.dev^
@@ -1525,6 +1549,7 @@
 ||mystat.pl^
 ||mystcore-client.com^
 ||mysura.it^
+||mytenders-confirmation.com^
 ||mytop-in.net^
 ||myvcart.com^
 ||myworkspacefax.myclickfunnels.com^
@@ -1572,6 +1597,7 @@
 ||noithaticon.vn^
 ||nordiqopl.com^
 ||norevanto.com^
+||northernvirginiaeyeassociates.com^
 ||norvenvault.live^
 ||norvethorne.org^
 ||nossl.segfault.net^
@@ -1597,6 +1623,7 @@
 ||oakbridgeliving.com^
 ||oann.com^
 ||obsidianmesa.com^
+||odin-mod.com^
 ||odinclient.com^
 ||odinclient.net^
 ||odinclient.st^
@@ -1605,6 +1632,7 @@
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||offerforge.com^
+||office.calis.services^
 ||offshoregeology.com^
 ||ogury.com^
 ||ojang.pe.kr^
@@ -1640,7 +1668,6 @@
 ||oringo-client.com^
 ||oringo-client.net^
 ||ornavkastlund.net^
-||oss-asdhiuhnsdwudsad.com^
 ||ossapp.suning.com^
 ||ota.cartrawler.com^
 ||outbrain.com^
@@ -1681,7 +1708,6 @@
 ||pentest-pages.six-two.dev^
 ||people.cn^
 ||people.com.cn^
-||pepcortexatom-app.digital^
 ||percentmobile.com^
 ||perfectaudience.com^
 ||perfiliate.com^
@@ -1689,6 +1715,7 @@
 ||personelsecme.com^
 ||pfatrivandrum.org^
 ||philosophia-perennis.com^
+||phonemod.net^
 ||phontesystem.com^
 ||photonix-sigma.net^
 ||pi-news.net^
@@ -1784,7 +1811,6 @@
 ||qagg.news^
 ||qalerts.app^
 ||qanon.pub^
-||qelvadriktech.click^
 ||qiniuyunxz.yxflzs.com^
 ||qmap.pub^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
@@ -1825,6 +1851,7 @@
 ||razao.pt^
 ||rbxaim.cc^
 ||rbxmulti.at^
+||rbxmulti.cv^
 ||rbxnexus.pro^
 ||rbxnexus.to^
 ||rbxo.net^
@@ -1905,13 +1932,13 @@
 ||runelight.net^
 ||runelite.cc^
 ||runeliteplus.net^
-||runewild.org^
 ||russiatoday.ru^
 ||ruthaiv.com^
 ||ruvnari.cc^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
 ||s.adroll.com^
+||s.grea2t.cfd^
 ||s.onlinharshmadia.com^
 ||s53.eu^
 ||s6k.hypstock.info^
@@ -1978,6 +2005,7 @@
 ||shrillspoon.com^
 ||shwe5.com^
 ||siedle-balkan.com^
+||sigmaclient.net^
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
@@ -2009,6 +2037,7 @@
 ||skyhanni.st^
 ||skyhanniskyblock.com^
 ||skyoceanmod.com^
+||slayermacroskyblock.com^
 ||slaynews.com^
 ||smart-data-systems.com^
 ||smart-futura-ai.live^
@@ -2022,6 +2051,7 @@
 ||smrtb.com^
 ||smthemebazar.com^
 ||snerventos.casa^
+||snik.alanyagrill.xyz^
 ||socialspark.com^
 ||soft.110route.com^
 ||soft.wsyhn.com^
@@ -2115,17 +2145,16 @@
 ||stats.townnews.com^
 ||stats.wordpress.com^
 ||stats.wp.com^
+||status.calis.exchange^
+||status.calis.host^
 ||statxpress.com^
 ||stdaily.com^
 ||stdown.dinju.com^
 ||steelhouse.com^
 ||stellar-cannoli-26c75a.netlify.app^
-||stellaspicy.com^
-||stellaspicy.org^
 ||stepupnetworks.com^
 ||sterkebetalholm-nl.live^
 ||stillnessinthestorm.com^
-||stitch15.com^
 ||stopworldcontrol.com^
 ||storestable.online^
 ||stormfront.org^
@@ -2211,8 +2240,6 @@
 ||tenutaaurelia.live^
 ||tereqazxwp.beer^
 ||tessboost.info^
-||test.lbcdelivery.com^
-||test.peperoncinochepassione.it^
 ||tewznvqlka.shop^
 ||texemxxoxs.click^
 ||tfip87.at^
@@ -2302,6 +2329,7 @@
 ||trilhocaudalio.store^
 ||trip98.at^
 ||triplelift.com^
+||tripscan.info^
 ||trkweb.clinch.co^
 ||trtmyanmar.com^
 ||truckstomatoes.com^
@@ -2313,6 +2341,7 @@
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
+||trx1.lol^
 ||tsa-f.webex.com^
 ||tsargrad.tv^
 ||tsyndicate.com^
@@ -2326,6 +2355,28 @@
 ||tworzymy.site^
 ||twu-hwt.org^
 ||tzedralkurtrade.com^
+||u.collectors-box.store^
+||u.eaglesgear.shop^
+||u.etbs.store^
+||u.japanpokemon.shop^
+||u.jerseyreplicas.shop^
+||u.nflcards.shop^
+||u.nflrestock.store^
+||u.nflsunday.shop^
+||u.one-piece.live^
+||u.one-piece.sbs^
+||u.pokemonetb.shop^
+||u.pokemonetb.store^
+||u.portablespeakers.shop^
+||u.psagrading.shop^
+||u.realmadridkit.shop^
+||u.receivergloves.shop^
+||u.sanrioplush.shop^
+||u.sealedtcg.shop^
+||u.silksongmerch.shop^
+||u.sleevesandbinders.shop^
+||u.tailgatesupplies.shop^
+||u.takeaway.wtf^
 ||udarvenek.com^
 ||ufosightingsdaily.com^
 ||ugby1uh.eu.cc^
@@ -2403,6 +2454,7 @@
 ||vizyonuniversitesi.web.tr^
 ||vlamwaardiek.net^
 ||vodkalauncher.com^
+||voice.calis.exchange^
 ||vpn-online-free.click^
 ||vrajras.com^
 ||vreloprinosin.net^
@@ -2438,7 +2490,6 @@
 ||wicresetconnect.com^
 ||widexenmexico.com.mx^
 ||wielixclient.com^
-||wielixclient.net^
 ||williamhomespace.com^
 ||wimegeunlei.click^
 ||win-download.org^
