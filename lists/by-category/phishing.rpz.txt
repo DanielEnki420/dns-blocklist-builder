@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-26
-; Domains: 884
+; Domains: 909
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798275927 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798321933 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -456,6 +456,8 @@ $TTL 3600
 *.33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev CNAME .
 511374.eu.cc CNAME .
 *.511374.eu.cc CNAME .
+5512549275-prawnicy.storage.googleapis.com CNAME .
+*.5512549275-prawnicy.storage.googleapis.com CNAME .
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app CNAME .
 *.5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app CNAME .
 6881221536-firmy.storage.googleapis.com CNAME .
@@ -582,12 +584,16 @@ aurinmovia.net CNAME .
 *.aurinmovia.net CNAME .
 auroralinkplatform.com CNAME .
 *.auroralinkplatform.com CNAME .
+b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev CNAME .
+*.b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev CNAME .
 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link CNAME .
 *.bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link CNAME .
 ballmos-versions.firebaseapp.com CNAME .
 *.ballmos-versions.firebaseapp.com CNAME .
 banglatigers.ae CNAME .
 *.banglatigers.ae CNAME .
+bastionyielmere.net CNAME .
+*.bastionyielmere.net CNAME .
 baxleri.shop CNAME .
 *.baxleri.shop CNAME .
 bd-digital.store CNAME .
@@ -788,6 +794,8 @@ emp-online-sales.shop CNAME .
 *.emp-online-sales.shop CNAME .
 eng-suiteap.wixstudio.com CNAME .
 *.eng-suiteap.wixstudio.com CNAME .
+eng-tangem.wixstudio.com CNAME .
+*.eng-tangem.wixstudio.com CNAME .
 enovira.shop CNAME .
 *.enovira.shop CNAME .
 eobuwie-eu.one CNAME .
@@ -814,6 +822,8 @@ f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev CNAME .
 *.f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev CNAME .
 f8.binance-web.com CNAME .
 *.f8.binance-web.com CNAME .
+falawartomin.net CNAME .
+*.falawartomin.net CNAME .
 falesiarendivo.net CNAME .
 *.falesiarendivo.net CNAME .
 fd1c90.lovessparkle.com CNAME .
@@ -872,6 +882,8 @@ furniavelo.com CNAME .
 *.furniavelo.com CNAME .
 furniupliving.com CNAME .
 *.furniupliving.com CNAME .
+garantesure.live CNAME .
+*.garantesure.live CNAME .
 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev CNAME .
 *.gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev CNAME .
 gealpha.shop CNAME .
@@ -882,6 +894,8 @@ gewinnekta.live CNAME .
 *.gewinnekta.live CNAME .
 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev CNAME .
 *.given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev CNAME .
+gj9ymi.webwave.dev CNAME .
+*.gj9ymi.webwave.dev CNAME .
 glaum-totch.shop CNAME .
 *.glaum-totch.shop CNAME .
 glazkapitonisai.com CNAME .
@@ -1070,6 +1084,8 @@ lymmfyjd.com CNAME .
 *.lymmfyjd.com CNAME .
 m.whcore.com CNAME .
 *.m.whcore.com CNAME .
+m4nlpd.casa CNAME .
+*.m4nlpd.casa CNAME .
 m5trce.mkaffiliateinc.com CNAME .
 *.m5trce.mkaffiliateinc.com CNAME .
 mahlazkikadyalo.blogspot.com CNAME .
@@ -1112,6 +1128,10 @@ mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev CNAME .
 *.mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev CNAME .
 mx-flow.de CNAME .
 *.mx-flow.de CNAME .
+my-gift-king-center.pages.dev CNAME .
+*.my-gift-king-center.pages.dev CNAME .
+myupdateonmail.weebly.com CNAME .
+*.myupdateonmail.weebly.com CNAME .
 myworkspacefax.myclickfunnels.com CNAME .
 *.myworkspacefax.myclickfunnels.com CNAME .
 nasmel.com CNAME .
@@ -1162,6 +1182,8 @@ oferta792341.shop CNAME .
 *.oferta792341.shop CNAME .
 offer-vinted.com CNAME .
 *.offer-vinted.com CNAME .
+ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev CNAME .
+*.ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev CNAME .
 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev CNAME .
 *.okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev CNAME .
 olx.171328482-wszystkie.shop CNAME .
@@ -1184,6 +1206,8 @@ orbistack.site CNAME .
 *.orbistack.site CNAME .
 ornavkastlund.net CNAME .
 *.ornavkastlund.net CNAME .
+orrderss942393id.eu.cc CNAME .
+*.orrderss942393id.eu.cc CNAME .
 outlook4-de.weebly.com CNAME .
 *.outlook4-de.weebly.com CNAME .
 owala-butelka.pl CNAME .
@@ -1198,8 +1222,12 @@ panlivo.shop CNAME .
 *.panlivo.shop CNAME .
 paqydorixy.com CNAME .
 *.paqydorixy.com CNAME .
+parisbagselect.com CNAME .
+*.parisbagselect.com CNAME .
 particumbre-ai.net CNAME .
 *.particumbre-ai.net CNAME .
+paulrenner.net CNAME .
+*.paulrenner.net CNAME .
 paycore-confirmation44232.casa CNAME .
 *.paycore-confirmation44232.casa CNAME .
 peakvestholt.live CNAME .
@@ -1218,6 +1246,8 @@ personalfinance-guard.live CNAME .
 *.personalfinance-guard.live CNAME .
 personelsecme.com CNAME .
 *.personelsecme.com CNAME .
+pewnytokenex-ai.com CNAME .
+*.pewnytokenex-ai.com CNAME .
 phontesystem.com CNAME .
 *.phontesystem.com CNAME .
 photonix-sigma.net CNAME .
@@ -1256,6 +1286,8 @@ praviavextorai.com CNAME .
 *.praviavextorai.com CNAME .
 prim-clients.com CNAME .
 *.prim-clients.com CNAME .
+primeheritagetrust.com CNAME .
+*.primeheritagetrust.com CNAME .
 primehubcenter.sbs CNAME .
 *.primehubcenter.sbs CNAME .
 print.syniexa.de CNAME .
@@ -1382,6 +1414,8 @@ scandalinen.live CNAME .
 *.scandalinen.live CNAME .
 scompscarr.store CNAME .
 *.scompscarr.store CNAME .
+sdimemanov.casa CNAME .
+*.sdimemanov.casa CNAME .
 segelrendiheim.net CNAME .
 *.segelrendiheim.net CNAME .
 septicwoodlandpark.com CNAME .
@@ -1394,6 +1428,8 @@ sesja-9f7l-pkobiznes-firma.lapaxe.com CNAME .
 *.sesja-9f7l-pkobiznes-firma.lapaxe.com CNAME .
 setesdalmonitor.info CNAME .
 *.setesdalmonitor.info CNAME .
+sfetic.com CNAME .
+*.sfetic.com CNAME .
 sgraturedi.casa CNAME .
 *.sgraturedi.casa CNAME .
 silvermapleunion.digital CNAME .
@@ -1404,6 +1440,8 @@ single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev CNAME .
 *.single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev CNAME .
 sinoper-pantoufle.shop CNAME .
 *.sinoper-pantoufle.shop CNAME .
+sitedoroxinho.pages.dev CNAME .
+*.sitedoroxinho.pages.dev CNAME .
 skellig-capithorn.net CNAME .
 *.skellig-capithorn.net CNAME .
 skryptonite-pl.cc CNAME .
@@ -1438,6 +1476,8 @@ soundaccruverance.store CNAME .
 *.soundaccruverance.store CNAME .
 sp29ct-fenun-biz-ravti-kelro.pages.dev CNAME .
 *.sp29ct-fenun-biz-ravti-kelro.pages.dev CNAME .
+sp30ct-varex-biz-numik-zadol.pages.dev CNAME .
+*.sp30ct-varex-biz-numik-zadol.pages.dev CNAME .
 sp5108.craftum.io CNAME .
 *.sp5108.craftum.io CNAME .
 speaknoevilsnl2.blogspot.com CNAME .
@@ -1484,6 +1524,8 @@ support-auth-network-login.web.app CNAME .
 *.support-auth-network-login.web.app CNAME .
 support-portal.vu CNAME .
 *.support-portal.vu CNAME .
+sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev CNAME .
+*.sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev CNAME .
 swapavoirance-fr.live CNAME .
 *.swapavoirance-fr.live CNAME .
 switchhubapp.net CNAME .
@@ -1654,6 +1696,8 @@ vestodigitalplatform.online CNAME .
 *.vestodigitalplatform.online CNAME .
 vgtwlrlx.shop CNAME .
 *.vgtwlrlx.shop CNAME .
+vineflick.digital CNAME .
+*.vineflick.digital CNAME .
 vinted.etnie-okazje6271392.shop CNAME .
 *.vinted.etnie-okazje6271392.shop CNAME .
 vinted.pl-zamowienie192391238.cfd CNAME .
@@ -1678,16 +1722,22 @@ warsawexpo.smarttechempower.de CNAME .
 *.warsawexpo.smarttechempower.de CNAME .
 webcontent-general-16cc.2600713026.workers.dev CNAME .
 *.webcontent-general-16cc.2600713026.workers.dev CNAME .
+weizihua.github.io CNAME .
+*.weizihua.github.io CNAME .
 weps.org CNAME .
 *.weps.org CNAME .
 wert-vision-gpt.click CNAME .
 *.wert-vision-gpt.click CNAME .
 weryf-x629n.eu.cc CNAME .
 *.weryf-x629n.eu.cc CNAME .
+whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev CNAME .
+*.whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev CNAME .
 williamhomespace.com CNAME .
 *.williamhomespace.com CNAME .
 wimegeunlei.click CNAME .
 *.wimegeunlei.click CNAME .
+windstable.company CNAME .
+*.windstable.company CNAME .
 windthistle.glazepro.info CNAME .
 *.windthistle.glazepro.info CNAME .
 wirespacep.site CNAME .

@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-26
 # Categories: 11
-# Domains: 2587
+# Domains: 2612
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -251,6 +251,7 @@
 ||4eclient.com^
 ||50websads.com^
 ||511374.eu.cc^
+||5512549275-prawnicy.storage.googleapis.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
 ||6ae7d77987027fb6113ab10c.imgix.net^
@@ -543,6 +544,7 @@
 ||awempire.com^
 ||ayads.co^
 ||ayumiya.co.jp^
+||b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev^
 ||babaszepsegverseny.hu^
 ||backupallfresh2030.com^
 ||backupso.com^
@@ -566,6 +568,7 @@
 ||banners.resultonline.com^
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baritoneclient.net^
+||bastionyielmere.net^
 ||baxleri.shop^
 ||bazaarflipper.com^
 ||bd-digital.store^
@@ -963,6 +966,7 @@
 ||en.taichuan.com^
 ||energyfools.com^
 ||eng-suiteap.wixstudio.com^
+||eng-tangem.wixstudio.com^
 ||enovira.shop^
 ||entropyclient.net^
 ||eobuwie-eu.one^
@@ -1004,6 +1008,7 @@
 ||fable-shine.com^
 ||fabric.io^
 ||fakers.co.jp^
+||falawartomin.net^
 ||falesiarendivo.net^
 ||falsetry.com^
 ||farmhelpersb.com^
@@ -1092,6 +1097,7 @@
 ||game-advertising-online.com^
 ||gamefiledown.com^
 ||gaode11223.oss-ap-southeast-7.aliyuncs.com^
+||garantesure.live^
 ||garden-82.com^
 ||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gboutros.howto.rocks^
@@ -1107,6 +1113,7 @@
 ||gewinnekta.live^
 ||gistgithub.live^
 ||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
+||gj9ymi.webwave.dev^
 ||glasspulse.net^
 ||glaum-totch.shop^
 ||glazkapitonisai.com^
@@ -1415,6 +1422,7 @@
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
 ||m.whcore.com^
+||m4nlpd.casa^
 ||m5trce.mkaffiliateinc.com^
 ||madinad.com^
 ||madvertise.de^
@@ -1542,6 +1550,7 @@
 ||mwgfd.org^
 ||mx-flow.de^
 ||mx9x.com^
+||my-gift-king-center.pages.dev^
 ||my.robifirex.com^
 ||myaffiliateprogram.com^
 ||mybuys.com^
@@ -1551,6 +1560,7 @@
 ||mysura.it^
 ||mytenders-confirmation.com^
 ||mytop-in.net^
+||myupdateonmail.weebly.com^
 ||myvcart.com^
 ||myworkspacefax.myclickfunnels.com^
 ||n.vs108.com^
@@ -1636,6 +1646,7 @@
 ||offshoregeology.com^
 ||ogury.com^
 ||ojang.pe.kr^
+||ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev^
 ||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||okhan.net^
 ||oknoplastik.sk^
@@ -1668,6 +1679,7 @@
 ||oringo-client.com^
 ||oringo-client.net^
 ||ornavkastlund.net^
+||orrderss942393id.eu.cc^
 ||ossapp.suning.com^
 ||ota.cartrawler.com^
 ||outbrain.com^
@@ -1690,8 +1702,10 @@
 ||paqydorixy.com^
 ||parchedsofa.com^
 ||paretandassociates.screenconnect.com^
+||parisbagselect.com^
 ||particumbre-ai.net^
 ||pasta-rada.ch^
+||paulrenner.net^
 ||pay.aqiu6.com^
 ||paycore-confirmation44232.casa^
 ||paycounter.com^
@@ -1713,6 +1727,7 @@
 ||perfiliate.com^
 ||personalfinance-guard.live^
 ||personelsecme.com^
+||pewnytokenex-ai.com^
 ||pfatrivandrum.org^
 ||philosophia-perennis.com^
 ||phonemod.net^
@@ -1763,6 +1778,7 @@
 ||pricklydebt.com^
 ||prideproms.com^
 ||prim-clients.com^
+||primeheritagetrust.com^
 ||primehubcenter.sbs^
 ||primetime.net^
 ||principia-scientific.com^
@@ -1967,6 +1983,7 @@
 ||scope68.com^
 ||scorecardresearch.com^
 ||scrroeder.com^
+||sdimemanov.casa^
 ||sdk.51.la^
 ||sdnau254.com^
 ||sec.dashabi.in^
@@ -1989,6 +2006,7 @@
 ||sessioncam.com^
 ||setesdalmonitor.info^
 ||sextracker.com^
+||sfetic.com^
 ||sg123.net^
 ||sg2-maimai.com^
 ||sgeseducation.com^
@@ -2012,6 +2030,7 @@
 ||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
 ||sinoa.com^
 ||sinoper-pantoufle.shop^
+||sitedoroxinho.pages.dev^
 ||sixthtone.com^
 ||sizmek.com^
 ||sk-comtel.com^
@@ -2079,6 +2098,7 @@
 ||southwindsfineart.com^
 ||sovrn.com^
 ||sp29ct-fenun-biz-ravti-kelro.pages.dev^
+||sp30ct-varex-biz-numik-zadol.pages.dev^
 ||sp5108.craftum.io^
 ||spaceware.to^
 ||sparkstudios.com^
@@ -2179,6 +2199,7 @@
 ||support-auth-network-login.web.app^
 ||support-portal.vu^
 ||support.clz.kr^
+||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
 ||surveygizmobeacon.s3.amazonaws.com^
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
@@ -2443,6 +2464,7 @@
 ||vidoomy.com^
 ||vinacomelectric.top^
 ||vine-linen.com^
+||vineflick.digital^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
@@ -2479,12 +2501,14 @@
 ||website.mypetapp.co.za^
 ||weco2.oss-me-east-1.aliyuncs.com^
 ||wegrowcoaching.com^
+||weizihua.github.io^
 ||wenweipo.com^
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
 ||westernjournal.com^
 ||whatdoesitmean.com^
+||whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev^
 ||wickedreports.com^
 ||wicreset.online^
 ||wicresetconnect.com^
@@ -2497,6 +2521,7 @@
 ||windo.oss-cn-hongkong.aliyuncs.com^
 ||windomstatetheater.com^
 ||windriversfiles.imeitools.com^
+||windstable.company^
 ||windthistle.glazepro.info^
 ||wintricksbanner.googlepages.com^
 ||wintweakers.com^

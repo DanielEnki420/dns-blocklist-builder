@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-26
-# Domains: 884
+# Domains: 909
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -230,6 +230,7 @@
 0.0.0.0 247official-dpm6981z0k0c.edgeone.dev
 0.0.0.0 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 0.0.0.0 511374.eu.cc
+0.0.0.0 5512549275-prawnicy.storage.googleapis.com
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 74u4cv.veralefufepiro.info
@@ -293,9 +294,11 @@
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 aurinmovia.net
 0.0.0.0 auroralinkplatform.com
+0.0.0.0 b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev
 0.0.0.0 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link
 0.0.0.0 ballmos-versions.firebaseapp.com
 0.0.0.0 banglatigers.ae
+0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
 0.0.0.0 bd-digital.store
 0.0.0.0 beanpulse.shop
@@ -396,6 +399,7 @@
 0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 eng-suiteap.wixstudio.com
+0.0.0.0 eng-tangem.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 eobuwie-eu.one
 0.0.0.0 epeirenbai.online
@@ -409,6 +413,7 @@
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 f8.binance-web.com
+0.0.0.0 falawartomin.net
 0.0.0.0 falesiarendivo.net
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 fgvwfa.shop
@@ -438,11 +443,13 @@
 0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
+0.0.0.0 garantesure.live
 0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gealpha.shop
 0.0.0.0 gennarodvlaw.pages.dev
 0.0.0.0 gewinnekta.live
 0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
+0.0.0.0 gj9ymi.webwave.dev
 0.0.0.0 glaum-totch.shop
 0.0.0.0 glazkapitonisai.com
 0.0.0.0 globaltraderscorporation.net
@@ -537,6 +544,7 @@
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
 0.0.0.0 m.whcore.com
+0.0.0.0 m4nlpd.casa
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 mahlazkikadyalo.blogspot.com
 0.0.0.0 maisonettea.vip
@@ -558,6 +566,8 @@
 0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 mx-flow.de
+0.0.0.0 my-gift-king-center.pages.dev
+0.0.0.0 myupdateonmail.weebly.com
 0.0.0.0 myworkspacefax.myclickfunnels.com
 0.0.0.0 nasmel.com
 0.0.0.0 nest-trad.com
@@ -583,6 +593,7 @@
 0.0.0.0 oferta4920175402.com
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
+0.0.0.0 ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev
 0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 olx.171328482-wszystkie.shop
 0.0.0.0 olx.ofep23891.shop
@@ -594,6 +605,7 @@
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
 0.0.0.0 ornavkastlund.net
+0.0.0.0 orrderss942393id.eu.cc
 0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 owala-butelka.pl
 0.0.0.0 oxcssscomm.weebly.com
@@ -601,7 +613,9 @@
 0.0.0.0 pakaz-id32849.eu.cc
 0.0.0.0 panlivo.shop
 0.0.0.0 paqydorixy.com
+0.0.0.0 parisbagselect.com
 0.0.0.0 particumbre-ai.net
+0.0.0.0 paulrenner.net
 0.0.0.0 paycore-confirmation44232.casa
 0.0.0.0 peakvestholt.live
 0.0.0.0 pelamconte.store
@@ -611,6 +625,7 @@
 0.0.0.0 pensiotrade.com
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
+0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 phontesystem.com
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pl-glurvextopinai.net
@@ -630,6 +645,7 @@
 0.0.0.0 poweredbyvr.com
 0.0.0.0 praviavextorai.com
 0.0.0.0 prim-clients.com
+0.0.0.0 primeheritagetrust.com
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 print.syniexa.de
 0.0.0.0 priskkak264.eu.cc
@@ -693,17 +709,20 @@
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 scandalinen.live
 0.0.0.0 scompscarr.store
+0.0.0.0 sdimemanov.casa
 0.0.0.0 segelrendiheim.net
 0.0.0.0 septicwoodlandpark.com
 0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 sesja-9f7l-pkobiznes-firma.lapaxe.com
 0.0.0.0 setesdalmonitor.info
+0.0.0.0 sfetic.com
 0.0.0.0 sgraturedi.casa
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
 0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
 0.0.0.0 sinoper-pantoufle.shop
+0.0.0.0 sitedoroxinho.pages.dev
 0.0.0.0 skellig-capithorn.net
 0.0.0.0 skryptonite-pl.cc
 0.0.0.0 smart-futura-ai.live
@@ -721,6 +740,7 @@
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 soundaccruverance.store
 0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
+0.0.0.0 sp30ct-varex-biz-numik-zadol.pages.dev
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 speaknoevilsnl2.blogspot.com
 0.0.0.0 specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev
@@ -744,6 +764,7 @@
 0.0.0.0 supenshophot.shop
 0.0.0.0 support-auth-network-login.web.app
 0.0.0.0 support-portal.vu
+0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 switchhubapp.net
 0.0.0.0 tacticalabsx.shop
@@ -829,6 +850,7 @@
 0.0.0.0 veroflux.site
 0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vgtwlrlx.shop
+0.0.0.0 vineflick.digital
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 virgin-ai.click
@@ -841,11 +863,14 @@
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 webcontent-general-16cc.2600713026.workers.dev
+0.0.0.0 weizihua.github.io
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
+0.0.0.0 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev
 0.0.0.0 williamhomespace.com
 0.0.0.0 wimegeunlei.click
+0.0.0.0 windstable.company
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wirespacep.site
 0.0.0.0 wolphone.net

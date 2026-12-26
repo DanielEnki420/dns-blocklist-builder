@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-26
-# Domains: 884
+# Domains: 909
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -230,6 +230,7 @@
 ||247official-dpm6981z0k0c.edgeone.dev^
 ||33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev^
 ||511374.eu.cc^
+||5512549275-prawnicy.storage.googleapis.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
 ||74u4cv.veralefufepiro.info^
@@ -293,9 +294,11 @@
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
+||b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev^
 ||bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link^
 ||ballmos-versions.firebaseapp.com^
 ||banglatigers.ae^
+||bastionyielmere.net^
 ||baxleri.shop^
 ||bd-digital.store^
 ||beanpulse.shop^
@@ -396,6 +399,7 @@
 ||eltrummoxiswarecloud.com^
 ||emp-online-sales.shop^
 ||eng-suiteap.wixstudio.com^
+||eng-tangem.wixstudio.com^
 ||enovira.shop^
 ||eobuwie-eu.one^
 ||epeirenbai.online^
@@ -409,6 +413,7 @@
 ||extensionscoinbaisus.wixstudio.com^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||f8.binance-web.com^
+||falawartomin.net^
 ||falesiarendivo.net^
 ||fd1c90.lovessparkle.com^
 ||fgvwfa.shop^
@@ -438,11 +443,13 @@
 ||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
+||garantesure.live^
 ||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gealpha.shop^
 ||gennarodvlaw.pages.dev^
 ||gewinnekta.live^
 ||given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev^
+||gj9ymi.webwave.dev^
 ||glaum-totch.shop^
 ||glazkapitonisai.com^
 ||globaltraderscorporation.net^
@@ -537,6 +544,7 @@
 ||lxuety.online^
 ||lymmfyjd.com^
 ||m.whcore.com^
+||m4nlpd.casa^
 ||m5trce.mkaffiliateinc.com^
 ||mahlazkikadyalo.blogspot.com^
 ||maisonettea.vip^
@@ -558,6 +566,8 @@
 ||muse-rakuten-zoom-slides.pages.dev^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
 ||mx-flow.de^
+||my-gift-king-center.pages.dev^
+||myupdateonmail.weebly.com^
 ||myworkspacefax.myclickfunnels.com^
 ||nasmel.com^
 ||nest-trad.com^
@@ -583,6 +593,7 @@
 ||oferta4920175402.com^
 ||oferta792341.shop^
 ||offer-vinted.com^
+||ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev^
 ||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||olx.171328482-wszystkie.shop^
 ||olx.ofep23891.shop^
@@ -594,6 +605,7 @@
 ||openprojecto.store^
 ||orbistack.site^
 ||ornavkastlund.net^
+||orrderss942393id.eu.cc^
 ||outlook4-de.weebly.com^
 ||owala-butelka.pl^
 ||oxcssscomm.weebly.com^
@@ -601,7 +613,9 @@
 ||pakaz-id32849.eu.cc^
 ||panlivo.shop^
 ||paqydorixy.com^
+||parisbagselect.com^
 ||particumbre-ai.net^
+||paulrenner.net^
 ||paycore-confirmation44232.casa^
 ||peakvestholt.live^
 ||pelamconte.store^
@@ -611,6 +625,7 @@
 ||pensiotrade.com^
 ||personalfinance-guard.live^
 ||personelsecme.com^
+||pewnytokenex-ai.com^
 ||phontesystem.com^
 ||photonix-sigma.net^
 ||pl-glurvextopinai.net^
@@ -630,6 +645,7 @@
 ||poweredbyvr.com^
 ||praviavextorai.com^
 ||prim-clients.com^
+||primeheritagetrust.com^
 ||primehubcenter.sbs^
 ||print.syniexa.de^
 ||priskkak264.eu.cc^
@@ -693,17 +709,20 @@
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
 ||scompscarr.store^
+||sdimemanov.casa^
 ||segelrendiheim.net^
 ||septicwoodlandpark.com^
 ||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||sesja-9f7l-pkobiznes-firma.lapaxe.com^
 ||setesdalmonitor.info^
+||sfetic.com^
 ||sgraturedi.casa^
 ||silvermapleunion.digital^
 ||simoningag.store^
 ||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
 ||sinoper-pantoufle.shop^
+||sitedoroxinho.pages.dev^
 ||skellig-capithorn.net^
 ||skryptonite-pl.cc^
 ||smart-futura-ai.live^
@@ -721,6 +740,7 @@
 ||sorvelutic-nl.live^
 ||soundaccruverance.store^
 ||sp29ct-fenun-biz-ravti-kelro.pages.dev^
+||sp30ct-varex-biz-numik-zadol.pages.dev^
 ||sp5108.craftum.io^
 ||speaknoevilsnl2.blogspot.com^
 ||specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev^
@@ -744,6 +764,7 @@
 ||supenshophot.shop^
 ||support-auth-network-login.web.app^
 ||support-portal.vu^
+||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
 ||swapavoirance-fr.live^
 ||switchhubapp.net^
 ||tacticalabsx.shop^
@@ -829,6 +850,7 @@
 ||veroflux.site^
 ||vestodigitalplatform.online^
 ||vgtwlrlx.shop^
+||vineflick.digital^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
@@ -841,11 +863,14 @@
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||webcontent-general-16cc.2600713026.workers.dev^
+||weizihua.github.io^
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
+||whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev^
 ||williamhomespace.com^
 ||wimegeunlei.click^
+||windstable.company^
 ||windthistle.glazepro.info^
 ||wirespacep.site^
 ||wolphone.net^

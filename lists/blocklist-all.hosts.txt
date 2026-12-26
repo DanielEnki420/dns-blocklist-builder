@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-26
 # Categories: 11
-# Domains: 2587
+# Domains: 2612
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -251,6 +251,7 @@
 0.0.0.0 4eclient.com
 0.0.0.0 50websads.com
 0.0.0.0 511374.eu.cc
+0.0.0.0 5512549275-prawnicy.storage.googleapis.com
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
@@ -543,6 +544,7 @@
 0.0.0.0 awempire.com
 0.0.0.0 ayads.co
 0.0.0.0 ayumiya.co.jp
+0.0.0.0 b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev
 0.0.0.0 babaszepsegverseny.hu
 0.0.0.0 backupallfresh2030.com
 0.0.0.0 backupso.com
@@ -566,6 +568,7 @@
 0.0.0.0 banners.resultonline.com
 0.0.0.0 baolongwes.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 baritoneclient.net
+0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
 0.0.0.0 bazaarflipper.com
 0.0.0.0 bd-digital.store
@@ -963,6 +966,7 @@
 0.0.0.0 en.taichuan.com
 0.0.0.0 energyfools.com
 0.0.0.0 eng-suiteap.wixstudio.com
+0.0.0.0 eng-tangem.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 entropyclient.net
 0.0.0.0 eobuwie-eu.one
@@ -1004,6 +1008,7 @@
 0.0.0.0 fable-shine.com
 0.0.0.0 fabric.io
 0.0.0.0 fakers.co.jp
+0.0.0.0 falawartomin.net
 0.0.0.0 falesiarendivo.net
 0.0.0.0 falsetry.com
 0.0.0.0 farmhelpersb.com
@@ -1092,6 +1097,7 @@
 0.0.0.0 game-advertising-online.com
 0.0.0.0 gamefiledown.com
 0.0.0.0 gaode11223.oss-ap-southeast-7.aliyuncs.com
+0.0.0.0 garantesure.live
 0.0.0.0 garden-82.com
 0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gboutros.howto.rocks
@@ -1107,6 +1113,7 @@
 0.0.0.0 gewinnekta.live
 0.0.0.0 gistgithub.live
 0.0.0.0 given-cyan-lulkhgvk-dp03m4qmcsyf.edgeone.dev
+0.0.0.0 gj9ymi.webwave.dev
 0.0.0.0 glasspulse.net
 0.0.0.0 glaum-totch.shop
 0.0.0.0 glazkapitonisai.com
@@ -1415,6 +1422,7 @@
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
 0.0.0.0 m.whcore.com
+0.0.0.0 m4nlpd.casa
 0.0.0.0 m5trce.mkaffiliateinc.com
 0.0.0.0 madinad.com
 0.0.0.0 madvertise.de
@@ -1542,6 +1550,7 @@
 0.0.0.0 mwgfd.org
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
+0.0.0.0 my-gift-king-center.pages.dev
 0.0.0.0 my.robifirex.com
 0.0.0.0 myaffiliateprogram.com
 0.0.0.0 mybuys.com
@@ -1551,6 +1560,7 @@
 0.0.0.0 mysura.it
 0.0.0.0 mytenders-confirmation.com
 0.0.0.0 mytop-in.net
+0.0.0.0 myupdateonmail.weebly.com
 0.0.0.0 myvcart.com
 0.0.0.0 myworkspacefax.myclickfunnels.com
 0.0.0.0 n.vs108.com
@@ -1636,6 +1646,7 @@
 0.0.0.0 offshoregeology.com
 0.0.0.0 ogury.com
 0.0.0.0 ojang.pe.kr
+0.0.0.0 ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev
 0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 okhan.net
 0.0.0.0 oknoplastik.sk
@@ -1668,6 +1679,7 @@
 0.0.0.0 oringo-client.com
 0.0.0.0 oringo-client.net
 0.0.0.0 ornavkastlund.net
+0.0.0.0 orrderss942393id.eu.cc
 0.0.0.0 ossapp.suning.com
 0.0.0.0 ota.cartrawler.com
 0.0.0.0 outbrain.com
@@ -1690,8 +1702,10 @@
 0.0.0.0 paqydorixy.com
 0.0.0.0 parchedsofa.com
 0.0.0.0 paretandassociates.screenconnect.com
+0.0.0.0 parisbagselect.com
 0.0.0.0 particumbre-ai.net
 0.0.0.0 pasta-rada.ch
+0.0.0.0 paulrenner.net
 0.0.0.0 pay.aqiu6.com
 0.0.0.0 paycore-confirmation44232.casa
 0.0.0.0 paycounter.com
@@ -1713,6 +1727,7 @@
 0.0.0.0 perfiliate.com
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
+0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 philosophia-perennis.com
 0.0.0.0 phonemod.net
@@ -1763,6 +1778,7 @@
 0.0.0.0 pricklydebt.com
 0.0.0.0 prideproms.com
 0.0.0.0 prim-clients.com
+0.0.0.0 primeheritagetrust.com
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 primetime.net
 0.0.0.0 principia-scientific.com
@@ -1967,6 +1983,7 @@
 0.0.0.0 scope68.com
 0.0.0.0 scorecardresearch.com
 0.0.0.0 scrroeder.com
+0.0.0.0 sdimemanov.casa
 0.0.0.0 sdk.51.la
 0.0.0.0 sdnau254.com
 0.0.0.0 sec.dashabi.in
@@ -1989,6 +2006,7 @@
 0.0.0.0 sessioncam.com
 0.0.0.0 setesdalmonitor.info
 0.0.0.0 sextracker.com
+0.0.0.0 sfetic.com
 0.0.0.0 sg123.net
 0.0.0.0 sg2-maimai.com
 0.0.0.0 sgeseducation.com
@@ -2012,6 +2030,7 @@
 0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
 0.0.0.0 sinoa.com
 0.0.0.0 sinoper-pantoufle.shop
+0.0.0.0 sitedoroxinho.pages.dev
 0.0.0.0 sixthtone.com
 0.0.0.0 sizmek.com
 0.0.0.0 sk-comtel.com
@@ -2079,6 +2098,7 @@
 0.0.0.0 southwindsfineart.com
 0.0.0.0 sovrn.com
 0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
+0.0.0.0 sp30ct-varex-biz-numik-zadol.pages.dev
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 spaceware.to
 0.0.0.0 sparkstudios.com
@@ -2179,6 +2199,7 @@
 0.0.0.0 support-auth-network-login.web.app
 0.0.0.0 support-portal.vu
 0.0.0.0 support.clz.kr
+0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
@@ -2443,6 +2464,7 @@
 0.0.0.0 vidoomy.com
 0.0.0.0 vinacomelectric.top
 0.0.0.0 vine-linen.com
+0.0.0.0 vineflick.digital
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 virgin-ai.click
@@ -2479,12 +2501,14 @@
 0.0.0.0 website.mypetapp.co.za
 0.0.0.0 weco2.oss-me-east-1.aliyuncs.com
 0.0.0.0 wegrowcoaching.com
+0.0.0.0 weizihua.github.io
 0.0.0.0 wenweipo.com
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 westernjournal.com
 0.0.0.0 whatdoesitmean.com
+0.0.0.0 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev
 0.0.0.0 wickedreports.com
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
@@ -2497,6 +2521,7 @@
 0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 windomstatetheater.com
 0.0.0.0 windriversfiles.imeitools.com
+0.0.0.0 windstable.company
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wintricksbanner.googlepages.com
 0.0.0.0 wintweakers.com
