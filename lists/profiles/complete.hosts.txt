@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-27
-# Domains: 2645
+# Domains: 2670
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -433,6 +433,7 @@
 0.0.0.0 ai-nexork.com
 0.0.0.0 aidlifempowerment.com
 0.0.0.0 aim4media.com
+0.0.0.0 ainelcrypto.live
 0.0.0.0 airpush.com
 0.0.0.0 aktinafm.net
 0.0.0.0 aktualizacja-platnosci.com
@@ -729,6 +730,7 @@
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 churchinmanila.org
+0.0.0.0 cindermarble.top
 0.0.0.0 cjlog.com
 0.0.0.0 cl.ssouy.com
 0.0.0.0 clamorcapital.com
@@ -858,6 +860,7 @@
 0.0.0.0 der-dritte-weg.info
 0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 dev.visualwebsiteoptimizer.com
+0.0.0.0 device.authorization17-ledger.com
 0.0.0.0 dex.cali-corp.cv
 0.0.0.0 dezcom.com
 0.0.0.0 dh.1121103.xyz
@@ -875,6 +878,7 @@
 0.0.0.0 distillery.wistia.com
 0.0.0.0 distilltable.com
 0.0.0.0 distrdisch.store
+0.0.0.0 dividuotaje.com
 0.0.0.0 dl.1003b.56a.com
 0.0.0.0 dl.2345.com
 0.0.0.0 dl.dzqzd.com
@@ -942,6 +946,7 @@
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 eadaily.com
 0.0.0.0 eas.almamedia.fi
+0.0.0.0 eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev
 0.0.0.0 easycryptos.org
 0.0.0.0 easying-f7b8c.web.app
 0.0.0.0 easyrentbyowner.com
@@ -968,6 +973,7 @@
 0.0.0.0 emltrk.com
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 emxdigital.com
+0.0.0.0 emyportal.com
 0.0.0.0 en-koinli.wixstudio.com
 0.0.0.0 en.taichuan.com
 0.0.0.0 energyfools.com
@@ -1006,6 +1012,7 @@
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exitfuel.com
 0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
+0.0.0.0 exothermisscally.info
 0.0.0.0 exotradeai-pro.pages.dev
 0.0.0.0 exponential.com
 0.0.0.0 expose-news.com
@@ -1038,6 +1045,7 @@
 0.0.0.0 files.kaiten.ru
 0.0.0.0 files.trade4rex.com
 0.0.0.0 files.zeroday.st
+0.0.0.0 filipesantoswp.com
 0.0.0.0 findcommerce.com
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finmanage.live
@@ -1203,6 +1211,7 @@
 0.0.0.0 hobobot.net
 0.0.0.0 hochvermenz.de
 0.0.0.0 hockeyschtick.blogspot.com
+0.0.0.0 hokaestore.com
 0.0.0.0 home-client-stetament.online
 0.0.0.0 homepageking.de
 0.0.0.0 homlaokazjes.shop
@@ -1222,10 +1231,12 @@
 0.0.0.0 htdentshop.com
 0.0.0.0 huanqiu.com
 0.0.0.0 humaneanimalpartner.screenconnect.com
+0.0.0.0 hummertrackining.firebaseapp.com
 0.0.0.0 huzz-client.com
 0.0.0.0 hyperbanner.net
 0.0.0.0 hypertracker.com
 0.0.0.0 hypixelrewardclaim.com
+0.0.0.0 i107695-nodevar-l6kw-dprupo753pje.edgeone.dev
 0.0.0.0 iad.anm.co.uk
 0.0.0.0 iadnet.com
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
@@ -1271,6 +1282,7 @@
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
 0.0.0.0 ios.qnios.cn
+0.0.0.0 ip7091.craftum.io
 0.0.0.0 iperceptions.com
 0.0.0.0 ipoutcomes.com
 0.0.0.0 ipredictive.com
@@ -1613,6 +1625,7 @@
 0.0.0.0 nextgenmparivahan.qpon
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nic.mparivahan.infoapp.live
+0.0.0.0 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 noammaddons.org
@@ -1759,6 +1772,7 @@
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
+0.0.0.0 plataline-ai.digital
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
 0.0.0.0 plmirohet.com
@@ -1812,6 +1826,7 @@
 0.0.0.0 programattik.com
 0.0.0.0 programloader.click
 0.0.0.0 projetodegente.com
+0.0.0.0 prolificpad-digital.pages.dev
 0.0.0.0 promoticashie0.com
 0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
@@ -1978,9 +1993,11 @@
 0.0.0.0 s53.eu
 0.0.0.0 s6k.hypstock.info
 0.0.0.0 sabio.us
+0.0.0.0 sablethriftimance.net
 0.0.0.0 saf-oil.ru
 0.0.0.0 safeifm.com
 0.0.0.0 safewatertech.com
+0.0.0.0 safirioncorretora.com
 0.0.0.0 sales.ifree.page
 0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev
 0.0.0.0 samiksha.com.sg
@@ -2223,6 +2240,7 @@
 0.0.0.0 support.clz.kr
 0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
+0.0.0.0 surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
 0.0.0.0 swapavoirance-fr.live
@@ -2284,6 +2302,7 @@
 0.0.0.0 tengfeidn.cn
 0.0.0.0 tenis-team-km.com
 0.0.0.0 tenutaaurelia.live
+0.0.0.0 ter-dexlink.net
 0.0.0.0 tereqazxwp.beer
 0.0.0.0 tessboost.info
 0.0.0.0 tewznvqlka.shop
@@ -2300,6 +2319,7 @@
 0.0.0.0 thegatewaypundit.com
 0.0.0.0 thegeneralipsscanner.co
 0.0.0.0 theholidayroads.com
+0.0.0.0 thehydraway.com
 0.0.0.0 thementordirectory.com
 0.0.0.0 themiamicarwash.com
 0.0.0.0 themoneytizer.com
@@ -2372,6 +2392,7 @@
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
 0.0.0.0 trexonvia.com
+0.0.0.0 trezoi.wixstudio.com
 0.0.0.0 trialfire.com
 0.0.0.0 tribalfusion.com
 0.0.0.0 trilhocaudalio.store
@@ -2484,6 +2505,7 @@
 0.0.0.0 verticalmass.com
 0.0.0.0 vervewireless.com
 0.0.0.0 veryboys.com
+0.0.0.0 vestagioren-tech.com
 0.0.0.0 vesti.ru
 0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vexonmods.shop
@@ -2561,6 +2583,7 @@
 0.0.0.0 wittenhorst.eu
 0.0.0.0 wnd.com
 0.0.0.0 wochenblick.at
+0.0.0.0 wokieraex-ai.live
 0.0.0.0 wolphone.net
 0.0.0.0 worlddoctorsalliance.com
 0.0.0.0 worldrealize.com
@@ -2574,6 +2597,7 @@
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.busanopen.org
 0.0.0.0 www.dcbiu.shop
+0.0.0.0 www.facebook-ilham.blogspot.com
 0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
 0.0.0.0 www.loftbedexport.com
@@ -2623,6 +2647,7 @@
 0.0.0.0 yieldmo.com
 0.0.0.0 yifayiapp.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 ymbbbklz4w24ikhj.public.blob.vercel-storage.com
+0.0.0.0 yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev
 0.0.0.0 yostrendz.org
 0.0.0.0 youradexchange.com
 0.0.0.0 youreonlymassive.com

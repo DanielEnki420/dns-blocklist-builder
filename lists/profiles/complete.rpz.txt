@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-27
-; Domains: 2645
+; Domains: 2670
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798377683 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798409953 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -861,6 +861,8 @@ aidlifempowerment.com CNAME .
 *.aidlifempowerment.com CNAME .
 aim4media.com CNAME .
 *.aim4media.com CNAME .
+ainelcrypto.live CNAME .
+*.ainelcrypto.live CNAME .
 airpush.com CNAME .
 *.airpush.com CNAME .
 aktinafm.net CNAME .
@@ -1453,6 +1455,8 @@ chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 *.chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 churchinmanila.org CNAME .
 *.churchinmanila.org CNAME .
+cindermarble.top CNAME .
+*.cindermarble.top CNAME .
 cjlog.com CNAME .
 *.cjlog.com CNAME .
 cl.ssouy.com CNAME .
@@ -1711,6 +1715,8 @@ desmoinesiaseamlessgutters.com CNAME .
 *.desmoinesiaseamlessgutters.com CNAME .
 dev.visualwebsiteoptimizer.com CNAME .
 *.dev.visualwebsiteoptimizer.com CNAME .
+device.authorization17-ledger.com CNAME .
+*.device.authorization17-ledger.com CNAME .
 dex.cali-corp.cv CNAME .
 *.dex.cali-corp.cv CNAME .
 dezcom.com CNAME .
@@ -1745,6 +1751,8 @@ distilltable.com CNAME .
 *.distilltable.com CNAME .
 distrdisch.store CNAME .
 *.distrdisch.store CNAME .
+dividuotaje.com CNAME .
+*.dividuotaje.com CNAME .
 dl.1003b.56a.com CNAME .
 *.dl.1003b.56a.com CNAME .
 dl.2345.com CNAME .
@@ -1879,6 +1887,8 @@ eadaily.com CNAME .
 *.eadaily.com CNAME .
 eas.almamedia.fi CNAME .
 *.eas.almamedia.fi CNAME .
+eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev CNAME .
+*.eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev CNAME .
 easycryptos.org CNAME .
 *.easycryptos.org CNAME .
 easying-f7b8c.web.app CNAME .
@@ -1931,6 +1941,8 @@ emp-online-sales.shop CNAME .
 *.emp-online-sales.shop CNAME .
 emxdigital.com CNAME .
 *.emxdigital.com CNAME .
+emyportal.com CNAME .
+*.emyportal.com CNAME .
 en-koinli.wixstudio.com CNAME .
 *.en-koinli.wixstudio.com CNAME .
 en.taichuan.com CNAME .
@@ -2007,6 +2019,8 @@ exitfuel.com CNAME .
 *.exitfuel.com CNAME .
 exluxoomarket-dpkzgiwp91ea.edgeone.dev CNAME .
 *.exluxoomarket-dpkzgiwp91ea.edgeone.dev CNAME .
+exothermisscally.info CNAME .
+*.exothermisscally.info CNAME .
 exotradeai-pro.pages.dev CNAME .
 *.exotradeai-pro.pages.dev CNAME .
 exponential.com CNAME .
@@ -2071,6 +2085,8 @@ files.trade4rex.com CNAME .
 *.files.trade4rex.com CNAME .
 files.zeroday.st CNAME .
 *.files.zeroday.st CNAME .
+filipesantoswp.com CNAME .
+*.filipesantoswp.com CNAME .
 findcommerce.com CNAME .
 *.findcommerce.com CNAME .
 finlab3-voluptatem34.com CNAME .
@@ -2401,6 +2417,8 @@ hochvermenz.de CNAME .
 *.hochvermenz.de CNAME .
 hockeyschtick.blogspot.com CNAME .
 *.hockeyschtick.blogspot.com CNAME .
+hokaestore.com CNAME .
+*.hokaestore.com CNAME .
 home-client-stetament.online CNAME .
 *.home-client-stetament.online CNAME .
 homepageking.de CNAME .
@@ -2439,6 +2457,8 @@ huanqiu.com CNAME .
 *.huanqiu.com CNAME .
 humaneanimalpartner.screenconnect.com CNAME .
 *.humaneanimalpartner.screenconnect.com CNAME .
+hummertrackining.firebaseapp.com CNAME .
+*.hummertrackining.firebaseapp.com CNAME .
 huzz-client.com CNAME .
 *.huzz-client.com CNAME .
 hyperbanner.net CNAME .
@@ -2447,6 +2467,8 @@ hypertracker.com CNAME .
 *.hypertracker.com CNAME .
 hypixelrewardclaim.com CNAME .
 *.hypixelrewardclaim.com CNAME .
+i107695-nodevar-l6kw-dprupo753pje.edgeone.dev CNAME .
+*.i107695-nodevar-l6kw-dprupo753pje.edgeone.dev CNAME .
 iad.anm.co.uk CNAME .
 *.iad.anm.co.uk CNAME .
 iadnet.com CNAME .
@@ -2537,6 +2559,8 @@ ioontrinsically.info CNAME .
 *.ioontrinsically.info CNAME .
 ios.qnios.cn CNAME .
 *.ios.qnios.cn CNAME .
+ip7091.craftum.io CNAME .
+*.ip7091.craftum.io CNAME .
 iperceptions.com CNAME .
 *.iperceptions.com CNAME .
 ipoutcomes.com CNAME .
@@ -3221,6 +3245,8 @@ nextlevelagency.com CNAME .
 *.nextlevelagency.com CNAME .
 nic.mparivahan.infoapp.live CNAME .
 *.nic.mparivahan.infoapp.live CNAME .
+nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev CNAME .
+*.nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev CNAME .
 nimbus-loft.com CNAME .
 *.nimbus-loft.com CNAME .
 nj-vanwardheater.com CNAME .
@@ -3513,6 +3539,8 @@ plain-wnam-prod-public.komododecks.com CNAME .
 *.plain-wnam-prod-public.komododecks.com CNAME .
 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev CNAME .
 *.planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev CNAME .
+plataline-ai.digital CNAME .
+*.plataline-ai.digital CNAME .
 playffarena.vercel.app CNAME .
 *.playffarena.vercel.app CNAME .
 plendrik.com CNAME .
@@ -3619,6 +3647,8 @@ programloader.click CNAME .
 *.programloader.click CNAME .
 projetodegente.com CNAME .
 *.projetodegente.com CNAME .
+prolificpad-digital.pages.dev CNAME .
+*.prolificpad-digital.pages.dev CNAME .
 promoticashie0.com CNAME .
 *.promoticashie0.com CNAME .
 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev CNAME .
@@ -3951,12 +3981,16 @@ s6k.hypstock.info CNAME .
 *.s6k.hypstock.info CNAME .
 sabio.us CNAME .
 *.sabio.us CNAME .
+sablethriftimance.net CNAME .
+*.sablethriftimance.net CNAME .
 saf-oil.ru CNAME .
 *.saf-oil.ru CNAME .
 safeifm.com CNAME .
 *.safeifm.com CNAME .
 safewatertech.com CNAME .
 *.safewatertech.com CNAME .
+safirioncorretora.com CNAME .
+*.safirioncorretora.com CNAME .
 sales.ifree.page CNAME .
 *.sales.ifree.page CNAME .
 sales12-dpeqjcayfrry.edgeone.dev CNAME .
@@ -4441,6 +4475,8 @@ sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev CNAME .
 *.sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev CNAME .
 surveygizmobeacon.s3.amazonaws.com CNAME .
 *.surveygizmobeacon.s3.amazonaws.com CNAME .
+surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev CNAME .
+*.surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev CNAME .
 sutterpoint.com CNAME .
 *.sutterpoint.com CNAME .
 svirtual.sanviatorperu.edu.pe CNAME .
@@ -4563,6 +4599,8 @@ tenis-team-km.com CNAME .
 *.tenis-team-km.com CNAME .
 tenutaaurelia.live CNAME .
 *.tenutaaurelia.live CNAME .
+ter-dexlink.net CNAME .
+*.ter-dexlink.net CNAME .
 tereqazxwp.beer CNAME .
 *.tereqazxwp.beer CNAME .
 tessboost.info CNAME .
@@ -4595,6 +4633,8 @@ thegeneralipsscanner.co CNAME .
 *.thegeneralipsscanner.co CNAME .
 theholidayroads.com CNAME .
 *.theholidayroads.com CNAME .
+thehydraway.com CNAME .
+*.thehydraway.com CNAME .
 thementordirectory.com CNAME .
 *.thementordirectory.com CNAME .
 themiamicarwash.com CNAME .
@@ -4739,6 +4779,8 @@ trevlico.cyou CNAME .
 *.trevlico.cyou CNAME .
 trexonvia.com CNAME .
 *.trexonvia.com CNAME .
+trezoi.wixstudio.com CNAME .
+*.trezoi.wixstudio.com CNAME .
 trialfire.com CNAME .
 *.trialfire.com CNAME .
 tribalfusion.com CNAME .
@@ -4963,6 +5005,8 @@ vervewireless.com CNAME .
 *.vervewireless.com CNAME .
 veryboys.com CNAME .
 *.veryboys.com CNAME .
+vestagioren-tech.com CNAME .
+*.vestagioren-tech.com CNAME .
 vesti.ru CNAME .
 *.vesti.ru CNAME .
 vestodigitalplatform.online CNAME .
@@ -5117,6 +5161,8 @@ wnd.com CNAME .
 *.wnd.com CNAME .
 wochenblick.at CNAME .
 *.wochenblick.at CNAME .
+wokieraex-ai.live CNAME .
+*.wokieraex-ai.live CNAME .
 wolphone.net CNAME .
 *.wolphone.net CNAME .
 worlddoctorsalliance.com CNAME .
@@ -5143,6 +5189,8 @@ www.busanopen.org CNAME .
 *.www.busanopen.org CNAME .
 www.dcbiu.shop CNAME .
 *.www.dcbiu.shop CNAME .
+www.facebook-ilham.blogspot.com CNAME .
+*.www.facebook-ilham.blogspot.com CNAME .
 www.fugglerspolska.pl CNAME .
 *.www.fugglerspolska.pl CNAME .
 www.hauteelegasnce.shop CNAME .
@@ -5241,6 +5289,8 @@ yifayiapp.oss-cn-hongkong.aliyuncs.com CNAME .
 *.yifayiapp.oss-cn-hongkong.aliyuncs.com CNAME .
 ymbbbklz4w24ikhj.public.blob.vercel-storage.com CNAME .
 *.ymbbbklz4w24ikhj.public.blob.vercel-storage.com CNAME .
+yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev CNAME .
+*.yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev CNAME .
 yostrendz.org CNAME .
 *.yostrendz.org CNAME .
 youradexchange.com CNAME .

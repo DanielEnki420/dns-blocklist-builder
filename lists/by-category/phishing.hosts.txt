@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-27
-# Domains: 939
+# Domains: 964
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -243,6 +243,7 @@
 0.0.0.0 adzvelo.com
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-nexork.com
+0.0.0.0 ainelcrypto.live
 0.0.0.0 aktinafm.net
 0.0.0.0 aktualizacja-platnosci.com
 0.0.0.0 aldieu.celvionselect.shop
@@ -346,6 +347,7 @@
 0.0.0.0 chey-luxe-platform-pro.pages.dev
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chocolate-ilove.sbs
+0.0.0.0 cindermarble.top
 0.0.0.0 clamorcapital.com
 0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
@@ -369,10 +371,12 @@
 0.0.0.0 dentasave.biz
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 desmoinesiaseamlessgutters.com
+0.0.0.0 device.authorization17-ledger.com
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dhlgajin.eu.cc
 0.0.0.0 displsfrom.casa
 0.0.0.0 distrdisch.store
+0.0.0.0 dividuotaje.com
 0.0.0.0 dlairevoi.net
 0.0.0.0 dnlstic.eu.cc
 0.0.0.0 doktor-42.pages.dev
@@ -389,6 +393,7 @@
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
 0.0.0.0 eabokbeobokok.web.app
+0.0.0.0 eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev
 0.0.0.0 easying-f7b8c.web.app
 0.0.0.0 ecert.am
 0.0.0.0 ecvk5p.odcinek86.forum
@@ -401,6 +406,7 @@
 0.0.0.0 eloreance.net
 0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 emp-online-sales.shop
+0.0.0.0 emyportal.com
 0.0.0.0 en-koinli.wixstudio.com
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 eng-tangem.wixstudio.com
@@ -417,6 +423,7 @@
 0.0.0.0 exchange-pairs.live
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
+0.0.0.0 exothermisscally.info
 0.0.0.0 exotradeai-pro.pages.dev
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
@@ -426,6 +433,7 @@
 0.0.0.0 feronixprime74-ai.com
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
+0.0.0.0 filipesantoswp.com
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finmanage.live
 0.0.0.0 finvardo.net
@@ -476,9 +484,12 @@
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hannahiokamoto.pages.dev
 0.0.0.0 hochvermenz.de
+0.0.0.0 hokaestore.com
 0.0.0.0 homlaokazjes.shop
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hsgaoxcs.my.id
+0.0.0.0 hummertrackining.firebaseapp.com
+0.0.0.0 i107695-nodevar-l6kw-dprupo753pje.edgeone.dev
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
 0.0.0.0 id-review-case-10004285.firebaseapp.com
 0.0.0.0 idwiyp.thelowendtheoryfilm.com
@@ -494,6 +505,7 @@
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
+0.0.0.0 ip7091.craftum.io
 0.0.0.0 ipoutcomes.com
 0.0.0.0 iratenews.com
 0.0.0.0 ironcredmere.org
@@ -592,6 +604,7 @@
 0.0.0.0 nexellenergy.com
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
+0.0.0.0 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nordiqopl.com
 0.0.0.0 norevanto.com
@@ -646,6 +659,7 @@
 0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
+0.0.0.0 plataline-ai.digital
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
 0.0.0.0 plmirohet.com
@@ -666,6 +680,7 @@
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 print.syniexa.de
 0.0.0.0 priskkak264.eu.cc
+0.0.0.0 prolificpad-digital.pages.dev
 0.0.0.0 promoticashie0.com
 0.0.0.0 protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev
 0.0.0.0 proud-unit-48e5.orlandohoward834raj2.workers.dev
@@ -721,6 +736,8 @@
 0.0.0.0 rqqnohhi.shop
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
+0.0.0.0 sablethriftimance.net
+0.0.0.0 safirioncorretora.com
 0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev
 0.0.0.0 sarah2442.github.io
 0.0.0.0 sascucom.gr.com
@@ -785,6 +802,7 @@
 0.0.0.0 support-auth-network-login.web.app
 0.0.0.0 support-portal.vu
 0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
+0.0.0.0 surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 switchhubapp.net
 0.0.0.0 sygniaai.net
@@ -810,10 +828,12 @@
 0.0.0.0 telexdelux.help
 0.0.0.0 tendeengro.rest
 0.0.0.0 tenutaaurelia.live
+0.0.0.0 ter-dexlink.net
 0.0.0.0 tereqazxwp.beer
 0.0.0.0 tessboost.info
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texemxxoxs.click
+0.0.0.0 thehydraway.com
 0.0.0.0 thexylmedunqoravel.com
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tickets-sprawnymarketing.com
@@ -835,6 +855,7 @@
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
 0.0.0.0 trexonvia.com
+0.0.0.0 trezoi.wixstudio.com
 0.0.0.0 trilhocaudalio.store
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
@@ -874,6 +895,7 @@
 0.0.0.0 veldluxaris.live
 0.0.0.0 veritasorb.digital
 0.0.0.0 veroflux.site
+0.0.0.0 vestagioren-tech.com
 0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vgtwlrlx.shop
 0.0.0.0 vineflick.digital
@@ -903,6 +925,7 @@
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wirespacep.site
 0.0.0.0 withdrawast-dpf5kpiguwr2.edgeone.dev
+0.0.0.0 wokieraex-ai.live
 0.0.0.0 wolphone.net
 0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wtsvzt.click
@@ -910,6 +933,7 @@
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.busanopen.org
 0.0.0.0 www.dcbiu.shop
+0.0.0.0 www.facebook-ilham.blogspot.com
 0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
 0.0.0.0 www.loftbedexport.com
@@ -931,6 +955,7 @@
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yarnawharf.digital
 0.0.0.0 yellow-frame-menagerie.lovable.app
+0.0.0.0 yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev
 0.0.0.0 yostrendz.org
 0.0.0.0 ysemtntwu.top
 0.0.0.0 ytxfbj.com

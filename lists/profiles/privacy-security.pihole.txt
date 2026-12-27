@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-27
-# Domains: 2420
+# Domains: 2445
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -425,6 +425,7 @@
 ||ai-nexork.com^
 ||aidlifempowerment.com^
 ||aim4media.com^
+||ainelcrypto.live^
 ||airpush.com^
 ||aktinafm.net^
 ||aktualizacja-platnosci.com^
@@ -702,6 +703,7 @@
 ||chocolate-ilove.sbs^
 ||chromesex64.oss-cn-hongkong.aliyuncs.com^
 ||churchinmanila.org^
+||cindermarble.top^
 ||cjlog.com^
 ||cl.ssouy.com^
 ||clamorcapital.com^
@@ -813,6 +815,7 @@
 ||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||desmoinesiaseamlessgutters.com^
 ||dev.visualwebsiteoptimizer.com^
+||device.authorization17-ledger.com^
 ||dex.cali-corp.cv^
 ||dezcom.com^
 ||dh.1121103.xyz^
@@ -829,6 +832,7 @@
 ||distillery.wistia.com^
 ||distilltable.com^
 ||distrdisch.store^
+||dividuotaje.com^
 ||dl.1003b.56a.com^
 ||dl.2345.com^
 ||dl.dzqzd.com^
@@ -893,6 +897,7 @@
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
 ||eas.almamedia.fi^
+||eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev^
 ||easycryptos.org^
 ||easying-f7b8c.web.app^
 ||easyrentbyowner.com^
@@ -917,6 +922,7 @@
 ||emltrk.com^
 ||emp-online-sales.shop^
 ||emxdigital.com^
+||emyportal.com^
 ||en-koinli.wixstudio.com^
 ||en.taichuan.com^
 ||energyfools.com^
@@ -950,6 +956,7 @@
 ||exelonplatformaia.net^
 ||exitfuel.com^
 ||exluxoomarket-dpkzgiwp91ea.edgeone.dev^
+||exothermisscally.info^
 ||exotradeai-pro.pages.dev^
 ||exponential.com^
 ||extensionscoinbaisus.wixstudio.com^
@@ -980,6 +987,7 @@
 ||files.kaiten.ru^
 ||files.trade4rex.com^
 ||files.zeroday.st^
+||filipesantoswp.com^
 ||findcommerce.com^
 ||finlab3-voluptatem34.com^
 ||finmanage.live^
@@ -1133,6 +1141,7 @@
 ||hnjgdl.geps.glodon.com^
 ||hobobot.net^
 ||hochvermenz.de^
+||hokaestore.com^
 ||home-client-stetament.online^
 ||homepageking.de^
 ||homlaokazjes.shop^
@@ -1151,10 +1160,12 @@
 ||hsn.uqhv.net^
 ||htdentshop.com^
 ||humaneanimalpartner.screenconnect.com^
+||hummertrackining.firebaseapp.com^
 ||huzz-client.com^
 ||hyperbanner.net^
 ||hypertracker.com^
 ||hypixelrewardclaim.com^
+||i107695-nodevar-l6kw-dprupo753pje.edgeone.dev^
 ||iad.anm.co.uk^
 ||iadnet.com^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
@@ -1196,6 +1207,7 @@
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
 ||ios.qnios.cn^
+||ip7091.craftum.io^
 ||iperceptions.com^
 ||ipoutcomes.com^
 ||ipredictive.com^
@@ -1514,6 +1526,7 @@
 ||nextgenmparivahan.qpon^
 ||nextlevelagency.com^
 ||nic.mparivahan.infoapp.live^
+||nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev^
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
 ||noammaddons.org^
@@ -1645,6 +1658,7 @@
 ||pl-payu-paczka.eu.cc^
 ||plain-wnam-prod-public.komododecks.com^
 ||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
+||plataline-ai.digital^
 ||playffarena.vercel.app^
 ||plendrik.com^
 ||plmirohet.com^
@@ -1695,6 +1709,7 @@
 ||programattik.com^
 ||programloader.click^
 ||projetodegente.com^
+||prolificpad-digital.pages.dev^
 ||promoticashie0.com^
 ||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
@@ -1828,9 +1843,11 @@
 ||s53.eu^
 ||s6k.hypstock.info^
 ||sabio.us^
+||sablethriftimance.net^
 ||saf-oil.ru^
 ||safeifm.com^
 ||safewatertech.com^
+||safirioncorretora.com^
 ||sales.ifree.page^
 ||sales12-dpeqjcayfrry.edgeone.dev^
 ||samiksha.com.sg^
@@ -2041,6 +2058,7 @@
 ||support.clz.kr^
 ||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
 ||surveygizmobeacon.s3.amazonaws.com^
+||surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev^
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
 ||swapavoirance-fr.live^
@@ -2097,6 +2115,7 @@
 ||tengfeidn.cn^
 ||tenis-team-km.com^
 ||tenutaaurelia.live^
+||ter-dexlink.net^
 ||tereqazxwp.beer^
 ||tessboost.info^
 ||tewznvqlka.shop^
@@ -2106,6 +2125,7 @@
 ||thebicyclehut.com^
 ||thegeneralipsscanner.co^
 ||theholidayroads.com^
+||thehydraway.com^
 ||thementordirectory.com^
 ||themiamicarwash.com^
 ||themoneytizer.com^
@@ -2170,6 +2190,7 @@
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||trexonvia.com^
+||trezoi.wixstudio.com^
 ||trialfire.com^
 ||tribalfusion.com^
 ||trilhocaudalio.store^
@@ -2274,6 +2295,7 @@
 ||verticalmass.com^
 ||vervewireless.com^
 ||veryboys.com^
+||vestagioren-tech.com^
 ||vestodigitalplatform.online^
 ||vexonmods.shop^
 ||vgtwlrlx.shop^
@@ -2342,6 +2364,7 @@
 ||wirespacep.site^
 ||withdrawast-dpf5kpiguwr2.edgeone.dev^
 ||wittenhorst.eu^
+||wokieraex-ai.live^
 ||wolphone.net^
 ||worldrealize.com^
 ||wp73jw.webwave.dev^
@@ -2353,6 +2376,7 @@
 ||www.brt-nau.eu.cc^
 ||www.busanopen.org^
 ||www.dcbiu.shop^
+||www.facebook-ilham.blogspot.com^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
@@ -2400,6 +2424,7 @@
 ||yieldmo.com^
 ||yifayiapp.oss-cn-hongkong.aliyuncs.com^
 ||ymbbbklz4w24ikhj.public.blob.vercel-storage.com^
+||yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev^
 ||yostrendz.org^
 ||youradexchange.com^
 ||youreonlymassive.com^

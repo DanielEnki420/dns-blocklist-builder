@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-27
-# Domains: 939
+# Domains: 964
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -243,6 +243,7 @@
 ||adzvelo.com^
 ||ahoystack.com^
 ||ai-nexork.com^
+||ainelcrypto.live^
 ||aktinafm.net^
 ||aktualizacja-platnosci.com^
 ||aldieu.celvionselect.shop^
@@ -346,6 +347,7 @@
 ||chey-luxe-platform-pro.pages.dev^
 ||chivukuvuku.com^
 ||chocolate-ilove.sbs^
+||cindermarble.top^
 ||clamorcapital.com^
 ||claracontalia-br.com^
 ||clarfondavia.pro^
@@ -369,10 +371,12 @@
 ||dentasave.biz^
 ||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||desmoinesiaseamlessgutters.com^
+||device.authorization17-ledger.com^
 ||dhlcyoa.eu.cc^
 ||dhlgajin.eu.cc^
 ||displsfrom.casa^
 ||distrdisch.store^
+||dividuotaje.com^
 ||dlairevoi.net^
 ||dnlstic.eu.cc^
 ||doktor-42.pages.dev^
@@ -389,6 +393,7 @@
 ||duranepoli.pro^
 ||dynamictrevion.digital^
 ||eabokbeobokok.web.app^
+||eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev^
 ||easying-f7b8c.web.app^
 ||ecert.am^
 ||ecvk5p.odcinek86.forum^
@@ -401,6 +406,7 @@
 ||eloreance.net^
 ||eltrummoxiswarecloud.com^
 ||emp-online-sales.shop^
+||emyportal.com^
 ||en-koinli.wixstudio.com^
 ||eng-suiteap.wixstudio.com^
 ||eng-tangem.wixstudio.com^
@@ -417,6 +423,7 @@
 ||exchange-pairs.live^
 ||exelonplatformaia.net^
 ||exluxoomarket-dpkzgiwp91ea.edgeone.dev^
+||exothermisscally.info^
 ||exotradeai-pro.pages.dev^
 ||extensionscoinbaisus.wixstudio.com^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
@@ -426,6 +433,7 @@
 ||feronixprime74-ai.com^
 ||fgvwfa.shop^
 ||fikolorew.com^
+||filipesantoswp.com^
 ||finlab3-voluptatem34.com^
 ||finmanage.live^
 ||finvardo.net^
@@ -476,9 +484,12 @@
 ||hamiltonuae.com^
 ||hannahiokamoto.pages.dev^
 ||hochvermenz.de^
+||hokaestore.com^
 ||homlaokazjes.shop^
 ||hregafitep.lovable.app^
 ||hsgaoxcs.my.id^
+||hummertrackining.firebaseapp.com^
+||i107695-nodevar-l6kw-dprupo753pje.edgeone.dev^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
 ||id-review-case-10004285.firebaseapp.com^
 ||idwiyp.thelowendtheoryfilm.com^
@@ -494,6 +505,7 @@
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
+||ip7091.craftum.io^
 ||ipoutcomes.com^
 ||iratenews.com^
 ||ironcredmere.org^
@@ -592,6 +604,7 @@
 ||nexellenergy.com^
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
+||nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev^
 ||nj-vanwardheater.com^
 ||nordiqopl.com^
 ||norevanto.com^
@@ -646,6 +659,7 @@
 ||pl-mobywatel.me^
 ||pl-payu-paczka.eu.cc^
 ||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
+||plataline-ai.digital^
 ||playffarena.vercel.app^
 ||plendrik.com^
 ||plmirohet.com^
@@ -666,6 +680,7 @@
 ||primehubcenter.sbs^
 ||print.syniexa.de^
 ||priskkak264.eu.cc^
+||prolificpad-digital.pages.dev^
 ||promoticashie0.com^
 ||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
@@ -721,6 +736,8 @@
 ||rqqnohhi.shop^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
+||sablethriftimance.net^
+||safirioncorretora.com^
 ||sales12-dpeqjcayfrry.edgeone.dev^
 ||sarah2442.github.io^
 ||sascucom.gr.com^
@@ -785,6 +802,7 @@
 ||support-auth-network-login.web.app^
 ||support-portal.vu^
 ||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
+||surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev^
 ||swapavoirance-fr.live^
 ||switchhubapp.net^
 ||sygniaai.net^
@@ -810,10 +828,12 @@
 ||telexdelux.help^
 ||tendeengro.rest^
 ||tenutaaurelia.live^
+||ter-dexlink.net^
 ||tereqazxwp.beer^
 ||tessboost.info^
 ||tewznvqlka.shop^
 ||texemxxoxs.click^
+||thehydraway.com^
 ||thexylmedunqoravel.com^
 ||thrivecapitalbase.com^
 ||tickets-sprawnymarketing.com^
@@ -835,6 +855,7 @@
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||trexonvia.com^
+||trezoi.wixstudio.com^
 ||trilhocaudalio.store^
 ||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
@@ -874,6 +895,7 @@
 ||veldluxaris.live^
 ||veritasorb.digital^
 ||veroflux.site^
+||vestagioren-tech.com^
 ||vestodigitalplatform.online^
 ||vgtwlrlx.shop^
 ||vineflick.digital^
@@ -903,6 +925,7 @@
 ||windthistle.glazepro.info^
 ||wirespacep.site^
 ||withdrawast-dpf5kpiguwr2.edgeone.dev^
+||wokieraex-ai.live^
 ||wolphone.net^
 ||wp73jw.webwave.dev^
 ||wtsvzt.click^
@@ -910,6 +933,7 @@
 ||www.brt-nau.eu.cc^
 ||www.busanopen.org^
 ||www.dcbiu.shop^
+||www.facebook-ilham.blogspot.com^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
 ||www.loftbedexport.com^
@@ -931,6 +955,7 @@
 ||yahoostorage.weebly.com^
 ||yarnawharf.digital^
 ||yellow-frame-menagerie.lovable.app^
+||yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev^
 ||yostrendz.org^
 ||ysemtntwu.top^
 ||ytxfbj.com^
