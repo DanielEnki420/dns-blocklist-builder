@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-27
-; Domains: 2620
+; Domains: 2645
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798363746 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798377683 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -493,6 +493,8 @@ $TTL 3600
 *.50websads.com CNAME .
 511374.eu.cc CNAME .
 *.511374.eu.cc CNAME .
+5252351090-doradztwo.storage.googleapis.com CNAME .
+*.5252351090-doradztwo.storage.googleapis.com CNAME .
 5512549275-prawnicy.storage.googleapis.com CNAME .
 *.5512549275-prawnicy.storage.googleapis.com CNAME .
 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app CNAME .
@@ -1017,6 +1019,8 @@ aptabase.com CNAME .
 *.aptabase.com CNAME .
 aqianniao.com CNAME .
 *.aqianniao.com CNAME .
+aralufe.com CNAME .
+*.aralufe.com CNAME .
 ardguisser.com CNAME .
 *.ardguisser.com CNAME .
 arditopossedurio.org CNAME .
@@ -1027,6 +1031,8 @@ argon-client.com CNAME .
 *.argon-client.com CNAME .
 arm.sputniknews.ru CNAME .
 *.arm.sputniknews.ru CNAME .
+armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev CNAME .
+*.armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev CNAME .
 armeniasputnik.am CNAME .
 *.armeniasputnik.am CNAME .
 arvobrief.com CNAME .
@@ -1187,6 +1193,8 @@ bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
 bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
 *.bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
+bitbullproltd.com CNAME .
+*.bitbullproltd.com CNAME .
 bitmaxair9solution.shop CNAME .
 *.bitmaxair9solution.shop CNAME .
 bitmedianetwork.com CNAME .
@@ -1449,6 +1457,8 @@ cjlog.com CNAME .
 *.cjlog.com CNAME .
 cl.ssouy.com CNAME .
 *.cl.ssouy.com CNAME .
+clamorcapital.com CNAME .
+*.clamorcapital.com CNAME .
 claracontalia-br.com CNAME .
 *.claracontalia-br.com CNAME .
 clarfondavia.pro CNAME .
@@ -1957,6 +1967,8 @@ esrt.online CNAME .
 *.esrt.online CNAME .
 esrt.press CNAME .
 *.esrt.press CNAME .
+essorprime-ai.com CNAME .
+*.essorprime-ai.com CNAME .
 essorprime.app CNAME .
 *.essorprime.app CNAME .
 et.educationdynamics.com CNAME .
@@ -1995,6 +2007,8 @@ exitfuel.com CNAME .
 *.exitfuel.com CNAME .
 exluxoomarket-dpkzgiwp91ea.edgeone.dev CNAME .
 *.exluxoomarket-dpkzgiwp91ea.edgeone.dev CNAME .
+exotradeai-pro.pages.dev CNAME .
+*.exotradeai-pro.pages.dev CNAME .
 exponential.com CNAME .
 *.exponential.com CNAME .
 expose-news.com CNAME .
@@ -2039,6 +2053,8 @@ feedbackresearch.com CNAME .
 *.feedbackresearch.com CNAME .
 fern46.com CNAME .
 *.fern46.com CNAME .
+feronixprime74-ai.com CNAME .
+*.feronixprime74-ai.com CNAME .
 fgvwfa.shop CNAME .
 *.fgvwfa.shop CNAME .
 fikolorew.com CNAME .
@@ -2263,6 +2279,8 @@ googleanalytics.com CNAME .
 *.googleanalytics.com CNAME .
 googlesyndication.com CNAME .
 *.googlesyndication.com CNAME .
+gosunbarsko.com CNAME .
+*.gosunbarsko.com CNAME .
 goto.stnts.com CNAME .
 *.goto.stnts.com CNAME .
 gowenze.com CNAME .
@@ -2493,6 +2511,8 @@ instagram-five-gamma.vercel.app CNAME .
 *.instagram-five-gamma.vercel.app CNAME .
 instantcapextech.com CNAME .
 *.instantcapextech.com CNAME .
+instantprofit2.pro CNAME .
+*.instantprofit2.pro CNAME .
 instapaybd.top CNAME .
 *.instapaybd.top CNAME .
 intelli-sys.co.zw CNAME .
@@ -2523,6 +2543,8 @@ ipoutcomes.com CNAME .
 *.ipoutcomes.com CNAME .
 ipredictive.com CNAME .
 *.ipredictive.com CNAME .
+iratenews.com CNAME .
+*.iratenews.com CNAME .
 ircftp.net CNAME .
 *.ircftp.net CNAME .
 ireklama.cz CNAME .
@@ -2823,12 +2845,16 @@ luminexclient.net CNAME .
 *.luminexclient.net CNAME .
 luminouspower.com.pk CNAME .
 *.luminouspower.com.pk CNAME .
+luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev CNAME .
+*.luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev CNAME .
 luquno.pro CNAME .
 *.luquno.pro CNAME .
 lxuety.online CNAME .
 *.lxuety.online CNAME .
 lymmfyjd.com CNAME .
 *.lymmfyjd.com CNAME .
+lythavo.vip CNAME .
+*.lythavo.vip CNAME .
 m-parivahannxtgen.org CNAME .
 *.m-parivahannxtgen.org CNAME .
 m.jkoa.co.kr CNAME .
@@ -3303,6 +3329,8 @@ old.umcl.us CNAME .
 *.old.umcl.us CNAME .
 olx.171328482-wszystkie.shop CNAME .
 *.olx.171328482-wszystkie.shop CNAME .
+olx.oferta23974.click CNAME .
+*.olx.oferta23974.click CNAME .
 olx.pay-u495328.cc CNAME .
 *.olx.pay-u495328.cc CNAME .
 olx.pl-oqloszenie3843577879234523764.com CNAME .
@@ -3359,6 +3387,8 @@ ota.cartrawler.com CNAME .
 *.ota.cartrawler.com CNAME .
 outbrain.com CNAME .
 *.outbrain.com CNAME .
+outletklockow.pl CNAME .
+*.outletklockow.pl CNAME .
 outlook4-de.weebly.com CNAME .
 *.outlook4-de.weebly.com CNAME .
 outpost.co.ke CNAME .
@@ -3447,6 +3477,8 @@ personalfinance-guard.live CNAME .
 *.personalfinance-guard.live CNAME .
 personelsecme.com CNAME .
 *.personelsecme.com CNAME .
+petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev CNAME .
+*.petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev CNAME .
 pewnytokenex-ai.com CNAME .
 *.pewnytokenex-ai.com CNAME .
 pfatrivandrum.org CNAME .
@@ -3529,6 +3561,8 @@ post-49.com CNAME .
 *.post-49.com CNAME .
 postap.qpon CNAME .
 *.postap.qpon CNAME .
+postbank-id268.web.app CNAME .
+*.postbank-id268.web.app CNAME .
 postelnini.mk CNAME .
 *.postelnini.mk CNAME .
 poweredbyvr.com CNAME .
@@ -3539,6 +3573,8 @@ prchecker.info CNAME .
 *.prchecker.info CNAME .
 preciosasjoyitas.com.mx CNAME .
 *.preciosasjoyitas.com.mx CNAME .
+premier-send-post-2024.web.app CNAME .
+*.premier-send-post-2024.web.app CNAME .
 prepareforchange.net CNAME .
 *.prepareforchange.net CNAME .
 prepstarcenter.com CNAME .
@@ -3801,6 +3837,8 @@ rhythmone.com CNAME .
 *.rhythmone.com CNAME .
 ria.ru CNAME .
 *.ria.ru CNAME .
+ricofondaolma.digital CNAME .
+*.ricofondaolma.digital CNAME .
 riderspin.com CNAME .
 *.riderspin.com CNAME .
 rightstats.com CNAME .
@@ -3815,6 +3853,8 @@ riznacnik-hr.com CNAME .
 *.riznacnik-hr.com CNAME .
 rlcdn.com CNAME .
 *.rlcdn.com CNAME .
+roadrunnermailer.weebly.com CNAME .
+*.roadrunnermailer.weebly.com CNAME .
 robertrowe.com CNAME .
 *.robertrowe.com CNAME .
 robotrefinery.com CNAME .
@@ -4353,6 +4393,8 @@ storestable.online CNAME .
 *.storestable.online CNAME .
 stormfront.org CNAME .
 *.stormfront.org CNAME .
+strakon.click CNAME .
+*.strakon.click CNAME .
 strategic-culture.su CNAME .
 *.strategic-culture.su CNAME .
 streammobs.com CNAME .
@@ -4471,6 +4513,8 @@ taunahi.st CNAME .
 *.taunahi.st CNAME .
 taunahi.us CNAME .
 *.taunahi.us CNAME .
+tavresquarosolution.pro CNAME .
+*.tavresquarosolution.pro CNAME .
 taxonepath.digital CNAME .
 *.taxonepath.digital CNAME .
 teads.tv CNAME .
@@ -4583,6 +4627,8 @@ tichyseinblick.de CNAME .
 *.tichyseinblick.de CNAME .
 tickets-sprawnymarketing.com CNAME .
 *.tickets-sprawnymarketing.com CNAME .
+tickets-warsawaisummit.com CNAME .
+*.tickets-warsawaisummit.com CNAME .
 tilby.forum CNAME .
 *.tilby.forum CNAME .
 tip83.at CNAME .
@@ -4935,6 +4981,8 @@ vine-linen.com CNAME .
 *.vine-linen.com CNAME .
 vineflick.digital CNAME .
 *.vineflick.digital CNAME .
+vinstvera-se.net CNAME .
+*.vinstvera-se.net CNAME .
 vinted.etnie-okazje6271392.shop CNAME .
 *.vinted.etnie-okazje6271392.shop CNAME .
 vinted.pl-zamowienie192391238.cfd CNAME .
@@ -5019,6 +5067,8 @@ weryf-x629n.eu.cc CNAME .
 *.weryf-x629n.eu.cc CNAME .
 westernjournal.com CNAME .
 *.westernjournal.com CNAME .
+wfor.cc CNAME .
+*.wfor.cc CNAME .
 whatdoesitmean.com CNAME .
 *.whatdoesitmean.com CNAME .
 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev CNAME .

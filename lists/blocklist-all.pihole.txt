@@ -3,7 +3,7 @@
 # Format: Pi-hole adlist
 # Generated: 2026-12-27
 # Categories: 11
-# Domains: 2620
+# Domains: 2645
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -249,6 +249,7 @@
 ||4eclient.org^
 ||50websads.com^
 ||511374.eu.cc^
+||5252351090-doradztwo.storage.googleapis.com^
 ||5512549275-prawnicy.storage.googleapis.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
@@ -511,11 +512,13 @@
 ||apsalar.com^
 ||aptabase.com^
 ||aqianniao.com^
+||aralufe.com^
 ||ardguisser.com^
 ||arditopossedurio.org^
 ||areyouready.co.za^
 ||argon-client.com^
 ||arm.sputniknews.ru^
+||armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev^
 ||armeniasputnik.am^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
@@ -596,6 +599,7 @@
 ||bigs.bikershop.biz^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
+||bitbullproltd.com^
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
 ||bittomorena.pro^
@@ -727,6 +731,7 @@
 ||churchinmanila.org^
 ||cjlog.com^
 ||cl.ssouy.com^
+||clamorcapital.com^
 ||claracontalia-br.com^
 ||clarfondavia.pro^
 ||class1004.dothome.co.kr^
@@ -981,6 +986,7 @@
 ||erne.co^
 ||esrt.online^
 ||esrt.press^
+||essorprime-ai.com^
 ||essorprime.app^
 ||et.educationdynamics.com^
 ||et.nytimes.com^
@@ -1000,6 +1006,7 @@
 ||exelonplatformaia.net^
 ||exitfuel.com^
 ||exluxoomarket-dpkzgiwp91ea.edgeone.dev^
+||exotradeai-pro.pages.dev^
 ||exponential.com^
 ||expose-news.com^
 ||extensionscoinbaisus.wixstudio.com^
@@ -1022,6 +1029,7 @@
 ||fdstat.vip^
 ||feedbackresearch.com^
 ||fern46.com^
+||feronixprime74-ai.com^
 ||fgvwfa.shop^
 ||fikolorew.com^
 ||file.blackint3.com^
@@ -1134,6 +1142,7 @@
 ||googleadservices.com^
 ||googleanalytics.com^
 ||googlesyndication.com^
+||gosunbarsko.com^
 ||goto.stnts.com^
 ||gowenze.com^
 ||goxlr.ai^
@@ -1249,6 +1258,7 @@
 ||inspectlet.com^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
+||instantprofit2.pro^
 ||instapaybd.top^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
@@ -1264,6 +1274,7 @@
 ||iperceptions.com^
 ||ipoutcomes.com^
 ||ipredictive.com^
+||iratenews.com^
 ||ircftp.net^
 ||ireklama.cz^
 ||ironcredmere.org^
@@ -1414,9 +1425,11 @@
 ||lumacrea.com^
 ||luminexclient.net^
 ||luminouspower.com.pk^
+||luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev^
 ||luquno.pro^
 ||lxuety.online^
 ||lymmfyjd.com^
+||lythavo.vip^
 ||m-parivahannxtgen.org^
 ||m.jkoa.co.kr^
 ||m.meta-dm.com^
@@ -1654,6 +1667,7 @@
 ||old.bullydog.com^
 ||old.umcl.us^
 ||olx.171328482-wszystkie.shop^
+||olx.oferta23974.click^
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
@@ -1682,6 +1696,7 @@
 ||ossapp.suning.com^
 ||ota.cartrawler.com^
 ||outbrain.com^
+||outletklockow.pl^
 ||outlook4-de.weebly.com^
 ||outpost.co.ke^
 ||overture.com^
@@ -1726,6 +1741,7 @@
 ||perfiliate.com^
 ||personalfinance-guard.live^
 ||personelsecme.com^
+||petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev^
 ||pewnytokenex-ai.com^
 ||pfatrivandrum.org^
 ||philosophia-perennis.com^
@@ -1767,11 +1783,13 @@
 ||possecircu.store^
 ||post-49.com^
 ||postap.qpon^
+||postbank-id268.web.app^
 ||postelnini.mk^
 ||poweredbyvr.com^
 ||praviavextorai.com^
 ||prchecker.info^
 ||preciosasjoyitas.com.mx^
+||premier-send-post-2024.web.app^
 ||prepareforchange.net^
 ||prepstarcenter.com^
 ||prestigeclient.net^
@@ -1903,6 +1921,7 @@
 ||rheddh.com^
 ||rhythmone.com^
 ||ria.ru^
+||ricofondaolma.digital^
 ||riderspin.com^
 ||rightstats.com^
 ||ringrchitc.store^
@@ -1910,6 +1929,7 @@
 ||ritzyrepresentative.com^
 ||riznacnik-hr.com^
 ||rlcdn.com^
+||roadrunnermailer.weebly.com^
 ||robertrowe.com^
 ||robotrefinery.com^
 ||robrunexp.pro^
@@ -2179,6 +2199,7 @@
 ||stopworldcontrol.com^
 ||storestable.online^
 ||stormfront.org^
+||strakon.click^
 ||strategic-culture.su^
 ||streammobs.com^
 ||strovemontcapitalcanada-ai.com^
@@ -2238,6 +2259,7 @@
 ||tatto-travel.com^
 ||taunahi.st^
 ||taunahi.us^
+||tavresquarosolution.pro^
 ||taxonepath.digital^
 ||teads.tv^
 ||tealeaf.com^
@@ -2294,6 +2316,7 @@
 ||tiacreation.club^
 ||tichyseinblick.de^
 ||tickets-sprawnymarketing.com^
+||tickets-warsawaisummit.com^
 ||tilby.forum^
 ||tip83.at^
 ||tip85.at^
@@ -2470,6 +2493,7 @@
 ||vinacomelectric.top^
 ||vine-linen.com^
 ||vineflick.digital^
+||vinstvera-se.net^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
@@ -2512,6 +2536,7 @@
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
 ||westernjournal.com^
+||wfor.cc^
 ||whatdoesitmean.com^
 ||whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev^
 ||wickedreports.com^

@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-27
-# Domains: 1754
+# Domains: 1779
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -243,6 +243,7 @@
 0.0.0.0 4eclient.com
 0.0.0.0 4eclient.org
 0.0.0.0 511374.eu.cc
+0.0.0.0 5252351090-doradztwo.storage.googleapis.com
 0.0.0.0 5512549275-prawnicy.storage.googleapis.com
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 6881221536-firmy.storage.googleapis.com
@@ -336,10 +337,12 @@
 0.0.0.0 apps-ledgrr-live.wixstudio.com
 0.0.0.0 apptool63.cc
 0.0.0.0 aqianniao.com
+0.0.0.0 aralufe.com
 0.0.0.0 ardguisser.com
 0.0.0.0 arditopossedurio.org
 0.0.0.0 areyouready.co.za
 0.0.0.0 argon-client.com
+0.0.0.0 armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev
 0.0.0.0 arvobrief.com
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
@@ -390,6 +393,7 @@
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
+0.0.0.0 bitbullproltd.com
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bittomorena.pro
 0.0.0.0 bkktech-thai.com
@@ -485,6 +489,7 @@
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 churchinmanila.org
 0.0.0.0 cl.ssouy.com
+0.0.0.0 clamorcapital.com
 0.0.0.0 claracontalia-br.com
 0.0.0.0 clarfondavia.pro
 0.0.0.0 class1004.dothome.co.kr
@@ -653,6 +658,7 @@
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
 0.0.0.0 ernawatisalmanta.com.pl
+0.0.0.0 essorprime-ai.com
 0.0.0.0 essorprime.app
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
@@ -661,6 +667,7 @@
 0.0.0.0 exchange-pairs.live
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
+0.0.0.0 exotradeai-pro.pages.dev
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f24-zfcloud.zdn.vn
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
@@ -677,6 +684,7 @@
 0.0.0.0 fd2.eu
 0.0.0.0 fdstat.vip
 0.0.0.0 fern46.com
+0.0.0.0 feronixprime74-ai.com
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
 0.0.0.0 file.blackint3.com
@@ -757,6 +765,7 @@
 0.0.0.0 globaltraderscorporation.net
 0.0.0.0 goldqueen.net
 0.0.0.0 goodlandfp.com
+0.0.0.0 gosunbarsko.com
 0.0.0.0 goto.stnts.com
 0.0.0.0 gowenze.com
 0.0.0.0 goxlr.ai
@@ -830,6 +839,7 @@
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
+0.0.0.0 instantprofit2.pro
 0.0.0.0 instapaybd.top
 0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelligradeeducation.vicentecisnerospub.com
@@ -840,6 +850,7 @@
 0.0.0.0 ioontrinsically.info
 0.0.0.0 ios.qnios.cn
 0.0.0.0 ipoutcomes.com
+0.0.0.0 iratenews.com
 0.0.0.0 ircftp.net
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
@@ -942,9 +953,11 @@
 0.0.0.0 lumacrea.com
 0.0.0.0 luminexclient.net
 0.0.0.0 luminouspower.com.pk
+0.0.0.0 luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev
 0.0.0.0 luquno.pro
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
+0.0.0.0 lythavo.vip
 0.0.0.0 m-parivahannxtgen.org
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
@@ -1109,6 +1122,7 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx.171328482-wszystkie.shop
+0.0.0.0 olx.oferta23974.click
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omega-banking.pages.dev
@@ -1124,6 +1138,7 @@
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orrderss942393id.eu.cc
 0.0.0.0 ossapp.suning.com
+0.0.0.0 outletklockow.pl
 0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 outpost.co.ke
 0.0.0.0 owala-butelka.pl
@@ -1153,6 +1168,7 @@
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 personelsecme.com
+0.0.0.0 petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev
 0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 phonemod.net
@@ -1184,10 +1200,12 @@
 0.0.0.0 possecircu.store
 0.0.0.0 post-49.com
 0.0.0.0 postap.qpon
+0.0.0.0 postbank-id268.web.app
 0.0.0.0 postelnini.mk
 0.0.0.0 poweredbyvr.com
 0.0.0.0 praviavextorai.com
 0.0.0.0 preciosasjoyitas.com.mx
+0.0.0.0 premier-send-post-2024.web.app
 0.0.0.0 prepstarcenter.com
 0.0.0.0 prestigeclient.net
 0.0.0.0 prestigeclient.st
@@ -1279,10 +1297,12 @@
 0.0.0.0 reutilizemais.co.mz
 0.0.0.0 review-d4b2d.web.app
 0.0.0.0 rheddh.com
+0.0.0.0 ricofondaolma.digital
 0.0.0.0 riderspin.com
 0.0.0.0 ringrchitc.store
 0.0.0.0 ritualsonline.shop
 0.0.0.0 riznacnik-hr.com
+0.0.0.0 roadrunnermailer.weebly.com
 0.0.0.0 robertrowe.com
 0.0.0.0 robrunexp.pro
 0.0.0.0 romeopirlanta.com
@@ -1444,6 +1464,7 @@
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stop-zh-whatsapp.com
 0.0.0.0 storestable.online
+0.0.0.0 strakon.click
 0.0.0.0 streammobs.com
 0.0.0.0 strovemontcapitalcanada-ai.com
 0.0.0.0 structuressplash.favornet.com
@@ -1484,6 +1505,7 @@
 0.0.0.0 tatto-travel.com
 0.0.0.0 taunahi.st
 0.0.0.0 taunahi.us
+0.0.0.0 tavresquarosolution.pro
 0.0.0.0 taxonepath.digital
 0.0.0.0 teambounder.com
 0.0.0.0 teamfreightdk.com
@@ -1519,6 +1541,7 @@
 0.0.0.0 thrivecapitalbase.com
 0.0.0.0 tiacreation.club
 0.0.0.0 tickets-sprawnymarketing.com
+0.0.0.0 tickets-warsawaisummit.com
 0.0.0.0 tilby.forum
 0.0.0.0 tip83.at
 0.0.0.0 tip85.at
@@ -1644,6 +1667,7 @@
 0.0.0.0 vinacomelectric.top
 0.0.0.0 vine-linen.com
 0.0.0.0 vineflick.digital
+0.0.0.0 vinstvera-se.net
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 virgin-ai.click
@@ -1675,6 +1699,7 @@
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
+0.0.0.0 wfor.cc
 0.0.0.0 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com

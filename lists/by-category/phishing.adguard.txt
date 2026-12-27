@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-27
-# Domains: 914
+# Domains: 939
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -227,6 +227,7 @@
 ||20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev^
 ||33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev^
 ||511374.eu.cc^
+||5252351090-doradztwo.storage.googleapis.com^
 ||5512549275-prawnicy.storage.googleapis.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
@@ -281,7 +282,9 @@
 ||apartsbook.pl^
 ||apogee-dexlink-platform.com^
 ||apps-ledgrr-live.wixstudio.com^
+||aralufe.com^
 ||arditopossedurio.org^
+||armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev^
 ||arvobrief.com^
 ||asistenciabncr-cr.com^
 ||asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev^
@@ -307,6 +310,7 @@
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
 ||bisdank.cyou^
+||bitbullproltd.com^
 ||bitmaxair9solution.shop^
 ||bittomorena.pro^
 ||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
@@ -342,6 +346,7 @@
 ||chey-luxe-platform-pro.pages.dev^
 ||chivukuvuku.com^
 ||chocolate-ilove.sbs^
+||clamorcapital.com^
 ||claracontalia-br.com^
 ||clarfondavia.pro^
 ||coassistingvaxxnadates.info^
@@ -403,6 +408,7 @@
 ||eobuwie-eu.one^
 ||epeirenbai.online^
 ||ernawatisalmanta.com.pl^
+||essorprime-ai.com^
 ||essorprime.app^
 ||ethamg26system-com.pages.dev^
 ||euywhq.mkaffiliateinc.com^
@@ -411,11 +417,13 @@
 ||exchange-pairs.live^
 ||exelonplatformaia.net^
 ||exluxoomarket-dpkzgiwp91ea.edgeone.dev^
+||exotradeai-pro.pages.dev^
 ||extensionscoinbaisus.wixstudio.com^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||falawartomin.net^
 ||falesiarendivo.net^
 ||fd1c90.lovessparkle.com^
+||feronixprime74-ai.com^
 ||fgvwfa.shop^
 ||fikolorew.com^
 ||finlab3-voluptatem34.com^
@@ -453,6 +461,7 @@
 ||glazkapitonisai.com^
 ||globaltraderscorporation.net^
 ||goldqueen.net^
+||gosunbarsko.com^
 ||gowenze.com^
 ||gpt3v-app-cyou.pages.dev^
 ||grandepargence.com^
@@ -480,11 +489,13 @@
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
+||instantprofit2.pro^
 ||intercyborg.net^
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
 ||ipoutcomes.com^
+||iratenews.com^
 ||ironcredmere.org^
 ||irpo812029.help^
 ||isabelline-soutache.shop^
@@ -538,9 +549,11 @@
 ||lolawendell133rls1-183.workers.dev^
 ||losadi-lasono.info^
 ||lucentrixpro-nl.live^
+||luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev^
 ||luquno.pro^
 ||lxuety.online^
 ||lymmfyjd.com^
+||lythavo.vip^
 ||m.whcore.com^
 ||m4nlpd.casa^
 ||m5trce.mkaffiliateinc.com^
@@ -596,6 +609,7 @@
 ||ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev^
 ||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||olx.171328482-wszystkie.shop^
+||olx.oferta23974.click^
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
@@ -604,6 +618,7 @@
 ||orbistack.site^
 ||ornavkastlund.net^
 ||orrderss942393id.eu.cc^
+||outletklockow.pl^
 ||outlook4-de.weebly.com^
 ||owala-butelka.pl^
 ||oxcssscomm.weebly.com^
@@ -623,6 +638,7 @@
 ||pensiotrade.com^
 ||personalfinance-guard.live^
 ||personelsecme.com^
+||petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev^
 ||pewnytokenex-ai.com^
 ||phontesystem.com^
 ||photonix-sigma.net^
@@ -641,8 +657,10 @@
 ||portbitsolution.com^
 ||possecircu.store^
 ||postap.qpon^
+||postbank-id268.web.app^
 ||poweredbyvr.com^
 ||praviavextorai.com^
+||premier-send-post-2024.web.app^
 ||prim-clients.com^
 ||primeheritagetrust.com^
 ||primehubcenter.sbs^
@@ -693,9 +711,11 @@
 ||reserve.xingchuanxiang.com^
 ||retw22.com^
 ||review-d4b2d.web.app^
+||ricofondaolma.digital^
 ||ringrchitc.store^
 ||ritualsonline.shop^
 ||riznacnik-hr.com^
+||roadrunnermailer.weebly.com^
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
 ||rqqnohhi.shop^
@@ -755,6 +775,7 @@
 ||sterkebetalholm-nl.live^
 ||stop-zh-whatsapp.com^
 ||storestable.online^
+||strakon.click^
 ||strovemontcapitalcanada-ai.com^
 ||structuressplash.favornet.com^
 ||submmprojectgoddams.info^
@@ -774,6 +795,7 @@
 ||tariralodevaden.sbs^
 ||tarnfundvane.online^
 ||tatto-travel.com^
+||tavresquarosolution.pro^
 ||taxonepath.digital^
 ||tebyatirim.org^
 ||teilpragur.net^
@@ -795,6 +817,7 @@
 ||thexylmedunqoravel.com^
 ||thrivecapitalbase.com^
 ||tickets-sprawnymarketing.com^
+||tickets-warsawaisummit.com^
 ||tilby.forum^
 ||tiptayatirimlar.net^
 ||tiwofiana8.web.app^
@@ -854,6 +877,7 @@
 ||vestodigitalplatform.online^
 ||vgtwlrlx.shop^
 ||vineflick.digital^
+||vinstvera-se.net^
 ||vinted.etnie-okazje6271392.shop^
 ||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
@@ -870,6 +894,7 @@
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
+||wfor.cc^
 ||whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev^
 ||williamhomespace.com^
 ||wimegeunlei.click^
