@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-26
-# Domains: 909
+# Generated: 2026-12-27
+# Domains: 925
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -97,7 +97,6 @@
 0.0.0.0 101.press2lo.shop
 0.0.0.0 1029h843h.shop
 0.0.0.0 103667.com
-0.0.0.0 1039837h53.shop
 0.0.0.0 104-200-25-98.cprapid.com
 0.0.0.0 104-237-130-180.cprapid.com
 0.0.0.0 104-237-141-143.cprapid.com
@@ -160,7 +159,6 @@
 0.0.0.0 12uheudh8.buzz
 0.0.0.0 13.accessbenefitscenter.com
 0.0.0.0 130tyesy.vercel.app
-0.0.0.0 1342796343837374.6583349354412048645696401555924s2nnms90n.workers.dev
 0.0.0.0 135tyesy.vercel.app
 0.0.0.0 137tyesy.vercel.app
 0.0.0.0 138-124-182-120.cprapid.com
@@ -227,7 +225,6 @@
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
 0.0.0.0 20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev
-0.0.0.0 247official-dpm6981z0k0c.edgeone.dev
 0.0.0.0 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 0.0.0.0 511374.eu.cc
 0.0.0.0 5512549275-prawnicy.storage.googleapis.com
@@ -243,19 +240,23 @@
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 addwets.top
+0.0.0.0 adzvelo.com
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-nexork.com
 0.0.0.0 aktinafm.net
+0.0.0.0 aktualizacja-platnosci.com
 0.0.0.0 aldieu.celvionselect.shop
 0.0.0.0 aldiuk-market.cylentris.com
 0.0.0.0 alebilet.pl-oferta749929.shop
 0.0.0.0 alebilet.pl91zc841.cyou
 0.0.0.0 allegro-interbank-facebookddhl.ph
+0.0.0.0 allegro.10230120ogrieue.click
 0.0.0.0 allegro.1029h843h.shop
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.id2893422.shop
+0.0.0.0 allegro.oferta26583.live
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
 0.0.0.0 allegro.pl-oferta47524.click
@@ -287,6 +288,7 @@
 0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
 0.0.0.0 assentfund.click
+0.0.0.0 atbells576.square.site
 0.0.0.0 atpartlvip.shop
 0.0.0.0 aubreehjkgeraldine.pages.dev
 0.0.0.0 auctisfin.com
@@ -337,6 +339,7 @@
 0.0.0.0 centersstretch.litknit.com
 0.0.0.0 certificado.vouserpai.com.br
 0.0.0.0 cethub.com
+0.0.0.0 cetteplateforme.digital
 0.0.0.0 cf99a7.yl029.com
 0.0.0.0 chey-luxe-platform-pro.pages.dev
 0.0.0.0 chivukuvuku.com
@@ -349,7 +352,6 @@
 0.0.0.0 confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
-0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
 0.0.0.0 coralinvertia.net
 0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
@@ -398,21 +400,23 @@
 0.0.0.0 eloreance.net
 0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 emp-online-sales.shop
+0.0.0.0 en-koinli.wixstudio.com
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 eng-tangem.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 eobuwie-eu.one
 0.0.0.0 epeirenbai.online
+0.0.0.0 ernawatisalmanta.com.pl
 0.0.0.0 essorprime.app
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everydayvista.com
 0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
+0.0.0.0 exchange-pairs.live
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
-0.0.0.0 f8.binance-web.com
 0.0.0.0 falawartomin.net
 0.0.0.0 falesiarendivo.net
 0.0.0.0 fd1c90.lovessparkle.com
@@ -425,6 +429,7 @@
 0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 fiord-coinmere.org
 0.0.0.0 fipoxoo.com
+0.0.0.0 flowcore-express24.cfd
 0.0.0.0 flutterkin.vercel.app
 0.0.0.0 form.nawpxp.com
 0.0.0.0 formule-retractionprime.com
@@ -455,6 +460,7 @@
 0.0.0.0 globaltraderscorporation.net
 0.0.0.0 goldqueen.net
 0.0.0.0 gowenze.com
+0.0.0.0 gpt3v-app-cyou.pages.dev
 0.0.0.0 grandepargence.com
 0.0.0.0 greekdispatch.digital
 0.0.0.0 grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev
@@ -467,6 +473,7 @@
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hannahiokamoto.pages.dev
 0.0.0.0 havensgand.shop
+0.0.0.0 hochvermenz.de
 0.0.0.0 homlaokazjes.shop
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hsgaoxcs.my.id
@@ -497,7 +504,6 @@
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jeremiah-dpa00rlpvrh7.edgeone.dev
 0.0.0.0 jevuwim.ddnss.org
-0.0.0.0 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
 0.0.0.0 jufrali.shop
@@ -527,11 +533,11 @@
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
 0.0.0.0 lesoirwarldyq.pro
+0.0.0.0 letak.zoom-apps.cz
 0.0.0.0 librecreditance.live
 0.0.0.0 liquidspace.ng
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
-0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 ll48868584.cn
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
@@ -560,11 +566,12 @@
 0.0.0.0 moganstvo-rastic.live
 0.0.0.0 motufondura.pro
 0.0.0.0 movingbtrades.net
+0.0.0.0 moyazi-kayizi.info
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 murflek.shop
-0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
+0.0.0.0 muza-gdansk.eu
 0.0.0.0 mx-flow.de
 0.0.0.0 my-gift-king-center.pages.dev
 0.0.0.0 myupdateonmail.weebly.com
@@ -586,6 +593,7 @@
 0.0.0.0 norvenvault.live
 0.0.0.0 norvethorne.org
 0.0.0.0 notoires-fr.com
+0.0.0.0 now-07-12-26.click
 0.0.0.0 nowdiario.click
 0.0.0.0 nowe-08-07-26.click
 0.0.0.0 oakbridgeliving.com
@@ -596,7 +604,6 @@
 0.0.0.0 ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev
 0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 olx.171328482-wszystkie.shop
-0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oferta04842855.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
@@ -634,6 +641,7 @@
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
+0.0.0.0 plmirohet.com
 0.0.0.0 plpertto.com
 0.0.0.0 plurisaipl.com
 0.0.0.0 podiumambition.com
@@ -688,6 +696,7 @@
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 realgar-transom.shop
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
+0.0.0.0 reidafop.lovable.app
 0.0.0.0 reportnowdump.info
 0.0.0.0 reproductor-prueba.tlabcontrol.com
 0.0.0.0 reserve-night-here.com
@@ -755,6 +764,7 @@
 0.0.0.0 stationnement-antai-gouv-infractions.g-stav.eu
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 sterkebetalholm-nl.live
+0.0.0.0 stop-zh-whatsapp.com
 0.0.0.0 storestable.online
 0.0.0.0 strovemontcapitalcanada-ai.com
 0.0.0.0 structuressplash.favornet.com
@@ -767,6 +777,7 @@
 0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 switchhubapp.net
+0.0.0.0 sygniaai.net
 0.0.0.0 tacticalabsx.shop
 0.0.0.0 tampaslope.store
 0.0.0.0 tapruno.shop
@@ -780,6 +791,7 @@
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
+0.0.0.0 teleocatxr.icu
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
@@ -798,6 +810,7 @@
 0.0.0.0 tiptayatirimlar.net
 0.0.0.0 tiwofiana8.web.app
 0.0.0.0 toravelysai-fr.com
+0.0.0.0 torrentmac.co
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townlifejournal.live
@@ -823,6 +836,7 @@
 0.0.0.0 tzedralkurtrade.com
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
+0.0.0.0 ukfoxridgehub.com
 0.0.0.0 ukmister.net
 0.0.0.0 ultracloses.space
 0.0.0.0 uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev
@@ -870,9 +884,11 @@
 0.0.0.0 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev
 0.0.0.0 williamhomespace.com
 0.0.0.0 wimegeunlei.click
+0.0.0.0 win.host67.pl
 0.0.0.0 windstable.company
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wirespacep.site
+0.0.0.0 withdrawast-dpf5kpiguwr2.edgeone.dev
 0.0.0.0 wolphone.net
 0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wtsvzt.click

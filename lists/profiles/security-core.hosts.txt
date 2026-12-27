@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-26
-# Domains: 1746
+# Generated: 2026-12-27
+# Domains: 1762
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -98,7 +98,6 @@
 0.0.0.0 101.press2lo.shop
 0.0.0.0 1029h843h.shop
 0.0.0.0 103667.com
-0.0.0.0 1039837h53.shop
 0.0.0.0 104-200-25-98.cprapid.com
 0.0.0.0 104-237-130-180.cprapid.com
 0.0.0.0 104-237-141-143.cprapid.com
@@ -163,7 +162,6 @@
 0.0.0.0 12uheudh8.buzz
 0.0.0.0 13.accessbenefitscenter.com
 0.0.0.0 130tyesy.vercel.app
-0.0.0.0 1342796343837374.6583349354412048645696401555924s2nnms90n.workers.dev
 0.0.0.0 135tyesy.vercel.app
 0.0.0.0 137tyesy.vercel.app
 0.0.0.0 138-124-182-120.cprapid.com
@@ -238,7 +236,6 @@
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 22qq-client.com
 0.0.0.0 22qqclient.com
-0.0.0.0 247official-dpm6981z0k0c.edgeone.dev
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
 0.0.0.0 2goelectricity.cloud
 0.0.0.0 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
@@ -271,6 +268,7 @@
 0.0.0.0 admin.byte.in.ua
 0.0.0.0 admin.gmm.pw
 0.0.0.0 adnanrahim.co
+0.0.0.0 adzvelo.com
 0.0.0.0 aegis.best
 0.0.0.0 aetherius.live
 0.0.0.0 aftelecom.com.br
@@ -278,6 +276,7 @@
 0.0.0.0 ai-nexork.com
 0.0.0.0 aidlifempowerment.com
 0.0.0.0 aktinafm.net
+0.0.0.0 aktualizacja-platnosci.com
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
 0.0.0.0 aldieu.celvionselect.shop
@@ -286,11 +285,13 @@
 0.0.0.0 alebilet.pl91zc841.cyou
 0.0.0.0 alineeleuterio.com.br
 0.0.0.0 allegro-interbank-facebookddhl.ph
+0.0.0.0 allegro.10230120ogrieue.click
 0.0.0.0 allegro.1029h843h.shop
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.85818521.click
 0.0.0.0 allegro.id2893422.shop
+0.0.0.0 allegro.oferta26583.live
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
 0.0.0.0 allegro.pl-oferta47524.click
@@ -346,6 +347,7 @@
 0.0.0.0 assentfund.click
 0.0.0.0 astenterprises.com.pk
 0.0.0.0 atasapka.com.tr
+0.0.0.0 atbells576.square.site
 0.0.0.0 atomicplanets.cc
 0.0.0.0 atpartlvip.shop
 0.0.0.0 attach.66rpg.com
@@ -464,6 +466,7 @@
 0.0.0.0 ceramicasaosebastiao.com.br
 0.0.0.0 certificado.vouserpai.com.br
 0.0.0.0 cethub.com
+0.0.0.0 cetteplateforme.digital
 0.0.0.0 cf99a7.yl029.com
 0.0.0.0 cfs10.blog.daum.net
 0.0.0.0 cfs13.tistory.com
@@ -500,7 +503,6 @@
 0.0.0.0 confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
-0.0.0.0 conscious-chocolate-qohbd37f-dp78i7b3vx0p.edgeone.dev
 0.0.0.0 console.calis.host
 0.0.0.0 continentalgroup.net.in
 0.0.0.0 controliumbt.com
@@ -643,6 +645,7 @@
 0.0.0.0 embalageral.hospedagemdesites.ws
 0.0.0.0 embedone.com
 0.0.0.0 emp-online-sales.shop
+0.0.0.0 en-koinli.wixstudio.com
 0.0.0.0 en.taichuan.com
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 eng-tangem.wixstudio.com
@@ -651,17 +654,18 @@
 0.0.0.0 eobuwie-eu.one
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
+0.0.0.0 ernawatisalmanta.com.pl
 0.0.0.0 essorprime.app
 0.0.0.0 ethamg26system-com.pages.dev
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everydayvista.com
 0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
+0.0.0.0 exchange-pairs.live
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f24-zfcloud.zdn.vn
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
-0.0.0.0 f8.binance-web.com
 0.0.0.0 fable-shine.com
 0.0.0.0 fakers.co.jp
 0.0.0.0 falawartomin.net
@@ -696,6 +700,7 @@
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 flexsportpools.com
 0.0.0.0 floppaclient.com
+0.0.0.0 flowcore-express24.cfd
 0.0.0.0 fluidfilm.bg
 0.0.0.0 flutterkin.vercel.app
 0.0.0.0 fluxtrion.info
@@ -759,6 +764,7 @@
 0.0.0.0 goto.stnts.com
 0.0.0.0 gowenze.com
 0.0.0.0 goxlr.ai
+0.0.0.0 gpt3v-app-cyou.pages.dev
 0.0.0.0 grandepargence.com
 0.0.0.0 greekdispatch.digital
 0.0.0.0 greenf.alexion.rs
@@ -793,6 +799,7 @@
 0.0.0.0 hitstation.nl
 0.0.0.0 hnjgdl.geps.glodon.com
 0.0.0.0 hobobot.net
+0.0.0.0 hochvermenz.de
 0.0.0.0 home-client-stetament.online
 0.0.0.0 homlaokazjes.shop
 0.0.0.0 horizonlauncher.net
@@ -858,7 +865,6 @@
 0.0.0.0 jeremiah-dpa00rlpvrh7.edgeone.dev
 0.0.0.0 jessespridecharters.com
 0.0.0.0 jevuwim.ddnss.org
-0.0.0.0 jijijie-dating-sim-nzsu4r40-dpy91al5shk3.edgeone.dev
 0.0.0.0 jinxclothing.com
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
@@ -917,6 +923,7 @@
 0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
 0.0.0.0 leisureconnecting.com
 0.0.0.0 lesoirwarldyq.pro
+0.0.0.0 letak.zoom-apps.cz
 0.0.0.0 librecreditance.live
 0.0.0.0 lifeofarebel.com
 0.0.0.0 lindnerelektroanlagen.de
@@ -924,7 +931,6 @@
 0.0.0.0 liquidspace.ng
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
-0.0.0.0 little-breeze-1650.dxcarlcjnelykabqpcnilic.workers.dev
 0.0.0.0 livinginpurpose.co.za
 0.0.0.0 ll48868584.cn
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
@@ -1016,6 +1022,7 @@
 0.0.0.0 moniquejhingon.com
 0.0.0.0 motufondura.pro
 0.0.0.0 movingbtrades.net
+0.0.0.0 moyazi-kayizi.info
 0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-nextgen.org
 0.0.0.0 mparivahan-nxtgen.org
@@ -1031,8 +1038,8 @@
 0.0.0.0 multi-roblox.cc
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 murflek.shop
-0.0.0.0 muse-rakuten-zoom-slides.pages.dev
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
+0.0.0.0 muza-gdansk.eu
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
 0.0.0.0 my-gift-king-center.pages.dev
@@ -1087,6 +1094,7 @@
 0.0.0.0 nova-client.com
 0.0.0.0 nova-client.st
 0.0.0.0 novasms.com.mx
+0.0.0.0 now-07-12-26.click
 0.0.0.0 nowdiario.click
 0.0.0.0 nowe-08-07-26.click
 0.0.0.0 oakbridgeliving.com
@@ -1108,7 +1116,6 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx.171328482-wszystkie.shop
-0.0.0.0 olx.ofep23891.shop
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oferta04842855.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
@@ -1169,6 +1176,7 @@
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
+0.0.0.0 plmirohet.com
 0.0.0.0 plpertto.com
 0.0.0.0 plurisaipl.com
 0.0.0.0 podiumambition.com
@@ -1267,6 +1275,7 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 records.dennisign.se
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
+0.0.0.0 reidafop.lovable.app
 0.0.0.0 reifenquick.de
 0.0.0.0 remote.apcsolutions.tech
 0.0.0.0 reportnowdump.info
@@ -1442,6 +1451,7 @@
 0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 stepupnetworks.com
 0.0.0.0 sterkebetalholm-nl.live
+0.0.0.0 stop-zh-whatsapp.com
 0.0.0.0 storestable.online
 0.0.0.0 streammobs.com
 0.0.0.0 strovemontcapitalcanada-ai.com
@@ -1466,6 +1476,7 @@
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
 0.0.0.0 switchhubapp.net
+0.0.0.0 sygniaai.net
 0.0.0.0 syncpopcorn.com
 0.0.0.0 synergyconsulting.us
 0.0.0.0 tabak.hr
@@ -1492,6 +1503,7 @@
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
+0.0.0.0 teleocatxr.icu
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
@@ -1533,6 +1545,7 @@
 0.0.0.0 toosilky.com
 0.0.0.0 top8onlinegame.com
 0.0.0.0 toravelysai-fr.com
+0.0.0.0 torrentmac.co
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townlifejournal.live
@@ -1591,6 +1604,7 @@
 0.0.0.0 u.takeaway.wtf
 0.0.0.0 udarvenek.com
 0.0.0.0 ugby1uh.eu.cc
+0.0.0.0 ukfoxridgehub.com
 0.0.0.0 ukmister.net
 0.0.0.0 ukrainian-queens.com
 0.0.0.0 ultracloses.space
@@ -1679,6 +1693,7 @@
 0.0.0.0 wimegeunlei.click
 0.0.0.0 win-download.org
 0.0.0.0 win.down.55kantu.com
+0.0.0.0 win.host67.pl
 0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 windomstatetheater.com
 0.0.0.0 windriversfiles.imeitools.com
@@ -1686,6 +1701,7 @@
 0.0.0.0 windthistle.glazepro.info
 0.0.0.0 wintweakers.com
 0.0.0.0 wirespacep.site
+0.0.0.0 withdrawast-dpf5kpiguwr2.edgeone.dev
 0.0.0.0 wittenhorst.eu
 0.0.0.0 wolphone.net
 0.0.0.0 wp73jw.webwave.dev
