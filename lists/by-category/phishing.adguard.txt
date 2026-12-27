@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-27
-# Domains: 925
+# Domains: 914
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -234,7 +234,6 @@
 ||8668912.club^
 ||8862768766-miejsca.storage.googleapis.com^
 ||8942737822-doradztwo.storage.googleapis.com^
-||9ubzya.info^
 ||a-q-software.com^
 ||a6sa5k.renacermujerhoy.com^
 ||activitydocfresh.firebaseapp.com^
@@ -309,7 +308,6 @@
 ||belloneparneve-ai.live^
 ||bisdank.cyou^
 ||bitmaxair9solution.shop^
-||bitnera-ai.com^
 ||bittomorena.pro^
 ||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
 ||blockhcair.github.io^
@@ -353,7 +351,6 @@
 ||conjecturerttozonization.info^
 ||connect-ledgecdn.wixstudio.com^
 ||coralinvertia.net^
-||corvidventures.net^
 ||courierguyzarr.weebly.com^
 ||credito-pichincha-seguro-facil.lovable.app^
 ||crowngpt.digital^
@@ -396,7 +393,6 @@
 ||educational-blush-ooupnjp2.edgeone.dev^
 ||egg-dpqkwz9sw88g.edgeone.dev^
 ||elegant-frock.shop^
-||eliteqai.org^
 ||eloreance.net^
 ||eltrummoxiswarecloud.com^
 ||emp-online-sales.shop^
@@ -422,7 +418,6 @@
 ||fd1c90.lovessparkle.com^
 ||fgvwfa.shop^
 ||fikolorew.com^
-||finanzadigitale.pro^
 ||finlab3-voluptatem34.com^
 ||finmanage.live^
 ||finvardo.net^
@@ -435,7 +430,6 @@
 ||formule-retractionprime.com^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
-||fortirendovanz.pro^
 ||fortksa.com^
 ||fpv6dk.elceego.pl^
 ||franolonyx.click^
@@ -472,7 +466,6 @@
 ||hallaremarkets.com^
 ||hamiltonuae.com^
 ||hannahiokamoto.pages.dev^
-||havensgand.shop^
 ||hochvermenz.de^
 ||homlaokazjes.shop^
 ||hregafitep.lovable.app^
@@ -491,7 +484,6 @@
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
-||ipglfsq.top^
 ||ipoutcomes.com^
 ||ironcredmere.org^
 ||irpo812029.help^
@@ -605,7 +597,6 @@
 ||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||olx.171328482-wszystkie.shop^
 ||olx.pay-u495328.cc^
-||olx.pl-oferta04842855.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
 ||onkomuzyk.pages.dev^
@@ -686,7 +677,6 @@
 ||qwyg9j.gans-law.com^
 ||raahbord.org^
 ||ragocuu.com^
-||ralimo.shop^
 ||ramiadison.cyou^
 ||randamira-ro.com^
 ||rannedisco.rest^
@@ -709,7 +699,6 @@
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
 ||rqqnohhi.shop^
-||ruvnari.cc^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
 ||sales12-dpeqjcayfrry.edgeone.dev^

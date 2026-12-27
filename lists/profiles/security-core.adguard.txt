@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-27
-# Domains: 1762
+# Domains: 1754
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -241,6 +241,7 @@
 ||33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
 ||4eclient.com^
+||4eclient.org^
 ||511374.eu.cc^
 ||5512549275-prawnicy.storage.googleapis.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
@@ -252,7 +253,6 @@
 ||8862768766-miejsca.storage.googleapis.com^
 ||888.kkkkwb.com^
 ||8942737822-doradztwo.storage.googleapis.com^
-||9ubzya.info^
 ||a-q-software.com^
 ||a.lvhuiming.com^
 ||a6sa5k.renacermujerhoy.com^
@@ -283,7 +283,6 @@
 ||aldiuk-market.cylentris.com^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl91zc841.cyou^
-||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.10230120ogrieue.click^
 ||allegro.1029h843h.shop^
@@ -327,6 +326,7 @@
 ||apartsbook.pl^
 ||api-v2.muzavpn.top^
 ||api.wipmania.net^
+||apk.amanatgold.work^
 ||apk.maarifnucore.biz.id^
 ||apk.penpalapp.me^
 ||apka1.mewin.cc^
@@ -391,7 +391,6 @@
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitmaxair9solution.shop^
-||bitnera-ai.com^
 ||bittomorena.pro^
 ||bkktech-thai.com^
 ||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
@@ -509,9 +508,7 @@
 ||coolairesgroup.com^
 ||coralinvertia.net^
 ||coreprotector.org^
-||corvidventures.net^
 ||corz-client.net^
-||corzclient.cc^
 ||corzclient.org^
 ||courierguyzarr.weebly.com^
 ||cpc188.day^
@@ -588,6 +585,7 @@
 ||donutclient.de^
 ||donutclients.st^
 ||donutdupe.org^
+||donutsmp-clients.xyz^
 ||donutsmpclient.net^
 ||doralumind.shop^
 ||doriomavuel.info^
@@ -612,6 +610,7 @@
 ||drgenov.com^
 ||drpbxlgn92q.alert-notifications.app^
 ||druvani.shop^
+||dsc.st^
 ||dseulm.shop^
 ||dshshd.com^
 ||du-pa-co-online.weebly.com^
@@ -639,7 +638,6 @@
 ||eidoss.mx^
 ||elegant-frock.shop^
 ||elisans.novayonetim.com^
-||eliteqai.org^
 ||eloreance.net^
 ||eltrummoxiswarecloud.com^
 ||embalageral.hospedagemdesites.ws^
@@ -687,7 +685,6 @@
 ||files.kaiten.ru^
 ||files.trade4rex.com^
 ||files.zeroday.st^
-||finanzadigitale.pro^
 ||finlab3-voluptatem34.com^
 ||finmanage.live^
 ||finvardo.net^
@@ -706,13 +703,13 @@
 ||fluxtrion.info^
 ||flyingmutts.com^
 ||fmrio.com^
+||forge-88.com^
 ||forge-copper.com^
 ||form.nawpxp.com^
 ||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
-||fortirendovanz.pro^
 ||fortksa.com^
 ||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
@@ -746,7 +743,6 @@
 ||gealpha.shop^
 ||gennarodvlaw.pages.dev^
 ||geoxsecurity.ro^
-||gestordeconfort.com^
 ||gestroom.it^
 ||get.activiated.win^
 ||gewinnekta.live^
@@ -789,7 +785,6 @@
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
-||havensgand.shop^
 ||hellogptzh.com^
 ||hewadexchange.com^
 ||hhautoinvestment.co.tz^
@@ -844,7 +839,6 @@
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
 ||ios.qnios.cn^
-||ipglfsq.top^
 ||ipoutcomes.com^
 ||ircftp.net^
 ||ironcredmere.org^
@@ -876,7 +870,6 @@
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
-||kamaikendraapk.com.in^
 ||kavacanada.ca^
 ||kavyasourcing.com^
 ||kaweled.top^
@@ -904,7 +897,6 @@
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuldra.shop^
 ||kuphela.com.mx^
-||kurocat.net^
 ||kuvrothelx-ai.live^
 ||l7l73t.etap38.garden^
 ||lahoreshoes.com^
@@ -924,6 +916,7 @@
 ||leisureconnecting.com^
 ||lesoirwarldyq.pro^
 ||letak.zoom-apps.cz^
+||lgokkgg.top^
 ||librecreditance.live^
 ||lifeofarebel.com^
 ||lindnerelektroanlagen.de^
@@ -1117,7 +1110,6 @@
 ||old.umcl.us^
 ||olx.171328482-wszystkie.shop^
 ||olx.pay-u495328.cc^
-||olx.pl-oferta04842855.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
 ||onfiltre.com.tr^
@@ -1198,6 +1190,7 @@
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
 ||prestigeclient.net^
+||prestigeclient.st^
 ||prim-clients.com^
 ||primeheritagetrust.com^
 ||primehubcenter.sbs^
@@ -1227,6 +1220,7 @@
 ||publiempresa.es^
 ||pulgarinrealtor.com^
 ||pulsarvexline.click^
+||pulse-client.com^
 ||purelypulse.media^
 ||pvsa.gxfugy.cn^
 ||pws-intl.com^
@@ -1252,7 +1246,6 @@
 ||raahbord.org^
 ||radium-client.net^
 ||ragocuu.com^
-||ralimo.shop^
 ||ramiadison.cyou^
 ||ramirex.ro^
 ||randamira-ro.com^
@@ -1266,7 +1259,6 @@
 ||rbxmulti.at^
 ||rbxmulti.cv^
 ||rbxnexus.pro^
-||rbxnexus.to^
 ||rbxo.net^
 ||rbxtools.to^
 ||rcf.co.mz^
@@ -1296,7 +1288,6 @@
 ||romeopirlanta.com^
 ||rominvestitor.com^
 ||romulti.me^
-||romulti.net^
 ||roriverwoodlane.com^
 ||roshade.to^
 ||rovemarketing-de.com^
@@ -1306,7 +1297,6 @@
 ||runelite.cc^
 ||runeliteplus.net^
 ||ruthaiv.com^
-||ruvnari.cc^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
 ||s.grea2t.cfd^
@@ -1359,6 +1349,7 @@
 ||shwe5.com^
 ||siedle-balkan.com^
 ||sigmaclient.net^
+||sigmaclient.st^
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
@@ -1744,6 +1735,7 @@
 ||yakult-hk.com^
 ||yarnawharf.digital^
 ||ybgctdtbzvgpdxjivafy.supabase.co^
+||yegkjasgjsg.club^
 ||yektamehr.com^
 ||yellow-frame-menagerie.lovable.app^
 ||yifayiapp.oss-cn-hongkong.aliyuncs.com^

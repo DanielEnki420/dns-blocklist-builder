@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-27
-# Domains: 2403
+# Domains: 2395
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -243,6 +243,7 @@
 ||33across.com^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
 ||4eclient.com^
+||4eclient.org^
 ||50websads.com^
 ||511374.eu.cc^
 ||5512549275-prawnicy.storage.googleapis.com^
@@ -255,7 +256,6 @@
 ||8862768766-miejsca.storage.googleapis.com^
 ||888.kkkkwb.com^
 ||8942737822-doradztwo.storage.googleapis.com^
-||9ubzya.info^
 ||a-ads.com^
 ||a-q-software.com^
 ||a.gdfsnt.com^
@@ -433,7 +433,6 @@
 ||aldiuk-market.cylentris.com^
 ||alebilet.pl-oferta749929.shop^
 ||alebilet.pl91zc841.cyou^
-||alineeleuterio.com.br^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.10230120ogrieue.click^
 ||allegro.1029h843h.shop^
@@ -484,6 +483,7 @@
 ||api-v2.muzavpn.top^
 ||api.affiliations.site^
 ||api.wipmania.net^
+||apk.amanatgold.work^
 ||apk.maarifnucore.biz.id^
 ||apk.penpalapp.me^
 ||apka1.mewin.cc^
@@ -580,7 +580,6 @@
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
-||bitnera-ai.com^
 ||bittomorena.pro^
 ||bizographics.com^
 ||bizzclick.com^
@@ -745,9 +744,7 @@
 ||coremetrics.com^
 ||coreprotector.org^
 ||correctedcode.com^
-||corvidventures.net^
 ||corz-client.net^
-||corzclient.cc^
 ||corzclient.org^
 ||count.rin.ru^
 ||counter.mojgorod.ru^
@@ -848,6 +845,7 @@
 ||donutclient.de^
 ||donutclients.st^
 ||donutdupe.org^
+||donutsmp-clients.xyz^
 ||donutsmpclient.net^
 ||doralumind.shop^
 ||doriomavuel.info^
@@ -875,6 +873,7 @@
 ||drgenov.com^
 ||drpbxlgn92q.alert-notifications.app^
 ||druvani.shop^
+||dsc.st^
 ||dseulm.shop^
 ||dshshd.com^
 ||dsp.io^
@@ -906,7 +905,6 @@
 ||eidoss.mx^
 ||elegant-frock.shop^
 ||elisans.novayonetim.com^
-||eliteqai.org^
 ||eloreance.net^
 ||eltrummoxiswarecloud.com^
 ||embalageral.hospedagemdesites.ws^
@@ -974,7 +972,6 @@
 ||files.kaiten.ru^
 ||files.trade4rex.com^
 ||files.zeroday.st^
-||finanzadigitale.pro^
 ||findcommerce.com^
 ||finlab3-voluptatem34.com^
 ||finmanage.live^
@@ -999,13 +996,13 @@
 ||flyingmutts.com^
 ||fmrio.com^
 ||forex-affiliate.net^
+||forge-88.com^
 ||forge-copper.com^
 ||form.nawpxp.com^
 ||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
-||fortirendovanz.pro^
 ||fortksa.com^
 ||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
@@ -1048,7 +1045,6 @@
 ||gealpha.shop^
 ||gennarodvlaw.pages.dev^
 ||geoxsecurity.ro^
-||gestordeconfort.com^
 ||gestroom.it^
 ||get.activiated.win^
 ||getexceptional.com^
@@ -1109,7 +1105,6 @@
 ||happynewyearhehe.com^
 ||hasalltalent.com^
 ||haven-post.com^
-||havensgand.shop^
 ||hbb.afl.rakuten.co.jp^
 ||hellobar.com^
 ||hellogptzh.com^
@@ -1192,7 +1187,6 @@
 ||ioontrinsically.info^
 ||ios.qnios.cn^
 ||iperceptions.com^
-||ipglfsq.top^
 ||ipoutcomes.com^
 ||ipredictive.com^
 ||ircftp.net^
@@ -1236,7 +1230,6 @@
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
-||kamaikendraapk.com.in^
 ||kameleoon.eu^
 ||kavacanada.ca^
 ||kavyasourcing.com^
@@ -1271,7 +1264,6 @@
 ||kueezrtb.com^
 ||kuldra.shop^
 ||kuphela.com.mx^
-||kurocat.net^
 ||kuvrothelx-ai.live^
 ||l7l73t.etap38.garden^
 ||lahoreshoes.com^
@@ -1293,6 +1285,7 @@
 ||leisureconnecting.com^
 ||lesoirwarldyq.pro^
 ||letak.zoom-apps.cz^
+||lgokkgg.top^
 ||liadm.com^
 ||libraryfacts.com^
 ||librecreditance.live^
@@ -1554,7 +1547,6 @@
 ||old.umcl.us^
 ||olx.171328482-wszystkie.shop^
 ||olx.pay-u495328.cc^
-||olx.pl-oferta04842855.shop^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
 ||onaudience.com^
@@ -1667,6 +1659,7 @@
 ||preciosasjoyitas.com.mx^
 ||prepstarcenter.com^
 ||prestigeclient.net^
+||prestigeclient.st^
 ||pricklydebt.com^
 ||prideproms.com^
 ||prim-clients.com^
@@ -1709,6 +1702,7 @@
 ||puffypull.com^
 ||pulgarinrealtor.com^
 ||pulsarvexline.click^
+||pulse-client.com^
 ||purelypulse.media^
 ||pvsa.gxfugy.cn^
 ||pws-intl.com^
@@ -1737,7 +1731,6 @@
 ||raahbord.org^
 ||radium-client.net^
 ||ragocuu.com^
-||ralimo.shop^
 ||ramiadison.cyou^
 ||ramirex.ro^
 ||randamira-ro.com^
@@ -1755,7 +1748,6 @@
 ||rbxmulti.at^
 ||rbxmulti.cv^
 ||rbxnexus.pro^
-||rbxnexus.to^
 ||rbxo.net^
 ||rbxtools.to^
 ||rcf.co.mz^
@@ -1796,7 +1788,6 @@
 ||romeopirlanta.com^
 ||rominvestitor.com^
 ||romulti.me^
-||romulti.net^
 ||roriverwoodlane.com^
 ||roshade.to^
 ||rotabanner.com^
@@ -1809,7 +1800,6 @@
 ||runelite.cc^
 ||runeliteplus.net^
 ||ruthaiv.com^
-||ruvnari.cc^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
 ||s.adroll.com^
@@ -1881,6 +1871,7 @@
 ||shwe5.com^
 ||siedle-balkan.com^
 ||sigmaclient.net^
+||sigmaclient.st^
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
@@ -2377,6 +2368,7 @@
 ||yandexmetrica.com^
 ||yarnawharf.digital^
 ||ybgctdtbzvgpdxjivafy.supabase.co^
+||yegkjasgjsg.club^
 ||yektamehr.com^
 ||yellow-frame-menagerie.lovable.app^
 ||yieldads.com^

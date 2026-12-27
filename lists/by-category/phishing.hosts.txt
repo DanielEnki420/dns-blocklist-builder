@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-27
-# Domains: 925
+# Domains: 914
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -234,7 +234,6 @@
 0.0.0.0 8668912.club
 0.0.0.0 8862768766-miejsca.storage.googleapis.com
 0.0.0.0 8942737822-doradztwo.storage.googleapis.com
-0.0.0.0 9ubzya.info
 0.0.0.0 a-q-software.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
 0.0.0.0 activitydocfresh.firebaseapp.com
@@ -309,7 +308,6 @@
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitmaxair9solution.shop
-0.0.0.0 bitnera-ai.com
 0.0.0.0 bittomorena.pro
 0.0.0.0 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev
 0.0.0.0 blockhcair.github.io
@@ -353,7 +351,6 @@
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
 0.0.0.0 coralinvertia.net
-0.0.0.0 corvidventures.net
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
 0.0.0.0 crowngpt.digital
@@ -396,7 +393,6 @@
 0.0.0.0 educational-blush-ooupnjp2.edgeone.dev
 0.0.0.0 egg-dpqkwz9sw88g.edgeone.dev
 0.0.0.0 elegant-frock.shop
-0.0.0.0 eliteqai.org
 0.0.0.0 eloreance.net
 0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 emp-online-sales.shop
@@ -422,7 +418,6 @@
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
-0.0.0.0 finanzadigitale.pro
 0.0.0.0 finlab3-voluptatem34.com
 0.0.0.0 finmanage.live
 0.0.0.0 finvardo.net
@@ -435,7 +430,6 @@
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
-0.0.0.0 fortirendovanz.pro
 0.0.0.0 fortksa.com
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 franolonyx.click
@@ -472,7 +466,6 @@
 0.0.0.0 hallaremarkets.com
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hannahiokamoto.pages.dev
-0.0.0.0 havensgand.shop
 0.0.0.0 hochvermenz.de
 0.0.0.0 homlaokazjes.shop
 0.0.0.0 hregafitep.lovable.app
@@ -491,7 +484,6 @@
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
-0.0.0.0 ipglfsq.top
 0.0.0.0 ipoutcomes.com
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
@@ -605,7 +597,6 @@
 0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 olx.171328482-wszystkie.shop
 0.0.0.0 olx.pay-u495328.cc
-0.0.0.0 olx.pl-oferta04842855.shop
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omega-banking.pages.dev
 0.0.0.0 onkomuzyk.pages.dev
@@ -686,7 +677,6 @@
 0.0.0.0 qwyg9j.gans-law.com
 0.0.0.0 raahbord.org
 0.0.0.0 ragocuu.com
-0.0.0.0 ralimo.shop
 0.0.0.0 ramiadison.cyou
 0.0.0.0 randamira-ro.com
 0.0.0.0 rannedisco.rest
@@ -709,7 +699,6 @@
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 rqqnohhi.shop
-0.0.0.0 ruvnari.cc
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
 0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev

@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-27
-; Domains: 925
+; Domains: 914
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798350531 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798363746 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -464,8 +464,6 @@ $TTL 3600
 *.8862768766-miejsca.storage.googleapis.com CNAME .
 8942737822-doradztwo.storage.googleapis.com CNAME .
 *.8942737822-doradztwo.storage.googleapis.com CNAME .
-9ubzya.info CNAME .
-*.9ubzya.info CNAME .
 a-q-software.com CNAME .
 *.a-q-software.com CNAME .
 a6sa5k.renacermujerhoy.com CNAME .
@@ -614,8 +612,6 @@ bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
 bitmaxair9solution.shop CNAME .
 *.bitmaxair9solution.shop CNAME .
-bitnera-ai.com CNAME .
-*.bitnera-ai.com CNAME .
 bittomorena.pro CNAME .
 *.bittomorena.pro CNAME .
 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev CNAME .
@@ -702,8 +698,6 @@ connect-ledgecdn.wixstudio.com CNAME .
 *.connect-ledgecdn.wixstudio.com CNAME .
 coralinvertia.net CNAME .
 *.coralinvertia.net CNAME .
-corvidventures.net CNAME .
-*.corvidventures.net CNAME .
 courierguyzarr.weebly.com CNAME .
 *.courierguyzarr.weebly.com CNAME .
 credito-pichincha-seguro-facil.lovable.app CNAME .
@@ -788,8 +782,6 @@ egg-dpqkwz9sw88g.edgeone.dev CNAME .
 *.egg-dpqkwz9sw88g.edgeone.dev CNAME .
 elegant-frock.shop CNAME .
 *.elegant-frock.shop CNAME .
-eliteqai.org CNAME .
-*.eliteqai.org CNAME .
 eloreance.net CNAME .
 *.eloreance.net CNAME .
 eltrummoxiswarecloud.com CNAME .
@@ -840,8 +832,6 @@ fgvwfa.shop CNAME .
 *.fgvwfa.shop CNAME .
 fikolorew.com CNAME .
 *.fikolorew.com CNAME .
-finanzadigitale.pro CNAME .
-*.finanzadigitale.pro CNAME .
 finlab3-voluptatem34.com CNAME .
 *.finlab3-voluptatem34.com CNAME .
 finmanage.live CNAME .
@@ -866,8 +856,6 @@ forterichvere-fr.com CNAME .
 *.forterichvere-fr.com CNAME .
 fortezcapitoriaai.digital CNAME .
 *.fortezcapitoriaai.digital CNAME .
-fortirendovanz.pro CNAME .
-*.fortirendovanz.pro CNAME .
 fortksa.com CNAME .
 *.fortksa.com CNAME .
 fpv6dk.elceego.pl CNAME .
@@ -940,8 +928,6 @@ hamiltonuae.com CNAME .
 *.hamiltonuae.com CNAME .
 hannahiokamoto.pages.dev CNAME .
 *.hannahiokamoto.pages.dev CNAME .
-havensgand.shop CNAME .
-*.havensgand.shop CNAME .
 hochvermenz.de CNAME .
 *.hochvermenz.de CNAME .
 homlaokazjes.shop CNAME .
@@ -978,8 +964,6 @@ io-simplswep-apps.wixstudio.com CNAME .
 *.io-simplswep-apps.wixstudio.com CNAME .
 ioontrinsically.info CNAME .
 *.ioontrinsically.info CNAME .
-ipglfsq.top CNAME .
-*.ipglfsq.top CNAME .
 ipoutcomes.com CNAME .
 *.ipoutcomes.com CNAME .
 ironcredmere.org CNAME .
@@ -1206,8 +1190,6 @@ olx.171328482-wszystkie.shop CNAME .
 *.olx.171328482-wszystkie.shop CNAME .
 olx.pay-u495328.cc CNAME .
 *.olx.pay-u495328.cc CNAME .
-olx.pl-oferta04842855.shop CNAME .
-*.olx.pl-oferta04842855.shop CNAME .
 olx.pl-oqloszenie3843577879234523764.com CNAME .
 *.olx.pl-oqloszenie3843577879234523764.com CNAME .
 omega-banking.pages.dev CNAME .
@@ -1368,8 +1350,6 @@ raahbord.org CNAME .
 *.raahbord.org CNAME .
 ragocuu.com CNAME .
 *.ragocuu.com CNAME .
-ralimo.shop CNAME .
-*.ralimo.shop CNAME .
 ramiadison.cyou CNAME .
 *.ramiadison.cyou CNAME .
 randamira-ro.com CNAME .
@@ -1414,8 +1394,6 @@ rovemarketing-de.com CNAME .
 *.rovemarketing-de.com CNAME .
 rqqnohhi.shop CNAME .
 *.rqqnohhi.shop CNAME .
-ruvnari.cc CNAME .
-*.ruvnari.cc CNAME .
 rwetadfopniyg.lovable.app CNAME .
 *.rwetadfopniyg.lovable.app CNAME .
 rz5a0h.0571zkfk.com CNAME .
