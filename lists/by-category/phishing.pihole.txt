@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-28
-# Domains: 979
+# Domains: 1004
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -307,6 +307,7 @@
 ||becudgelledooecholalic.info^
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
+||birke-vermostein.org^
 ||bisdank.cyou^
 ||bitbullproltd.com^
 ||bitmaxair9solution.shop^
@@ -358,10 +359,15 @@
 ||contacto.secionportalbeneficiosweb.click^
 ||coralinvertia.net^
 ||courierguyzarr.weebly.com^
+||cpanel-webmail-362bqp4s7i.pages.dev^
+||cpjswsdta.web.app^
 ||credito-pichincha-seguro-facil.lovable.app^
+||creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev^
 ||crowngpt.digital^
+||cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app^
 ||cyclic.sh^
 ||cytadelaskarbur.net^
+||d8199v.motefapakufinani.info^
 ||dakloun.firebaseapp.com^
 ||davidmcgibney.org^
 ||dekyrie-entry-gate.base44.app^
@@ -448,10 +454,12 @@
 ||flutterkin.vercel.app^
 ||form.nawpxp.com^
 ||formule-retractionprime.com^
+||forterendovale-nl.live^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
 ||fortksa.com^
 ||fpv6dk.elceego.pl^
+||fr-mirabelles-89d18.web.app^
 ||franolonyx.click^
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||frelkdlasmna.cloudaccess.host^
@@ -462,6 +470,7 @@
 ||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
+||game3-dpqr2lflocne.edgeone.dev^
 ||garantesure.live^
 ||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gealpha.shop^
@@ -523,6 +532,7 @@
 ||jaldemu.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
+||jasnaskala.pro^
 ||jbentr.captionedapp.com^
 ||jevuwim.ddnss.org^
 ||jmqctu.vn-88aa.net^
@@ -539,7 +549,9 @@
 ||keepuexternal.maxxecom.com^
 ||keldravo.shop^
 ||kelvaroqzindarel.com^
+||keratin-and-frizz-control-dpapjq923y3l.edgeone.dev^
 ||kghmf4tfds.lovable.app^
+||kjernefinevox-engine.com^
 ||klondiketradeai.net^
 ||kneyinvrd.study^
 ||konyakutuharf.net^
@@ -560,6 +572,7 @@
 ||liquidspace.ng^
 ||lish.li^
 ||lit-software-services.firebaseapp.com^
+||living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev^
 ||ll48868584.cn^
 ||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
@@ -584,6 +597,7 @@
 ||mebledfgesign.shop^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
+||metamask-connect.vercel.app^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||modigborsvik.com^
@@ -594,6 +608,7 @@
 ||moyazi-kayizi.info^
 ||msgvpop.wixsite.com^
 ||mt8743-53e1d.web.app^
+||multi.sfucsoofs.eu.cc^
 ||murflek.shop^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
 ||muza-gdansk.eu^
@@ -605,6 +620,7 @@
 ||nasmel.com^
 ||nawa-rendvik.net^
 ||nest-trad.com^
+||net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev^
 ||netflix.gr.com^
 ||netflixyuanchuangn.pages.dev^
 ||neuralprofit.net^
@@ -638,6 +654,7 @@
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
+||omeldrane.com^
 ||onkomuzyk.pages.dev^
 ||openprojecto.store^
 ||orbistack.site^
@@ -712,6 +729,7 @@
 ||pws-intl.com^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
+||qerilii.com^
 ||quantemarismax.sbs^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
@@ -733,6 +751,7 @@
 ||reebokshoe.shop^
 ||registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev^
 ||reidafop.lovable.app^
+||rendel.shop^
 ||reportnowdump.info^
 ||reproductor-prueba.tlabcontrol.com^
 ||reserve-night-here.com^
@@ -746,6 +765,7 @@
 ||roadrunnermailer.weebly.com^
 ||roriverwoodlane.com^
 ||rovemarketing-de.com^
+||rpu4sc.webwave.dev^
 ||rqqnohhi.shop^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
@@ -770,6 +790,7 @@
 ||sinoper-pantoufle.shop^
 ||sitedoroxinho.pages.dev^
 ||skellig-capithorn.net^
+||skrovendiq-it.live^
 ||skryptonite-pl.cc^
 ||smart-futura-ai.live^
 ||smilingdead.com^
@@ -895,6 +916,7 @@
 ||urbancityoutlet.shop^
 ||urbnfarm.com^
 ||urbotrade.com^
+||usabotposhmark.com^
 ||usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev^
 ||uvv36gsbdd.cfd^
 ||uyotrasel.click^
@@ -905,6 +927,7 @@
 ||vasterendesse.com^
 ||velalucratura.org^
 ||veldluxaris.live^
+||ventroviabexia.net^
 ||veritasorb.digital^
 ||veroflux.site^
 ||vestagioren-tech.com^
@@ -917,10 +940,12 @@
 ||virgin-ai.click^
 ||visionkeflexfin-digital.pages.dev^
 ||vlamwaardiek.net^
+||vocal-heliotrope-da3972.netlify.app^
 ||vreloprinosin.net^
 ||vruktazelin.net^
 ||vurigmonerix.click^
 ||wagabonpolar.base44.app^
+||walnuhtperch.shop^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||webcontent-general-16cc.2600713026.workers.dev^

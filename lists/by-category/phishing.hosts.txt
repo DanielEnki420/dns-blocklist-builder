@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-28
-# Domains: 979
+# Domains: 1004
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -307,6 +307,7 @@
 0.0.0.0 becudgelledooecholalic.info
 0.0.0.0 beinverontrade.com
 0.0.0.0 belloneparneve-ai.live
+0.0.0.0 birke-vermostein.org
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbullproltd.com
 0.0.0.0 bitmaxair9solution.shop
@@ -358,10 +359,15 @@
 0.0.0.0 contacto.secionportalbeneficiosweb.click
 0.0.0.0 coralinvertia.net
 0.0.0.0 courierguyzarr.weebly.com
+0.0.0.0 cpanel-webmail-362bqp4s7i.pages.dev
+0.0.0.0 cpjswsdta.web.app
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
+0.0.0.0 creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev
 0.0.0.0 crowngpt.digital
+0.0.0.0 cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app
 0.0.0.0 cyclic.sh
 0.0.0.0 cytadelaskarbur.net
+0.0.0.0 d8199v.motefapakufinani.info
 0.0.0.0 dakloun.firebaseapp.com
 0.0.0.0 davidmcgibney.org
 0.0.0.0 dekyrie-entry-gate.base44.app
@@ -448,10 +454,12 @@
 0.0.0.0 flutterkin.vercel.app
 0.0.0.0 form.nawpxp.com
 0.0.0.0 formule-retractionprime.com
+0.0.0.0 forterendovale-nl.live
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortksa.com
 0.0.0.0 fpv6dk.elceego.pl
+0.0.0.0 fr-mirabelles-89d18.web.app
 0.0.0.0 franolonyx.click
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 frelkdlasmna.cloudaccess.host
@@ -462,6 +470,7 @@
 0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
+0.0.0.0 game3-dpqr2lflocne.edgeone.dev
 0.0.0.0 garantesure.live
 0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gealpha.shop
@@ -523,6 +532,7 @@
 0.0.0.0 jaldemu.shop
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
+0.0.0.0 jasnaskala.pro
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jevuwim.ddnss.org
 0.0.0.0 jmqctu.vn-88aa.net
@@ -539,7 +549,9 @@
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 keldravo.shop
 0.0.0.0 kelvaroqzindarel.com
+0.0.0.0 keratin-and-frizz-control-dpapjq923y3l.edgeone.dev
 0.0.0.0 kghmf4tfds.lovable.app
+0.0.0.0 kjernefinevox-engine.com
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
 0.0.0.0 konyakutuharf.net
@@ -560,6 +572,7 @@
 0.0.0.0 liquidspace.ng
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
+0.0.0.0 living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev
 0.0.0.0 ll48868584.cn
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
@@ -584,6 +597,7 @@
 0.0.0.0 mebledfgesign.shop
 0.0.0.0 metafb-c7517ar.web.app
 0.0.0.0 metafb-jhyeins.firebaseapp.com
+0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 modigborsvik.com
@@ -594,6 +608,7 @@
 0.0.0.0 moyazi-kayizi.info
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
+0.0.0.0 multi.sfucsoofs.eu.cc
 0.0.0.0 murflek.shop
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 muza-gdansk.eu
@@ -605,6 +620,7 @@
 0.0.0.0 nasmel.com
 0.0.0.0 nawa-rendvik.net
 0.0.0.0 nest-trad.com
+0.0.0.0 net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev
 0.0.0.0 netflix.gr.com
 0.0.0.0 netflixyuanchuangn.pages.dev
 0.0.0.0 neuralprofit.net
@@ -638,6 +654,7 @@
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omega-banking.pages.dev
+0.0.0.0 omeldrane.com
 0.0.0.0 onkomuzyk.pages.dev
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
@@ -712,6 +729,7 @@
 0.0.0.0 pws-intl.com
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
+0.0.0.0 qerilii.com
 0.0.0.0 quantemarismax.sbs
 0.0.0.0 quantezorio.live
 0.0.0.0 quantgptv5-click.pages.dev
@@ -733,6 +751,7 @@
 0.0.0.0 reebokshoe.shop
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reidafop.lovable.app
+0.0.0.0 rendel.shop
 0.0.0.0 reportnowdump.info
 0.0.0.0 reproductor-prueba.tlabcontrol.com
 0.0.0.0 reserve-night-here.com
@@ -746,6 +765,7 @@
 0.0.0.0 roadrunnermailer.weebly.com
 0.0.0.0 roriverwoodlane.com
 0.0.0.0 rovemarketing-de.com
+0.0.0.0 rpu4sc.webwave.dev
 0.0.0.0 rqqnohhi.shop
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
@@ -770,6 +790,7 @@
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 sitedoroxinho.pages.dev
 0.0.0.0 skellig-capithorn.net
+0.0.0.0 skrovendiq-it.live
 0.0.0.0 skryptonite-pl.cc
 0.0.0.0 smart-futura-ai.live
 0.0.0.0 smilingdead.com
@@ -895,6 +916,7 @@
 0.0.0.0 urbancityoutlet.shop
 0.0.0.0 urbnfarm.com
 0.0.0.0 urbotrade.com
+0.0.0.0 usabotposhmark.com
 0.0.0.0 usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev
 0.0.0.0 uvv36gsbdd.cfd
 0.0.0.0 uyotrasel.click
@@ -905,6 +927,7 @@
 0.0.0.0 vasterendesse.com
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
+0.0.0.0 ventroviabexia.net
 0.0.0.0 veritasorb.digital
 0.0.0.0 veroflux.site
 0.0.0.0 vestagioren-tech.com
@@ -917,10 +940,12 @@
 0.0.0.0 virgin-ai.click
 0.0.0.0 visionkeflexfin-digital.pages.dev
 0.0.0.0 vlamwaardiek.net
+0.0.0.0 vocal-heliotrope-da3972.netlify.app
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
 0.0.0.0 vurigmonerix.click
 0.0.0.0 wagabonpolar.base44.app
+0.0.0.0 walnuhtperch.shop
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 webcontent-general-16cc.2600713026.workers.dev

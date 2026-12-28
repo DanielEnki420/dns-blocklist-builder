@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-28
-# Domains: 1835
+# Domains: 1860
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -389,6 +389,7 @@
 ||bestdog.cfd^
 ||bhenchod.rabinda-sarobar.online^
 ||bigs.bikershop.biz^
+||birke-vermostein.org^
 ||bisdank.cyou^
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitbullproltd.com^
@@ -518,11 +519,14 @@
 ||corz-client.net^
 ||corzclient.org^
 ||courierguyzarr.weebly.com^
+||cpanel-webmail-362bqp4s7i.pages.dev^
 ||cpc188.day^
+||cpjswsdta.web.app^
 ||cpofficial.com^
 ||cqintzfep6rw6jc9.public.blob.vercel-storage.com^
 ||crazywickedaddiction.com^
 ||credito-pichincha-seguro-facil.lovable.app^
+||creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev^
 ||cresvin.com^
 ||crm.lanhsin.eu^
 ||crmocv.ru^
@@ -535,6 +539,7 @@
 ||cube-60.com^
 ||curiumreborn.phantomstealer.st^
 ||cutting-edge.in^
+||cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app^
 ||cyclic.sh^
 ||cytadelaskarbur.net^
 ||d.14yaa.com^
@@ -542,6 +547,7 @@
 ||d.wanyouxi7.com^
 ||d2v3ds9n0260ed.cloudfront.net^
 ||d3cciiowg5l3jx.cloudfront.net^
+||d8199v.motefapakufinani.info^
 ||dakloun.firebaseapp.com^
 ||dallaswebserv.com^
 ||damiancollier.com^
@@ -733,11 +739,13 @@
 ||form.nawpxp.com^
 ||formule-retractionprime.com^
 ||forspeed.onlinedown.net^
+||forterendovale-nl.live^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
 ||fortksa.com^
 ||foxxdentalpbx.mtechli.com^
 ||fpv6dk.elceego.pl^
+||fr-mirabelles-89d18.web.app^
 ||frame-kite.com^
 ||frame97.com^
 ||franolonyx.click^
@@ -759,6 +767,7 @@
 ||gabyagozetim.com^
 ||galeri3.arkitera.com^
 ||galerisenimutiara.com^
+||game3-dpqr2lflocne.edgeone.dev^
 ||gamefiledown.com^
 ||gaode11223.oss-ap-southeast-7.aliyuncs.com^
 ||garantesure.live^
@@ -888,6 +897,7 @@
 ||jaldemu.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
+||jasnaskala.pro^
 ||jasperclient.org^
 ||jbentr.captionedapp.com^
 ||jd-forever.com^
@@ -914,11 +924,13 @@
 ||keepuexternal.maxxecom.com^
 ||keldravo.shop^
 ||kelvaroqzindarel.com^
+||keratin-and-frizz-control-dpapjq923y3l.edgeone.dev^
 ||kghmf4tfds.lovable.app^
 ||khavar.com^
 ||kimyen.net^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
+||kjernefinevox-engine.com^
 ||klondiketradeai.net^
 ||kneyinvrd.study^
 ||konsor.ru^
@@ -960,6 +972,7 @@
 ||liquidspace.ng^
 ||lish.li^
 ||lit-software-services.firebaseapp.com^
+||living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev^
 ||livinginpurpose.co.za^
 ||ll48868584.cn^
 ||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
@@ -1033,6 +1046,7 @@
 ||mersped.mycpanel.rs^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
+||metamask-connect.vercel.app^
 ||meteorclients.com^
 ||metrics.gocloudmaps.com^
 ||mibd.org^
@@ -1069,6 +1083,7 @@
 ||mt8743-53e1d.web.app^
 ||muledo.com^
 ||multi-roblox.cc^
+||multi.sfucsoofs.eu.cc^
 ||munihuacho.gob.pe^
 ||murflek.shop^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
@@ -1095,6 +1110,7 @@
 ||nerve.untergrund.net^
 ||nest-52.com^
 ||nest-trad.com^
+||net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev^
 ||net-killer.cameraddns.net^
 ||net.zongkun.cc^
 ||netflix.gr.com^
@@ -1159,6 +1175,7 @@
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omega-banking.pages.dev^
+||omeldrane.com^
 ||onfiltre.com.tr^
 ||onkomuzyk.pages.dev^
 ||onmobile.co.za^
@@ -1280,6 +1297,7 @@
 ||pws-intl.com^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
+||qerilii.com^
 ||qiniuyunxz.yxflzs.com^
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
@@ -1327,6 +1345,7 @@
 ||reifenquick.de^
 ||reliancedigital.amanatgold.work^
 ||remote.apcsolutions.tech^
+||rendel.shop^
 ||reportnowdump.info^
 ||reproductor-prueba.tlabcontrol.com^
 ||reserve-night-here.com^
@@ -1351,6 +1370,7 @@
 ||roshade.to^
 ||rovemarketing-de.com^
 ||royalindiancurryclub.com^
+||rpu4sc.webwave.dev^
 ||rqqnohhi.shop^
 ||runelight.net^
 ||runelite.cc^
@@ -1421,6 +1441,7 @@
 ||sk-comtel.com^
 ||skellig-capithorn.net^
 ||skolazasisanjepasa.com^
+||skrovendiq-it.live^
 ||skryptonite-pl.cc^
 ||skx47.link^
 ||skyblock-addons.com^
@@ -1691,6 +1712,7 @@
 ||urbanpro.mycpanel.rs^
 ||urbnfarm.com^
 ||urbotrade.com^
+||usabotposhmark.com^
 ||usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev^
 ||utparral.edu.mx^
 ||uvv36gsbdd.cfd^
@@ -1707,6 +1729,7 @@
 ||vektorex.com^
 ||velalucratura.org^
 ||veldluxaris.live^
+||ventroviabexia.net^
 ||veritasorb.digital^
 ||veroflux.site^
 ||veryboys.com^
@@ -1726,6 +1749,7 @@
 ||vizyonuniversitesi.com.tr^
 ||vizyonuniversitesi.web.tr^
 ||vlamwaardiek.net^
+||vocal-heliotrope-da3972.netlify.app^
 ||vodkalauncher.com^
 ||voice.calis.exchange^
 ||vpn-online-free.click^
@@ -1737,6 +1761,7 @@
 ||w4party.com^
 ||w5q.eu^
 ||wagabonpolar.base44.app^
+||walnuhtperch.shop^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||wearsilent.com^

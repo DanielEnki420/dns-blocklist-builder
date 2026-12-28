@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-28
-# Domains: 1835
+# Domains: 1860
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -389,6 +389,7 @@
 0.0.0.0 bestdog.cfd
 0.0.0.0 bhenchod.rabinda-sarobar.online
 0.0.0.0 bigs.bikershop.biz
+0.0.0.0 birke-vermostein.org
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbrowse.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 bitbullproltd.com
@@ -518,11 +519,14 @@
 0.0.0.0 corz-client.net
 0.0.0.0 corzclient.org
 0.0.0.0 courierguyzarr.weebly.com
+0.0.0.0 cpanel-webmail-362bqp4s7i.pages.dev
 0.0.0.0 cpc188.day
+0.0.0.0 cpjswsdta.web.app
 0.0.0.0 cpofficial.com
 0.0.0.0 cqintzfep6rw6jc9.public.blob.vercel-storage.com
 0.0.0.0 crazywickedaddiction.com
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
+0.0.0.0 creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev
 0.0.0.0 cresvin.com
 0.0.0.0 crm.lanhsin.eu
 0.0.0.0 crmocv.ru
@@ -535,6 +539,7 @@
 0.0.0.0 cube-60.com
 0.0.0.0 curiumreborn.phantomstealer.st
 0.0.0.0 cutting-edge.in
+0.0.0.0 cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app
 0.0.0.0 cyclic.sh
 0.0.0.0 cytadelaskarbur.net
 0.0.0.0 d.14yaa.com
@@ -542,6 +547,7 @@
 0.0.0.0 d.wanyouxi7.com
 0.0.0.0 d2v3ds9n0260ed.cloudfront.net
 0.0.0.0 d3cciiowg5l3jx.cloudfront.net
+0.0.0.0 d8199v.motefapakufinani.info
 0.0.0.0 dakloun.firebaseapp.com
 0.0.0.0 dallaswebserv.com
 0.0.0.0 damiancollier.com
@@ -733,11 +739,13 @@
 0.0.0.0 form.nawpxp.com
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forspeed.onlinedown.net
+0.0.0.0 forterendovale-nl.live
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fortksa.com
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpv6dk.elceego.pl
+0.0.0.0 fr-mirabelles-89d18.web.app
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 franolonyx.click
@@ -759,6 +767,7 @@
 0.0.0.0 gabyagozetim.com
 0.0.0.0 galeri3.arkitera.com
 0.0.0.0 galerisenimutiara.com
+0.0.0.0 game3-dpqr2lflocne.edgeone.dev
 0.0.0.0 gamefiledown.com
 0.0.0.0 gaode11223.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 garantesure.live
@@ -888,6 +897,7 @@
 0.0.0.0 jaldemu.shop
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
+0.0.0.0 jasnaskala.pro
 0.0.0.0 jasperclient.org
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jd-forever.com
@@ -914,11 +924,13 @@
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 keldravo.shop
 0.0.0.0 kelvaroqzindarel.com
+0.0.0.0 keratin-and-frizz-control-dpapjq923y3l.edgeone.dev
 0.0.0.0 kghmf4tfds.lovable.app
 0.0.0.0 khavar.com
 0.0.0.0 kimyen.net
 0.0.0.0 kits.frog.tw
 0.0.0.0 kittycraftplugins.net
+0.0.0.0 kjernefinevox-engine.com
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
 0.0.0.0 konsor.ru
@@ -960,6 +972,7 @@
 0.0.0.0 liquidspace.ng
 0.0.0.0 lish.li
 0.0.0.0 lit-software-services.firebaseapp.com
+0.0.0.0 living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev
 0.0.0.0 livinginpurpose.co.za
 0.0.0.0 ll48868584.cn
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
@@ -1033,6 +1046,7 @@
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 metafb-c7517ar.web.app
 0.0.0.0 metafb-jhyeins.firebaseapp.com
+0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 meteorclients.com
 0.0.0.0 metrics.gocloudmaps.com
 0.0.0.0 mibd.org
@@ -1069,6 +1083,7 @@
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 muledo.com
 0.0.0.0 multi-roblox.cc
+0.0.0.0 multi.sfucsoofs.eu.cc
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 murflek.shop
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
@@ -1095,6 +1110,7 @@
 0.0.0.0 nerve.untergrund.net
 0.0.0.0 nest-52.com
 0.0.0.0 nest-trad.com
+0.0.0.0 net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev
 0.0.0.0 net-killer.cameraddns.net
 0.0.0.0 net.zongkun.cc
 0.0.0.0 netflix.gr.com
@@ -1159,6 +1175,7 @@
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omega-banking.pages.dev
+0.0.0.0 omeldrane.com
 0.0.0.0 onfiltre.com.tr
 0.0.0.0 onkomuzyk.pages.dev
 0.0.0.0 onmobile.co.za
@@ -1280,6 +1297,7 @@
 0.0.0.0 pws-intl.com
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
+0.0.0.0 qerilii.com
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 qqwwaa.tos-cn-hongkong.volces.com
@@ -1327,6 +1345,7 @@
 0.0.0.0 reifenquick.de
 0.0.0.0 reliancedigital.amanatgold.work
 0.0.0.0 remote.apcsolutions.tech
+0.0.0.0 rendel.shop
 0.0.0.0 reportnowdump.info
 0.0.0.0 reproductor-prueba.tlabcontrol.com
 0.0.0.0 reserve-night-here.com
@@ -1351,6 +1370,7 @@
 0.0.0.0 roshade.to
 0.0.0.0 rovemarketing-de.com
 0.0.0.0 royalindiancurryclub.com
+0.0.0.0 rpu4sc.webwave.dev
 0.0.0.0 rqqnohhi.shop
 0.0.0.0 runelight.net
 0.0.0.0 runelite.cc
@@ -1421,6 +1441,7 @@
 0.0.0.0 sk-comtel.com
 0.0.0.0 skellig-capithorn.net
 0.0.0.0 skolazasisanjepasa.com
+0.0.0.0 skrovendiq-it.live
 0.0.0.0 skryptonite-pl.cc
 0.0.0.0 skx47.link
 0.0.0.0 skyblock-addons.com
@@ -1691,6 +1712,7 @@
 0.0.0.0 urbanpro.mycpanel.rs
 0.0.0.0 urbnfarm.com
 0.0.0.0 urbotrade.com
+0.0.0.0 usabotposhmark.com
 0.0.0.0 usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev
 0.0.0.0 utparral.edu.mx
 0.0.0.0 uvv36gsbdd.cfd
@@ -1707,6 +1729,7 @@
 0.0.0.0 vektorex.com
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
+0.0.0.0 ventroviabexia.net
 0.0.0.0 veritasorb.digital
 0.0.0.0 veroflux.site
 0.0.0.0 veryboys.com
@@ -1726,6 +1749,7 @@
 0.0.0.0 vizyonuniversitesi.com.tr
 0.0.0.0 vizyonuniversitesi.web.tr
 0.0.0.0 vlamwaardiek.net
+0.0.0.0 vocal-heliotrope-da3972.netlify.app
 0.0.0.0 vodkalauncher.com
 0.0.0.0 voice.calis.exchange
 0.0.0.0 vpn-online-free.click
@@ -1737,6 +1761,7 @@
 0.0.0.0 w4party.com
 0.0.0.0 w5q.eu
 0.0.0.0 wagabonpolar.base44.app
+0.0.0.0 walnuhtperch.shop
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wearsilent.com

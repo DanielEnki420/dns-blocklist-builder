@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-28
-; Domains: 1835
+; Domains: 1860
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798453479 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798454181 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -773,6 +773,8 @@ bhenchod.rabinda-sarobar.online CNAME .
 *.bhenchod.rabinda-sarobar.online CNAME .
 bigs.bikershop.biz CNAME .
 *.bigs.bikershop.biz CNAME .
+birke-vermostein.org CNAME .
+*.birke-vermostein.org CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
 bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
@@ -1031,8 +1033,12 @@ corzclient.org CNAME .
 *.corzclient.org CNAME .
 courierguyzarr.weebly.com CNAME .
 *.courierguyzarr.weebly.com CNAME .
+cpanel-webmail-362bqp4s7i.pages.dev CNAME .
+*.cpanel-webmail-362bqp4s7i.pages.dev CNAME .
 cpc188.day CNAME .
 *.cpc188.day CNAME .
+cpjswsdta.web.app CNAME .
+*.cpjswsdta.web.app CNAME .
 cpofficial.com CNAME .
 *.cpofficial.com CNAME .
 cqintzfep6rw6jc9.public.blob.vercel-storage.com CNAME .
@@ -1041,6 +1047,8 @@ crazywickedaddiction.com CNAME .
 *.crazywickedaddiction.com CNAME .
 credito-pichincha-seguro-facil.lovable.app CNAME .
 *.credito-pichincha-seguro-facil.lovable.app CNAME .
+creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev CNAME .
+*.creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev CNAME .
 cresvin.com CNAME .
 *.cresvin.com CNAME .
 crm.lanhsin.eu CNAME .
@@ -1065,6 +1073,8 @@ curiumreborn.phantomstealer.st CNAME .
 *.curiumreborn.phantomstealer.st CNAME .
 cutting-edge.in CNAME .
 *.cutting-edge.in CNAME .
+cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app CNAME .
+*.cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app CNAME .
 cyclic.sh CNAME .
 *.cyclic.sh CNAME .
 cytadelaskarbur.net CNAME .
@@ -1079,6 +1089,8 @@ d2v3ds9n0260ed.cloudfront.net CNAME .
 *.d2v3ds9n0260ed.cloudfront.net CNAME .
 d3cciiowg5l3jx.cloudfront.net CNAME .
 *.d3cciiowg5l3jx.cloudfront.net CNAME .
+d8199v.motefapakufinani.info CNAME .
+*.d8199v.motefapakufinani.info CNAME .
 dakloun.firebaseapp.com CNAME .
 *.dakloun.firebaseapp.com CNAME .
 dallaswebserv.com CNAME .
@@ -1461,6 +1473,8 @@ formule-retractionprime.com CNAME .
 *.formule-retractionprime.com CNAME .
 forspeed.onlinedown.net CNAME .
 *.forspeed.onlinedown.net CNAME .
+forterendovale-nl.live CNAME .
+*.forterendovale-nl.live CNAME .
 forterichvere-fr.com CNAME .
 *.forterichvere-fr.com CNAME .
 fortezcapitoriaai.digital CNAME .
@@ -1471,6 +1485,8 @@ foxxdentalpbx.mtechli.com CNAME .
 *.foxxdentalpbx.mtechli.com CNAME .
 fpv6dk.elceego.pl CNAME .
 *.fpv6dk.elceego.pl CNAME .
+fr-mirabelles-89d18.web.app CNAME .
+*.fr-mirabelles-89d18.web.app CNAME .
 frame-kite.com CNAME .
 *.frame-kite.com CNAME .
 frame97.com CNAME .
@@ -1513,6 +1529,8 @@ galeri3.arkitera.com CNAME .
 *.galeri3.arkitera.com CNAME .
 galerisenimutiara.com CNAME .
 *.galerisenimutiara.com CNAME .
+game3-dpqr2lflocne.edgeone.dev CNAME .
+*.game3-dpqr2lflocne.edgeone.dev CNAME .
 gamefiledown.com CNAME .
 *.gamefiledown.com CNAME .
 gaode11223.oss-ap-southeast-7.aliyuncs.com CNAME .
@@ -1771,6 +1789,8 @@ jamesdanthony.com CNAME .
 *.jamesdanthony.com CNAME .
 jarmeli.shop CNAME .
 *.jarmeli.shop CNAME .
+jasnaskala.pro CNAME .
+*.jasnaskala.pro CNAME .
 jasperclient.org CNAME .
 *.jasperclient.org CNAME .
 jbentr.captionedapp.com CNAME .
@@ -1823,6 +1843,8 @@ keldravo.shop CNAME .
 *.keldravo.shop CNAME .
 kelvaroqzindarel.com CNAME .
 *.kelvaroqzindarel.com CNAME .
+keratin-and-frizz-control-dpapjq923y3l.edgeone.dev CNAME .
+*.keratin-and-frizz-control-dpapjq923y3l.edgeone.dev CNAME .
 kghmf4tfds.lovable.app CNAME .
 *.kghmf4tfds.lovable.app CNAME .
 khavar.com CNAME .
@@ -1833,6 +1855,8 @@ kits.frog.tw CNAME .
 *.kits.frog.tw CNAME .
 kittycraftplugins.net CNAME .
 *.kittycraftplugins.net CNAME .
+kjernefinevox-engine.com CNAME .
+*.kjernefinevox-engine.com CNAME .
 klondiketradeai.net CNAME .
 *.klondiketradeai.net CNAME .
 kneyinvrd.study CNAME .
@@ -1915,6 +1939,8 @@ lish.li CNAME .
 *.lish.li CNAME .
 lit-software-services.firebaseapp.com CNAME .
 *.lit-software-services.firebaseapp.com CNAME .
+living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev CNAME .
+*.living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev CNAME .
 livinginpurpose.co.za CNAME .
 *.livinginpurpose.co.za CNAME .
 ll48868584.cn CNAME .
@@ -2061,6 +2087,8 @@ metafb-c7517ar.web.app CNAME .
 *.metafb-c7517ar.web.app CNAME .
 metafb-jhyeins.firebaseapp.com CNAME .
 *.metafb-jhyeins.firebaseapp.com CNAME .
+metamask-connect.vercel.app CNAME .
+*.metamask-connect.vercel.app CNAME .
 meteorclients.com CNAME .
 *.meteorclients.com CNAME .
 metrics.gocloudmaps.com CNAME .
@@ -2133,6 +2161,8 @@ muledo.com CNAME .
 *.muledo.com CNAME .
 multi-roblox.cc CNAME .
 *.multi-roblox.cc CNAME .
+multi.sfucsoofs.eu.cc CNAME .
+*.multi.sfucsoofs.eu.cc CNAME .
 munihuacho.gob.pe CNAME .
 *.munihuacho.gob.pe CNAME .
 murflek.shop CNAME .
@@ -2185,6 +2215,8 @@ nest-52.com CNAME .
 *.nest-52.com CNAME .
 nest-trad.com CNAME .
 *.nest-trad.com CNAME .
+net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev CNAME .
+*.net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev CNAME .
 net-killer.cameraddns.net CNAME .
 *.net-killer.cameraddns.net CNAME .
 net.zongkun.cc CNAME .
@@ -2313,6 +2345,8 @@ olx.pl-oqloszenie3843577879234523764.com CNAME .
 *.olx.pl-oqloszenie3843577879234523764.com CNAME .
 omega-banking.pages.dev CNAME .
 *.omega-banking.pages.dev CNAME .
+omeldrane.com CNAME .
+*.omeldrane.com CNAME .
 onfiltre.com.tr CNAME .
 *.onfiltre.com.tr CNAME .
 onkomuzyk.pages.dev CNAME .
@@ -2555,6 +2589,8 @@ pyygis.ppma.pl CNAME .
 *.pyygis.ppma.pl CNAME .
 q3qtyo.qpon CNAME .
 *.q3qtyo.qpon CNAME .
+qerilii.com CNAME .
+*.qerilii.com CNAME .
 qiniuyunxz.yxflzs.com CNAME .
 *.qiniuyunxz.yxflzs.com CNAME .
 qqqwww2222222.tos-cn-shanghai.volces.com CNAME .
@@ -2649,6 +2685,8 @@ reliancedigital.amanatgold.work CNAME .
 *.reliancedigital.amanatgold.work CNAME .
 remote.apcsolutions.tech CNAME .
 *.remote.apcsolutions.tech CNAME .
+rendel.shop CNAME .
+*.rendel.shop CNAME .
 reportnowdump.info CNAME .
 *.reportnowdump.info CNAME .
 reproductor-prueba.tlabcontrol.com CNAME .
@@ -2697,6 +2735,8 @@ rovemarketing-de.com CNAME .
 *.rovemarketing-de.com CNAME .
 royalindiancurryclub.com CNAME .
 *.royalindiancurryclub.com CNAME .
+rpu4sc.webwave.dev CNAME .
+*.rpu4sc.webwave.dev CNAME .
 rqqnohhi.shop CNAME .
 *.rqqnohhi.shop CNAME .
 runelight.net CNAME .
@@ -2837,6 +2877,8 @@ skellig-capithorn.net CNAME .
 *.skellig-capithorn.net CNAME .
 skolazasisanjepasa.com CNAME .
 *.skolazasisanjepasa.com CNAME .
+skrovendiq-it.live CNAME .
+*.skrovendiq-it.live CNAME .
 skryptonite-pl.cc CNAME .
 *.skryptonite-pl.cc CNAME .
 skx47.link CNAME .
@@ -3377,6 +3419,8 @@ urbnfarm.com CNAME .
 *.urbnfarm.com CNAME .
 urbotrade.com CNAME .
 *.urbotrade.com CNAME .
+usabotposhmark.com CNAME .
+*.usabotposhmark.com CNAME .
 usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev CNAME .
 *.usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev CNAME .
 utparral.edu.mx CNAME .
@@ -3409,6 +3453,8 @@ velalucratura.org CNAME .
 *.velalucratura.org CNAME .
 veldluxaris.live CNAME .
 *.veldluxaris.live CNAME .
+ventroviabexia.net CNAME .
+*.ventroviabexia.net CNAME .
 veritasorb.digital CNAME .
 *.veritasorb.digital CNAME .
 veroflux.site CNAME .
@@ -3447,6 +3493,8 @@ vizyonuniversitesi.web.tr CNAME .
 *.vizyonuniversitesi.web.tr CNAME .
 vlamwaardiek.net CNAME .
 *.vlamwaardiek.net CNAME .
+vocal-heliotrope-da3972.netlify.app CNAME .
+*.vocal-heliotrope-da3972.netlify.app CNAME .
 vodkalauncher.com CNAME .
 *.vodkalauncher.com CNAME .
 voice.calis.exchange CNAME .
@@ -3469,6 +3517,8 @@ w5q.eu CNAME .
 *.w5q.eu CNAME .
 wagabonpolar.base44.app CNAME .
 *.wagabonpolar.base44.app CNAME .
+walnuhtperch.shop CNAME .
+*.walnuhtperch.shop CNAME .
 walstenmarkets.com CNAME .
 *.walstenmarkets.com CNAME .
 warsawexpo.smarttechempower.de CNAME .
