@@ -3,13 +3,13 @@
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-28
 ; Categories: 11
-; Domains: 2820
+; Domains: 2845
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798454181 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798497015 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -905,6 +905,8 @@ agt.p.360.cn CNAME .
 *.agt.p.360.cn CNAME .
 ahalogy.com CNAME .
 *.ahalogy.com CNAME .
+ahmedsaidlalna1798350977286.0840056.misitiohostgator.com CNAME .
+*.ahmedsaidlalna1798350977286.0840056.misitiohostgator.com CNAME .
 ahoystack.com CNAME .
 *.ahoystack.com CNAME .
 ai-nexork.com CNAME .
@@ -997,6 +999,8 @@ als-svc.nytimes.com CNAME .
 *.als-svc.nytimes.com CNAME .
 alternativas.ru CNAME .
 *.alternativas.ru CNAME .
+alyamamavillage.com CNAME .
+*.alyamamavillage.com CNAME .
 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site CNAME .
 *.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site CNAME .
 amazingcounters.com CNAME .
@@ -1273,6 +1277,8 @@ bitmaxair9solution.shop CNAME .
 *.bitmaxair9solution.shop CNAME .
 bitmedianetwork.com CNAME .
 *.bitmedianetwork.com CNAME .
+bitradexpolska.com CNAME .
+*.bitradexpolska.com CNAME .
 bittomorena.pro CNAME .
 *.bittomorena.pro CNAME .
 bizographics.com CNAME .
@@ -1325,6 +1331,8 @@ bonboncraft.com CNAME .
 *.bonboncraft.com CNAME .
 book.rollingvideogames.com CNAME .
 *.book.rollingvideogames.com CNAME .
+booking.lan.si CNAME .
+*.booking.lan.si CNAME .
 boowellness.screenconnect.com CNAME .
 *.boowellness.screenconnect.com CNAME .
 boramar.es CNAME .
@@ -1465,6 +1473,8 @@ cdn.gomlab.com CNAME .
 *.cdn.gomlab.com CNAME .
 cdn.xiaoduoai.com CNAME .
 *.cdn.xiaoduoai.com CNAME .
+cebjiankb6.web.app CNAME .
+*.cebjiankb6.web.app CNAME .
 cedih.com CNAME .
 *.cedih.com CNAME .
 celebratingseniors.net CNAME .
@@ -1639,6 +1649,8 @@ continentalgroup.net.in CNAME .
 *.continentalgroup.net.in CNAME .
 controliumbt.com CNAME .
 *.controliumbt.com CNAME .
+controversial-bronze-saongwbw-dp6ty556k7oo.edgeone.dev CNAME .
+*.controversial-bronze-saongwbw-dp6ty556k7oo.edgeone.dev CNAME .
 converge-digital.com CNAME .
 *.converge-digital.com CNAME .
 convertingtraffic.com CNAME .
@@ -1823,6 +1835,8 @@ dezcom.com CNAME .
 *.dezcom.com CNAME .
 dh.1121103.xyz CNAME .
 *.dh.1121103.xyz CNAME .
+dharma-hospital-dpn8arowc1gx.edgeone.dev CNAME .
+*.dharma-hospital-dpn8arowc1gx.edgeone.dev CNAME .
 dhl-paketstatus.de CNAME .
 *.dhl-paketstatus.de CNAME .
 dhlcyoa.eu.cc CNAME .
@@ -2245,6 +2259,8 @@ fishydial.paibakskamir.com CNAME .
 *.fishydial.paibakskamir.com CNAME .
 fjordsand.com CNAME .
 *.fjordsand.com CNAME .
+fkaopj.shop CNAME .
+*.fkaopj.shop CNAME .
 fleshlightcash.com CNAME .
 *.fleshlightcash.com CNAME .
 flexsportpools.com CNAME .
@@ -2303,6 +2319,8 @@ frame97.com CNAME .
 *.frame97.com CNAME .
 franolonyx.click CNAME .
 *.franolonyx.click CNAME .
+fredcreep8.wixsite.com CNAME .
+*.fredcreep8.wixsite.com CNAME .
 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev CNAME .
 *.free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev CNAME .
 freebanner.com CNAME .
@@ -2733,6 +2751,8 @@ ipoutcomes.com CNAME .
 *.ipoutcomes.com CNAME .
 ipredictive.com CNAME .
 *.ipredictive.com CNAME .
+iquxlaus.shop CNAME .
+*.iquxlaus.shop CNAME .
 iratenews.com CNAME .
 *.iratenews.com CNAME .
 ircftp.net CNAME .
@@ -2933,6 +2953,8 @@ lbn.ru CNAME .
 *.lbn.ru CNAME .
 ld-me.sbs CNAME .
 *.ld-me.sbs CNAME .
+lead.recasset.click CNAME .
+*.lead.recasset.click CNAME .
 leadclick.com CNAME .
 *.leadclick.com CNAME .
 leap-bronze.com CNAME .
@@ -3011,6 +3033,8 @@ lnpostpols2ka-web-kavo7.v8lpvx.casa CNAME .
 *.lnpostpols2ka-web-kavo7.v8lpvx.casa CNAME .
 local-update.com CNAME .
 *.local-update.com CNAME .
+locali.hub5783549.pro CNAME .
+*.locali.hub5783549.pro CNAME .
 localnewsmatrix.com CNAME .
 *.localnewsmatrix.com CNAME .
 log.btopenworld.com CNAME .
@@ -3205,10 +3229,14 @@ merequartz.com CNAME .
 *.merequartz.com CNAME .
 mersped.mycpanel.rs CNAME .
 *.mersped.mycpanel.rs CNAME .
+mesocarpsttphytogeographic.info CNAME .
+*.mesocarpsttphytogeographic.info CNAME .
 metafb-c7517ar.web.app CNAME .
 *.metafb-c7517ar.web.app CNAME .
 metafb-jhyeins.firebaseapp.com CNAME .
 *.metafb-jhyeins.firebaseapp.com CNAME .
+metafb-tttjcn8.web.app CNAME .
+*.metafb-tttjcn8.web.app CNAME .
 metamask-connect.vercel.app CNAME .
 *.metamask-connect.vercel.app CNAME .
 meteorclients.com CNAME .
@@ -3449,6 +3477,8 @@ nic.mparivahan.infoapp.live CNAME .
 *.nic.mparivahan.infoapp.live CNAME .
 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev CNAME .
 *.nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev CNAME .
+nicis-kreative-store.com CNAME .
+*.nicis-kreative-store.com CNAME .
 nigeriagovernment.biz CNAME .
 *.nigeriagovernment.biz CNAME .
 nimbus-loft.com CNAME .
@@ -3741,6 +3771,8 @@ pi-news.net CNAME .
 *.pi-news.net CNAME .
 pictureurl.com CNAME .
 *.pictureurl.com CNAME .
+pinebronze.top CNAME .
+*.pinebronze.top CNAME .
 ping.ublock.org CNAME .
 *.ping.ublock.org CNAME .
 pipedream.wistia.com CNAME .
@@ -3935,6 +3967,8 @@ pulse-client.com CNAME .
 *.pulse-client.com CNAME .
 purelypulse.media CNAME .
 *.purelypulse.media CNAME .
+purvi-birthday-dpi45f2t3h9q.edgeone.dev CNAME .
+*.purvi-birthday-dpi45f2t3h9q.edgeone.dev CNAME .
 pvsa.gxfugy.cn CNAME .
 *.pvsa.gxfugy.cn CNAME .
 pws-intl.com CNAME .
@@ -4093,6 +4127,8 @@ reserve.xingchuanxiang.com CNAME .
 *.reserve.xingchuanxiang.com CNAME .
 reshow35.com CNAME .
 *.reshow35.com CNAME .
+residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev CNAME .
+*.residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev CNAME .
 resonate.com CNAME .
 *.resonate.com CNAME .
 responsiveads.com CNAME .
@@ -4309,6 +4345,8 @@ semencepourlavie.org CNAME .
 *.semencepourlavie.org CNAME .
 sendmepixel.com CNAME .
 *.sendmepixel.com CNAME .
+senwixtrade.com CNAME .
+*.senwixtrade.com CNAME .
 septicwoodlandpark.com CNAME .
 *.septicwoodlandpark.com CNAME .
 seputartuban.com CNAME .
@@ -4513,6 +4551,8 @@ sorvelutic-nl.live CNAME .
 *.sorvelutic-nl.live CNAME .
 soundaccruverance.store CNAME .
 *.soundaccruverance.store CNAME .
+sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev CNAME .
+*.sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev CNAME .
 sourcemirrors.org CNAME .
 *.sourcemirrors.org CNAME .
 southernalarm.screenconnect.com CNAME .
@@ -4749,6 +4789,8 @@ svirtual.sanviatorperu.edu.pe CNAME .
 *.svirtual.sanviatorperu.edu.pe CNAME .
 swapavoirance-fr.live CNAME .
 *.swapavoirance-fr.live CNAME .
+sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev CNAME .
+*.sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev CNAME .
 swentr.site CNAME .
 *.swentr.site CNAME .
 swiftfusion.tech CNAME .
@@ -5047,6 +5089,8 @@ transparenciacanaa.com.br CNAME .
 *.transparenciacanaa.com.br CNAME .
 traveqinorux.pro CNAME .
 *.traveqinorux.pro CNAME .
+trazmion.shop CNAME .
+*.trazmion.shop CNAME .
 trek40.com CNAME .
 *.trek40.com CNAME .
 trendcounter.com CNAME .
@@ -5083,6 +5127,8 @@ truly0-illum26.cfd CNAME .
 *.truly0-illum26.cfd CNAME .
 truly2-odit29.cfd CNAME .
 *.truly2-odit29.cfd CNAME .
+truly5-corrupti28.cfd CNAME .
+*.truly5-corrupti28.cfd CNAME .
 truly7-qui48.cfd CNAME .
 *.truly7-qui48.cfd CNAME .
 truly8-repellendus38.cfd CNAME .
@@ -5477,6 +5523,10 @@ www.brt-asv.eu.cc CNAME .
 *.www.brt-asv.eu.cc CNAME .
 www.brt-nau.eu.cc CNAME .
 *.www.brt-nau.eu.cc CNAME .
+www.brt-tri.eu.cc CNAME .
+*.www.brt-tri.eu.cc CNAME .
+www.brt-tvr.eu.cc CNAME .
+*.www.brt-tvr.eu.cc CNAME .
 www.busanopen.org CNAME .
 *.www.busanopen.org CNAME .
 www.dcbiu.shop CNAME .

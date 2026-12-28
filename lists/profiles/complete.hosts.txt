@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-28
-# Domains: 2820
+# Domains: 2845
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -455,6 +455,7 @@
 0.0.0.0 aftelecom.com.br
 0.0.0.0 agt.p.360.cn
 0.0.0.0 ahalogy.com
+0.0.0.0 ahmedsaidlalna1798350977286.0840056.misitiohostgator.com
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-nexork.com
 0.0.0.0 aidlifempowerment.com
@@ -501,6 +502,7 @@
 0.0.0.0 alphonso.tv
 0.0.0.0 als-svc.nytimes.com
 0.0.0.0 alternativas.ru
+0.0.0.0 alyamamavillage.com
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amazingcounters.com
 0.0.0.0 amazon-adsystem.com
@@ -639,6 +641,7 @@
 0.0.0.0 bitbullproltd.com
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
+0.0.0.0 bitradexpolska.com
 0.0.0.0 bittomorena.pro
 0.0.0.0 bizographics.com
 0.0.0.0 bizzclick.com
@@ -665,6 +668,7 @@
 0.0.0.0 bnpbancoit.web.app
 0.0.0.0 bonboncraft.com
 0.0.0.0 book.rollingvideogames.com
+0.0.0.0 booking.lan.si
 0.0.0.0 boowellness.screenconnect.com
 0.0.0.0 boramar.es
 0.0.0.0 bostonrelocationcenter.com
@@ -735,6 +739,7 @@
 0.0.0.0 cdn.file6.goodid.com
 0.0.0.0 cdn.gomlab.com
 0.0.0.0 cdn.xiaoduoai.com
+0.0.0.0 cebjiankb6.web.app
 0.0.0.0 cedih.com
 0.0.0.0 celebratingseniors.net
 0.0.0.0 centersstretch.litknit.com
@@ -822,6 +827,7 @@
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
 0.0.0.0 controliumbt.com
+0.0.0.0 controversial-bronze-saongwbw-dp6ty556k7oo.edgeone.dev
 0.0.0.0 converge-digital.com
 0.0.0.0 convertingtraffic.com
 0.0.0.0 coolairesgroup.com
@@ -914,6 +920,7 @@
 0.0.0.0 dex.cali-corp.cv
 0.0.0.0 dezcom.com
 0.0.0.0 dh.1121103.xyz
+0.0.0.0 dharma-hospital-dpn8arowc1gx.edgeone.dev
 0.0.0.0 dhl-paketstatus.de
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dhlgajin.eu.cc
@@ -1125,6 +1132,7 @@
 0.0.0.0 first-security-verden.de
 0.0.0.0 fishydial.paibakskamir.com
 0.0.0.0 fjordsand.com
+0.0.0.0 fkaopj.shop
 0.0.0.0 fleshlightcash.com
 0.0.0.0 flexsportpools.com
 0.0.0.0 floppaclient.com
@@ -1154,6 +1162,7 @@
 0.0.0.0 frame-kite.com
 0.0.0.0 frame97.com
 0.0.0.0 franolonyx.click
+0.0.0.0 fredcreep8.wixsite.com
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 freebanner.com
 0.0.0.0 freepay.com
@@ -1369,6 +1378,7 @@
 0.0.0.0 iperceptions.com
 0.0.0.0 ipoutcomes.com
 0.0.0.0 ipredictive.com
+0.0.0.0 iquxlaus.shop
 0.0.0.0 iratenews.com
 0.0.0.0 ircftp.net
 0.0.0.0 ireklama.cz
@@ -1469,6 +1479,7 @@
 0.0.0.0 lb1vso.sbs
 0.0.0.0 lbn.ru
 0.0.0.0 ld-me.sbs
+0.0.0.0 lead.recasset.click
 0.0.0.0 leadclick.com
 0.0.0.0 leap-bronze.com
 0.0.0.0 ledgeranity.cloud
@@ -1508,6 +1519,7 @@
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
+0.0.0.0 locali.hub5783549.pro
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 log.btopenworld.com
 0.0.0.0 logsss.com
@@ -1605,8 +1617,10 @@
 0.0.0.0 mercola.com
 0.0.0.0 merequartz.com
 0.0.0.0 mersped.mycpanel.rs
+0.0.0.0 mesocarpsttphytogeographic.info
 0.0.0.0 metafb-c7517ar.web.app
 0.0.0.0 metafb-jhyeins.firebaseapp.com
+0.0.0.0 metafb-tttjcn8.web.app
 0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 meteorclients.com
 0.0.0.0 methodcash.com
@@ -1727,6 +1741,7 @@
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nic.mparivahan.infoapp.live
 0.0.0.0 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev
+0.0.0.0 nicis-kreative-store.com
 0.0.0.0 nigeriagovernment.biz
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
@@ -1873,6 +1888,7 @@
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pi-news.net
 0.0.0.0 pictureurl.com
+0.0.0.0 pinebronze.top
 0.0.0.0 ping.ublock.org
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pippio.com
@@ -1970,6 +1986,7 @@
 0.0.0.0 pulsarvexline.click
 0.0.0.0 pulse-client.com
 0.0.0.0 purelypulse.media
+0.0.0.0 purvi-birthday-dpi45f2t3h9q.edgeone.dev
 0.0.0.0 pvsa.gxfugy.cn
 0.0.0.0 pws-intl.com
 0.0.0.0 pxl-mailtracker.com
@@ -2049,6 +2066,7 @@
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 reshow35.com
+0.0.0.0 residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev
 0.0.0.0 resonate.com
 0.0.0.0 responsiveads.com
 0.0.0.0 retw22.com
@@ -2157,6 +2175,7 @@
 0.0.0.0 semasio.net
 0.0.0.0 semencepourlavie.org
 0.0.0.0 sendmepixel.com
+0.0.0.0 senwixtrade.com
 0.0.0.0 septicwoodlandpark.com
 0.0.0.0 seputartuban.com
 0.0.0.0 sermazade-app.shop
@@ -2259,6 +2278,7 @@
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 soundaccruverance.store
+0.0.0.0 sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev
 0.0.0.0 sourcemirrors.org
 0.0.0.0 southernalarm.screenconnect.com
 0.0.0.0 southfront.press
@@ -2377,6 +2397,7 @@
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
 0.0.0.0 swapavoirance-fr.live
+0.0.0.0 sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev
 0.0.0.0 swentr.site
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
@@ -2526,6 +2547,7 @@
 0.0.0.0 trafficz.com
 0.0.0.0 transparenciacanaa.com.br
 0.0.0.0 traveqinorux.pro
+0.0.0.0 trazmion.shop
 0.0.0.0 trek40.com
 0.0.0.0 trendcounter.com
 0.0.0.0 treuzinsorplatform.com
@@ -2544,6 +2566,7 @@
 0.0.0.0 truehits.net
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly5-corrupti28.cfd
 0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly8-repellendus38.cfd
 0.0.0.0 truteratradesolution.click
@@ -2741,6 +2764,8 @@
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
 0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
+0.0.0.0 www.brt-tri.eu.cc
+0.0.0.0 www.brt-tvr.eu.cc
 0.0.0.0 www.busanopen.org
 0.0.0.0 www.dcbiu.shop
 0.0.0.0 www.facebook-ilham.blogspot.com

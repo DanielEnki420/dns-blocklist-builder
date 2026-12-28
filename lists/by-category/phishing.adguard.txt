@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-28
-# Domains: 1004
+# Domains: 1029
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -237,6 +237,7 @@
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addwets.top^
 ||adzvelo.com^
+||ahmedsaidlalna1798350977286.0840056.misitiohostgator.com^
 ||ahoystack.com^
 ||ai-nexork.com^
 ||ainelcrypto.live^
@@ -271,6 +272,7 @@
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl01.rest^
 ||allmediasuppliesinc.com^
+||alyamamavillage.com^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||aneoosthesia.info^
@@ -311,10 +313,12 @@
 ||bisdank.cyou^
 ||bitbullproltd.com^
 ||bitmaxair9solution.shop^
+||bitradexpolska.com^
 ||bittomorena.pro^
 ||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
 ||blockhcair.github.io^
 ||bnpbancoit.web.app^
+||booking.lan.si^
 ||bostonrelocationcenter.com^
 ||bov-signin.web.app^
 ||bradesco.atualize-acesso.click^
@@ -338,6 +342,7 @@
 ||calyptra.pro^
 ||carmine-sandals.shop^
 ||carpuswealth.com^
+||cebjiankb6.web.app^
 ||centersstretch.litknit.com^
 ||certificado.vouserpai.com.br^
 ||cethub.com^
@@ -357,6 +362,7 @@
 ||conjecturerttozonization.info^
 ||connect-ledgecdn.wixstudio.com^
 ||contacto.secionportalbeneficiosweb.click^
+||controversial-bronze-saongwbw-dp6ty556k7oo.edgeone.dev^
 ||coralinvertia.net^
 ||courierguyzarr.weebly.com^
 ||cpanel-webmail-362bqp4s7i.pages.dev^
@@ -376,6 +382,7 @@
 ||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||desmoinesiaseamlessgutters.com^
 ||device.authorization17-ledger.com^
+||dharma-hospital-dpn8arowc1gx.edgeone.dev^
 ||dhlcyoa.eu.cc^
 ||dhlgajin.eu.cc^
 ||displsfrom.casa^
@@ -450,6 +457,7 @@
 ||finzy8-ut19.sbs^
 ||fiord-coinmere.org^
 ||fipoxoo.com^
+||fkaopj.shop^
 ||flowcore-express24.cfd^
 ||flutterkin.vercel.app^
 ||form.nawpxp.com^
@@ -461,6 +469,7 @@
 ||fpv6dk.elceego.pl^
 ||fr-mirabelles-89d18.web.app^
 ||franolonyx.click^
+||fredcreep8.wixsite.com^
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||frelkdlasmna.cloudaccess.host^
 ||friendsmeal.cyou^
@@ -523,6 +532,7 @@
 ||ioontrinsically.info^
 ||ip7091.craftum.io^
 ||ipoutcomes.com^
+||iquxlaus.shop^
 ||iratenews.com^
 ||ironcredmere.org^
 ||irpo812029.help^
@@ -563,6 +573,7 @@
 ||larg-profitarian.pro^
 ||laxizentovexotavo.click^
 ||lb1vso.sbs^
+||lead.recasset.click^
 ||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
 ||left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev^
@@ -577,6 +588,7 @@
 ||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
+||locali.hub5783549.pro^
 ||localnewsmatrix.com^
 ||lolawendell133rls1-183.workers.dev^
 ||losadi-lasono.info^
@@ -595,8 +607,10 @@
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||maradomessiano.firebaseapp.com^
 ||mebledfgesign.shop^
+||mesocarpsttphytogeographic.info^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
+||metafb-tttjcn8.web.app^
 ||metamask-connect.vercel.app^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
@@ -631,6 +645,7 @@
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
 ||nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev^
+||nicis-kreative-store.com^
 ||nigeriagovernment.biz^
 ||nj-vanwardheater.com^
 ||nordiqopl.com^
@@ -684,6 +699,7 @@
 ||pewnytokenex-ai.com^
 ||phontesystem.com^
 ||photonix-sigma.net^
+||pinebronze.top^
 ||pl-glurvextopinai.net^
 ||pl-mobywatel.me^
 ||pl-payu-paczka.eu.cc^
@@ -726,6 +742,7 @@
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||pulsarvexline.click^
+||purvi-birthday-dpi45f2t3h9q.edgeone.dev^
 ||pws-intl.com^
 ||pyygis.ppma.pl^
 ||q3qtyo.qpon^
@@ -756,6 +773,7 @@
 ||reproductor-prueba.tlabcontrol.com^
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
+||residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev^
 ||retw22.com^
 ||review-d4b2d.web.app^
 ||ricofondaolma.digital^
@@ -777,6 +795,7 @@
 ||scompscarr.store^
 ||sdimemanov.casa^
 ||segelrendiheim.net^
+||senwixtrade.com^
 ||septicwoodlandpark.com^
 ||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
@@ -806,6 +825,7 @@
 ||sorvelutic-de.live^
 ||sorvelutic-nl.live^
 ||soundaccruverance.store^
+||sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev^
 ||sp29ct-fenun-biz-ravti-kelro.pages.dev^
 ||sp30ct-varex-biz-numik-zadol.pages.dev^
 ||sp5108.craftum.io^
@@ -837,6 +857,7 @@
 ||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
 ||surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev^
 ||swapavoirance-fr.live^
+||sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev^
 ||switchhubapp.net^
 ||sygniaai.net^
 ||tacticalabsx.shop^
@@ -885,6 +906,7 @@
 ||tradeprofiting.net^
 ||tradova.live^
 ||traveqinorux.pro^
+||trazmion.shop^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||trexonvia.com^
@@ -892,6 +914,7 @@
 ||trilhocaudalio.store^
 ||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
+||truly5-corrupti28.cfd^
 ||truly7-qui48.cfd^
 ||truly8-repellendus38.cfd^
 ||truteratradesolution.click^
@@ -968,6 +991,8 @@
 ||wtsvzt.click^
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
+||www.brt-tri.eu.cc^
+||www.brt-tvr.eu.cc^
 ||www.busanopen.org^
 ||www.dcbiu.shop^
 ||www.facebook-ilham.blogspot.com^

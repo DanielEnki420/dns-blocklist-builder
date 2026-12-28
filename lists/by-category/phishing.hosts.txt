@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-28
-# Domains: 1004
+# Domains: 1029
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -237,6 +237,7 @@
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 addwets.top
 0.0.0.0 adzvelo.com
+0.0.0.0 ahmedsaidlalna1798350977286.0840056.misitiohostgator.com
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-nexork.com
 0.0.0.0 ainelcrypto.live
@@ -271,6 +272,7 @@
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allmediasuppliesinc.com
+0.0.0.0 alyamamavillage.com
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 0.0.0.0 aneoosthesia.info
@@ -311,10 +313,12 @@
 0.0.0.0 bisdank.cyou
 0.0.0.0 bitbullproltd.com
 0.0.0.0 bitmaxair9solution.shop
+0.0.0.0 bitradexpolska.com
 0.0.0.0 bittomorena.pro
 0.0.0.0 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev
 0.0.0.0 blockhcair.github.io
 0.0.0.0 bnpbancoit.web.app
+0.0.0.0 booking.lan.si
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bov-signin.web.app
 0.0.0.0 bradesco.atualize-acesso.click
@@ -338,6 +342,7 @@
 0.0.0.0 calyptra.pro
 0.0.0.0 carmine-sandals.shop
 0.0.0.0 carpuswealth.com
+0.0.0.0 cebjiankb6.web.app
 0.0.0.0 centersstretch.litknit.com
 0.0.0.0 certificado.vouserpai.com.br
 0.0.0.0 cethub.com
@@ -357,6 +362,7 @@
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
 0.0.0.0 contacto.secionportalbeneficiosweb.click
+0.0.0.0 controversial-bronze-saongwbw-dp6ty556k7oo.edgeone.dev
 0.0.0.0 coralinvertia.net
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 cpanel-webmail-362bqp4s7i.pages.dev
@@ -376,6 +382,7 @@
 0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 device.authorization17-ledger.com
+0.0.0.0 dharma-hospital-dpn8arowc1gx.edgeone.dev
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dhlgajin.eu.cc
 0.0.0.0 displsfrom.casa
@@ -450,6 +457,7 @@
 0.0.0.0 finzy8-ut19.sbs
 0.0.0.0 fiord-coinmere.org
 0.0.0.0 fipoxoo.com
+0.0.0.0 fkaopj.shop
 0.0.0.0 flowcore-express24.cfd
 0.0.0.0 flutterkin.vercel.app
 0.0.0.0 form.nawpxp.com
@@ -461,6 +469,7 @@
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 fr-mirabelles-89d18.web.app
 0.0.0.0 franolonyx.click
+0.0.0.0 fredcreep8.wixsite.com
 0.0.0.0 free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev
 0.0.0.0 frelkdlasmna.cloudaccess.host
 0.0.0.0 friendsmeal.cyou
@@ -523,6 +532,7 @@
 0.0.0.0 ioontrinsically.info
 0.0.0.0 ip7091.craftum.io
 0.0.0.0 ipoutcomes.com
+0.0.0.0 iquxlaus.shop
 0.0.0.0 iratenews.com
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
@@ -563,6 +573,7 @@
 0.0.0.0 larg-profitarian.pro
 0.0.0.0 laxizentovexotavo.click
 0.0.0.0 lb1vso.sbs
+0.0.0.0 lead.recasset.click
 0.0.0.0 ledgeranity.cloud
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev
@@ -577,6 +588,7 @@
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
+0.0.0.0 locali.hub5783549.pro
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 lolawendell133rls1-183.workers.dev
 0.0.0.0 losadi-lasono.info
@@ -595,8 +607,10 @@
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 maradomessiano.firebaseapp.com
 0.0.0.0 mebledfgesign.shop
+0.0.0.0 mesocarpsttphytogeographic.info
 0.0.0.0 metafb-c7517ar.web.app
 0.0.0.0 metafb-jhyeins.firebaseapp.com
+0.0.0.0 metafb-tttjcn8.web.app
 0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
@@ -631,6 +645,7 @@
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
 0.0.0.0 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev
+0.0.0.0 nicis-kreative-store.com
 0.0.0.0 nigeriagovernment.biz
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nordiqopl.com
@@ -684,6 +699,7 @@
 0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 phontesystem.com
 0.0.0.0 photonix-sigma.net
+0.0.0.0 pinebronze.top
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-payu-paczka.eu.cc
@@ -726,6 +742,7 @@
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 0.0.0.0 pulsarvexline.click
+0.0.0.0 purvi-birthday-dpi45f2t3h9q.edgeone.dev
 0.0.0.0 pws-intl.com
 0.0.0.0 pyygis.ppma.pl
 0.0.0.0 q3qtyo.qpon
@@ -756,6 +773,7 @@
 0.0.0.0 reproductor-prueba.tlabcontrol.com
 0.0.0.0 reserve-night-here.com
 0.0.0.0 reserve.xingchuanxiang.com
+0.0.0.0 residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev
 0.0.0.0 retw22.com
 0.0.0.0 review-d4b2d.web.app
 0.0.0.0 ricofondaolma.digital
@@ -777,6 +795,7 @@
 0.0.0.0 scompscarr.store
 0.0.0.0 sdimemanov.casa
 0.0.0.0 segelrendiheim.net
+0.0.0.0 senwixtrade.com
 0.0.0.0 septicwoodlandpark.com
 0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
@@ -806,6 +825,7 @@
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 soundaccruverance.store
+0.0.0.0 sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev
 0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
 0.0.0.0 sp30ct-varex-biz-numik-zadol.pages.dev
 0.0.0.0 sp5108.craftum.io
@@ -837,6 +857,7 @@
 0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev
 0.0.0.0 swapavoirance-fr.live
+0.0.0.0 sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev
 0.0.0.0 switchhubapp.net
 0.0.0.0 sygniaai.net
 0.0.0.0 tacticalabsx.shop
@@ -885,6 +906,7 @@
 0.0.0.0 tradeprofiting.net
 0.0.0.0 tradova.live
 0.0.0.0 traveqinorux.pro
+0.0.0.0 trazmion.shop
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
 0.0.0.0 trexonvia.com
@@ -892,6 +914,7 @@
 0.0.0.0 trilhocaudalio.store
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly5-corrupti28.cfd
 0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly8-repellendus38.cfd
 0.0.0.0 truteratradesolution.click
@@ -968,6 +991,8 @@
 0.0.0.0 wtsvzt.click
 0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
+0.0.0.0 www.brt-tri.eu.cc
+0.0.0.0 www.brt-tvr.eu.cc
 0.0.0.0 www.busanopen.org
 0.0.0.0 www.dcbiu.shop
 0.0.0.0 www.facebook-ilham.blogspot.com

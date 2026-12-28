@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-28
-# Domains: 1860
+# Domains: 1885
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -269,6 +269,7 @@
 ||aegis.best^
 ||aetherius.live^
 ||aftelecom.com.br^
+||ahmedsaidlalna1798350977286.0840056.misitiohostgator.com^
 ||ahoystack.com^
 ||ai-nexork.com^
 ||aidlifempowerment.com^
@@ -310,6 +311,7 @@
 ||allergenqr.co.uk^
 ||allmediasuppliesinc.com^
 ||alternativas.ru^
+||alyamamavillage.com^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
@@ -394,6 +396,7 @@
 ||bitbrowse.oss-cn-hongkong.aliyuncs.com^
 ||bitbullproltd.com^
 ||bitmaxair9solution.shop^
+||bitradexpolska.com^
 ||bittomorena.pro^
 ||bkktech-thai.com^
 ||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
@@ -410,6 +413,7 @@
 ||bnpbancoit.web.app^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
+||booking.lan.si^
 ||boowellness.screenconnect.com^
 ||boramar.es^
 ||bostonrelocationcenter.com^
@@ -463,6 +467,7 @@
 ||cdn.file6.goodid.com^
 ||cdn.gomlab.com^
 ||cdn.xiaoduoai.com^
+||cebjiankb6.web.app^
 ||cedih.com^
 ||celebratingseniors.net^
 ||centersstretch.litknit.com^
@@ -513,6 +518,7 @@
 ||contacto.secionportalbeneficiosweb.click^
 ||continentalgroup.net.in^
 ||controliumbt.com^
+||controversial-bronze-saongwbw-dp6ty556k7oo.edgeone.dev^
 ||coolairesgroup.com^
 ||coralinvertia.net^
 ||coreprotector.org^
@@ -572,6 +578,7 @@
 ||dex.cali-corp.cv^
 ||dezcom.com^
 ||dh.1121103.xyz^
+||dharma-hospital-dpn8arowc1gx.edgeone.dev^
 ||dhl-paketstatus.de^
 ||dhlcyoa.eu.cc^
 ||dhlgajin.eu.cc^
@@ -726,6 +733,7 @@
 ||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
+||fkaopj.shop^
 ||flexsportpools.com^
 ||floppaclient.com^
 ||flowcore-express24.cfd^
@@ -749,6 +757,7 @@
 ||frame-kite.com^
 ||frame97.com^
 ||franolonyx.click^
+||fredcreep8.wixsite.com^
 ||free-crimson-vtzf5ey7-dp17b54ydnde.edgeone.dev^
 ||frelkdlasmna.cloudaccess.host^
 ||friendsmeal.cyou^
@@ -884,6 +893,7 @@
 ||ios.qnios.cn^
 ||ip7091.craftum.io^
 ||ipoutcomes.com^
+||iquxlaus.shop^
 ||iratenews.com^
 ||ircftp.net^
 ||ironcredmere.org^
@@ -957,6 +967,7 @@
 ||laxizentovexotavo.click^
 ||lb1vso.sbs^
 ||ld-me.sbs^
+||lead.recasset.click^
 ||leap-bronze.com^
 ||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
@@ -979,6 +990,7 @@
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||local-update.com^
+||locali.hub5783549.pro^
 ||localnewsmatrix.com^
 ||lol.businesstour.net^
 ||lolawendell133rls1-183.workers.dev^
@@ -1044,8 +1056,10 @@
 ||mebledfgesign.shop^
 ||medises.co.kr^
 ||mersped.mycpanel.rs^
+||mesocarpsttphytogeographic.info^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
+||metafb-tttjcn8.web.app^
 ||metamask-connect.vercel.app^
 ||meteorclients.com^
 ||metrics.gocloudmaps.com^
@@ -1128,6 +1142,7 @@
 ||nextlevelagency.com^
 ||nic.mparivahan.infoapp.live^
 ||nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev^
+||nicis-kreative-store.com^
 ||nigeriagovernment.biz^
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
@@ -1226,6 +1241,7 @@
 ||phontesystem.com^
 ||photonix-sigma.net^
 ||pictureurl.com^
+||pinebronze.top^
 ||pizzaclient.org^
 ||pjsn.hi2.ro^
 ||pl-glurvextopinai.net^
@@ -1293,6 +1309,7 @@
 ||pulsarvexline.click^
 ||pulse-client.com^
 ||purelypulse.media^
+||purvi-birthday-dpi45f2t3h9q.edgeone.dev^
 ||pvsa.gxfugy.cn^
 ||pws-intl.com^
 ||pyygis.ppma.pl^
@@ -1351,6 +1368,7 @@
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
 ||reshow35.com^
+||residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev^
 ||retw22.com^
 ||reutilizemais.co.mz^
 ||review-d4b2d.web.app^
@@ -1410,6 +1428,7 @@
 ||sec.xiaoshabi.nl^
 ||segelrendiheim.net^
 ||semencepourlavie.org^
+||senwixtrade.com^
 ||septicwoodlandpark.com^
 ||seputartuban.com^
 ||sermazade-app.shop^
@@ -1489,6 +1508,7 @@
 ||sorvelutic-de.live^
 ||sorvelutic-nl.live^
 ||soundaccruverance.store^
+||sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev^
 ||sourcemirrors.org^
 ||southernalarm.screenconnect.com^
 ||southwindsfineart.com^
@@ -1551,6 +1571,7 @@
 ||sutterpoint.com^
 ||svirtual.sanviatorperu.edu.pe^
 ||swapavoirance-fr.live^
+||sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
 ||switchhubapp.net^
@@ -1640,6 +1661,7 @@
 ||tradova.live^
 ||transparenciacanaa.com.br^
 ||traveqinorux.pro^
+||trazmion.shop^
 ||trek40.com^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
@@ -1651,6 +1673,7 @@
 ||trtmyanmar.com^
 ||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
+||truly5-corrupti28.cfd^
 ||truly7-qui48.cfd^
 ||truly8-repellendus38.cfd^
 ||truteratradesolution.click^
@@ -1802,6 +1825,8 @@
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
+||www.brt-tri.eu.cc^
+||www.brt-tvr.eu.cc^
 ||www.busanopen.org^
 ||www.dcbiu.shop^
 ||www.facebook-ilham.blogspot.com^
