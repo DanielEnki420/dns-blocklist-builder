@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: Pi-hole adlist
-# Generated: 2026-12-27
-# Domains: 964
+# Generated: 2026-12-28
+# Domains: 980
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -72,7 +72,6 @@
 ||0m0iyt.lookgoodathletics.com^
 ||0nedrive.dropcloud.it^
 ||0nllnec0mm0nbiank.weebly.com^
-||0nllnesecu.weebly.com^
 ||0pcskr.renwenshuyuan.com^
 ||0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com^
 ||0q36wp-624423-waq6ul-btq5.pages.dev^
@@ -152,7 +151,6 @@
 ||129-121-126-146.cpanel.site^
 ||129-121-126-159.cpanel.site^
 ||12908.weebly.com^
-||12937.shop^
 ||129513.help^
 ||129tyesy.vercel.app^
 ||12o-open-mx.weebly.com^
@@ -224,8 +222,6 @@
 ||190tyesy.vercel.app^
 ||1cftplatforma.digital^
 ||1earthliving.org^
-||20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev^
-||33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev^
 ||511374.eu.cc^
 ||5252351090-doradztwo.storage.googleapis.com^
 ||5512549275-prawnicy.storage.googleapis.com^
@@ -305,6 +301,7 @@
 ||banglatigers.ae^
 ||bastionyielmere.net^
 ||baxleri.shop^
+||bciserv-90d7c.firebaseapp.com^
 ||bd-digital.store^
 ||beanpulse.shop^
 ||becudgelledooecholalic.info^
@@ -335,6 +332,7 @@
 ||bzmufhqtybi.firebaseapp.com^
 ||c31kcg.quantumfuturedev.buzz^
 ||cachedview.com^
+||cadgemmsjazzing.info^
 ||caishouyadoru.com^
 ||calyptra.pro^
 ||carmine-sandals.shop^
@@ -357,6 +355,7 @@
 ||confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev^
 ||conjecturerttozonization.info^
 ||connect-ledgecdn.wixstudio.com^
+||contacto.secionportalbeneficiosweb.click^
 ||coralinvertia.net^
 ||courierguyzarr.weebly.com^
 ||credito-pichincha-seguro-facil.lovable.app^
@@ -365,7 +364,6 @@
 ||cytadelaskarbur.net^
 ||dakloun.firebaseapp.com^
 ||davidmcgibney.org^
-||de.9hdxhairs.com^
 ||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||dentasave.biz^
@@ -392,6 +390,7 @@
 ||dunecliffshale.bond^
 ||duranepoli.pro^
 ||dynamictrevion.digital^
+||e-postada.firebaseapp.com^
 ||eabokbeobokok.web.app^
 ||eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev^
 ||easying-f7b8c.web.app^
@@ -412,7 +411,9 @@
 ||eng-tangem.wixstudio.com^
 ||enovira.shop^
 ||eobuwie-eu.one^
+||eowarden-dptm303rjjid.edgeone.dev^
 ||epeirenbai.online^
+||equlumplatform.digital^
 ||ernawatisalmanta.com.pl^
 ||essorprime-ai.com^
 ||essorprime.app^
@@ -425,8 +426,11 @@
 ||exluxoomarket-dpkzgiwp91ea.edgeone.dev^
 ||exothermisscally.info^
 ||exotradeai-pro.pages.dev^
+||express-van.com^
 ||extensionscoinbaisus.wixstudio.com^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
+||facebook-reward.blogspot.com^
+||facebookaccountrecovery.blogspot.com^
 ||falawartomin.net^
 ||falesiarendivo.net^
 ||fd1c90.lovessparkle.com^
@@ -467,10 +471,12 @@
 ||gj9ymi.webwave.dev^
 ||glaum-totch.shop^
 ||glazkapitonisai.com^
+||global-finances.com.co^
 ||globaltraderscorporation.net^
 ||goldqueen.net^
 ||gosunbarsko.com^
 ||gowenze.com^
+||gpt-3vadipex-platform.shop^
 ||gpt3v-app-cyou.pages.dev^
 ||grandepargence.com^
 ||greekdispatch.digital^
@@ -488,6 +494,7 @@
 ||homlaokazjes.shop^
 ||hregafitep.lovable.app^
 ||hsgaoxcs.my.id^
+||hukosop.digital^
 ||hummertrackining.firebaseapp.com^
 ||i107695-nodevar-l6kw-dprupo753pje.edgeone.dev^
 ||ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app^
@@ -517,7 +524,6 @@
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jbentr.captionedapp.com^
-||jeremiah-dpa00rlpvrh7.edgeone.dev^
 ||jevuwim.ddnss.org^
 ||jmqctu.vn-88aa.net^
 ||johnmatthewalden.com^
@@ -533,6 +539,8 @@
 ||keepuexternal.maxxecom.com^
 ||keldravo.shop^
 ||kelvaroqzindarel.com^
+||kghmf4tfds.lovable.app^
+||klondiketradeai.net^
 ||kneyinvrd.study^
 ||konyakutuharf.net^
 ||kredibuldum.com^
@@ -541,7 +549,6 @@
 ||kuvrothelx-ai.live^
 ||l7l73t.etap38.garden^
 ||larg-profitarian.pro^
-||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
 ||laxizentovexotavo.click^
 ||lb1vso.sbs^
 ||ledgeranity.cloud^
@@ -573,6 +580,7 @@
 ||maisonettea.vip^
 ||mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
+||maradomessiano.firebaseapp.com^
 ||mebledfgesign.shop^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
@@ -593,7 +601,9 @@
 ||my-gift-king-center.pages.dev^
 ||myupdateonmail.weebly.com^
 ||myworkspacefax.myclickfunnels.com^
+||nanscouch.wixsite.com^
 ||nasmel.com^
+||nawa-rendvik.net^
 ||nest-trad.com^
 ||netflix.gr.com^
 ||netflixyuanchuangn.pages.dev^
@@ -605,6 +615,7 @@
 ||nexiabitreich.digital^
 ||nexorksystem.digital^
 ||nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev^
+||nigeriagovernment.biz^
 ||nj-vanwardheater.com^
 ||nordiqopl.com^
 ||norevanto.com^
@@ -614,6 +625,7 @@
 ||now-07-12-26.click^
 ||nowdiario.click^
 ||nowe-08-07-26.click^
+||nylexexecutoroffical-dp575xod9gwu.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
 ||oferta4920175402.com^
@@ -718,6 +730,7 @@
 ||ravolizio-it.net^
 ||rconinatpon.lovable.app^
 ||realgar-transom.shop^
+||reebokshoe.shop^
 ||registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev^
 ||reidafop.lovable.app^
 ||reportnowdump.info^
@@ -738,8 +751,6 @@
 ||rz5a0h.0571zkfk.com^
 ||sablethriftimance.net^
 ||safirioncorretora.com^
-||sales12-dpeqjcayfrry.edgeone.dev^
-||sarah2442.github.io^
 ||sascucom.gr.com^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
@@ -764,6 +775,7 @@
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||snerventos.casa^
+||socialist-plum-tbdwhuhe-dp9feo0fkztb.edgeone.dev^
 ||sognnfr.web.app^
 ||soleinvestivoai.com^
 ||solidariteitwelvaart-digital.pages.dev^
@@ -795,6 +807,7 @@
 ||strakon.click^
 ||strovemontcapitalcanada-ai.com^
 ||structuressplash.favornet.com^
+||stymequadr.store^
 ||submmprojectgoddams.info^
 ||sugsynosuite.site^
 ||suitapp-ensite.wixstudio.com^
@@ -947,7 +960,9 @@
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wydarzenia-ai.live^
+||wyvlyn.info^
 ||x0fs1t.webwave.dev^
+||xamsconect.firebaseapp.com^
 ||xnchsyd.co^
 ||xoveniq.org^
 ||xuvrel.click^
@@ -964,6 +979,7 @@
 ||zaneklumetrixonsynergy.com^
 ||zenlihoving.shop^
 ||zenquri.pro^
+||zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev^
 ||zhbmusical.com^
 ||zhcn-event-kaiyunsports.com^
 ||zinnianame.com^

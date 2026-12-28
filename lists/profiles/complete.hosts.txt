@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-27
-# Domains: 2670
+# Generated: 2026-12-28
+# Domains: 2686
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -73,7 +73,6 @@
 0.0.0.0 0m0iyt.lookgoodathletics.com
 0.0.0.0 0nedrive.dropcloud.it
 0.0.0.0 0nllnec0mm0nbiank.weebly.com
-0.0.0.0 0nllnesecu.weebly.com
 0.0.0.0 0pcskr.renwenshuyuan.com
 0.0.0.0 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com
 0.0.0.0 0q36wp-624423-waq6ul-btq5.pages.dev
@@ -156,7 +155,6 @@
 0.0.0.0 129-121-126-146.cpanel.site
 0.0.0.0 129-121-126-159.cpanel.site
 0.0.0.0 12908.weebly.com
-0.0.0.0 12937.shop
 0.0.0.0 129513.help
 0.0.0.0 129tyesy.vercel.app
 0.0.0.0 12o-open-mx.weebly.com
@@ -236,13 +234,11 @@
 0.0.0.0 1tv.com
 0.0.0.0 1tv.ru
 0.0.0.0 1wvfp73huh.ufs.sh
-0.0.0.0 20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev
 0.0.0.0 22lp1.784bcct.life
 0.0.0.0 22qq-client.com
 0.0.0.0 22qqclient.com
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
 0.0.0.0 2goelectricity.cloud
-0.0.0.0 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 0.0.0.0 33across.com
 0.0.0.0 3byy0j.oss-cn-beijing.aliyuncs.com
 0.0.0.0 4eclient.com
@@ -577,6 +573,7 @@
 0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
 0.0.0.0 bazaarflipper.com
+0.0.0.0 bciserv-90d7c.firebaseapp.com
 0.0.0.0 bd-digital.store
 0.0.0.0 bdv.bidvertiser.com
 0.0.0.0 beak.in
@@ -672,6 +669,7 @@
 0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 c3headlines.com
 0.0.0.0 cachedview.com
+0.0.0.0 cadgemmsjazzing.info
 0.0.0.0 caishouyadoru.com
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
@@ -775,6 +773,7 @@
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
 0.0.0.0 console.calis.host
+0.0.0.0 contacto.secionportalbeneficiosweb.click
 0.0.0.0 contadores.miarroba.com
 0.0.0.0 contextweb.com
 0.0.0.0 continentalgroup.net.in
@@ -846,7 +845,6 @@
 0.0.0.0 dcrun.co.uk
 0.0.0.0 dcwblida.dz
 0.0.0.0 de-rt.com
-0.0.0.0 de.9hdxhairs.com
 0.0.0.0 de.rt.com
 0.0.0.0 deagroup-ks.com
 0.0.0.0 dekyrie-entry-gate.base44.app
@@ -943,6 +941,7 @@
 0.0.0.0 dx.fixlow.shop
 0.0.0.0 dxx.fixlow.shop
 0.0.0.0 dynamictrevion.digital
+0.0.0.0 e-postada.firebaseapp.com
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 eadaily.com
 0.0.0.0 eas.almamedia.fi
@@ -982,11 +981,13 @@
 0.0.0.0 enovira.shop
 0.0.0.0 entropyclient.net
 0.0.0.0 eobuwie-eu.one
+0.0.0.0 eowarden-dptm303rjjid.edgeone.dev
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
 0.0.0.0 epochtimes.com
 0.0.0.0 epochtimes.de
 0.0.0.0 epochtimes.fr
+0.0.0.0 equlumplatform.digital
 0.0.0.0 eqy.link
 0.0.0.0 ernawatisalmanta.com.pl
 0.0.0.0 erne.co
@@ -1016,6 +1017,7 @@
 0.0.0.0 exotradeai-pro.pages.dev
 0.0.0.0 exponential.com
 0.0.0.0 expose-news.com
+0.0.0.0 express-van.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 exxpress.at
 0.0.0.0 ezula.com
@@ -1023,6 +1025,8 @@
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 fable-shine.com
 0.0.0.0 fabric.io
+0.0.0.0 facebook-reward.blogspot.com
+0.0.0.0 facebookaccountrecovery.blogspot.com
 0.0.0.0 fakers.co.jp
 0.0.0.0 falawartomin.net
 0.0.0.0 falesiarendivo.net
@@ -1134,6 +1138,7 @@
 0.0.0.0 glasspulse.net
 0.0.0.0 glaum-totch.shop
 0.0.0.0 glazkapitonisai.com
+0.0.0.0 global-finances.com.co
 0.0.0.0 globalbank.us
 0.0.0.0 globalismedia.com
 0.0.0.0 globaloneassist.com
@@ -1155,6 +1160,7 @@
 0.0.0.0 gowenze.com
 0.0.0.0 goxlr.ai
 0.0.0.0 gp.dejanews.com
+0.0.0.0 gpt-3vadipex-platform.shop
 0.0.0.0 gpt3v-app-cyou.pages.dev
 0.0.0.0 grandepargence.com
 0.0.0.0 grapeshot.co.uk
@@ -1230,6 +1236,7 @@
 0.0.0.0 hsn.uqhv.net
 0.0.0.0 htdentshop.com
 0.0.0.0 huanqiu.com
+0.0.0.0 hukosop.digital
 0.0.0.0 humaneanimalpartner.screenconnect.com
 0.0.0.0 hummertrackining.firebaseapp.com
 0.0.0.0 huzz-client.com
@@ -1310,7 +1317,6 @@
 0.0.0.0 jbentr.captionedapp.com
 0.0.0.0 jd-forever.com
 0.0.0.0 jenniferloeffler.com
-0.0.0.0 jeremiah-dpa00rlpvrh7.edgeone.dev
 0.0.0.0 jessespridecharters.com
 0.0.0.0 jevuwim.ddnss.org
 0.0.0.0 jinxclothing.com
@@ -1343,6 +1349,7 @@
 0.0.0.0 keldravo.shop
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 kenfm.de
+0.0.0.0 kghmf4tfds.lovable.app
 0.0.0.0 khavar.com
 0.0.0.0 kickoffo.site
 0.0.0.0 kimyen.net
@@ -1350,6 +1357,7 @@
 0.0.0.0 kits.frog.tw
 0.0.0.0 kittycraftplugins.net
 0.0.0.0 kla.tv
+0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
 0.0.0.0 knorex.com
 0.0.0.0 komoona.com
@@ -1375,7 +1383,6 @@
 0.0.0.0 lake-90.com
 0.0.0.0 landonirwin.com
 0.0.0.0 larg-profitarian.pro
-0.0.0.0 large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev
 0.0.0.0 larpcity-download.com
 0.0.0.0 lawfirm.paperbirdtech.com
 0.0.0.0 laxizentovexotavo.click
@@ -1486,6 +1493,7 @@
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 mandarin.net.au
 0.0.0.0 maple30.com
+0.0.0.0 maradomessiano.firebaseapp.com
 0.0.0.0 marketing.nyi.net
 0.0.0.0 marketing.osijek031.com
 0.0.0.0 marketingsolutions.yahoo.com
@@ -1591,10 +1599,12 @@
 0.0.0.0 n.vs108.com
 0.0.0.0 namagil.com
 0.0.0.0 namuvpn.com
+0.0.0.0 nanscouch.wixsite.com
 0.0.0.0 nasmel.com
 0.0.0.0 nationalfile.com
 0.0.0.0 nationalvanguard.org
 0.0.0.0 naturalnews.com
+0.0.0.0 nawa-rendvik.net
 0.0.0.0 nb1d5v.com
 0.0.0.0 ncxps.com
 0.0.0.0 nebulaclient.co
@@ -1626,6 +1636,7 @@
 0.0.0.0 nextlevelagency.com
 0.0.0.0 nic.mparivahan.infoapp.live
 0.0.0.0 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev
+0.0.0.0 nigeriagovernment.biz
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 noammaddons.org
@@ -1657,6 +1668,7 @@
 0.0.0.0 ntv.ru
 0.0.0.0 ntvk1.ru
 0.0.0.0 nvic.org
+0.0.0.0 nylexexecutoroffical-dp575xod9gwu.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 oann.com
 0.0.0.0 obsidianmesa.com
@@ -1913,6 +1925,7 @@
 0.0.0.0 realgar-transom.shop
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
+0.0.0.0 reebokshoe.shop
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reidafop.lovable.app
 0.0.0.0 reifenquick.de
@@ -1999,13 +2012,11 @@
 0.0.0.0 safewatertech.com
 0.0.0.0 safirioncorretora.com
 0.0.0.0 sales.ifree.page
-0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev
 0.0.0.0 samiksha.com.sg
 0.0.0.0 samrathalcabs.com
 0.0.0.0 samsungads.com
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sarabic.ae
-0.0.0.0 sarah2442.github.io
 0.0.0.0 sascucom.gr.com
 0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
@@ -2108,6 +2119,7 @@
 0.0.0.0 smthemebazar.com
 0.0.0.0 snerventos.casa
 0.0.0.0 snik.alanyagrill.xyz
+0.0.0.0 socialist-plum-tbdwhuhe-dp9feo0fkztb.edgeone.dev
 0.0.0.0 socialspark.com
 0.0.0.0 soft.110route.com
 0.0.0.0 soft.wsyhn.com
@@ -2223,6 +2235,7 @@
 0.0.0.0 structuressplash.favornet.com
 0.0.0.0 studiogioeli.it
 0.0.0.0 studiologosstp.it
+0.0.0.0 stymequadr.store
 0.0.0.0 submmprojectgoddams.info
 0.0.0.0 sudariocontabilidade.com.br
 0.0.0.0 sugarfreedcup.co.za
@@ -2611,7 +2624,9 @@
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wydarzenia-ai.live
+0.0.0.0 wyvlyn.info
 0.0.0.0 x0fs1t.webwave.dev
+0.0.0.0 xamsconect.firebaseapp.com
 0.0.0.0 xapads.com
 0.0.0.0 xdrig.com
 0.0.0.0 xenon.studio
@@ -2667,6 +2682,7 @@
 0.0.0.0 zenlihoving.shop
 0.0.0.0 zenquri.pro
 0.0.0.0 zerohedge.com
+0.0.0.0 zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhcn-event-kaiyunsports.com
 0.0.0.0 zhigao5191.com

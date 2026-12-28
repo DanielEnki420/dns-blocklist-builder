@@ -3,8 +3,8 @@
 # Profile: privacy-security
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
-# Generated: 2026-12-27
-# Domains: 2445
+# Generated: 2026-12-28
+# Domains: 2461
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -73,7 +73,6 @@
 ||0m0iyt.lookgoodathletics.com^
 ||0nedrive.dropcloud.it^
 ||0nllnec0mm0nbiank.weebly.com^
-||0nllnesecu.weebly.com^
 ||0pcskr.renwenshuyuan.com^
 ||0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com^
 ||0q36wp-624423-waq6ul-btq5.pages.dev^
@@ -155,7 +154,6 @@
 ||129-121-126-146.cpanel.site^
 ||129-121-126-159.cpanel.site^
 ||12908.weebly.com^
-||12937.shop^
 ||129513.help^
 ||129tyesy.vercel.app^
 ||12o-open-mx.weebly.com^
@@ -233,13 +231,11 @@
 ||1cftplatforma.digital^
 ||1earthliving.org^
 ||1wvfp73huh.ufs.sh^
-||20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev^
 ||22lp1.784bcct.life^
 ||22qq-client.com^
 ||22qqclient.com^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
 ||2goelectricity.cloud^
-||33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev^
 ||33across.com^
 ||3byy0j.oss-cn-beijing.aliyuncs.com^
 ||4eclient.com^
@@ -560,6 +556,7 @@
 ||bastionyielmere.net^
 ||baxleri.shop^
 ||bazaarflipper.com^
+||bciserv-90d7c.firebaseapp.com^
 ||bd-digital.store^
 ||bdv.bidvertiser.com^
 ||beak.in^
@@ -652,6 +649,7 @@
 ||c2.hostcon.st^
 ||c31kcg.quantumfuturedev.buzz^
 ||cachedview.com^
+||cadgemmsjazzing.info^
 ||caishouyadoru.com^
 ||calyptra.pro^
 ||cambodiatouristservice.com^
@@ -740,6 +738,7 @@
 ||conjecturerttozonization.info^
 ||connect-ledgecdn.wixstudio.com^
 ||console.calis.host^
+||contacto.secionportalbeneficiosweb.click^
 ||contadores.miarroba.com^
 ||contextweb.com^
 ||continentalgroup.net.in^
@@ -803,7 +802,6 @@
 ||davidmcgibney.org^
 ||dcrun.co.uk^
 ||dcwblida.dz^
-||de.9hdxhairs.com^
 ||deagroup-ks.com^
 ||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
@@ -895,6 +893,7 @@
 ||dx.fixlow.shop^
 ||dxx.fixlow.shop^
 ||dynamictrevion.digital^
+||e-postada.firebaseapp.com^
 ||eabokbeobokok.web.app^
 ||eas.almamedia.fi^
 ||eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev^
@@ -931,8 +930,10 @@
 ||enovira.shop^
 ||entropyclient.net^
 ||eobuwie-eu.one^
+||eowarden-dptm303rjjid.edgeone.dev^
 ||epanpano.com^
 ||epeirenbai.online^
+||equlumplatform.digital^
 ||eqy.link^
 ||ernawatisalmanta.com.pl^
 ||erne.co^
@@ -959,12 +960,15 @@
 ||exothermisscally.info^
 ||exotradeai-pro.pages.dev^
 ||exponential.com^
+||express-van.com^
 ||extensionscoinbaisus.wixstudio.com^
 ||ezula.com^
 ||f24-zfcloud.zdn.vn^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||fable-shine.com^
 ||fabric.io^
+||facebook-reward.blogspot.com^
+||facebookaccountrecovery.blogspot.com^
 ||fakers.co.jp^
 ||falawartomin.net^
 ||falesiarendivo.net^
@@ -1073,6 +1077,7 @@
 ||glasspulse.net^
 ||glaum-totch.shop^
 ||glazkapitonisai.com^
+||global-finances.com.co^
 ||globalbank.us^
 ||globalismedia.com^
 ||globaloneassist.com^
@@ -1092,6 +1097,7 @@
 ||gowenze.com^
 ||goxlr.ai^
 ||gp.dejanews.com^
+||gpt-3vadipex-platform.shop^
 ||gpt3v-app-cyou.pages.dev^
 ||grandepargence.com^
 ||grapeshot.co.uk^
@@ -1159,6 +1165,7 @@
 ||hskstrading.com^
 ||hsn.uqhv.net^
 ||htdentshop.com^
+||hukosop.digital^
 ||humaneanimalpartner.screenconnect.com^
 ||hummertrackining.firebaseapp.com^
 ||huzz-client.com^
@@ -1234,7 +1241,6 @@
 ||jbentr.captionedapp.com^
 ||jd-forever.com^
 ||jenniferloeffler.com^
-||jeremiah-dpa00rlpvrh7.edgeone.dev^
 ||jessespridecharters.com^
 ||jevuwim.ddnss.org^
 ||jinxclothing.com^
@@ -1263,12 +1269,14 @@
 ||keepuexternal.maxxecom.com^
 ||keldravo.shop^
 ||kelvaroqzindarel.com^
+||kghmf4tfds.lovable.app^
 ||khavar.com^
 ||kickoffo.site^
 ||kimyen.net^
 ||kissmetrics.com^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
+||klondiketradeai.net^
 ||kneyinvrd.study^
 ||knorex.com^
 ||komoona.com^
@@ -1293,7 +1301,6 @@
 ||lake-90.com^
 ||landonirwin.com^
 ||larg-profitarian.pro^
-||large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev^
 ||larpcity-download.com^
 ||lawfirm.paperbirdtech.com^
 ||laxizentovexotavo.click^
@@ -1400,6 +1407,7 @@
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||mandarin.net.au^
 ||maple30.com^
+||maradomessiano.firebaseapp.com^
 ||marketing.nyi.net^
 ||marketing.osijek031.com^
 ||marketingsolutions.yahoo.com^
@@ -1500,7 +1508,9 @@
 ||n.vs108.com^
 ||namagil.com^
 ||namuvpn.com^
+||nanscouch.wixsite.com^
 ||nasmel.com^
+||nawa-rendvik.net^
 ||nb1d5v.com^
 ||ncxps.com^
 ||nebulaclient.co^
@@ -1527,6 +1537,7 @@
 ||nextlevelagency.com^
 ||nic.mparivahan.infoapp.live^
 ||nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev^
+||nigeriagovernment.biz^
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
 ||noammaddons.org^
@@ -1550,6 +1561,7 @@
 ||nowdiario.click^
 ||nowe-08-07-26.click^
 ||ntvk1.ru^
+||nylexexecutoroffical-dp575xod9gwu.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
 ||odin-mod.com^
@@ -1789,6 +1801,7 @@
 ||realgar-transom.shop^
 ||realtechnetwork.com^
 ||records.dennisign.se^
+||reebokshoe.shop^
 ||registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev^
 ||reidafop.lovable.app^
 ||reifenquick.de^
@@ -1849,12 +1862,10 @@
 ||safewatertech.com^
 ||safirioncorretora.com^
 ||sales.ifree.page^
-||sales12-dpeqjcayfrry.edgeone.dev^
 ||samiksha.com.sg^
 ||samrathalcabs.com^
 ||samsungads.com^
 ||sanghyun.nfile.net^
-||sarah2442.github.io^
 ||sascucom.gr.com^
 ||satinmaple4.com^
 ||sawmumkis.firebaseapp.com^
@@ -1953,6 +1964,7 @@
 ||smthemebazar.com^
 ||snerventos.casa^
 ||snik.alanyagrill.xyz^
+||socialist-plum-tbdwhuhe-dp9feo0fkztb.edgeone.dev^
 ||socialspark.com^
 ||soft.110route.com^
 ||soft.wsyhn.com^
@@ -2041,6 +2053,7 @@
 ||structuressplash.favornet.com^
 ||studiogioeli.it^
 ||studiologosstp.it^
+||stymequadr.store^
 ||submmprojectgoddams.info^
 ||sudariocontabilidade.com.br^
 ||sugarfreedcup.co.za^
@@ -2390,7 +2403,9 @@
 ||www.trackmyway.pl^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wydarzenia-ai.live^
+||wyvlyn.info^
 ||x0fs1t.webwave.dev^
+||xamsconect.firebaseapp.com^
 ||xapads.com^
 ||xdrig.com^
 ||xenon.studio^
@@ -2442,6 +2457,7 @@
 ||zemanta.com^
 ||zenlihoving.shop^
 ||zenquri.pro^
+||zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev^
 ||zhbmusical.com^
 ||zhcn-event-kaiyunsports.com^
 ||zhigao5191.com^

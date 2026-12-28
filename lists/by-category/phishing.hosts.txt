@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-27
-# Domains: 964
+# Generated: 2026-12-28
+# Domains: 980
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -72,7 +72,6 @@
 0.0.0.0 0m0iyt.lookgoodathletics.com
 0.0.0.0 0nedrive.dropcloud.it
 0.0.0.0 0nllnec0mm0nbiank.weebly.com
-0.0.0.0 0nllnesecu.weebly.com
 0.0.0.0 0pcskr.renwenshuyuan.com
 0.0.0.0 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com
 0.0.0.0 0q36wp-624423-waq6ul-btq5.pages.dev
@@ -152,7 +151,6 @@
 0.0.0.0 129-121-126-146.cpanel.site
 0.0.0.0 129-121-126-159.cpanel.site
 0.0.0.0 12908.weebly.com
-0.0.0.0 12937.shop
 0.0.0.0 129513.help
 0.0.0.0 129tyesy.vercel.app
 0.0.0.0 12o-open-mx.weebly.com
@@ -224,8 +222,6 @@
 0.0.0.0 190tyesy.vercel.app
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
-0.0.0.0 20yncbz-586834995-ewuavgzbv-ttyrrxuk.pages.dev
-0.0.0.0 33039497-90182592-e39a1fiouk-r826iusdzo.pages.dev
 0.0.0.0 511374.eu.cc
 0.0.0.0 5252351090-doradztwo.storage.googleapis.com
 0.0.0.0 5512549275-prawnicy.storage.googleapis.com
@@ -305,6 +301,7 @@
 0.0.0.0 banglatigers.ae
 0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
+0.0.0.0 bciserv-90d7c.firebaseapp.com
 0.0.0.0 bd-digital.store
 0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
@@ -335,6 +332,7 @@
 0.0.0.0 bzmufhqtybi.firebaseapp.com
 0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 cachedview.com
+0.0.0.0 cadgemmsjazzing.info
 0.0.0.0 caishouyadoru.com
 0.0.0.0 calyptra.pro
 0.0.0.0 carmine-sandals.shop
@@ -357,6 +355,7 @@
 0.0.0.0 confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev
 0.0.0.0 conjecturerttozonization.info
 0.0.0.0 connect-ledgecdn.wixstudio.com
+0.0.0.0 contacto.secionportalbeneficiosweb.click
 0.0.0.0 coralinvertia.net
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
@@ -365,7 +364,6 @@
 0.0.0.0 cytadelaskarbur.net
 0.0.0.0 dakloun.firebaseapp.com
 0.0.0.0 davidmcgibney.org
-0.0.0.0 de.9hdxhairs.com
 0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 dentasave.biz
@@ -392,6 +390,7 @@
 0.0.0.0 dunecliffshale.bond
 0.0.0.0 duranepoli.pro
 0.0.0.0 dynamictrevion.digital
+0.0.0.0 e-postada.firebaseapp.com
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev
 0.0.0.0 easying-f7b8c.web.app
@@ -412,7 +411,9 @@
 0.0.0.0 eng-tangem.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 eobuwie-eu.one
+0.0.0.0 eowarden-dptm303rjjid.edgeone.dev
 0.0.0.0 epeirenbai.online
+0.0.0.0 equlumplatform.digital
 0.0.0.0 ernawatisalmanta.com.pl
 0.0.0.0 essorprime-ai.com
 0.0.0.0 essorprime.app
@@ -425,8 +426,11 @@
 0.0.0.0 exluxoomarket-dpkzgiwp91ea.edgeone.dev
 0.0.0.0 exothermisscally.info
 0.0.0.0 exotradeai-pro.pages.dev
+0.0.0.0 express-van.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
+0.0.0.0 facebook-reward.blogspot.com
+0.0.0.0 facebookaccountrecovery.blogspot.com
 0.0.0.0 falawartomin.net
 0.0.0.0 falesiarendivo.net
 0.0.0.0 fd1c90.lovessparkle.com
@@ -467,10 +471,12 @@
 0.0.0.0 gj9ymi.webwave.dev
 0.0.0.0 glaum-totch.shop
 0.0.0.0 glazkapitonisai.com
+0.0.0.0 global-finances.com.co
 0.0.0.0 globaltraderscorporation.net
 0.0.0.0 goldqueen.net
 0.0.0.0 gosunbarsko.com
 0.0.0.0 gowenze.com
+0.0.0.0 gpt-3vadipex-platform.shop
 0.0.0.0 gpt3v-app-cyou.pages.dev
 0.0.0.0 grandepargence.com
 0.0.0.0 greekdispatch.digital
@@ -488,6 +494,7 @@
 0.0.0.0 homlaokazjes.shop
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hsgaoxcs.my.id
+0.0.0.0 hukosop.digital
 0.0.0.0 hummertrackining.firebaseapp.com
 0.0.0.0 i107695-nodevar-l6kw-dprupo753pje.edgeone.dev
 0.0.0.0 ibvm56p0cucmeabcrwqy0fajtf5bosm24-hiu23.vercel.app
@@ -517,7 +524,6 @@
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jbentr.captionedapp.com
-0.0.0.0 jeremiah-dpa00rlpvrh7.edgeone.dev
 0.0.0.0 jevuwim.ddnss.org
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
@@ -533,6 +539,8 @@
 0.0.0.0 keepuexternal.maxxecom.com
 0.0.0.0 keldravo.shop
 0.0.0.0 kelvaroqzindarel.com
+0.0.0.0 kghmf4tfds.lovable.app
+0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
 0.0.0.0 konyakutuharf.net
 0.0.0.0 kredibuldum.com
@@ -541,7 +549,6 @@
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 l7l73t.etap38.garden
 0.0.0.0 larg-profitarian.pro
-0.0.0.0 large-olive-rzdtuzqz-dpdqudk2buim.edgeone.dev
 0.0.0.0 laxizentovexotavo.click
 0.0.0.0 lb1vso.sbs
 0.0.0.0 ledgeranity.cloud
@@ -573,6 +580,7 @@
 0.0.0.0 maisonettea.vip
 0.0.0.0 mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
+0.0.0.0 maradomessiano.firebaseapp.com
 0.0.0.0 mebledfgesign.shop
 0.0.0.0 metafb-c7517ar.web.app
 0.0.0.0 metafb-jhyeins.firebaseapp.com
@@ -593,7 +601,9 @@
 0.0.0.0 my-gift-king-center.pages.dev
 0.0.0.0 myupdateonmail.weebly.com
 0.0.0.0 myworkspacefax.myclickfunnels.com
+0.0.0.0 nanscouch.wixsite.com
 0.0.0.0 nasmel.com
+0.0.0.0 nawa-rendvik.net
 0.0.0.0 nest-trad.com
 0.0.0.0 netflix.gr.com
 0.0.0.0 netflixyuanchuangn.pages.dev
@@ -605,6 +615,7 @@
 0.0.0.0 nexiabitreich.digital
 0.0.0.0 nexorksystem.digital
 0.0.0.0 nice-teal-c6xgbzv4-dp85g576mchr.edgeone.dev
+0.0.0.0 nigeriagovernment.biz
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nordiqopl.com
 0.0.0.0 norevanto.com
@@ -614,6 +625,7 @@
 0.0.0.0 now-07-12-26.click
 0.0.0.0 nowdiario.click
 0.0.0.0 nowe-08-07-26.click
+0.0.0.0 nylexexecutoroffical-dp575xod9gwu.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
 0.0.0.0 oferta4920175402.com
@@ -718,6 +730,7 @@
 0.0.0.0 ravolizio-it.net
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 realgar-transom.shop
+0.0.0.0 reebokshoe.shop
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reidafop.lovable.app
 0.0.0.0 reportnowdump.info
@@ -738,8 +751,6 @@
 0.0.0.0 rz5a0h.0571zkfk.com
 0.0.0.0 sablethriftimance.net
 0.0.0.0 safirioncorretora.com
-0.0.0.0 sales12-dpeqjcayfrry.edgeone.dev
-0.0.0.0 sarah2442.github.io
 0.0.0.0 sascucom.gr.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 scandalinen.live
@@ -764,6 +775,7 @@
 0.0.0.0 smilingdead.com
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 snerventos.casa
+0.0.0.0 socialist-plum-tbdwhuhe-dp9feo0fkztb.edgeone.dev
 0.0.0.0 sognnfr.web.app
 0.0.0.0 soleinvestivoai.com
 0.0.0.0 solidariteitwelvaart-digital.pages.dev
@@ -795,6 +807,7 @@
 0.0.0.0 strakon.click
 0.0.0.0 strovemontcapitalcanada-ai.com
 0.0.0.0 structuressplash.favornet.com
+0.0.0.0 stymequadr.store
 0.0.0.0 submmprojectgoddams.info
 0.0.0.0 sugsynosuite.site
 0.0.0.0 suitapp-ensite.wixstudio.com
@@ -947,7 +960,9 @@
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wydarzenia-ai.live
+0.0.0.0 wyvlyn.info
 0.0.0.0 x0fs1t.webwave.dev
+0.0.0.0 xamsconect.firebaseapp.com
 0.0.0.0 xnchsyd.co
 0.0.0.0 xoveniq.org
 0.0.0.0 xuvrel.click
@@ -964,6 +979,7 @@
 0.0.0.0 zaneklumetrixonsynergy.com
 0.0.0.0 zenlihoving.shop
 0.0.0.0 zenquri.pro
+0.0.0.0 zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev
 0.0.0.0 zhbmusical.com
 0.0.0.0 zhcn-event-kaiyunsports.com
 0.0.0.0 zinnianame.com
