@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-28
-# Domains: 980
+# Domains: 979
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -781,7 +781,6 @@
 0.0.0.0 solidariteitwelvaart-digital.pages.dev
 0.0.0.0 solidariteitwelvaart.net
 0.0.0.0 solucita-ya.lovable.app
-0.0.0.0 solvavermburg.shop
 0.0.0.0 sommelorwealth-be.com
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live

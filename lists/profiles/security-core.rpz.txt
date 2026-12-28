@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-28
-; Domains: 1820
+; Domains: 1835
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798440020 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798453479 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -961,6 +961,8 @@ chi.or.kr CNAME .
 *.chi.or.kr CNAME .
 chiptune.com CNAME .
 *.chiptune.com CNAME .
+chisel60.com CNAME .
+*.chisel60.com CNAME .
 chivukuvuku.com CNAME .
 *.chivukuvuku.com CNAME .
 chocolate-ilove.sbs CNAME .
@@ -1097,6 +1099,8 @@ dcwblida.dz CNAME .
 *.dcwblida.dz CNAME .
 deagroup-ks.com CNAME .
 *.deagroup-ks.com CNAME .
+deathtools.space CNAME .
+*.deathtools.space CNAME .
 dekyrie-entry-gate.base44.app CNAME .
 *.dekyrie-entry-gate.base44.app CNAME .
 del.sou.pp.ua CNAME .
@@ -1133,6 +1137,8 @@ dialer.calis.exchange CNAME .
 *.dialer.calis.exchange CNAME .
 dinamikakargo.com CNAME .
 *.dinamikakargo.com CNAME .
+dinfotechs.com CNAME .
+*.dinfotechs.com CNAME .
 disk.accord1key.cn CNAME .
 *.disk.accord1key.cn CNAME .
 displsfrom.casa CNAME .
@@ -1285,6 +1291,8 @@ egg-dpqkwz9sw88g.edgeone.dev CNAME .
 *.egg-dpqkwz9sw88g.edgeone.dev CNAME .
 eidoss.mx CNAME .
 *.eidoss.mx CNAME .
+eidows.com CNAME .
+*.eidows.com CNAME .
 elegant-frock.shop CNAME .
 *.elegant-frock.shop CNAME .
 elisans.novayonetim.com CNAME .
@@ -1403,6 +1411,8 @@ files.trade4rex.com CNAME .
 *.files.trade4rex.com CNAME .
 files.zeroday.st CNAME .
 *.files.zeroday.st CNAME .
+filestoragenterprise.com CNAME .
+*.filestoragenterprise.com CNAME .
 filipesantoswp.com CNAME .
 *.filipesantoswp.com CNAME .
 finlab3-voluptatem34.com CNAME .
@@ -1547,6 +1557,8 @@ globaloneassist.com CNAME .
 *.globaloneassist.com CNAME .
 globaltraderscorporation.net CNAME .
 *.globaltraderscorporation.net CNAME .
+glyphsrc.net CNAME .
+*.glyphsrc.net CNAME .
 goldqueen.net CNAME .
 *.goldqueen.net CNAME .
 goodlandfp.com CNAME .
@@ -2095,6 +2107,8 @@ moyazi-kayizi.info CNAME .
 *.moyazi-kayizi.info CNAME .
 mparivahan-challanlink.org CNAME .
 *.mparivahan-challanlink.org CNAME .
+mparivahan-nextgen-m.org CNAME .
+*.mparivahan-nextgen-m.org CNAME .
 mparivahan-nextgen.org CNAME .
 *.mparivahan-nextgen.org CNAME .
 mparivahan-nxtgen.org CNAME .
@@ -2211,6 +2225,8 @@ nimbus-loft.com CNAME .
 *.nimbus-loft.com CNAME .
 nj-vanwardheater.com CNAME .
 *.nj-vanwardheater.com CNAME .
+nmparivahan-nxtgen.org CNAME .
+*.nmparivahan-nxtgen.org CNAME .
 noammaddons.org CNAME .
 *.noammaddons.org CNAME .
 noamskyblock.com CNAME .
@@ -2389,6 +2405,8 @@ pfatrivandrum.org CNAME .
 *.pfatrivandrum.org CNAME .
 phonemod.net CNAME .
 *.phonemod.net CNAME .
+phonepay.digital CNAME .
+*.phonepay.digital CNAME .
 phontesystem.com CNAME .
 *.phontesystem.com CNAME .
 photonix-sigma.net CNAME .
@@ -2595,6 +2613,8 @@ ravolizio-it.net CNAME .
 *.ravolizio-it.net CNAME .
 razao.pt CNAME .
 *.razao.pt CNAME .
+rbx-executor.com CNAME .
+*.rbx-executor.com CNAME .
 rbxaim.cc CNAME .
 *.rbxaim.cc CNAME .
 rbxmulti.at CNAME .
@@ -2625,6 +2645,8 @@ reidafop.lovable.app CNAME .
 *.reidafop.lovable.app CNAME .
 reifenquick.de CNAME .
 *.reifenquick.de CNAME .
+reliancedigital.amanatgold.work CNAME .
+*.reliancedigital.amanatgold.work CNAME .
 remote.apcsolutions.tech CNAME .
 *.remote.apcsolutions.tech CNAME .
 reportnowdump.info CNAME .
@@ -2691,6 +2713,12 @@ rz5a0h.0571zkfk.com CNAME .
 *.rz5a0h.0571zkfk.com CNAME .
 s.grea2t.cfd CNAME .
 *.s.grea2t.cfd CNAME .
+s1.jkhfsadlkjk.rodeo CNAME .
+*.s1.jkhfsadlkjk.rodeo CNAME .
+s2.jkhfsadlkjk.rodeo CNAME .
+*.s2.jkhfsadlkjk.rodeo CNAME .
+s3.jkhfsadlkjk.rodeo CNAME .
+*.s3.jkhfsadlkjk.rodeo CNAME .
 s53.eu CNAME .
 *.s53.eu CNAME .
 s6k.hypstock.info CNAME .
@@ -2849,6 +2877,8 @@ skyhanniskyblock.com CNAME .
 *.skyhanniskyblock.com CNAME .
 skyoceanmod.com CNAME .
 *.skyoceanmod.com CNAME .
+skytiles.net CNAME .
+*.skytiles.net CNAME .
 slayermacroskyblock.com CNAME .
 *.slayermacroskyblock.com CNAME .
 smart-futura-ai.live CNAME .
@@ -2889,8 +2919,6 @@ solidariteitwelvaart.net CNAME .
 *.solidariteitwelvaart.net CNAME .
 solucita-ya.lovable.app CNAME .
 *.solucita-ya.lovable.app CNAME .
-solvavermburg.shop CNAME .
-*.solvavermburg.shop CNAME .
 sommelorwealth-be.com CNAME .
 *.sommelorwealth-be.com CNAME .
 soniamart.com CNAME .
@@ -3077,6 +3105,8 @@ teamfreightdk.com CNAME .
 *.teamfreightdk.com CNAME .
 tebyatirim.org CNAME .
 *.tebyatirim.org CNAME .
+techbud.ro CNAME .
+*.techbud.ro CNAME .
 tecunonline.com CNAME .
 *.tecunonline.com CNAME .
 tehnomag.rs CNAME .

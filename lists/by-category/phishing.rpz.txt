@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-28
-; Domains: 980
+; Domains: 979
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798440020 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798453479 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1558,8 +1558,6 @@ solidariteitwelvaart.net CNAME .
 *.solidariteitwelvaart.net CNAME .
 solucita-ya.lovable.app CNAME .
 *.solucita-ya.lovable.app CNAME .
-solvavermburg.shop CNAME .
-*.solvavermburg.shop CNAME .
 sommelorwealth-be.com CNAME .
 *.sommelorwealth-be.com CNAME .
 sorvelutic-de.live CNAME .

@@ -3,7 +3,7 @@
 # Format: AdGuard Home
 # Generated: 2026-12-28
 # Categories: 11
-# Domains: 2686
+# Domains: 2701
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -724,6 +724,7 @@
 ||chinamil.com.cn^
 ||chinanews.com.cn^
 ||chiptune.com^
+||chisel60.com^
 ||chivukuvuku.com^
 ||chocolate-ilove.sbs^
 ||chromesex64.oss-cn-hongkong.aliyuncs.com^
@@ -847,6 +848,7 @@
 ||de-rt.com^
 ||de.rt.com^
 ||deagroup-ks.com^
+||deathtools.space^
 ||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
 ||delivery-dhlswitzerland.web.app^
@@ -867,6 +869,7 @@
 ||dhlgajin.eu.cc^
 ||dialer.calis.exchange^
 ||dinamikakargo.com^
+||dinfotechs.com^
 ||directaclick.com^
 ||discernreport.com^
 ||discover-tech.io^
@@ -962,6 +965,7 @@
 ||educational-blush-ooupnjp2.edgeone.dev^
 ||egg-dpqkwz9sw88g.edgeone.dev^
 ||eidoss.mx^
+||eidows.com^
 ||eike-klima-energie.eu^
 ||elegant-frock.shop^
 ||elisans.novayonetim.com^
@@ -1049,6 +1053,7 @@
 ||files.kaiten.ru^
 ||files.trade4rex.com^
 ||files.zeroday.st^
+||filestoragenterprise.com^
 ||filipesantoswp.com^
 ||findcommerce.com^
 ||finlab3-voluptatem34.com^
@@ -1145,6 +1150,7 @@
 ||globalresearch.ca^
 ||globaltimes.cn^
 ||globaltraderscorporation.net^
+||glyphsrc.net^
 ||gml.email^
 ||go-clicks.de^
 ||go-rank.de^
@@ -1561,6 +1567,7 @@
 ||movingbtrades.net^
 ||moyazi-kayizi.info^
 ||mparivahan-challanlink.org^
+||mparivahan-nextgen-m.org^
 ||mparivahan-nextgen.org^
 ||mparivahan-nxtgen.org^
 ||mparivahangovt.org^
@@ -1639,6 +1646,7 @@
 ||nigeriagovernment.biz^
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
+||nmparivahan-nxtgen.org^
 ||noammaddons.org^
 ||noamskyblock.com^
 ||noithaticon.vn^
@@ -1771,6 +1779,7 @@
 ||pfatrivandrum.org^
 ||philosophia-perennis.com^
 ||phonemod.net^
+||phonepay.digital^
 ||phontesystem.com^
 ||photonix-sigma.net^
 ||pi-news.net^
@@ -1911,6 +1920,7 @@
 ||ravolizio-it.net^
 ||rayjump.com^
 ||razao.pt^
+||rbx-executor.com^
 ||rbxaim.cc^
 ||rbxmulti.at^
 ||rbxmulti.cv^
@@ -1931,6 +1941,7 @@
 ||reifenquick.de^
 ||reitschuster.de^
 ||reklama.mironet.cz^
+||reliancedigital.amanatgold.work^
 ||remote.apcsolutions.tech^
 ||ren.tv^
 ||rense.com^
@@ -2003,6 +2014,9 @@
 ||s.adroll.com^
 ||s.grea2t.cfd^
 ||s.onlinharshmadia.com^
+||s1.jkhfsadlkjk.rodeo^
+||s2.jkhfsadlkjk.rodeo^
+||s3.jkhfsadlkjk.rodeo^
 ||s53.eu^
 ||s6k.hypstock.info^
 ||sabio.us^
@@ -2104,6 +2118,7 @@
 ||skyhanni.st^
 ||skyhanniskyblock.com^
 ||skyoceanmod.com^
+||skytiles.net^
 ||slayermacroskyblock.com^
 ||slaynews.com^
 ||smart-data-systems.com^
@@ -2133,7 +2148,6 @@
 ||solidariteitwelvaart-digital.pages.dev^
 ||solidariteitwelvaart.net^
 ||solucita-ya.lovable.app^
-||solvavermburg.shop^
 ||sommelorwealth-be.com^
 ||soniamart.com^
 ||sonobi.com^
@@ -2298,6 +2312,7 @@
 ||teambounder.com^
 ||teamfreightdk.com^
 ||tebyatirim.org^
+||techbud.ro^
 ||tecunonline.com^
 ||teenrevenue.com^
 ||tehnomag.rs^
