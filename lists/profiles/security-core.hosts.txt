@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-29
-# Domains: 1904
+# Domains: 1929
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -262,6 +262,7 @@
 0.0.0.0 admin.byte.in.ua
 0.0.0.0 admin.gmm.pw
 0.0.0.0 adnanrahim.co
+0.0.0.0 adrivesthr.live
 0.0.0.0 adzvelo.com
 0.0.0.0 aegis.best
 0.0.0.0 aetherius.live
@@ -444,6 +445,7 @@
 0.0.0.0 bundle.kpzip.com
 0.0.0.0 buruujtech.com
 0.0.0.0 buscarmi-icloud.app
+0.0.0.0 busy-olive-hht9qpbd-dpl7df91cfzu.edgeone.dev
 0.0.0.0 bvmatqnam.com.vn
 0.0.0.0 bzmufhqtybi.firebaseapp.com
 0.0.0.0 c2.hostcon.st
@@ -654,6 +656,7 @@
 0.0.0.0 eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev
 0.0.0.0 easycryptos.org
 0.0.0.0 easying-f7b8c.web.app
+0.0.0.0 easyparkil.eu.cc
 0.0.0.0 easyrentbyowner.com
 0.0.0.0 ebullientlife.in
 0.0.0.0 ecert.am
@@ -676,6 +679,7 @@
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 emyportal.com
 0.0.0.0 en-koinli.wixstudio.com
+0.0.0.0 en-ledgrcdn.wixstudio.com
 0.0.0.0 en.taichuan.com
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 eng-tangem.wixstudio.com
@@ -685,11 +689,13 @@
 0.0.0.0 eowarden-dptm303rjjid.edgeone.dev
 0.0.0.0 epanpano.com
 0.0.0.0 epeirenbai.online
+0.0.0.0 epicureanhaven-dpsdm3i7pvks.edgeone.dev
 0.0.0.0 equlumplatform.digital
 0.0.0.0 ernawatisalmanta.com.pl
 0.0.0.0 essorprime-ai.com
 0.0.0.0 essorprime.app
 0.0.0.0 ethamg26system-com.pages.dev
+0.0.0.0 eu.makeforms.io
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everydayvista.com
 0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
@@ -839,6 +845,7 @@
 0.0.0.0 happynewyearhehe.com
 0.0.0.0 hasalltalent.com
 0.0.0.0 haven-post.com
+0.0.0.0 heartdebts.com
 0.0.0.0 hellogptzh.com
 0.0.0.0 hewadexchange.com
 0.0.0.0 hhautoinvestment.co.tz
@@ -858,6 +865,7 @@
 0.0.0.0 host-95-230-215-65.business.telecomitalia.it
 0.0.0.0 host-95-255-114-11.business.telecomitalia.it
 0.0.0.0 host.heck.id.vn
+0.0.0.0 hotelsignalval-fm2o.world
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hseda.com
 0.0.0.0 hsgaoxcs.my.id
@@ -913,6 +921,7 @@
 0.0.0.0 itssprout.com
 0.0.0.0 izkavo.shop
 0.0.0.0 jaldemu.shop
+0.0.0.0 jalmexor.shop
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jasnaskala.pro
@@ -951,6 +960,7 @@
 0.0.0.0 kkydas.shop
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
+0.0.0.0 kokuchainai.net
 0.0.0.0 konsor.ru
 0.0.0.0 konyakutuharf.net
 0.0.0.0 kplks.hypstok.info
@@ -1116,8 +1126,10 @@
 0.0.0.0 muza-gdansk.eu
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
+0.0.0.0 mxk-762399649109.southamerica-east1.run.app
 0.0.0.0 my-gift-king-center.pages.dev
 0.0.0.0 my.robifirex.com
+0.0.0.0 mygovv-online-website.web.app
 0.0.0.0 mystcore-client.com
 0.0.0.0 mysura.it
 0.0.0.0 mytenders-confirmation.com
@@ -1178,6 +1190,8 @@
 0.0.0.0 now-07-12-26.click
 0.0.0.0 nowdiario.click
 0.0.0.0 nowe-08-07-26.click
+0.0.0.0 numoves.net
+0.0.0.0 nx.tn
 0.0.0.0 nylexexecutoroffical-dp575xod9gwu.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
@@ -1214,6 +1228,7 @@
 0.0.0.0 orgfeeds.co.zw
 0.0.0.0 oringo-client.com
 0.0.0.0 oringo-client.net
+0.0.0.0 orlen.click
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orrderss942393id.eu.cc
 0.0.0.0 ossapp.suning.com
@@ -1264,6 +1279,7 @@
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
+0.0.0.0 plarken.shop
 0.0.0.0 plataline-ai.digital
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 playpark.com.tr
@@ -1371,7 +1387,9 @@
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 rdm.91yunma.cn
 0.0.0.0 realgar-transom.shop
+0.0.0.0 rebuildinbbg.info
 0.0.0.0 records.dennisign.se
+0.0.0.0 rectdskbg1.firebaseapp.com
 0.0.0.0 reebokshoe.shop
 0.0.0.0 refuge-chisel.com
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
@@ -1465,6 +1483,7 @@
 0.0.0.0 shipminttracking.net
 0.0.0.0 shqdown.ggzuhao.com
 0.0.0.0 shwe5.com
+0.0.0.0 sidermarsrl.it
 0.0.0.0 siedle-balkan.com
 0.0.0.0 sigmaclient.net
 0.0.0.0 sigmaclient.st
@@ -1536,6 +1555,7 @@
 0.0.0.0 spectertrades.net
 0.0.0.0 spgint.com
 0.0.0.0 splice.wtf
+0.0.0.0 spotlexapronx-digital.pages.dev
 0.0.0.0 sprucewillow17.com
 0.0.0.0 src1.minibai.com
 0.0.0.0 srrealestate.techzonecam.com
@@ -1550,6 +1570,7 @@
 0.0.0.0 starkkapholm.com
 0.0.0.0 startin-monpaycdn.wixstudio.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 startinledzer-cdn.wixstudio.com
 0.0.0.0 starts-tresercdn.wixstudio.com
 0.0.0.0 static.filecr.com
 0.0.0.0 static.ilclock.com
@@ -1689,6 +1710,7 @@
 0.0.0.0 trtmyanmar.com
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly3-harum26.cfd
 0.0.0.0 truly5-corrupti28.cfd
 0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly8-repellendus38.cfd
@@ -1728,6 +1750,7 @@
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ukfoxridgehub.com
 0.0.0.0 ukmister.net
+0.0.0.0 ukr-childs.varean.click
 0.0.0.0 ukrainian-queens.com
 0.0.0.0 ultracloses.space
 0.0.0.0 umutlukoop.com
@@ -1811,6 +1834,7 @@
 0.0.0.0 weco2.oss-me-east-1.aliyuncs.com
 0.0.0.0 wegrowcoaching.com
 0.0.0.0 weizihua.github.io
+0.0.0.0 wenge-backpack.shop
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
@@ -1836,6 +1860,7 @@
 0.0.0.0 wittenhorst.eu
 0.0.0.0 wokieraex-ai.live
 0.0.0.0 wolphone.net
+0.0.0.0 wovenandshore.com
 0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wtsvzt.click
 0.0.0.0 wurstclient.org

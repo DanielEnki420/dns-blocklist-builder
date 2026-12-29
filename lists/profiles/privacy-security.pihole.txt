@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: Pi-hole adlist
 # Generated: 2026-12-29
-# Domains: 2639
+# Domains: 2664
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -334,6 +334,7 @@
 ||adpepper.dk^
 ||adpepper.nl^
 ||adpia.vn^
+||adrivesthr.live^
 ||adrotate.de^
 ||adrta.com^
 ||ads.5ci.lt^
@@ -685,6 +686,7 @@
 ||bundle.kpzip.com^
 ||buruujtech.com^
 ||buscarmi-icloud.app^
+||busy-olive-hht9qpbd-dpl7df91cfzu.edgeone.dev^
 ||buysellads.com^
 ||buzzonclick.com^
 ||bvmatqnam.com.vn^
@@ -964,6 +966,7 @@
 ||eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev^
 ||easycryptos.org^
 ||easying-f7b8c.web.app^
+||easyparkil.eu.cc^
 ||easyrentbyowner.com^
 ||ebayadvertising.com^
 ||ebullientlife.in^
@@ -990,6 +993,7 @@
 ||emxdigital.com^
 ||emyportal.com^
 ||en-koinli.wixstudio.com^
+||en-ledgrcdn.wixstudio.com^
 ||en.taichuan.com^
 ||energyfools.com^
 ||eng-suiteap.wixstudio.com^
@@ -1000,6 +1004,7 @@
 ||eowarden-dptm303rjjid.edgeone.dev^
 ||epanpano.com^
 ||epeirenbai.online^
+||epicureanhaven-dpsdm3i7pvks.edgeone.dev^
 ||equlumplatform.digital^
 ||eqy.link^
 ||ernawatisalmanta.com.pl^
@@ -1012,6 +1017,7 @@
 ||etahub.com^
 ||ethamg26system-com.pages.dev^
 ||eu-adcenter.net^
+||eu.makeforms.io^
 ||eurekster.com^
 ||euros4click.de^
 ||euywhq.mkaffiliateinc.com^
@@ -1217,6 +1223,7 @@
 ||hasalltalent.com^
 ||haven-post.com^
 ||hbb.afl.rakuten.co.jp^
+||heartdebts.com^
 ||hellobar.com^
 ||hellogptzh.com^
 ||herbalaffiliateprogram.com^
@@ -1246,6 +1253,7 @@
 ||host-95-230-215-65.business.telecomitalia.it^
 ||host-95-255-114-11.business.telecomitalia.it^
 ||host.heck.id.vn^
+||hotelsignalval-fm2o.world^
 ||hotjar.com^
 ||hregafitep.lovable.app^
 ||hs-analytics.net^
@@ -1330,6 +1338,7 @@
 ||izkavo.shop^
 ||jads.co^
 ||jaldemu.shop^
+||jalmexor.shop^
 ||jamesdanthony.com^
 ||jarmeli.shop^
 ||jasnaskala.pro^
@@ -1377,6 +1386,7 @@
 ||klondiketradeai.net^
 ||kneyinvrd.study^
 ||knorex.com^
+||kokuchainai.net^
 ||komoona.com^
 ||konsor.ru^
 ||konyakutuharf.net^
@@ -1607,10 +1617,12 @@
 ||muza-gdansk.eu^
 ||mx-flow.de^
 ||mx9x.com^
+||mxk-762399649109.southamerica-east1.run.app^
 ||my-gift-king-center.pages.dev^
 ||my.robifirex.com^
 ||myaffiliateprogram.com^
 ||mybuys.com^
+||mygovv-online-website.web.app^
 ||mystat-in.net^
 ||mystat.pl^
 ||mystcore-client.com^
@@ -1681,6 +1693,8 @@
 ||nowe-08-07-26.click^
 ||ns1p.net^
 ||ntvk1.ru^
+||numoves.net^
+||nx.tn^
 ||nylexexecutoroffical-dp575xod9gwu.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
@@ -1731,6 +1745,7 @@
 ||orgfeeds.co.zw^
 ||oringo-client.com^
 ||oringo-client.net^
+||orlen.click^
 ||ornavkastlund.net^
 ||orrderss942393id.eu.cc^
 ||ossapp.suning.com^
@@ -1800,6 +1815,7 @@
 ||pl-payu-paczka.eu.cc^
 ||plain-wnam-prod-public.komododecks.com^
 ||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
+||plarken.shop^
 ||plataline-ai.digital^
 ||playffarena.vercel.app^
 ||playpark.com.tr^
@@ -1939,7 +1955,9 @@
 ||rdm.91yunma.cn^
 ||realgar-transom.shop^
 ||realtechnetwork.com^
+||rebuildinbbg.info^
 ||records.dennisign.se^
+||rectdskbg1.firebaseapp.com^
 ||reebokshoe.shop^
 ||refuge-chisel.com^
 ||registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev^
@@ -2069,6 +2087,7 @@
 ||shqdown.ggzuhao.com^
 ||shrillspoon.com^
 ||shwe5.com^
+||sidermarsrl.it^
 ||siedle-balkan.com^
 ||sigmaclient.net^
 ||sigmaclient.st^
@@ -2159,6 +2178,7 @@
 ||spgint.com^
 ||spinnaker-js.com^
 ||splice.wtf^
+||spotlexapronx-digital.pages.dev^
 ||spotx.tv^
 ||sprucewillow17.com^
 ||spywords.com^
@@ -2178,6 +2198,7 @@
 ||starkkapholm.com^
 ||startin-monpaycdn.wixstudio.com^
 ||startingiotrexio.wixstudio.com^
+||startinledzer-cdn.wixstudio.com^
 ||starts-tresercdn.wixstudio.com^
 ||stat-track.com^
 ||stat.cliche.se^
@@ -2380,6 +2401,7 @@
 ||truehits.net^
 ||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
+||truly3-harum26.cfd^
 ||truly5-corrupti28.cfd^
 ||truly7-qui48.cfd^
 ||truly8-repellendus38.cfd^
@@ -2424,6 +2446,7 @@
 ||ugby1uh.eu.cc^
 ||ukfoxridgehub.com^
 ||ukmister.net^
+||ukr-childs.varean.click^
 ||ukrainian-queens.com^
 ||ultracloses.space^
 ||umutlukoop.com^
@@ -2525,6 +2548,7 @@
 ||weco2.oss-me-east-1.aliyuncs.com^
 ||wegrowcoaching.com^
 ||weizihua.github.io^
+||wenge-backpack.shop^
 ||weps.org^
 ||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
@@ -2553,6 +2577,7 @@
 ||wokieraex-ai.live^
 ||wolphone.net^
 ||worldrealize.com^
+||wovenandshore.com^
 ||wp73jw.webwave.dev^
 ||wtsvzt.click^
 ||wurstclient.org^

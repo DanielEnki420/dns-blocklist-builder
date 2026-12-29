@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-29
-# Domains: 1040
+# Domains: 1065
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -233,6 +233,7 @@
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 addwets.top
+0.0.0.0 adrivesthr.live
 0.0.0.0 adzvelo.com
 0.0.0.0 ahmedsaidlalna1798350977286.0840056.misitiohostgator.com
 0.0.0.0 ahoystack.com
@@ -334,6 +335,7 @@
 0.0.0.0 btcdaltros32.com
 0.0.0.0 btcunitary177v-ai.com
 0.0.0.0 buscarmi-icloud.app
+0.0.0.0 busy-olive-hht9qpbd-dpl7df91cfzu.edgeone.dev
 0.0.0.0 bzmufhqtybi.firebaseapp.com
 0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 cachedview.com
@@ -409,6 +411,7 @@
 0.0.0.0 eabokbeobokok.web.app
 0.0.0.0 eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev
 0.0.0.0 easying-f7b8c.web.app
+0.0.0.0 easyparkil.eu.cc
 0.0.0.0 ecert.am
 0.0.0.0 ecuantixai.digital
 0.0.0.0 ecvk5p.odcinek86.forum
@@ -423,17 +426,20 @@
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 emyportal.com
 0.0.0.0 en-koinli.wixstudio.com
+0.0.0.0 en-ledgrcdn.wixstudio.com
 0.0.0.0 eng-suiteap.wixstudio.com
 0.0.0.0 eng-tangem.wixstudio.com
 0.0.0.0 enovira.shop
 0.0.0.0 eobuwie-eu.one
 0.0.0.0 eowarden-dptm303rjjid.edgeone.dev
 0.0.0.0 epeirenbai.online
+0.0.0.0 epicureanhaven-dpsdm3i7pvks.edgeone.dev
 0.0.0.0 equlumplatform.digital
 0.0.0.0 ernawatisalmanta.com.pl
 0.0.0.0 essorprime-ai.com
 0.0.0.0 essorprime.app
 0.0.0.0 ethamg26system-com.pages.dev
+0.0.0.0 eu.makeforms.io
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everydayvista.com
 0.0.0.0 everythingjingkerbell-dp2gng0qya80.edgeone.dev
@@ -512,9 +518,11 @@
 0.0.0.0 hallaremarkets.com
 0.0.0.0 hamiltonuae.com
 0.0.0.0 hannahiokamoto.pages.dev
+0.0.0.0 heartdebts.com
 0.0.0.0 hochvermenz.de
 0.0.0.0 hokaestore.com
 0.0.0.0 homlaokazjes.shop
+0.0.0.0 hotelsignalval-fm2o.world
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hsgaoxcs.my.id
 0.0.0.0 hukosop.digital
@@ -544,6 +552,7 @@
 0.0.0.0 isostradio.store
 0.0.0.0 izkavo.shop
 0.0.0.0 jaldemu.shop
+0.0.0.0 jalmexor.shop
 0.0.0.0 jamesdanthony.com
 0.0.0.0 jarmeli.shop
 0.0.0.0 jasnaskala.pro
@@ -568,6 +577,7 @@
 0.0.0.0 kkydas.shop
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
+0.0.0.0 kokuchainai.net
 0.0.0.0 konyakutuharf.net
 0.0.0.0 kredibuldum.com
 0.0.0.0 krenvuzo.shop
@@ -633,7 +643,9 @@
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 muza-gdansk.eu
 0.0.0.0 mx-flow.de
+0.0.0.0 mxk-762399649109.southamerica-east1.run.app
 0.0.0.0 my-gift-king-center.pages.dev
+0.0.0.0 mygovv-online-website.web.app
 0.0.0.0 myupdateonmail.weebly.com
 0.0.0.0 myworkspacefax.myclickfunnels.com
 0.0.0.0 nanscouch.wixsite.com
@@ -662,6 +674,8 @@
 0.0.0.0 now-07-12-26.click
 0.0.0.0 nowdiario.click
 0.0.0.0 nowe-08-07-26.click
+0.0.0.0 numoves.net
+0.0.0.0 nx.tn
 0.0.0.0 nylexexecutoroffical-dp575xod9gwu.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
@@ -681,6 +695,7 @@
 0.0.0.0 onkomuzyk.pages.dev
 0.0.0.0 openprojecto.store
 0.0.0.0 orbistack.site
+0.0.0.0 orlen.click
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orrderss942393id.eu.cc
 0.0.0.0 outletklockow.pl
@@ -713,6 +728,7 @@
 0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
+0.0.0.0 plarken.shop
 0.0.0.0 plataline-ai.digital
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
@@ -773,6 +789,8 @@
 0.0.0.0 ravolizio-it.net
 0.0.0.0 rconinatpon.lovable.app
 0.0.0.0 realgar-transom.shop
+0.0.0.0 rebuildinbbg.info
+0.0.0.0 rectdskbg1.firebaseapp.com
 0.0.0.0 reebokshoe.shop
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reidafop.lovable.app
@@ -812,6 +830,7 @@
 0.0.0.0 setesdalmonitor.info
 0.0.0.0 sfetic.com
 0.0.0.0 sgraturedi.casa
+0.0.0.0 sidermarsrl.it
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
 0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
@@ -839,6 +858,7 @@
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 speaknoevilsnl2.blogspot.com
 0.0.0.0 spectertrades.net
+0.0.0.0 spotlexapronx-digital.pages.dev
 0.0.0.0 stabilkapital.live
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 standardsformentoring.com
@@ -846,6 +866,7 @@
 0.0.0.0 starkkapholm.com
 0.0.0.0 startin-monpaycdn.wixstudio.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 startinledzer-cdn.wixstudio.com
 0.0.0.0 starts-tresercdn.wixstudio.com
 0.0.0.0 stationnement-antai-gouv-infractions.g-stav.eu
 0.0.0.0 sterkebetalholm-nl.live
@@ -922,6 +943,7 @@
 0.0.0.0 trilhocaudalio.store
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
+0.0.0.0 truly3-harum26.cfd
 0.0.0.0 truly5-corrupti28.cfd
 0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly8-repellendus38.cfd
@@ -935,6 +957,7 @@
 0.0.0.0 ugby1uh.eu.cc
 0.0.0.0 ukfoxridgehub.com
 0.0.0.0 ukmister.net
+0.0.0.0 ukr-childs.varean.click
 0.0.0.0 ultracloses.space
 0.0.0.0 uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev
 0.0.0.0 unhaisomeg.store
@@ -982,6 +1005,7 @@
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 webcontent-general-16cc.2600713026.workers.dev
 0.0.0.0 weizihua.github.io
+0.0.0.0 wenge-backpack.shop
 0.0.0.0 weps.org
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
@@ -996,6 +1020,7 @@
 0.0.0.0 withdrawast-dpf5kpiguwr2.edgeone.dev
 0.0.0.0 wokieraex-ai.live
 0.0.0.0 wolphone.net
+0.0.0.0 wovenandshore.com
 0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wtsvzt.click
 0.0.0.0 www.ankers.pl
