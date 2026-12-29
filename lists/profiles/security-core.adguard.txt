@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-29
-# Domains: 1900
+# Domains: 1904
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -360,6 +360,7 @@
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
+||autoimmunedisease-healingyourbody.com^
 ||automobile-bk.de^
 ||ayumiya.co.jp^
 ||b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev^
@@ -539,7 +540,6 @@
 ||cresvin.com^
 ||crm.lanhsin.eu^
 ||crmocv.ru^
-||crowngpt.digital^
 ||crystalclient.org^
 ||crystalpvp.ru^
 ||crystalpvpclient.com^
@@ -574,6 +574,7 @@
 ||delp-heizungsbau.de^
 ||delta-canvas.com^
 ||deltaoutline8.com^
+||demo.opengist.io^
 ||dentasave.biz^
 ||desmoinesiaseamlessgutters.com^
 ||device.authorization17-ledger.com^
@@ -872,11 +873,13 @@
 ||icoffeecloud.com^
 ||id-review-case-10004285.firebaseapp.com^
 ||idwiyp.thelowendtheoryfilm.com^
+||ifsgroup.co.zw^
 ||ihmmkvkaiwnilneauhfn.supabase.co^
 ||ilangademolition.co.za^
 ||imagefiles-backup.oss-ap-southeast-7.aliyuncs.com^
 ||immediate-edge.co^
 ||immediateluminaryaiplatform.digital^
+||impactclient.org^
 ||impectorinternational.com^
 ||imperia243.com^
 ||index-page-redirect-2kbe.bolt.host^
@@ -926,7 +929,6 @@
 ||jufrali.shop^
 ||jumalputty.com^
 ||juristconsult.services^
-||jyskdeal.shop^
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
@@ -957,7 +959,9 @@
 ||kredibuldum.com^
 ||krenvuzo.shop^
 ||kreuz-halbmeil.de^
+||krmd.cparityopex.com^
 ||krungsriv1.com^
+||krypton-client.live^
 ||kryptonclient-cracked.com^
 ||kuakuawenjian.oss-cn-hangzhou.aliyuncs.com^
 ||kuldra.shop^
@@ -1047,7 +1051,6 @@
 ||mail.takeaway.wtf^
 ||mail1.mycollege.com.my^
 ||maisonettea.vip^
-||makemewin.club^
 ||malupieng.com.br^
 ||mamabearcoffee.com^
 ||mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev^
@@ -1095,6 +1098,7 @@
 ||mparivahan-nextgen.org^
 ||mparivahan-nxtgen.org^
 ||mparivahangovt.org^
+||mparivahannextgen-m.org^
 ||mparivahannextgenm.org^
 ||mparivahannxtgen-m.org^
 ||mparivahannxtgen-mm.net^
@@ -1249,7 +1253,6 @@
 ||phonemod.net^
 ||phonepay.digital^
 ||phontesystem.com^
-||photonix-sigma.net^
 ||pictureurl.com^
 ||pinebronze.top^
 ||pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev^
@@ -1263,6 +1266,7 @@
 ||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
 ||plataline-ai.digital^
 ||playffarena.vercel.app^
+||playpark.com.tr^
 ||plendrik.com^
 ||plmirohet.com^
 ||plpertto.com^
@@ -1290,7 +1294,6 @@
 ||prestigeclient.net^
 ||prestigeclient.st^
 ||prim-clients.com^
-||primeheritagetrust.com^
 ||primehubcenter.sbs^
 ||print.syniexa.de^
 ||priskkak264.eu.cc^
@@ -1350,6 +1353,7 @@
 ||ramiadison.cyou^
 ||ramirex.ro^
 ||randamira-ro.com^
+||randmgroup.co.za^
 ||rannedisco.rest^
 ||rassadormi.casa^
 ||raster15.com^
@@ -1369,6 +1373,7 @@
 ||realgar-transom.shop^
 ||records.dennisign.se^
 ||reebokshoe.shop^
+||refuge-chisel.com^
 ||registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev^
 ||reidafop.lovable.app^
 ||reifenquick.de^
@@ -1425,7 +1430,6 @@
 ||samrathalcabs.com^
 ||sanghyun.nfile.net^
 ||sascucom.gr.com^
-||satinmaple4.com^
 ||sawmumkis.firebaseapp.com^
 ||sc.syiml.com^
 ||scandalinen.live^
@@ -1654,6 +1658,7 @@
 ||tiwofiana8.web.app^
 ||tm-women.ca^
 ||tmcksa.com^
+||tmpsend.com^
 ||tokyoforum-dpuw1bbe43fa.edgeone.dev^
 ||toolix.me^
 ||tools.bombay.st^
@@ -1674,7 +1679,6 @@
 ||transparenciacanaa.com.br^
 ||traveqinorux.pro^
 ||trazmion.shop^
-||trek40.com^
 ||treuzinsorplatform.com^
 ||trevlico.cyou^
 ||trexonvia.com^
@@ -1691,7 +1695,6 @@
 ||truteratradesolution.click^
 ||truvantamarnoxispulse.com^
 ||truvantamarnoxisventure.com^
-||trx1.lol^
 ||tunnel-pw.sbs^
 ||tunnel-silent.sbs^
 ||tuzkohozamvar.net^
@@ -1737,6 +1740,7 @@
 ||unionterriensemble.web.app^
 ||unishade.cc^
 ||unityxprofit.net^
+||unogames.fun^
 ||unojoin.com^
 ||upaicdn.xinmei365.com^
 ||upchemicals.co.in^

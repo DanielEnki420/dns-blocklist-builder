@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-29
-# Domains: 2635
+# Domains: 2639
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -562,6 +562,7 @@
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 aurinmovia.net
 0.0.0.0 auroralinkplatform.com
+0.0.0.0 autoimmunedisease-healingyourbody.com
 0.0.0.0 automobile-bk.de
 0.0.0.0 awempire.com
 0.0.0.0 ayads.co
@@ -830,7 +831,6 @@
 0.0.0.0 crm.lanhsin.eu
 0.0.0.0 crmocv.ru
 0.0.0.0 crowdgravity.com
-0.0.0.0 crowngpt.digital
 0.0.0.0 crsspxl.com
 0.0.0.0 crystalclient.org
 0.0.0.0 crystalpvp.ru
@@ -870,6 +870,7 @@
 0.0.0.0 delp-heizungsbau.de
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
+0.0.0.0 demo.opengist.io
 0.0.0.0 dentasave.biz
 0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 dev.visualwebsiteoptimizer.com
@@ -1271,11 +1272,13 @@
 0.0.0.0 idevaffiliate.com
 0.0.0.0 idtargeting.com
 0.0.0.0 idwiyp.thelowendtheoryfilm.com
+0.0.0.0 ifsgroup.co.zw
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
 0.0.0.0 ilangademolition.co.za
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediateluminaryaiplatform.digital
+0.0.0.0 impactclient.org
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
 0.0.0.0 index-page-redirect-2kbe.bolt.host
@@ -1347,7 +1350,6 @@
 0.0.0.0 jumalputty.com
 0.0.0.0 jumptap.com
 0.0.0.0 juristconsult.services
-0.0.0.0 jyskdeal.shop
 0.0.0.0 k.iinfo.cz
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kajuaru-uedingunoaide.com
@@ -1384,8 +1386,10 @@
 0.0.0.0 kredibuldum.com
 0.0.0.0 krenvuzo.shop
 0.0.0.0 kreuz-halbmeil.de
+0.0.0.0 krmd.cparityopex.com
 0.0.0.0 krungsriv1.com
 0.0.0.0 krxd.net
+0.0.0.0 krypton-client.live
 0.0.0.0 kryptonclient-cracked.com
 0.0.0.0 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 kueezrtb.com
@@ -1500,7 +1504,6 @@
 0.0.0.0 mail.takeaway.wtf
 0.0.0.0 mail1.mycollege.com.my
 0.0.0.0 maisonettea.vip
-0.0.0.0 makemewin.club
 0.0.0.0 maliva-mcs.byteoversea.com
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
@@ -1583,6 +1586,7 @@
 0.0.0.0 mparivahan-nextgen.org
 0.0.0.0 mparivahan-nxtgen.org
 0.0.0.0 mparivahangovt.org
+0.0.0.0 mparivahannextgen-m.org
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
@@ -1782,7 +1786,6 @@
 0.0.0.0 phonemod.net
 0.0.0.0 phonepay.digital
 0.0.0.0 phontesystem.com
-0.0.0.0 photonix-sigma.net
 0.0.0.0 pictureurl.com
 0.0.0.0 pinebronze.top
 0.0.0.0 ping.ublock.org
@@ -1799,6 +1802,7 @@
 0.0.0.0 planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev
 0.0.0.0 plataline-ai.digital
 0.0.0.0 playffarena.vercel.app
+0.0.0.0 playpark.com.tr
 0.0.0.0 plendrik.com
 0.0.0.0 plmirohet.com
 0.0.0.0 plotrabbit.com
@@ -1838,7 +1842,6 @@
 0.0.0.0 pricklydebt.com
 0.0.0.0 prideproms.com
 0.0.0.0 prim-clients.com
-0.0.0.0 primeheritagetrust.com
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 primetime.net
 0.0.0.0 print.syniexa.de
@@ -1913,6 +1916,7 @@
 0.0.0.0 ramiadison.cyou
 0.0.0.0 ramirex.ro
 0.0.0.0 randamira-ro.com
+0.0.0.0 randmgroup.co.za
 0.0.0.0 rankchamp.de
 0.0.0.0 ranking-hits.de
 0.0.0.0 rannedisco.rest
@@ -1937,6 +1941,7 @@
 0.0.0.0 realtechnetwork.com
 0.0.0.0 records.dennisign.se
 0.0.0.0 reebokshoe.shop
+0.0.0.0 refuge-chisel.com
 0.0.0.0 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev
 0.0.0.0 reidafop.lovable.app
 0.0.0.0 reifenquick.de
@@ -2012,7 +2017,6 @@
 0.0.0.0 samsungads.com
 0.0.0.0 sanghyun.nfile.net
 0.0.0.0 sascucom.gr.com
-0.0.0.0 satinmaple4.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 sbird.xyz
 0.0.0.0 sc.syiml.com
@@ -2320,6 +2324,7 @@
 0.0.0.0 tiwofiana8.web.app
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
+0.0.0.0 tmpsend.com
 0.0.0.0 tokyoforum-dpuw1bbe43fa.edgeone.dev
 0.0.0.0 toolix.me
 0.0.0.0 tools.bombay.st
@@ -2358,7 +2363,6 @@
 0.0.0.0 transparenciacanaa.com.br
 0.0.0.0 traveqinorux.pro
 0.0.0.0 trazmion.shop
-0.0.0.0 trek40.com
 0.0.0.0 trendcounter.com
 0.0.0.0 treuzinsorplatform.com
 0.0.0.0 trevlico.cyou
@@ -2382,7 +2386,6 @@
 0.0.0.0 truteratradesolution.click
 0.0.0.0 truvantamarnoxispulse.com
 0.0.0.0 truvantamarnoxisventure.com
-0.0.0.0 trx1.lol
 0.0.0.0 tsa-f.webex.com
 0.0.0.0 tsyndicate.com
 0.0.0.0 tunnel-pw.sbs
@@ -2436,6 +2439,7 @@
 0.0.0.0 unionterriensemble.web.app
 0.0.0.0 unishade.cc
 0.0.0.0 unityxprofit.net
+0.0.0.0 unogames.fun
 0.0.0.0 unojoin.com
 0.0.0.0 upaicdn.xinmei365.com
 0.0.0.0 upchemicals.co.in

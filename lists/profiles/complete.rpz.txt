@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-29
-; Domains: 2860
+; Domains: 2864
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798528270 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798538559 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -1151,6 +1151,8 @@ aurinmovia.net CNAME .
 *.aurinmovia.net CNAME .
 auroralinkplatform.com CNAME .
 *.auroralinkplatform.com CNAME .
+autoimmunedisease-healingyourbody.com CNAME .
+*.autoimmunedisease-healingyourbody.com CNAME .
 automobile-bk.de CNAME .
 *.automobile-bk.de CNAME .
 awempire.com CNAME .
@@ -1733,8 +1735,6 @@ crmocv.ru CNAME .
 *.crmocv.ru CNAME .
 crowdgravity.com CNAME .
 *.crowdgravity.com CNAME .
-crowngpt.digital CNAME .
-*.crowngpt.digital CNAME .
 crsspxl.com CNAME .
 *.crsspxl.com CNAME .
 crystalclient.org CNAME .
@@ -1823,6 +1823,8 @@ delta-canvas.com CNAME .
 *.delta-canvas.com CNAME .
 deltaoutline8.com CNAME .
 *.deltaoutline8.com CNAME .
+demo.opengist.io CNAME .
+*.demo.opengist.io CNAME .
 dentasave.biz CNAME .
 *.dentasave.biz CNAME .
 der-dritte-weg.info CNAME .
@@ -2681,6 +2683,8 @@ idtargeting.com CNAME .
 *.idtargeting.com CNAME .
 idwiyp.thelowendtheoryfilm.com CNAME .
 *.idwiyp.thelowendtheoryfilm.com CNAME .
+ifsgroup.co.zw CNAME .
+*.ifsgroup.co.zw CNAME .
 ihmmkvkaiwnilneauhfn.supabase.co CNAME .
 *.ihmmkvkaiwnilneauhfn.supabase.co CNAME .
 ilangademolition.co.za CNAME .
@@ -2691,6 +2695,8 @@ immediate-edge.co CNAME .
 *.immediate-edge.co CNAME .
 immediateluminaryaiplatform.digital CNAME .
 *.immediateluminaryaiplatform.digital CNAME .
+impactclient.org CNAME .
+*.impactclient.org CNAME .
 impectorinternational.com CNAME .
 *.impectorinternational.com CNAME .
 imperia243.com CNAME .
@@ -2845,8 +2851,6 @@ jumptap.com CNAME .
 *.jumptap.com CNAME .
 juristconsult.services CNAME .
 *.juristconsult.services CNAME .
-jyskdeal.shop CNAME .
-*.jyskdeal.shop CNAME .
 k.iinfo.cz CNAME .
 *.k.iinfo.cz CNAME .
 kailywoodl.casa CNAME .
@@ -2927,10 +2931,14 @@ krenvuzo.shop CNAME .
 *.krenvuzo.shop CNAME .
 kreuz-halbmeil.de CNAME .
 *.kreuz-halbmeil.de CNAME .
+krmd.cparityopex.com CNAME .
+*.krmd.cparityopex.com CNAME .
 krungsriv1.com CNAME .
 *.krungsriv1.com CNAME .
 krxd.net CNAME .
 *.krxd.net CNAME .
+krypton-client.live CNAME .
+*.krypton-client.live CNAME .
 kryptonclient-cracked.com CNAME .
 *.kryptonclient-cracked.com CNAME .
 kuakuawenjian.oss-cn-hangzhou.aliyuncs.com CNAME .
@@ -3167,8 +3175,6 @@ mail1.mycollege.com.my CNAME .
 *.mail1.mycollege.com.my CNAME .
 maisonettea.vip CNAME .
 *.maisonettea.vip CNAME .
-makemewin.club CNAME .
-*.makemewin.club CNAME .
 maliva-mcs.byteoversea.com CNAME .
 *.maliva-mcs.byteoversea.com CNAME .
 malupieng.com.br CNAME .
@@ -3341,6 +3347,8 @@ mparivahan-nxtgen.org CNAME .
 *.mparivahan-nxtgen.org CNAME .
 mparivahangovt.org CNAME .
 *.mparivahangovt.org CNAME .
+mparivahannextgen-m.org CNAME .
+*.mparivahannextgen-m.org CNAME .
 mparivahannextgenm.org CNAME .
 *.mparivahannextgenm.org CNAME .
 mparivahannxtgen-m.org CNAME .
@@ -3785,8 +3793,6 @@ phonepay.digital CNAME .
 *.phonepay.digital CNAME .
 phontesystem.com CNAME .
 *.phontesystem.com CNAME .
-photonix-sigma.net CNAME .
-*.photonix-sigma.net CNAME .
 pi-news.net CNAME .
 *.pi-news.net CNAME .
 pictureurl.com CNAME .
@@ -3821,6 +3827,8 @@ plataline-ai.digital CNAME .
 *.plataline-ai.digital CNAME .
 playffarena.vercel.app CNAME .
 *.playffarena.vercel.app CNAME .
+playpark.com.tr CNAME .
+*.playpark.com.tr CNAME .
 plendrik.com CNAME .
 *.plendrik.com CNAME .
 plmirohet.com CNAME .
@@ -3903,8 +3911,6 @@ prideproms.com CNAME .
 *.prideproms.com CNAME .
 prim-clients.com CNAME .
 *.prim-clients.com CNAME .
-primeheritagetrust.com CNAME .
-*.primeheritagetrust.com CNAME .
 primehubcenter.sbs CNAME .
 *.primehubcenter.sbs CNAME .
 primetime.net CNAME .
@@ -4065,6 +4071,8 @@ ramirex.ro CNAME .
 *.ramirex.ro CNAME .
 randamira-ro.com CNAME .
 *.randamira-ro.com CNAME .
+randmgroup.co.za CNAME .
+*.randmgroup.co.za CNAME .
 rankchamp.de CNAME .
 *.rankchamp.de CNAME .
 ranking-hits.de CNAME .
@@ -4117,6 +4125,8 @@ records.dennisign.se CNAME .
 *.records.dennisign.se CNAME .
 reebokshoe.shop CNAME .
 *.reebokshoe.shop CNAME .
+refuge-chisel.com CNAME .
+*.refuge-chisel.com CNAME .
 registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev CNAME .
 *.registered-aquamarine-cfe6m8ff-dpnx3txufps4.edgeone.dev CNAME .
 reidafop.lovable.app CNAME .
@@ -4321,8 +4331,6 @@ sarabic.ae CNAME .
 *.sarabic.ae CNAME .
 sascucom.gr.com CNAME .
 *.sascucom.gr.com CNAME .
-satinmaple4.com CNAME .
-*.satinmaple4.com CNAME .
 sawmumkis.firebaseapp.com CNAME .
 *.sawmumkis.firebaseapp.com CNAME .
 sbird.xyz CNAME .
@@ -5035,6 +5043,8 @@ tm-women.ca CNAME .
 *.tm-women.ca CNAME .
 tmcksa.com CNAME .
 *.tmcksa.com CNAME .
+tmpsend.com CNAME .
+*.tmpsend.com CNAME .
 tokyoforum-dpuw1bbe43fa.edgeone.dev CNAME .
 *.tokyoforum-dpuw1bbe43fa.edgeone.dev CNAME .
 toolix.me CNAME .
@@ -5115,8 +5125,6 @@ traveqinorux.pro CNAME .
 *.traveqinorux.pro CNAME .
 trazmion.shop CNAME .
 *.trazmion.shop CNAME .
-trek40.com CNAME .
-*.trek40.com CNAME .
 trendcounter.com CNAME .
 *.trendcounter.com CNAME .
 treuzinsorplatform.com CNAME .
@@ -5163,8 +5171,6 @@ truvantamarnoxispulse.com CNAME .
 *.truvantamarnoxispulse.com CNAME .
 truvantamarnoxisventure.com CNAME .
 *.truvantamarnoxisventure.com CNAME .
-trx1.lol CNAME .
-*.trx1.lol CNAME .
 tsa-f.webex.com CNAME .
 *.tsa-f.webex.com CNAME .
 tsargrad.tv CNAME .
@@ -5285,6 +5291,8 @@ unishade.cc CNAME .
 *.unishade.cc CNAME .
 unityxprofit.net CNAME .
 *.unityxprofit.net CNAME .
+unogames.fun CNAME .
+*.unogames.fun CNAME .
 unojoin.com CNAME .
 *.unojoin.com CNAME .
 unzensuriert.de CNAME .

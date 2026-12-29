@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-29
-# Domains: 1044
+# Domains: 1040
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -372,7 +372,6 @@
 0.0.0.0 cpjswsdta.web.app
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
 0.0.0.0 creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev
-0.0.0.0 crowngpt.digital
 0.0.0.0 cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app
 0.0.0.0 cyclic.sh
 0.0.0.0 cytadelaskarbur.net
@@ -554,7 +553,6 @@
 0.0.0.0 johnmatthewalden.com
 0.0.0.0 jufrali.shop
 0.0.0.0 juristconsult.services
-0.0.0.0 jyskdeal.shop
 0.0.0.0 kailywoodl.casa
 0.0.0.0 kajuaru-uedingunoaide.com
 0.0.0.0 kalvexi.shop
@@ -708,7 +706,6 @@
 0.0.0.0 petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev
 0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 phontesystem.com
-0.0.0.0 photonix-sigma.net
 0.0.0.0 pinebronze.top
 0.0.0.0 pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev
 0.0.0.0 pko-poland-casino.tigrozavr.com
@@ -733,7 +730,6 @@
 0.0.0.0 praviavextorai.com
 0.0.0.0 premier-send-post-2024.web.app
 0.0.0.0 prim-clients.com
-0.0.0.0 primeheritagetrust.com
 0.0.0.0 primehubcenter.sbs
 0.0.0.0 print.syniexa.de
 0.0.0.0 priskkak264.eu.cc

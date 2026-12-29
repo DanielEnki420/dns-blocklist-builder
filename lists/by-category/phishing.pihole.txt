@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-29
-# Domains: 1044
+# Domains: 1040
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -372,7 +372,6 @@
 ||cpjswsdta.web.app^
 ||credito-pichincha-seguro-facil.lovable.app^
 ||creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev^
-||crowngpt.digital^
 ||cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app^
 ||cyclic.sh^
 ||cytadelaskarbur.net^
@@ -554,7 +553,6 @@
 ||johnmatthewalden.com^
 ||jufrali.shop^
 ||juristconsult.services^
-||jyskdeal.shop^
 ||kailywoodl.casa^
 ||kajuaru-uedingunoaide.com^
 ||kalvexi.shop^
@@ -708,7 +706,6 @@
 ||petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev^
 ||pewnytokenex-ai.com^
 ||phontesystem.com^
-||photonix-sigma.net^
 ||pinebronze.top^
 ||pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev^
 ||pko-poland-casino.tigrozavr.com^
@@ -733,7 +730,6 @@
 ||praviavextorai.com^
 ||premier-send-post-2024.web.app^
 ||prim-clients.com^
-||primeheritagetrust.com^
 ||primehubcenter.sbs^
 ||print.syniexa.de^
 ||priskkak264.eu.cc^

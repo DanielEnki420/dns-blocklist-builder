@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-29
-; Domains: 1044
+; Domains: 1040
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798528270 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798538559 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -740,8 +740,6 @@ credito-pichincha-seguro-facil.lovable.app CNAME .
 *.credito-pichincha-seguro-facil.lovable.app CNAME .
 creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev CNAME .
 *.creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev CNAME .
-crowngpt.digital CNAME .
-*.crowngpt.digital CNAME .
 cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app CNAME .
 *.cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app CNAME .
 cyclic.sh CNAME .
@@ -1104,8 +1102,6 @@ jufrali.shop CNAME .
 *.jufrali.shop CNAME .
 juristconsult.services CNAME .
 *.juristconsult.services CNAME .
-jyskdeal.shop CNAME .
-*.jyskdeal.shop CNAME .
 kailywoodl.casa CNAME .
 *.kailywoodl.casa CNAME .
 kajuaru-uedingunoaide.com CNAME .
@@ -1412,8 +1408,6 @@ pewnytokenex-ai.com CNAME .
 *.pewnytokenex-ai.com CNAME .
 phontesystem.com CNAME .
 *.phontesystem.com CNAME .
-photonix-sigma.net CNAME .
-*.photonix-sigma.net CNAME .
 pinebronze.top CNAME .
 *.pinebronze.top CNAME .
 pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev CNAME .
@@ -1462,8 +1456,6 @@ premier-send-post-2024.web.app CNAME .
 *.premier-send-post-2024.web.app CNAME .
 prim-clients.com CNAME .
 *.prim-clients.com CNAME .
-primeheritagetrust.com CNAME .
-*.primeheritagetrust.com CNAME .
 primehubcenter.sbs CNAME .
 *.primehubcenter.sbs CNAME .
 print.syniexa.de CNAME .
