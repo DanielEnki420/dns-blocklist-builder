@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-28
-# Domains: 2845
+# Generated: 2026-12-29
+# Domains: 2860
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -74,7 +74,6 @@
 0.0.0.0 0nedrive.dropcloud.it
 0.0.0.0 0nllnec0mm0nbiank.weebly.com
 0.0.0.0 0pcskr.renwenshuyuan.com
-0.0.0.0 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com
 0.0.0.0 0q36wp-624423-waq6ul-btq5.pages.dev
 0.0.0.0 0qs656.lampyswiatlo.pl
 0.0.0.0 0t4wa.slthenny.com
@@ -105,7 +104,6 @@
 0.0.0.0 106b.com
 0.0.0.0 10killawm-awm.digital
 0.0.0.0 10killawmawm.live
-0.0.0.0 10ne1.square.site
 0.0.0.0 10s1gy.lampyswiatlo.pl
 0.0.0.0 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
 0.0.0.0 1130867761-doradztwo.storage.googleapis.com
@@ -163,7 +161,6 @@
 0.0.0.0 130tyesy.vercel.app
 0.0.0.0 135tyesy.vercel.app
 0.0.0.0 137tyesy.vercel.app
-0.0.0.0 138-124-182-120.cprapid.com
 0.0.0.0 13d1fewbm0vsl-pages-dev.translate.goog
 0.0.0.0 1436ad25.pinme.dev
 0.0.0.0 150.co.il
@@ -213,7 +210,6 @@
 0.0.0.0 180searchassistant.com
 0.0.0.0 180tyesy.vercel.app
 0.0.0.0 181tyesy.vercel.app
-0.0.0.0 1823trtrtttttt.com
 0.0.0.0 182tyesy.vercel.app
 0.0.0.0 183tyesy.vercel.app
 0.0.0.0 184tyesy.vercel.app
@@ -249,6 +245,7 @@
 0.0.0.0 511374.eu.cc
 0.0.0.0 5252351090-doradztwo.storage.googleapis.com
 0.0.0.0 5512549275-prawnicy.storage.googleapis.com
+0.0.0.0 5bxup1.ws-stoore.com
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 6ae7d77987027fb6113ab10c.imgix.net
@@ -476,7 +473,9 @@
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.85818521.click
+0.0.0.0 allegro.daspiko.click
 0.0.0.0 allegro.id2893422.shop
+0.0.0.0 allegro.nolak238121.click
 0.0.0.0 allegro.oferta26583.live
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
@@ -666,6 +665,7 @@
 0.0.0.0 bnet-api.playm8ru.win
 0.0.0.0 bnet.playm8ru.win
 0.0.0.0 bnpbancoit.web.app
+0.0.0.0 boisdargentbio-fabios.web.app
 0.0.0.0 bonboncraft.com
 0.0.0.0 book.rollingvideogames.com
 0.0.0.0 booking.lan.si
@@ -732,6 +732,7 @@
 0.0.0.0 cat.xiaojiji.nl
 0.0.0.0 cat.xiaoshabi.nl
 0.0.0.0 catbaparadisehotel.com.vn
+0.0.0.0 cautious-olive-a2twpggd-dp6qkngq6cp8.edgeone.dev
 0.0.0.0 cctv.com
 0.0.0.0 cdaonline.com.ar
 0.0.0.0 cdn.branch.io
@@ -813,8 +814,10 @@
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
 0.0.0.0 comizcepha.store
+0.0.0.0 commercial-waste-removal.com
 0.0.0.0 compact-online.de
 0.0.0.0 compactbanner.com
+0.0.0.0 complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev
 0.0.0.0 compuserviceonline.com.br
 0.0.0.0 conexionfuturo.com
 0.0.0.0 confiant-integrations.net
@@ -912,7 +915,6 @@
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
 0.0.0.0 dentasave.biz
-0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 der-dritte-weg.info
 0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 dev.visualwebsiteoptimizer.com
@@ -935,6 +937,7 @@
 0.0.0.0 disqusads.com
 0.0.0.0 distillery.wistia.com
 0.0.0.0 distilltable.com
+0.0.0.0 distinguished-gold-5phsbuuz-dpyn1jwxwd0i.edgeone.dev
 0.0.0.0 distrdisch.store
 0.0.0.0 dividuotaje.com
 0.0.0.0 dl.1003b.56a.com
@@ -1015,6 +1018,7 @@
 0.0.0.0 ecert.am
 0.0.0.0 eclicks.deliveroo.com
 0.0.0.0 ecns.cn
+0.0.0.0 ecuantixai.digital
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
@@ -1084,6 +1088,7 @@
 0.0.0.0 expose-news.com
 0.0.0.0 express-van.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
+0.0.0.0 extra-bronze-n3dvew9x-dpmkw6pb9gs8.edgeone.dev
 0.0.0.0 exxpress.at
 0.0.0.0 ezula.com
 0.0.0.0 f24-zfcloud.zdn.vn
@@ -1241,6 +1246,7 @@
 0.0.0.0 gp.dejanews.com
 0.0.0.0 gpt-3vadipex-platform.shop
 0.0.0.0 gpt3v-app-cyou.pages.dev
+0.0.0.0 gptforgetrade.com
 0.0.0.0 grandepargence.com
 0.0.0.0 grapeshot.co.uk
 0.0.0.0 greekdispatch.digital
@@ -1365,7 +1371,6 @@
 0.0.0.0 instapaybd.top
 0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelligradeeducation.vicentecisnerospub.com
-0.0.0.0 intercyborg.net
 0.0.0.0 intergi.com
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 interreklame.de
@@ -1446,6 +1451,7 @@
 0.0.0.0 kits.frog.tw
 0.0.0.0 kittycraftplugins.net
 0.0.0.0 kjernefinevox-engine.com
+0.0.0.0 kkydas.shop
 0.0.0.0 kla.tv
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
@@ -1528,6 +1534,7 @@
 0.0.0.0 lomejordesalamanca.es
 0.0.0.0 londonairportstransfer.co.uk
 0.0.0.0 losadi-lasono.info
+0.0.0.0 lost-white-1nta5oel-dp6u2a421a8w.edgeone.dev
 0.0.0.0 lotame.com
 0.0.0.0 loty.website
 0.0.0.0 lucentrixpro-nl.live
@@ -1678,6 +1685,7 @@
 0.0.0.0 muledo.com
 0.0.0.0 multi-roblox.cc
 0.0.0.0 multi.sfucsoofs.eu.cc
+0.0.0.0 multipleffxedpaan.info
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 murflek.shop
 0.0.0.0 muteknife.com
@@ -1780,6 +1788,7 @@
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 oann.com
 0.0.0.0 obsidianmesa.com
+0.0.0.0 ochre-scaffold.shop
 0.0.0.0 odin-mod.com
 0.0.0.0 odinclient.com
 0.0.0.0 odinclient.net
@@ -1801,6 +1810,7 @@
 0.0.0.0 old.bullydog.com
 0.0.0.0 old.umcl.us
 0.0.0.0 olx.171328482-wszystkie.shop
+0.0.0.0 olx.my-paycore.shop
 0.0.0.0 olx.oferta23974.click
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
@@ -1892,8 +1902,10 @@
 0.0.0.0 ping.ublock.org
 0.0.0.0 pipedream.wistia.com
 0.0.0.0 pippio.com
+0.0.0.0 pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev
 0.0.0.0 pizzaclient.org
 0.0.0.0 pjsn.hi2.ro
+0.0.0.0 pko-poland-casino.tigrozavr.com
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-payu-paczka.eu.cc
@@ -2071,6 +2083,7 @@
 0.0.0.0 responsiveads.com
 0.0.0.0 retw22.com
 0.0.0.0 reutilizemais.co.mz
+0.0.0.0 review-549e3.firebaseapp.com
 0.0.0.0 review-d4b2d.web.app
 0.0.0.0 reyden-x.com
 0.0.0.0 rg.ru
@@ -2285,7 +2298,6 @@
 0.0.0.0 southwindsfineart.com
 0.0.0.0 sovrn.com
 0.0.0.0 sp-a-q-f.ib-game.jp
-0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
 0.0.0.0 sp30ct-varex-biz-numik-zadol.pages.dev
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 spaceware.to
@@ -2293,7 +2305,6 @@
 0.0.0.0 speaknoevilsnl2.blogspot.com
 0.0.0.0 speakol.com
 0.0.0.0 specificmedia.co.uk
-0.0.0.0 specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev
 0.0.0.0 spectertrades.net
 0.0.0.0 spellingthoughts.com
 0.0.0.0 spezialreporte.de
@@ -2340,6 +2351,7 @@
 0.0.0.0 starkkapholm.com
 0.0.0.0 startin-monpaycdn.wixstudio.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 starts-tresercdn.wixstudio.com
 0.0.0.0 stat-track.com
 0.0.0.0 stat.cliche.se
 0.0.0.0 static-tracking.klaviyo.com
@@ -2359,7 +2371,6 @@
 0.0.0.0 stdaily.com
 0.0.0.0 stdown.dinju.com
 0.0.0.0 steelhouse.com
-0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 stepupnetworks.com
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stillnessinthestorm.com
@@ -2509,6 +2520,7 @@
 0.0.0.0 tkp.at
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
+0.0.0.0 tokyoforum-dpuw1bbe43fa.edgeone.dev
 0.0.0.0 toolix.me
 0.0.0.0 tools.bombay.st
 0.0.0.0 toolshare.com.tr
@@ -2661,6 +2673,7 @@
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valueclick.com
 0.0.0.0 valutorretrade.com
+0.0.0.0 varied-salmon-uihpsigi-dptw8tcjzaeb.edgeone.dev
 0.0.0.0 vasterendesse.com
 0.0.0.0 veille-referencement.com
 0.0.0.0 vektorex.com
@@ -2762,6 +2775,7 @@
 0.0.0.0 wurstclient.org
 0.0.0.0 www-banner.chat.ru
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
+0.0.0.0 www.ankers.pl
 0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.brt-tri.eu.cc
@@ -2802,6 +2816,8 @@
 0.0.0.0 xnchsyd.co
 0.0.0.0 xoveniq.org
 0.0.0.0 xpu.samsungelectronics.com
+0.0.0.0 xraa.digital
+0.0.0.0 xs--ee.blogspot.com
 0.0.0.0 xshop.com.tr
 0.0.0.0 xtendmedia.com
 0.0.0.0 xuexi.cn
@@ -2827,7 +2843,6 @@
 0.0.0.0 yournewswire.com
 0.0.0.0 youtransfer.net
 0.0.0.0 ysemtntwu.top
-0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zakuparnia.shop
 0.0.0.0 zamilgroups.com

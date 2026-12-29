@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-28
-# Domains: 1029
+# Generated: 2026-12-29
+# Domains: 1044
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -73,7 +73,6 @@
 ||0nedrive.dropcloud.it^
 ||0nllnec0mm0nbiank.weebly.com^
 ||0pcskr.renwenshuyuan.com^
-||0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com^
 ||0q36wp-624423-waq6ul-btq5.pages.dev^
 ||0qs656.lampyswiatlo.pl^
 ||0t4wa.slthenny.com^
@@ -102,7 +101,6 @@
 ||105419.cc^
 ||10killawm-awm.digital^
 ||10killawmawm.live^
-||10ne1.square.site^
 ||10s1gy.lampyswiatlo.pl^
 ||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
 ||1130867761-doradztwo.storage.googleapis.com^
@@ -159,7 +157,6 @@
 ||130tyesy.vercel.app^
 ||135tyesy.vercel.app^
 ||137tyesy.vercel.app^
-||138-124-182-120.cprapid.com^
 ||13d1fewbm0vsl-pages-dev.translate.goog^
 ||1436ad25.pinme.dev^
 ||158-158-105-168.cprapid.com^
@@ -206,7 +203,6 @@
 ||17gu4l.minhaparapsi.com^
 ||180tyesy.vercel.app^
 ||181tyesy.vercel.app^
-||1823trtrtttttt.com^
 ||182tyesy.vercel.app^
 ||183tyesy.vercel.app^
 ||184tyesy.vercel.app^
@@ -225,6 +221,7 @@
 ||511374.eu.cc^
 ||5252351090-doradztwo.storage.googleapis.com^
 ||5512549275-prawnicy.storage.googleapis.com^
+||5bxup1.ws-stoore.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
 ||74u4cv.veralefufepiro.info^
@@ -253,7 +250,9 @@
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
+||allegro.daspiko.click^
 ||allegro.id2893422.shop^
+||allegro.nolak238121.click^
 ||allegro.oferta26583.live^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
@@ -318,6 +317,7 @@
 ||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
 ||blockhcair.github.io^
 ||bnpbancoit.web.app^
+||boisdargentbio-fabios.web.app^
 ||booking.lan.si^
 ||bostonrelocationcenter.com^
 ||bov-signin.web.app^
@@ -342,6 +342,7 @@
 ||calyptra.pro^
 ||carmine-sandals.shop^
 ||carpuswealth.com^
+||cautious-olive-a2twpggd-dp6qkngq6cp8.edgeone.dev^
 ||cebjiankb6.web.app^
 ||centersstretch.litknit.com^
 ||certificado.vouserpai.com.br^
@@ -357,6 +358,8 @@
 ||clarfondavia.pro^
 ||coassistingvaxxnadates.info^
 ||comizcepha.store^
+||commercial-waste-removal.com^
+||complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev^
 ||conexionfuturo.com^
 ||confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev^
 ||conjecturerttozonization.info^
@@ -379,13 +382,13 @@
 ||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||dentasave.biz^
-||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||desmoinesiaseamlessgutters.com^
 ||device.authorization17-ledger.com^
 ||dharma-hospital-dpn8arowc1gx.edgeone.dev^
 ||dhlcyoa.eu.cc^
 ||dhlgajin.eu.cc^
 ||displsfrom.casa^
+||distinguished-gold-5phsbuuz-dpyn1jwxwd0i.edgeone.dev^
 ||distrdisch.store^
 ||dividuotaje.com^
 ||dlairevoi.net^
@@ -408,6 +411,7 @@
 ||eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev^
 ||easying-f7b8c.web.app^
 ||ecert.am^
+||ecuantixai.digital^
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
@@ -441,6 +445,7 @@
 ||exotradeai-pro.pages.dev^
 ||express-van.com^
 ||extensionscoinbaisus.wixstudio.com^
+||extra-bronze-n3dvew9x-dpmkw6pb9gs8.edgeone.dev^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||facebook-reward.blogspot.com^
 ||facebookaccountrecovery.blogspot.com^
@@ -496,6 +501,7 @@
 ||gowenze.com^
 ||gpt-3vadipex-platform.shop^
 ||gpt3v-app-cyou.pages.dev^
+||gptforgetrade.com^
 ||grandepargence.com^
 ||greekdispatch.digital^
 ||grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev^
@@ -526,7 +532,6 @@
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
 ||instantprofit2.pro^
-||intercyborg.net^
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
@@ -562,6 +567,7 @@
 ||keratin-and-frizz-control-dpapjq923y3l.edgeone.dev^
 ||kghmf4tfds.lovable.app^
 ||kjernefinevox-engine.com^
+||kkydas.shop^
 ||klondiketradeai.net^
 ||kneyinvrd.study^
 ||konyakutuharf.net^
@@ -592,6 +598,7 @@
 ||localnewsmatrix.com^
 ||lolawendell133rls1-183.workers.dev^
 ||losadi-lasono.info^
+||lost-white-1nta5oel-dp6u2a421a8w.edgeone.dev^
 ||lucentrixpro-nl.live^
 ||luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev^
 ||luquno.pro^
@@ -623,6 +630,7 @@
 ||msgvpop.wixsite.com^
 ||mt8743-53e1d.web.app^
 ||multi.sfucsoofs.eu.cc^
+||multipleffxedpaan.info^
 ||murflek.shop^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
 ||muza-gdansk.eu^
@@ -659,12 +667,14 @@
 ||nylexexecutoroffical-dp575xod9gwu.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
+||ochre-scaffold.shop^
 ||oferta4920175402.com^
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev^
 ||okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev^
 ||olx.171328482-wszystkie.shop^
+||olx.my-paycore.shop^
 ||olx.oferta23974.click^
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
@@ -700,6 +710,8 @@
 ||phontesystem.com^
 ||photonix-sigma.net^
 ||pinebronze.top^
+||pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev^
+||pko-poland-casino.tigrozavr.com^
 ||pl-glurvextopinai.net^
 ||pl-mobywatel.me^
 ||pl-payu-paczka.eu.cc^
@@ -775,6 +787,7 @@
 ||reserve.xingchuanxiang.com^
 ||residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev^
 ||retw22.com^
+||review-549e3.firebaseapp.com^
 ||review-d4b2d.web.app^
 ||ricofondaolma.digital^
 ||ringrchitc.store^
@@ -826,11 +839,9 @@
 ||sorvelutic-nl.live^
 ||soundaccruverance.store^
 ||sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev^
-||sp29ct-fenun-biz-ravti-kelro.pages.dev^
 ||sp30ct-varex-biz-numik-zadol.pages.dev^
 ||sp5108.craftum.io^
 ||speaknoevilsnl2.blogspot.com^
-||specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev^
 ||spectertrades.net^
 ||stabilkapital.live^
 ||staerkvaekstelse.net^
@@ -839,8 +850,8 @@
 ||starkkapholm.com^
 ||startin-monpaycdn.wixstudio.com^
 ||startingiotrexio.wixstudio.com^
+||starts-tresercdn.wixstudio.com^
 ||stationnement-antai-gouv-infractions.g-stav.eu^
-||stellar-cannoli-26c75a.netlify.app^
 ||sterkebetalholm-nl.live^
 ||stop-zh-whatsapp.com^
 ||storestable.online^
@@ -895,6 +906,7 @@
 ||tilby.forum^
 ||tiptayatirimlar.net^
 ||tiwofiana8.web.app^
+||tokyoforum-dpuw1bbe43fa.edgeone.dev^
 ||toravelysai-fr.com^
 ||torrentmac.co^
 ||touesquestiondossier.web.app^
@@ -947,6 +959,7 @@
 ||valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev^
 ||valimoreza-ai.com^
 ||valutorretrade.com^
+||varied-salmon-uihpsigi-dptw8tcjzaeb.edgeone.dev^
 ||vasterendesse.com^
 ||velalucratura.org^
 ||veldluxaris.live^
@@ -989,6 +1002,7 @@
 ||wolphone.net^
 ||wp73jw.webwave.dev^
 ||wtsvzt.click^
+||www.ankers.pl^
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
 ||www.brt-tri.eu.cc^
@@ -1014,6 +1028,8 @@
 ||xamsconect.firebaseapp.com^
 ||xnchsyd.co^
 ||xoveniq.org^
+||xraa.digital^
+||xs--ee.blogspot.com^
 ||xuvrel.click^
 ||xwprdter.shop^
 ||yahoostorage.weebly.com^
@@ -1022,7 +1038,6 @@
 ||yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev^
 ||yostrendz.org^
 ||ysemtntwu.top^
-||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zakuparnia.shop^
 ||zaneklumetrixonsynergy.com^

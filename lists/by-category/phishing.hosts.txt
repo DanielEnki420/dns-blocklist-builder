@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-28
-# Domains: 1029
+# Generated: 2026-12-29
+# Domains: 1044
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -73,7 +73,6 @@
 0.0.0.0 0nedrive.dropcloud.it
 0.0.0.0 0nllnec0mm0nbiank.weebly.com
 0.0.0.0 0pcskr.renwenshuyuan.com
-0.0.0.0 0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com
 0.0.0.0 0q36wp-624423-waq6ul-btq5.pages.dev
 0.0.0.0 0qs656.lampyswiatlo.pl
 0.0.0.0 0t4wa.slthenny.com
@@ -102,7 +101,6 @@
 0.0.0.0 105419.cc
 0.0.0.0 10killawm-awm.digital
 0.0.0.0 10killawmawm.live
-0.0.0.0 10ne1.square.site
 0.0.0.0 10s1gy.lampyswiatlo.pl
 0.0.0.0 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
 0.0.0.0 1130867761-doradztwo.storage.googleapis.com
@@ -159,7 +157,6 @@
 0.0.0.0 130tyesy.vercel.app
 0.0.0.0 135tyesy.vercel.app
 0.0.0.0 137tyesy.vercel.app
-0.0.0.0 138-124-182-120.cprapid.com
 0.0.0.0 13d1fewbm0vsl-pages-dev.translate.goog
 0.0.0.0 1436ad25.pinme.dev
 0.0.0.0 158-158-105-168.cprapid.com
@@ -206,7 +203,6 @@
 0.0.0.0 17gu4l.minhaparapsi.com
 0.0.0.0 180tyesy.vercel.app
 0.0.0.0 181tyesy.vercel.app
-0.0.0.0 1823trtrtttttt.com
 0.0.0.0 182tyesy.vercel.app
 0.0.0.0 183tyesy.vercel.app
 0.0.0.0 184tyesy.vercel.app
@@ -225,6 +221,7 @@
 0.0.0.0 511374.eu.cc
 0.0.0.0 5252351090-doradztwo.storage.googleapis.com
 0.0.0.0 5512549275-prawnicy.storage.googleapis.com
+0.0.0.0 5bxup1.ws-stoore.com
 0.0.0.0 5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app
 0.0.0.0 6881221536-firmy.storage.googleapis.com
 0.0.0.0 74u4cv.veralefufepiro.info
@@ -253,7 +250,9 @@
 0.0.0.0 allegro.120102g4o.beer
 0.0.0.0 allegro.252352352hh.click
 0.0.0.0 allegro.85818521.click
+0.0.0.0 allegro.daspiko.click
 0.0.0.0 allegro.id2893422.shop
+0.0.0.0 allegro.nolak238121.click
 0.0.0.0 allegro.oferta26583.live
 0.0.0.0 allegro.pl-4337382.sbs
 0.0.0.0 allegro.pl-oferta-lokalna54351364.live
@@ -318,6 +317,7 @@
 0.0.0.0 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev
 0.0.0.0 blockhcair.github.io
 0.0.0.0 bnpbancoit.web.app
+0.0.0.0 boisdargentbio-fabios.web.app
 0.0.0.0 booking.lan.si
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bov-signin.web.app
@@ -342,6 +342,7 @@
 0.0.0.0 calyptra.pro
 0.0.0.0 carmine-sandals.shop
 0.0.0.0 carpuswealth.com
+0.0.0.0 cautious-olive-a2twpggd-dp6qkngq6cp8.edgeone.dev
 0.0.0.0 cebjiankb6.web.app
 0.0.0.0 centersstretch.litknit.com
 0.0.0.0 certificado.vouserpai.com.br
@@ -357,6 +358,8 @@
 0.0.0.0 clarfondavia.pro
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 comizcepha.store
+0.0.0.0 commercial-waste-removal.com
+0.0.0.0 complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev
 0.0.0.0 conexionfuturo.com
 0.0.0.0 confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev
 0.0.0.0 conjecturerttozonization.info
@@ -379,13 +382,13 @@
 0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 dentasave.biz
-0.0.0.0 depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev
 0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 device.authorization17-ledger.com
 0.0.0.0 dharma-hospital-dpn8arowc1gx.edgeone.dev
 0.0.0.0 dhlcyoa.eu.cc
 0.0.0.0 dhlgajin.eu.cc
 0.0.0.0 displsfrom.casa
+0.0.0.0 distinguished-gold-5phsbuuz-dpyn1jwxwd0i.edgeone.dev
 0.0.0.0 distrdisch.store
 0.0.0.0 dividuotaje.com
 0.0.0.0 dlairevoi.net
@@ -408,6 +411,7 @@
 0.0.0.0 eastern-azure-k84cirhc-dpgpzr5u6n2z.edgeone.dev
 0.0.0.0 easying-f7b8c.web.app
 0.0.0.0 ecert.am
+0.0.0.0 ecuantixai.digital
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
@@ -441,6 +445,7 @@
 0.0.0.0 exotradeai-pro.pages.dev
 0.0.0.0 express-van.com
 0.0.0.0 extensionscoinbaisus.wixstudio.com
+0.0.0.0 extra-bronze-n3dvew9x-dpmkw6pb9gs8.edgeone.dev
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 facebook-reward.blogspot.com
 0.0.0.0 facebookaccountrecovery.blogspot.com
@@ -496,6 +501,7 @@
 0.0.0.0 gowenze.com
 0.0.0.0 gpt-3vadipex-platform.shop
 0.0.0.0 gpt3v-app-cyou.pages.dev
+0.0.0.0 gptforgetrade.com
 0.0.0.0 grandepargence.com
 0.0.0.0 greekdispatch.digital
 0.0.0.0 grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev
@@ -526,7 +532,6 @@
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
 0.0.0.0 instantprofit2.pro
-0.0.0.0 intercyborg.net
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
@@ -562,6 +567,7 @@
 0.0.0.0 keratin-and-frizz-control-dpapjq923y3l.edgeone.dev
 0.0.0.0 kghmf4tfds.lovable.app
 0.0.0.0 kjernefinevox-engine.com
+0.0.0.0 kkydas.shop
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
 0.0.0.0 konyakutuharf.net
@@ -592,6 +598,7 @@
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 lolawendell133rls1-183.workers.dev
 0.0.0.0 losadi-lasono.info
+0.0.0.0 lost-white-1nta5oel-dp6u2a421a8w.edgeone.dev
 0.0.0.0 lucentrixpro-nl.live
 0.0.0.0 luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev
 0.0.0.0 luquno.pro
@@ -623,6 +630,7 @@
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 multi.sfucsoofs.eu.cc
+0.0.0.0 multipleffxedpaan.info
 0.0.0.0 murflek.shop
 0.0.0.0 mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev
 0.0.0.0 muza-gdansk.eu
@@ -659,12 +667,14 @@
 0.0.0.0 nylexexecutoroffical-dp575xod9gwu.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 obsidianmesa.com
+0.0.0.0 ochre-scaffold.shop
 0.0.0.0 oferta4920175402.com
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
 0.0.0.0 ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev
 0.0.0.0 okay-purple-ltwkaakz-dp48t24jh1yf.edgeone.dev
 0.0.0.0 olx.171328482-wszystkie.shop
+0.0.0.0 olx.my-paycore.shop
 0.0.0.0 olx.oferta23974.click
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
@@ -700,6 +710,8 @@
 0.0.0.0 phontesystem.com
 0.0.0.0 photonix-sigma.net
 0.0.0.0 pinebronze.top
+0.0.0.0 pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev
+0.0.0.0 pko-poland-casino.tigrozavr.com
 0.0.0.0 pl-glurvextopinai.net
 0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-payu-paczka.eu.cc
@@ -775,6 +787,7 @@
 0.0.0.0 reserve.xingchuanxiang.com
 0.0.0.0 residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev
 0.0.0.0 retw22.com
+0.0.0.0 review-549e3.firebaseapp.com
 0.0.0.0 review-d4b2d.web.app
 0.0.0.0 ricofondaolma.digital
 0.0.0.0 ringrchitc.store
@@ -826,11 +839,9 @@
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 soundaccruverance.store
 0.0.0.0 sour-green-putipqyc-dpyxwua7qjhn.edgeone.dev
-0.0.0.0 sp29ct-fenun-biz-ravti-kelro.pages.dev
 0.0.0.0 sp30ct-varex-biz-numik-zadol.pages.dev
 0.0.0.0 sp5108.craftum.io
 0.0.0.0 speaknoevilsnl2.blogspot.com
-0.0.0.0 specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev
 0.0.0.0 spectertrades.net
 0.0.0.0 stabilkapital.live
 0.0.0.0 staerkvaekstelse.net
@@ -839,8 +850,8 @@
 0.0.0.0 starkkapholm.com
 0.0.0.0 startin-monpaycdn.wixstudio.com
 0.0.0.0 startingiotrexio.wixstudio.com
+0.0.0.0 starts-tresercdn.wixstudio.com
 0.0.0.0 stationnement-antai-gouv-infractions.g-stav.eu
-0.0.0.0 stellar-cannoli-26c75a.netlify.app
 0.0.0.0 sterkebetalholm-nl.live
 0.0.0.0 stop-zh-whatsapp.com
 0.0.0.0 storestable.online
@@ -895,6 +906,7 @@
 0.0.0.0 tilby.forum
 0.0.0.0 tiptayatirimlar.net
 0.0.0.0 tiwofiana8.web.app
+0.0.0.0 tokyoforum-dpuw1bbe43fa.edgeone.dev
 0.0.0.0 toravelysai-fr.com
 0.0.0.0 torrentmac.co
 0.0.0.0 touesquestiondossier.web.app
@@ -947,6 +959,7 @@
 0.0.0.0 valid-red-3tue6u1w-dplqud41xh5p.edgeone.dev
 0.0.0.0 valimoreza-ai.com
 0.0.0.0 valutorretrade.com
+0.0.0.0 varied-salmon-uihpsigi-dptw8tcjzaeb.edgeone.dev
 0.0.0.0 vasterendesse.com
 0.0.0.0 velalucratura.org
 0.0.0.0 veldluxaris.live
@@ -989,6 +1002,7 @@
 0.0.0.0 wolphone.net
 0.0.0.0 wp73jw.webwave.dev
 0.0.0.0 wtsvzt.click
+0.0.0.0 www.ankers.pl
 0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
 0.0.0.0 www.brt-tri.eu.cc
@@ -1014,6 +1028,8 @@
 0.0.0.0 xamsconect.firebaseapp.com
 0.0.0.0 xnchsyd.co
 0.0.0.0 xoveniq.org
+0.0.0.0 xraa.digital
+0.0.0.0 xs--ee.blogspot.com
 0.0.0.0 xuvrel.click
 0.0.0.0 xwprdter.shop
 0.0.0.0 yahoostorage.weebly.com
@@ -1022,7 +1038,6 @@
 0.0.0.0 yodelling-brown-ntw5fll0-dpg9ufmyxd96.edgeone.dev
 0.0.0.0 yostrendz.org
 0.0.0.0 ysemtntwu.top
-0.0.0.0 ytxfbj.com
 0.0.0.0 zagran423.eu.cc
 0.0.0.0 zakuparnia.shop
 0.0.0.0 zaneklumetrixonsynergy.com

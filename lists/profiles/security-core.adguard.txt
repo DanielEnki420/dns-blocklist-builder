@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: AdGuard Home
-# Generated: 2026-12-28
-# Domains: 1885
+# Generated: 2026-12-29
+# Domains: 1900
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -74,7 +74,6 @@
 ||0nedrive.dropcloud.it^
 ||0nllnec0mm0nbiank.weebly.com^
 ||0pcskr.renwenshuyuan.com^
-||0pd8lppj1gfoba4.s3-website-us-east-1.amazonaws.com^
 ||0q36wp-624423-waq6ul-btq5.pages.dev^
 ||0qs656.lampyswiatlo.pl^
 ||0t4wa.slthenny.com^
@@ -104,7 +103,6 @@
 ||106b.com^
 ||10killawm-awm.digital^
 ||10killawmawm.live^
-||10ne1.square.site^
 ||10s1gy.lampyswiatlo.pl^
 ||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
 ||1130867761-doradztwo.storage.googleapis.com^
@@ -162,7 +160,6 @@
 ||130tyesy.vercel.app^
 ||135tyesy.vercel.app^
 ||137tyesy.vercel.app^
-||138-124-182-120.cprapid.com^
 ||13d1fewbm0vsl-pages-dev.translate.goog^
 ||1436ad25.pinme.dev^
 ||150.co.il^
@@ -211,7 +208,6 @@
 ||17gu4l.minhaparapsi.com^
 ||180tyesy.vercel.app^
 ||181tyesy.vercel.app^
-||1823trtrtttttt.com^
 ||182tyesy.vercel.app^
 ||183tyesy.vercel.app^
 ||184tyesy.vercel.app^
@@ -241,6 +237,7 @@
 ||511374.eu.cc^
 ||5252351090-doradztwo.storage.googleapis.com^
 ||5512549275-prawnicy.storage.googleapis.com^
+||5bxup1.ws-stoore.com^
 ||5nsig534xaxesaphf33mwh7ekhld5mtekls35-h06.vercel.app^
 ||6881221536-firmy.storage.googleapis.com^
 ||6ae7d77987027fb6113ab10c.imgix.net^
@@ -288,7 +285,9 @@
 ||allegro.120102g4o.beer^
 ||allegro.252352352hh.click^
 ||allegro.85818521.click^
+||allegro.daspiko.click^
 ||allegro.id2893422.shop^
+||allegro.nolak238121.click^
 ||allegro.oferta26583.live^
 ||allegro.pl-4337382.sbs^
 ||allegro.pl-oferta-lokalna54351364.live^
@@ -411,6 +410,7 @@
 ||bnet-api.playm8ru.win^
 ||bnet.playm8ru.win^
 ||bnpbancoit.web.app^
+||boisdargentbio-fabios.web.app^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
 ||booking.lan.si^
@@ -462,6 +462,7 @@
 ||cat.xiaojiji.nl^
 ||cat.xiaoshabi.nl^
 ||catbaparadisehotel.com.vn^
+||cautious-olive-a2twpggd-dp6qkngq6cp8.edgeone.dev^
 ||cdaonline.com.ar^
 ||cdn.etbs.store^
 ||cdn.file6.goodid.com^
@@ -509,6 +510,8 @@
 ||cnc.calis.exchange^
 ||coassistingvaxxnadates.info^
 ||comizcepha.store^
+||commercial-waste-removal.com^
+||complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev^
 ||compuserviceonline.com.br^
 ||conexionfuturo.com^
 ||confused-maroon-gnooblb4-dprfs0wh3lk7.edgeone.dev^
@@ -572,7 +575,6 @@
 ||delta-canvas.com^
 ||deltaoutline8.com^
 ||dentasave.biz^
-||depressed-plum-wp5nwwyn-dpao4jzeeu6v.edgeone.dev^
 ||desmoinesiaseamlessgutters.com^
 ||device.authorization17-ledger.com^
 ||dex.cali-corp.cv^
@@ -587,6 +589,7 @@
 ||dinfotechs.com^
 ||disk.accord1key.cn^
 ||displsfrom.casa^
+||distinguished-gold-5phsbuuz-dpyn1jwxwd0i.edgeone.dev^
 ||distrdisch.store^
 ||dividuotaje.com^
 ||dl.1003b.56a.com^
@@ -653,6 +656,7 @@
 ||easyrentbyowner.com^
 ||ebullientlife.in^
 ||ecert.am^
+||ecuantixai.digital^
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
@@ -695,6 +699,7 @@
 ||exotradeai-pro.pages.dev^
 ||express-van.com^
 ||extensionscoinbaisus.wixstudio.com^
+||extra-bronze-n3dvew9x-dpmkw6pb9gs8.edgeone.dev^
 ||f24-zfcloud.zdn.vn^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||fable-shine.com^
@@ -808,6 +813,7 @@
 ||goxlr.ai^
 ||gpt-3vadipex-platform.shop^
 ||gpt3v-app-cyou.pages.dev^
+||gptforgetrade.com^
 ||grandepargence.com^
 ||greekdispatch.digital^
 ||greenf.alexion.rs^
@@ -885,7 +891,6 @@
 ||instapaybd.top^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
-||intercyborg.net^
 ||internetmarketercenter.com^
 ||invmove.com^
 ||io-simplswep-apps.wixstudio.com^
@@ -941,6 +946,7 @@
 ||kits.frog.tw^
 ||kittycraftplugins.net^
 ||kjernefinevox-engine.com^
+||kkydas.shop^
 ||klondiketradeai.net^
 ||kneyinvrd.study^
 ||konsor.ru^
@@ -997,6 +1003,7 @@
 ||lomejordesalamanca.es^
 ||londonairportstransfer.co.uk^
 ||losadi-lasono.info^
+||lost-white-1nta5oel-dp6u2a421a8w.edgeone.dev^
 ||loty.website^
 ||lucentrixpro-nl.live^
 ||luizmatoso.com.br^
@@ -1098,6 +1105,7 @@
 ||muledo.com^
 ||multi-roblox.cc^
 ||multi.sfucsoofs.eu.cc^
+||multipleffxedpaan.info^
 ||munihuacho.gob.pe^
 ||murflek.shop^
 ||mutual-teal-kstjftbj-dpk3wp1quvoj.edgeone.dev^
@@ -1169,6 +1177,7 @@
 ||nylexexecutoroffical-dp575xod9gwu.edgeone.dev^
 ||oakbridgeliving.com^
 ||obsidianmesa.com^
+||ochre-scaffold.shop^
 ||odin-mod.com^
 ||odinclient.com^
 ||odinclient.net^
@@ -1186,6 +1195,7 @@
 ||old.bullydog.com^
 ||old.umcl.us^
 ||olx.171328482-wszystkie.shop^
+||olx.my-paycore.shop^
 ||olx.oferta23974.click^
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
@@ -1242,8 +1252,10 @@
 ||photonix-sigma.net^
 ||pictureurl.com^
 ||pinebronze.top^
+||pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev^
 ||pizzaclient.org^
 ||pjsn.hi2.ro^
+||pko-poland-casino.tigrozavr.com^
 ||pl-glurvextopinai.net^
 ||pl-mobywatel.me^
 ||pl-payu-paczka.eu.cc^
@@ -1371,6 +1383,7 @@
 ||residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev^
 ||retw22.com^
 ||reutilizemais.co.mz^
+||review-549e3.firebaseapp.com^
 ||review-d4b2d.web.app^
 ||rheddh.com^
 ||ricofondaolma.digital^
@@ -1512,12 +1525,10 @@
 ||sourcemirrors.org^
 ||southernalarm.screenconnect.com^
 ||southwindsfineart.com^
-||sp29ct-fenun-biz-ravti-kelro.pages.dev^
 ||sp30ct-varex-biz-numik-zadol.pages.dev^
 ||sp5108.craftum.io^
 ||spaceware.to^
 ||speaknoevilsnl2.blogspot.com^
-||specified-sapphire-y6d8vmt1-dpm9asnhkz22.edgeone.dev^
 ||spectertrades.net^
 ||spgint.com^
 ||splice.wtf^
@@ -1535,6 +1546,7 @@
 ||starkkapholm.com^
 ||startin-monpaycdn.wixstudio.com^
 ||startingiotrexio.wixstudio.com^
+||starts-tresercdn.wixstudio.com^
 ||static.filecr.com^
 ||static.ilclock.com^
 ||static.topxgun.com^
@@ -1543,7 +1555,6 @@
 ||status.calis.exchange^
 ||status.calis.host^
 ||stdown.dinju.com^
-||stellar-cannoli-26c75a.netlify.app^
 ||stepupnetworks.com^
 ||sterkebetalholm-nl.live^
 ||stop-zh-whatsapp.com^
@@ -1643,6 +1654,7 @@
 ||tiwofiana8.web.app^
 ||tm-women.ca^
 ||tmcksa.com^
+||tokyoforum-dpuw1bbe43fa.edgeone.dev^
 ||toolix.me^
 ||tools.bombay.st^
 ||toolshare.com.tr^
@@ -1748,6 +1760,7 @@
 ||validardispositivos.com^
 ||valimoreza-ai.com^
 ||valutorretrade.com^
+||varied-salmon-uihpsigi-dptw8tcjzaeb.edgeone.dev^
 ||vasterendesse.com^
 ||vektorex.com^
 ||velalucratura.org^
@@ -1823,6 +1836,7 @@
 ||wtsvzt.click^
 ||wurstclient.org^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
+||www.ankers.pl^
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
 ||www.brt-tri.eu.cc^
@@ -1857,6 +1871,8 @@
 ||xn--yh4bx88a.com^
 ||xnchsyd.co^
 ||xoveniq.org^
+||xraa.digital^
+||xs--ee.blogspot.com^
 ||xshop.com.tr^
 ||xuvrel.click^
 ||xwprdter.shop^
@@ -1874,7 +1890,6 @@
 ||youreonlymassive.com^
 ||youtransfer.net^
 ||ysemtntwu.top^
-||ytxfbj.com^
 ||zagran423.eu.cc^
 ||zakuparnia.shop^
 ||zamilgroups.com^
