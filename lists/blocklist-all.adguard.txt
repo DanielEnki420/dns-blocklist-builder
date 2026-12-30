@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: AdGuard Home
-# Generated: 2026-12-29
+# Generated: 2026-12-30
 # Categories: 11
-# Domains: 2889
+# Domains: 2902
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -159,7 +159,6 @@
 ||12uheudh8.buzz^
 ||13.accessbenefitscenter.com^
 ||130tyesy.vercel.app^
-||135tyesy.vercel.app^
 ||137tyesy.vercel.app^
 ||13d1fewbm0vsl-pages-dev.translate.goog^
 ||1436ad25.pinme.dev^
@@ -467,6 +466,8 @@
 ||aldieu.celvionselect.shop^
 ||aldiuk-market.cylentris.com^
 ||alebilet.pl-oferta749929.shop^
+||alebilet.pl-oqloszenie3843577879234523764.com^
+||alebilet.pl-produkt8124.shop^
 ||alebilet.pl91zc841.cyou^
 ||allegro-interbank-facebookddhl.ph^
 ||allegro.10230120ogrieue.click^
@@ -493,6 +494,7 @@
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
+||allegrolokalnie.pl-checkout72813.com^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl01.rest^
 ||allendostmen.com^
@@ -519,11 +521,13 @@
 ||annoyedairport.com^
 ||ansage.org^
 ||ansmedtraininginstitute.com^
+||anti-robot-3abf.firebaseapp.com^
 ||antibotchecker.pro^
 ||anubis-client.net^
 ||anubisclient.net^
 ||anvil13.com^
 ||apartsbook.pl^
+||aperoto.wixstudio.com^
 ||api-v2.muzavpn.top^
 ||api.affiliations.site^
 ||api.wipmania.net^
@@ -569,7 +573,6 @@
 ||atomicplanets.cc^
 ||atpartlvip.shop^
 ||attach.66rpg.com^
-||aubreehjkgeraldine.pages.dev^
 ||auctisfin.com^
 ||audicontadores.com^
 ||auf1.info^
@@ -670,6 +673,7 @@
 ||boisdargentbio-fabios.web.app^
 ||bonboncraft.com^
 ||book.rollingvideogames.com^
+||booking.gospagnahoms.com^
 ||booking.lan.si^
 ||boowellness.screenconnect.com^
 ||boramar.es^
@@ -723,7 +727,6 @@
 ||captcha.trip81co.co^
 ||carambo.la^
 ||carmine-sandals.shop^
-||carpuswealth.com^
 ||carsarace.com^
 ||carvecakes.com^
 ||casalemedia.com^
@@ -747,6 +750,7 @@
 ||cedih.com^
 ||celebratingseniors.net^
 ||centersstretch.litknit.com^
+||centrum24.on-account.online^
 ||ceramicasaosebastiao.com.br^
 ||certificado.vouserpai.com.br^
 ||cethub.com^
@@ -1029,7 +1033,6 @@
 ||edgeone-hf2bmy5w-dp5xwz14us0m.edgeone.dev^
 ||educacom.com.br^
 ||educational-blush-ooupnjp2.edgeone.dev^
-||egg-dpqkwz9sw88g.edgeone.dev^
 ||eidoss.mx^
 ||eidows.com^
 ||eike-klima-energie.eu^
@@ -1072,6 +1075,7 @@
 ||et.nytimes.com^
 ||etahub.com^
 ||ethamg26system-com.pages.dev^
+||ethnic-jade-pbpiaowz-dp2fr2xeuby2.edgeone.dev^
 ||eu-adcenter.net^
 ||eu.makeforms.io^
 ||eurekster.com^
@@ -1080,7 +1084,6 @@
 ||evencoating.com^
 ||everesttech.net^
 ||everydayvista.com^
-||everythingjingkerbell-dp2gng0qya80.edgeone.dev^
 ||exchange-it.com^
 ||exchange-pairs.live^
 ||exchangeclicksonline.com^
@@ -1234,6 +1237,7 @@
 ||globalresearch.ca^
 ||globaltimes.cn^
 ||globaltraderscorporation.net^
+||gls-grobap.eu.cc^
 ||glyphsrc.net^
 ||gml.email^
 ||go-clicks.de^
@@ -1260,6 +1264,7 @@
 ||greenf.alexion.rs^
 ||greenmedinfo.com^
 ||groovespacing.com^
+||grotuxiv-nl.live^
 ||groverudder12.com^
 ||growthpoint.co.tz^
 ||grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev^
@@ -1447,9 +1452,11 @@
 ||kavyasourcing.com^
 ||kaweled.top^
 ||kayit-oi.pro^
+||kdsfvsdhjkvgg.eu.cc^
 ||keenledgeriment.net^
 ||keepthecut.co.uk^
 ||keepuexternal.maxxecom.com^
+||keldavo.shop^
 ||keldravo.shop^
 ||kelvaroqzindarel.com^
 ||kenfm.de^
@@ -1475,6 +1482,7 @@
 ||kplks.hypstok.info^
 ||kplkss.hypstok.info^
 ||kramersmarionnettes.com^
+||kravexvynosvanz.com^
 ||kredibuldum.com^
 ||krenvuzo.shop^
 ||kreuz-halbmeil.de^
@@ -1504,7 +1512,6 @@
 ||leap-bronze.com^
 ||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
-||left-scarlet-jbqa8xxf-dpzqcjv4yo5j.edgeone.dev^
 ||legaldaily.com.cn^
 ||legitim.ch^
 ||leisureconnecting.com^
@@ -1813,6 +1820,7 @@
 ||odinclient.st^
 ||odinmod.net^
 ||oewa.at^
+||oferta-1038.sbs^
 ||oferta4920175402.com^
 ||oferta792341.shop^
 ||offer-vinted.com^
@@ -1832,7 +1840,6 @@
 ||olx.oferta23974.click^
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
-||omega-banking.pages.dev^
 ||omeldrane.com^
 ||onaudience.com^
 ||onegg.site^
@@ -1885,6 +1892,7 @@
 ||particumbre-ai.net^
 ||partnerads.ysm.yahoo.com^
 ||pasta-rada.ch^
+||patrimoine360.net^
 ||paulrenner.net^
 ||pay.aqiu6.com^
 ||paycore-confirmation44232.casa^
@@ -1928,7 +1936,6 @@
 ||pl-mobywatel.me^
 ||pl-payu-paczka.eu.cc^
 ||plain-wnam-prod-public.komododecks.com^
-||planned-azure-2gyoepyi-dpi8nyfdv11s.edgeone.dev^
 ||plarken.shop^
 ||plataline-ai.digital^
 ||playffarena.vercel.app^
@@ -1954,6 +1961,7 @@
 ||popup.msn.com^
 ||popupnation.com^
 ||popuptraffic.com^
+||porsche-careers.com^
 ||portbitsolution.com^
 ||pos.nittosupport.ca^
 ||possecircu.store^
@@ -1991,7 +1999,6 @@
 ||projetodegente.com^
 ||prolificpad-digital.pages.dev^
 ||promoticashie0.com^
-||protective-pink-o7bdmfgx-dp55p2lm3htq.edgeone.dev^
 ||proud-unit-48e5.orlandohoward834raj2.workers.dev^
 ||provechfirme.net^
 ||proximusai.live^
@@ -2032,6 +2039,7 @@
 ||qqqwww2222222.tos-cn-shanghai.volces.com^
 ||qqwwaa.tos-cn-hongkong.volces.com^
 ||qstheory.cn^
+||quantarillaz.net^
 ||quantemarismax.sbs^
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
@@ -2061,7 +2069,9 @@
 ||rapidcounter.com^
 ||rassadormi.casa^
 ||raster15.com^
+||ratty-tan-4foif19m-dpcbiz5z2lo6.edgeone.dev^
 ||ravennaguadagivonai-it.live^
+||ravioncryptiqaitrade.com^
 ||ravolizio-it.net^
 ||rayjump.com^
 ||razao.pt^
@@ -2104,7 +2114,6 @@
 ||residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev^
 ||resonate.com^
 ||responsiveads.com^
-||retw22.com^
 ||reutilizemais.co.mz^
 ||review-549e3.firebaseapp.com^
 ||review-d4b2d.web.app^
@@ -2406,6 +2415,7 @@
 ||strakon.click^
 ||strategic-culture.su^
 ||streammobs.com^
+||stripe.dropshippingkoden.no^
 ||strovemontcapitalcanada-ai.com^
 ||structuressplash.favornet.com^
 ||studiogioeli.it^
@@ -2413,6 +2423,7 @@
 ||stupendoussnow.com^
 ||stymequadr.store^
 ||submmprojectgoddams.info^
+||subsequent-peach-u27smo3i-dpnilozs5cfh.edgeone.dev^
 ||sudariocontabilidade.com.br^
 ||sugarfreedcup.co.za^
 ||sugarfreedcupcake.co.za^
@@ -2504,6 +2515,7 @@
 ||textlinks.com^
 ||tfip87.at^
 ||theadex.com^
+||theascendvector.com^
 ||thebicyclehut.com^
 ||thebl.com^
 ||theblaze.com^
@@ -2541,6 +2553,7 @@
 ||tip90.at^
 ||tip90.co^
 ||tiptayatirimlar.net^
+||tired-harlequin-smpj5qvq-dpdkhcyffrsx.edgeone.dev^
 ||tiwofiana8.web.app^
 ||tkp.at^
 ||tm-women.ca^
@@ -2605,6 +2618,7 @@
 ||truly2-odit29.cfd^
 ||truly3-harum26.cfd^
 ||truly5-corrupti28.cfd^
+||truly5-illum34.cfd^
 ||truly7-qui48.cfd^
 ||truly8-repellendus38.cfd^
 ||truteratradesolution.click^
@@ -2687,7 +2701,6 @@
 ||urlcash.net^
 ||usabotposhmark.com^
 ||userreplay.com^
-||usual-yellow-scngchx6-dpr5vreqc5mb.edgeone.dev^
 ||utparral.edu.mx^
 ||uvv36gsbdd.cfd^
 ||uyotrasel.click^
@@ -2818,7 +2831,6 @@
 ||www.ope-143109.pro^
 ||www.pasaz.shop^
 ||www.perpetualmotioninc.com^
-||www.prime-gamma-eight.vercel.app^
 ||www.rovencrest-ai.com^
 ||www.shacksign.com^
 ||www.stussy-polska.pl^
@@ -2884,6 +2896,7 @@
 ||zenlihoving.shop^
 ||zenquri.pro^
 ||zerohedge.com^
+||zerokplum.loveombia.com^
 ||zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev^
 ||zhbmusical.com^
 ||zhcn-event-kaiyunsports.com^
