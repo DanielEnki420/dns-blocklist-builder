@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-30
-# Domains: 1075
+# Domains: 1100
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -229,6 +229,7 @@
 ||8942737822-doradztwo.storage.googleapis.com^
 ||a-q-software.com^
 ||a6sa5k.renacermujerhoy.com^
+||active-peach-l7mvazkd-dp2x830n19ik.edgeone.dev^
 ||activitydocfresh.firebaseapp.com^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addwets.top^
@@ -238,6 +239,7 @@
 ||ahoystack.com^
 ||ai-nexork.com^
 ||ainelcrypto.live^
+||ajaranet.cc^
 ||aktinafm.net^
 ||aktualizacja-platnosci.com^
 ||aldieu.celvionselect.shop^
@@ -289,6 +291,7 @@
 ||arditopossedurio.org^
 ||armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev^
 ||arvobrief.com^
+||aryanadiscovery-dpgs5swjyc9q.edgeone.dev^
 ||asistenciabncr-cr.com^
 ||asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -306,6 +309,7 @@
 ||banglatigers.ae^
 ||bastionyielmere.net^
 ||baxleri.shop^
+||bci-cl.vercel.app^
 ||bciserv-90d7c.firebaseapp.com^
 ||bd-digital.store^
 ||beanpulse.shop^
@@ -358,6 +362,7 @@
 ||chivukuvuku.com^
 ||chocolate-ilove.sbs^
 ||cindermarble.top^
+||civiltechc.com^
 ||clamorcapital.com^
 ||claracontalia-br.com^
 ||coassistingvaxxnadates.info^
@@ -374,6 +379,7 @@
 ||courierguyzarr.weebly.com^
 ||cpanel-webmail-362bqp4s7i.pages.dev^
 ||cpjswsdta.web.app^
+||credgrant.com^
 ||credito-pichincha-seguro-facil.lovable.app^
 ||creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev^
 ||cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app^
@@ -423,6 +429,7 @@
 ||educational-blush-ooupnjp2.edgeone.dev^
 ||elegant-frock.shop^
 ||eloreance.net^
+||elqano.shop^
 ||eltrummoxiswarecloud.com^
 ||emp-online-sales.shop^
 ||emyportal.com^
@@ -454,11 +461,15 @@
 ||extra-bronze-n3dvew9x-dpmkw6pb9gs8.edgeone.dev^
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||facebook-reward.blogspot.com^
+||facebook-source.blogspot.com^
 ||facebookaccountrecovery.blogspot.com^
 ||falawartomin.net^
 ||falesiarendivo.net^
 ||fd1c90.lovessparkle.com^
+||felsorenki.de^
 ||feronixprime74-ai.com^
+||ferrorendoriatm.com^
+||fg2345cfy.web.app^
 ||fgvwfa.shop^
 ||fikolorew.com^
 ||filipesantoswp.com^
@@ -490,6 +501,7 @@
 ||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
+||g1nz36.webwave.dev^
 ||game3-dpqr2lflocne.edgeone.dev^
 ||garantesure.live^
 ||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
@@ -578,6 +590,7 @@
 ||kelvaroqzindarel.com^
 ||keratin-and-frizz-control-dpapjq923y3l.edgeone.dev^
 ||kghmf4tfds.lovable.app^
+||kiki-delhado.hstn.me^
 ||kjernefinevox-engine.com^
 ||kkydas.shop^
 ||klondiketradeai.net^
@@ -609,6 +622,7 @@
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||locali.hub5783549.pro^
 ||localnewsmatrix.com^
+||login-prod.mobaro.com^
 ||lolawendell133rls1-183.workers.dev^
 ||losadi-lasono.info^
 ||lost-white-1nta5oel-dp6u2a421a8w.edgeone.dev^
@@ -617,6 +631,7 @@
 ||luquno.pro^
 ||lxuety.online^
 ||lymmfyjd.com^
+||lynpj.com^
 ||lythavo.vip^
 ||m.whcore.com^
 ||m4nlpd.casa^
@@ -634,6 +649,7 @@
 ||metamask-connect.vercel.app^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
+||mlbvcdrey.web.app^
 ||modigborsvik.com^
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
@@ -703,6 +719,7 @@
 ||orlen.click^
 ||ornavkastlund.net^
 ||orrderss942393id.eu.cc^
+||oryndraxa-gr.net^
 ||outletklockow.pl^
 ||outlook4-de.weebly.com^
 ||owala-butelka.pl^
@@ -734,6 +751,7 @@
 ||pl-payu-paczka.eu.cc^
 ||plarken.shop^
 ||plataline-ai.digital^
+||platalineaipro.com^
 ||playffarena.vercel.app^
 ||plendrik.com^
 ||plmirohet.com^
@@ -767,6 +785,7 @@
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
 ||pub-883d90efa66242589b7b9354054a8b3b.r2.dev^
 ||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
+||pub-ca1f7c0d107c4fe5a4f42bfad0c9003a.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||pulsarvexline.click^
@@ -825,8 +844,10 @@
 ||sascucom.gr.com^
 ||sawmumkis.firebaseapp.com^
 ||scandalinen.live^
+||schwabach.xn--schlsseldienst-service-portal-obd.de^
 ||scompscarr.store^
 ||sdimemanov.casa^
+||secureprizmexsolution-com.pages.dev^
 ||segelrendiheim.net^
 ||senwixtrade.com^
 ||septicwoodlandpark.com^
@@ -972,6 +993,7 @@
 ||ultracloses.space^
 ||uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev^
 ||unhaisomeg.store^
+||uniform-yellow-soki9nog-dpbvlf5s2p45.edgeone.dev^
 ||unikalnyplsk.site^
 ||unionapprenticeship.com^
 ||unionterriensemble.web.app^
@@ -1013,6 +1035,7 @@
 ||walnuhtperch.shop^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
+||wavvrdresses.info^
 ||webcontent-general-16cc.2600713026.workers.dev^
 ||weizihua.github.io^
 ||wenge-backpack.shop^
@@ -1021,6 +1044,7 @@
 ||weryf-x629n.eu.cc^
 ||wfor.cc^
 ||whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev^
+||wildthreadstudio.blogspot.com^
 ||williamhomespace.com^
 ||wimegeunlei.click^
 ||win.host67.pl^
@@ -1062,6 +1086,7 @@
 ||xs--ee.blogspot.com^
 ||xuvrel.click^
 ||xwprdter.shop^
+||yabbering-aqua-uwa65eea-dp7696byobli.edgeone.dev^
 ||yahoostorage.weebly.com^
 ||yarnawharf.digital^
 ||yellow-frame-menagerie.lovable.app^

@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-30
 # Categories: 11
-# Domains: 2851
+# Domains: 2876
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -267,6 +267,7 @@
 0.0.0.0 achgut.com
 0.0.0.0 acms.saleseos.com
 0.0.0.0 acrilicoporto.pt
+0.0.0.0 active-peach-l7mvazkd-dp2x830n19ik.edgeone.dev
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 actualidad-rt.com
 0.0.0.0 acuityplatform.com
@@ -454,6 +455,7 @@
 0.0.0.0 aim4media.com
 0.0.0.0 ainelcrypto.live
 0.0.0.0 airpush.com
+0.0.0.0 ajaranet.cc
 0.0.0.0 aktinafm.net
 0.0.0.0 aktualizacja-platnosci.com
 0.0.0.0 alarmline.com.br
@@ -552,6 +554,7 @@
 0.0.0.0 armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev
 0.0.0.0 armeniasputnik.am
 0.0.0.0 arvobrief.com
+0.0.0.0 aryanadiscovery-dpgs5swjyc9q.edgeone.dev
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 askdriver.com
 0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
@@ -610,6 +613,7 @@
 0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
 0.0.0.0 bazaarflipper.com
+0.0.0.0 bci-cl.vercel.app
 0.0.0.0 bciserv-90d7c.firebaseapp.com
 0.0.0.0 bd-digital.store
 0.0.0.0 beak.in
@@ -770,6 +774,7 @@
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 churchinmanila.org
 0.0.0.0 cindermarble.top
+0.0.0.0 civiltechc.com
 0.0.0.0 cjlog.com
 0.0.0.0 cl.ssouy.com
 0.0.0.0 clamorcapital.com
@@ -852,6 +857,7 @@
 0.0.0.0 crazypopups.com
 0.0.0.0 crazywickedaddiction.com
 0.0.0.0 creatopy.net
+0.0.0.0 credgrant.com
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
 0.0.0.0 creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev
 0.0.0.0 cresvin.com
@@ -1023,6 +1029,7 @@
 0.0.0.0 elegant-frock.shop
 0.0.0.0 elisans.novayonetim.com
 0.0.0.0 eloreance.net
+0.0.0.0 elqano.shop
 0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 embalageral.hospedagemdesites.ws
 0.0.0.0 embedone.com
@@ -1090,6 +1097,7 @@
 0.0.0.0 fable-shine.com
 0.0.0.0 fabric.io
 0.0.0.0 facebook-reward.blogspot.com
+0.0.0.0 facebook-source.blogspot.com
 0.0.0.0 facebookaccountrecovery.blogspot.com
 0.0.0.0 fakers.co.jp
 0.0.0.0 falawartomin.net
@@ -1105,8 +1113,11 @@
 0.0.0.0 fd2.eu
 0.0.0.0 fdstat.vip
 0.0.0.0 feedbackresearch.com
+0.0.0.0 felsorenki.de
 0.0.0.0 fern46.com
 0.0.0.0 feronixprime74-ai.com
+0.0.0.0 ferrorendoriatm.com
+0.0.0.0 fg2345cfy.web.app
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
 0.0.0.0 file.blackint3.com
@@ -1183,6 +1194,7 @@
 0.0.0.0 furniupliving.com
 0.0.0.0 fusionquest.com
 0.0.0.0 fz.tiansys.cn
+0.0.0.0 g1nz36.webwave.dev
 0.0.0.0 g2.gumgum.com
 0.0.0.0 gaia.com
 0.0.0.0 galeri3.arkitera.com
@@ -1440,6 +1452,7 @@
 0.0.0.0 kghmf4tfds.lovable.app
 0.0.0.0 khavar.com
 0.0.0.0 kickoffo.site
+0.0.0.0 kiki-delhado.hstn.me
 0.0.0.0 kimyen.net
 0.0.0.0 kissmetrics.com
 0.0.0.0 kits.frog.tw
@@ -1522,6 +1535,7 @@
 0.0.0.0 locali.hub5783549.pro
 0.0.0.0 localnewsmatrix.com
 0.0.0.0 log.btopenworld.com
+0.0.0.0 login-prod.mobaro.com
 0.0.0.0 logsss.com
 0.0.0.0 lol.businesstour.net
 0.0.0.0 lolawendell133rls1-183.workers.dev
@@ -1542,6 +1556,7 @@
 0.0.0.0 luquno.pro
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
+0.0.0.0 lynpj.com
 0.0.0.0 lythavo.vip
 0.0.0.0 m-parivahannxtgen.org
 0.0.0.0 m.jkoa.co.kr
@@ -1637,6 +1652,7 @@
 0.0.0.0 mitreart.com
 0.0.0.0 mixpanel.com
 0.0.0.0 mkconstructions.net
+0.0.0.0 mlbvcdrey.web.app
 0.0.0.0 mm2027.oss-cn-hangzhou.aliyuncs.com
 0.0.0.0 mmnews.de
 0.0.0.0 mmns.oss-me-east-1.aliyuncs.com
@@ -1833,6 +1849,7 @@
 0.0.0.0 orlen.click
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orrderss942393id.eu.cc
+0.0.0.0 oryndraxa-gr.net
 0.0.0.0 ota.cartrawler.com
 0.0.0.0 outbrain.com
 0.0.0.0 outletklockow.pl
@@ -1904,6 +1921,7 @@
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 plarken.shop
 0.0.0.0 plataline-ai.digital
+0.0.0.0 platalineaipro.com
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 playpark.com.tr
 0.0.0.0 plendrik.com
@@ -1974,6 +1992,7 @@
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
+0.0.0.0 pub-ca1f7c0d107c4fe5a4f42bfad0c9003a.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 0.0.0.0 pub.realmedia.fr
@@ -2160,6 +2179,7 @@
 0.0.0.0 scandalinen.live
 0.0.0.0 scanscout.com
 0.0.0.0 schemaleap1.com
+0.0.0.0 schwabach.xn--schlsseldienst-service-portal-obd.de
 0.0.0.0 scoala1gherla.ro
 0.0.0.0 scompscarr.store
 0.0.0.0 scope68.com
@@ -2170,6 +2190,7 @@
 0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
 0.0.0.0 secretnot.com
+0.0.0.0 secureprizmexsolution-com.pages.dev
 0.0.0.0 sedoparking.com
 0.0.0.0 segelrendiheim.net
 0.0.0.0 selectivesummer.com
@@ -2634,6 +2655,7 @@
 0.0.0.0 unhaisomeg.store
 0.0.0.0 uni.site.je
 0.0.0.0 unidentifiedanalytics.web.app
+0.0.0.0 uniform-yellow-soki9nog-dpbvlf5s2p45.edgeone.dev
 0.0.0.0 unikalnyplsk.site
 0.0.0.0 union.macoms.la
 0.0.0.0 unionapprenticeship.com
@@ -2718,6 +2740,7 @@
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wattsupwiththat.com
+0.0.0.0 wavvrdresses.info
 0.0.0.0 wearsilent.com
 0.0.0.0 webcontent-general-16cc.2600713026.workers.dev
 0.0.0.0 webcounter.cz
@@ -2740,6 +2763,7 @@
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
 0.0.0.0 wielixclient.com
+0.0.0.0 wildthreadstudio.blogspot.com
 0.0.0.0 williamhomespace.com
 0.0.0.0 wimegeunlei.click
 0.0.0.0 win-download.org
@@ -2814,6 +2838,7 @@
 0.0.0.0 xuvrel.click
 0.0.0.0 xwprdter.shop
 0.0.0.0 yab-adimages.s3.amazonaws.com
+0.0.0.0 yabbering-aqua-uwa65eea-dp7696byobli.edgeone.dev
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yakult-hk.com
 0.0.0.0 yandexmetrica.com

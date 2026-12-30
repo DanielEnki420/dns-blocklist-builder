@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-30
-# Domains: 1891
+# Domains: 1916
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -250,6 +250,7 @@
 ||acc.jiangsujiaxue.com^
 ||acms.saleseos.com^
 ||acrilicoporto.pt^
+||active-peach-l7mvazkd-dp2x830n19ik.edgeone.dev^
 ||activitydocfresh.firebaseapp.com^
 ||adcentral.com.mx^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
@@ -266,6 +267,7 @@
 ||ai-nexork.com^
 ||aidlifempowerment.com^
 ||ainelcrypto.live^
+||ajaranet.cc^
 ||aktinafm.net^
 ||aktualizacja-platnosci.com^
 ||alarmline.com.br^
@@ -341,6 +343,7 @@
 ||argon-client.com^
 ||armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev^
 ||arvobrief.com^
+||aryanadiscovery-dpgs5swjyc9q.edgeone.dev^
 ||asistenciabncr-cr.com^
 ||asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev^
 ||assault-fire-free-weapons-giveaway.weebly.com^
@@ -375,6 +378,7 @@
 ||bastionyielmere.net^
 ||baxleri.shop^
 ||bazaarflipper.com^
+||bci-cl.vercel.app^
 ||bciserv-90d7c.firebaseapp.com^
 ||bd-digital.store^
 ||beak.in^
@@ -489,6 +493,7 @@
 ||chromesex64.oss-cn-hongkong.aliyuncs.com^
 ||churchinmanila.org^
 ||cindermarble.top^
+||civiltechc.com^
 ||cl.ssouy.com^
 ||clamorcapital.com^
 ||claracontalia-br.com^
@@ -526,6 +531,7 @@
 ||cpofficial.com^
 ||cqintzfep6rw6jc9.public.blob.vercel-storage.com^
 ||crazywickedaddiction.com^
+||credgrant.com^
 ||credito-pichincha-seguro-facil.lovable.app^
 ||creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev^
 ||cresvin.com^
@@ -660,6 +666,7 @@
 ||elegant-frock.shop^
 ||elisans.novayonetim.com^
 ||eloreance.net^
+||elqano.shop^
 ||eltrummoxiswarecloud.com^
 ||embalageral.hospedagemdesites.ws^
 ||embedone.com^
@@ -698,6 +705,7 @@
 ||f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev^
 ||fable-shine.com^
 ||facebook-reward.blogspot.com^
+||facebook-source.blogspot.com^
 ||facebookaccountrecovery.blogspot.com^
 ||fakers.co.jp^
 ||falawartomin.net^
@@ -709,8 +717,11 @@
 ||fd1c90.lovessparkle.com^
 ||fd2.eu^
 ||fdstat.vip^
+||felsorenki.de^
 ||fern46.com^
 ||feronixprime74-ai.com^
+||ferrorendoriatm.com^
+||fg2345cfy.web.app^
 ||fgvwfa.shop^
 ||fikolorew.com^
 ||file.blackint3.com^
@@ -769,6 +780,7 @@
 ||furniavelo.com^
 ||furniupliving.com^
 ||fz.tiansys.cn^
+||g1nz36.webwave.dev^
 ||galeri3.arkitera.com^
 ||galerisenimutiara.com^
 ||game3-dpqr2lflocne.edgeone.dev^
@@ -936,6 +948,7 @@
 ||keratin-and-frizz-control-dpapjq923y3l.edgeone.dev^
 ||kghmf4tfds.lovable.app^
 ||khavar.com^
+||kiki-delhado.hstn.me^
 ||kimyen.net^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
@@ -992,6 +1005,7 @@
 ||local-update.com^
 ||locali.hub5783549.pro^
 ||localnewsmatrix.com^
+||login-prod.mobaro.com^
 ||lol.businesstour.net^
 ||lolawendell133rls1-183.workers.dev^
 ||lomejordesalamanca.es^
@@ -1008,6 +1022,7 @@
 ||luquno.pro^
 ||lxuety.online^
 ||lymmfyjd.com^
+||lynpj.com^
 ||lythavo.vip^
 ||m-parivahannxtgen.org^
 ||m.jkoa.co.kr^
@@ -1068,6 +1083,7 @@
 ||missileperformance.hu^
 ||mitreart.com^
 ||mkconstructions.net^
+||mlbvcdrey.web.app^
 ||mm2027.oss-cn-hangzhou.aliyuncs.com^
 ||mmns.oss-me-east-1.aliyuncs.com^
 ||mnurlogistics.az^
@@ -1206,6 +1222,7 @@
 ||orlen.click^
 ||ornavkastlund.net^
 ||orrderss942393id.eu.cc^
+||oryndraxa-gr.net^
 ||outletklockow.pl^
 ||outlook4-de.weebly.com^
 ||outpost.co.ke^
@@ -1254,6 +1271,7 @@
 ||plain-wnam-prod-public.komododecks.com^
 ||plarken.shop^
 ||plataline-ai.digital^
+||platalineaipro.com^
 ||playffarena.vercel.app^
 ||playpark.com.tr^
 ||plendrik.com^
@@ -1302,6 +1320,7 @@
 ||pub-8052ce3267374cdb8c339367d53d6605.r2.dev^
 ||pub-883d90efa66242589b7b9354054a8b3b.r2.dev^
 ||pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev^
+||pub-ca1f7c0d107c4fe5a4f42bfad0c9003a.r2.dev^
 ||pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev^
 ||pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev^
 ||public.demo.securecloudsandbox.com^
@@ -1420,6 +1439,7 @@
 ||sc.syiml.com^
 ||scandalinen.live^
 ||schemaleap1.com^
+||schwabach.xn--schlsseldienst-service-portal-obd.de^
 ||scoala1gherla.ro^
 ||scompscarr.store^
 ||scope68.com^
@@ -1427,6 +1447,7 @@
 ||sdnau254.com^
 ||sec.xiaojiji.nl^
 ||sec.xiaoshabi.nl^
+||secureprizmexsolution-com.pages.dev^
 ||segelrendiheim.net^
 ||semencepourlavie.org^
 ||senwixtrade.com^
@@ -1726,6 +1747,7 @@
 ||uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev^
 ||unhaisomeg.store^
 ||uni.site.je^
+||uniform-yellow-soki9nog-dpbvlf5s2p45.edgeone.dev^
 ||unikalnyplsk.site^
 ||union.macoms.la^
 ||unionapprenticeship.com^
@@ -1792,6 +1814,7 @@
 ||walnuhtperch.shop^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
+||wavvrdresses.info^
 ||wearsilent.com^
 ||webcontent-general-16cc.2600713026.workers.dev^
 ||website.mypetapp.co.za^
@@ -1808,6 +1831,7 @@
 ||wicresetconnect.com^
 ||widexenmexico.com.mx^
 ||wielixclient.com^
+||wildthreadstudio.blogspot.com^
 ||williamhomespace.com^
 ||wimegeunlei.click^
 ||win-download.org^
@@ -1866,6 +1890,7 @@
 ||xshop.com.tr^
 ||xuvrel.click^
 ||xwprdter.shop^
+||yabbering-aqua-uwa65eea-dp7696byobli.edgeone.dev^
 ||yahoostorage.weebly.com^
 ||yakult-hk.com^
 ||yarnawharf.digital^

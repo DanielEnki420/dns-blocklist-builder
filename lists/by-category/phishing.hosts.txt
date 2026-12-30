@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-30
-# Domains: 1075
+# Domains: 1100
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -229,6 +229,7 @@
 0.0.0.0 8942737822-doradztwo.storage.googleapis.com
 0.0.0.0 a-q-software.com
 0.0.0.0 a6sa5k.renacermujerhoy.com
+0.0.0.0 active-peach-l7mvazkd-dp2x830n19ik.edgeone.dev
 0.0.0.0 activitydocfresh.firebaseapp.com
 0.0.0.0 addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev
 0.0.0.0 addwets.top
@@ -238,6 +239,7 @@
 0.0.0.0 ahoystack.com
 0.0.0.0 ai-nexork.com
 0.0.0.0 ainelcrypto.live
+0.0.0.0 ajaranet.cc
 0.0.0.0 aktinafm.net
 0.0.0.0 aktualizacja-platnosci.com
 0.0.0.0 aldieu.celvionselect.shop
@@ -289,6 +291,7 @@
 0.0.0.0 arditopossedurio.org
 0.0.0.0 armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev
 0.0.0.0 arvobrief.com
+0.0.0.0 aryanadiscovery-dpgs5swjyc9q.edgeone.dev
 0.0.0.0 asistenciabncr-cr.com
 0.0.0.0 asleep-lime-rhhdnnak-dpyhzqjd7wja.edgeone.dev
 0.0.0.0 assault-fire-free-weapons-giveaway.weebly.com
@@ -306,6 +309,7 @@
 0.0.0.0 banglatigers.ae
 0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
+0.0.0.0 bci-cl.vercel.app
 0.0.0.0 bciserv-90d7c.firebaseapp.com
 0.0.0.0 bd-digital.store
 0.0.0.0 beanpulse.shop
@@ -358,6 +362,7 @@
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 cindermarble.top
+0.0.0.0 civiltechc.com
 0.0.0.0 clamorcapital.com
 0.0.0.0 claracontalia-br.com
 0.0.0.0 coassistingvaxxnadates.info
@@ -374,6 +379,7 @@
 0.0.0.0 courierguyzarr.weebly.com
 0.0.0.0 cpanel-webmail-362bqp4s7i.pages.dev
 0.0.0.0 cpjswsdta.web.app
+0.0.0.0 credgrant.com
 0.0.0.0 credito-pichincha-seguro-facil.lovable.app
 0.0.0.0 creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev
 0.0.0.0 cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app
@@ -423,6 +429,7 @@
 0.0.0.0 educational-blush-ooupnjp2.edgeone.dev
 0.0.0.0 elegant-frock.shop
 0.0.0.0 eloreance.net
+0.0.0.0 elqano.shop
 0.0.0.0 eltrummoxiswarecloud.com
 0.0.0.0 emp-online-sales.shop
 0.0.0.0 emyportal.com
@@ -454,11 +461,15 @@
 0.0.0.0 extra-bronze-n3dvew9x-dpmkw6pb9gs8.edgeone.dev
 0.0.0.0 f40914238-3da7-4de7-8dee-307e6692cfb8.edgeone.dev
 0.0.0.0 facebook-reward.blogspot.com
+0.0.0.0 facebook-source.blogspot.com
 0.0.0.0 facebookaccountrecovery.blogspot.com
 0.0.0.0 falawartomin.net
 0.0.0.0 falesiarendivo.net
 0.0.0.0 fd1c90.lovessparkle.com
+0.0.0.0 felsorenki.de
 0.0.0.0 feronixprime74-ai.com
+0.0.0.0 ferrorendoriatm.com
+0.0.0.0 fg2345cfy.web.app
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
 0.0.0.0 filipesantoswp.com
@@ -490,6 +501,7 @@
 0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
+0.0.0.0 g1nz36.webwave.dev
 0.0.0.0 game3-dpqr2lflocne.edgeone.dev
 0.0.0.0 garantesure.live
 0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
@@ -578,6 +590,7 @@
 0.0.0.0 kelvaroqzindarel.com
 0.0.0.0 keratin-and-frizz-control-dpapjq923y3l.edgeone.dev
 0.0.0.0 kghmf4tfds.lovable.app
+0.0.0.0 kiki-delhado.hstn.me
 0.0.0.0 kjernefinevox-engine.com
 0.0.0.0 kkydas.shop
 0.0.0.0 klondiketradeai.net
@@ -609,6 +622,7 @@
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 locali.hub5783549.pro
 0.0.0.0 localnewsmatrix.com
+0.0.0.0 login-prod.mobaro.com
 0.0.0.0 lolawendell133rls1-183.workers.dev
 0.0.0.0 losadi-lasono.info
 0.0.0.0 lost-white-1nta5oel-dp6u2a421a8w.edgeone.dev
@@ -617,6 +631,7 @@
 0.0.0.0 luquno.pro
 0.0.0.0 lxuety.online
 0.0.0.0 lymmfyjd.com
+0.0.0.0 lynpj.com
 0.0.0.0 lythavo.vip
 0.0.0.0 m.whcore.com
 0.0.0.0 m4nlpd.casa
@@ -634,6 +649,7 @@
 0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
+0.0.0.0 mlbvcdrey.web.app
 0.0.0.0 modigborsvik.com
 0.0.0.0 mof-gov.web.app
 0.0.0.0 moganstvo-rastic.live
@@ -703,6 +719,7 @@
 0.0.0.0 orlen.click
 0.0.0.0 ornavkastlund.net
 0.0.0.0 orrderss942393id.eu.cc
+0.0.0.0 oryndraxa-gr.net
 0.0.0.0 outletklockow.pl
 0.0.0.0 outlook4-de.weebly.com
 0.0.0.0 owala-butelka.pl
@@ -734,6 +751,7 @@
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plarken.shop
 0.0.0.0 plataline-ai.digital
+0.0.0.0 platalineaipro.com
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
 0.0.0.0 plmirohet.com
@@ -767,6 +785,7 @@
 0.0.0.0 pub-8052ce3267374cdb8c339367d53d6605.r2.dev
 0.0.0.0 pub-883d90efa66242589b7b9354054a8b3b.r2.dev
 0.0.0.0 pub-a9e0176a1d2242e8a8d96f158d08c62b.r2.dev
+0.0.0.0 pub-ca1f7c0d107c4fe5a4f42bfad0c9003a.r2.dev
 0.0.0.0 pub-efff273419e34e7c8754dbbc2bc6ff12.r2.dev
 0.0.0.0 pub-f2ec4aa4192d4950abc21ae9510403d4.r2.dev
 0.0.0.0 pulsarvexline.click
@@ -825,8 +844,10 @@
 0.0.0.0 sascucom.gr.com
 0.0.0.0 sawmumkis.firebaseapp.com
 0.0.0.0 scandalinen.live
+0.0.0.0 schwabach.xn--schlsseldienst-service-portal-obd.de
 0.0.0.0 scompscarr.store
 0.0.0.0 sdimemanov.casa
+0.0.0.0 secureprizmexsolution-com.pages.dev
 0.0.0.0 segelrendiheim.net
 0.0.0.0 senwixtrade.com
 0.0.0.0 septicwoodlandpark.com
@@ -972,6 +993,7 @@
 0.0.0.0 ultracloses.space
 0.0.0.0 uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev
 0.0.0.0 unhaisomeg.store
+0.0.0.0 uniform-yellow-soki9nog-dpbvlf5s2p45.edgeone.dev
 0.0.0.0 unikalnyplsk.site
 0.0.0.0 unionapprenticeship.com
 0.0.0.0 unionterriensemble.web.app
@@ -1013,6 +1035,7 @@
 0.0.0.0 walnuhtperch.shop
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
+0.0.0.0 wavvrdresses.info
 0.0.0.0 webcontent-general-16cc.2600713026.workers.dev
 0.0.0.0 weizihua.github.io
 0.0.0.0 wenge-backpack.shop
@@ -1021,6 +1044,7 @@
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 wfor.cc
 0.0.0.0 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev
+0.0.0.0 wildthreadstudio.blogspot.com
 0.0.0.0 williamhomespace.com
 0.0.0.0 wimegeunlei.click
 0.0.0.0 win.host67.pl
@@ -1062,6 +1086,7 @@
 0.0.0.0 xs--ee.blogspot.com
 0.0.0.0 xuvrel.click
 0.0.0.0 xwprdter.shop
+0.0.0.0 yabbering-aqua-uwa65eea-dp7696byobli.edgeone.dev
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yarnawharf.digital
 0.0.0.0 yellow-frame-menagerie.lovable.app
