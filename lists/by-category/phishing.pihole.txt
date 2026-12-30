@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-30
-# Domains: 1078
+# Domains: 1075
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -314,7 +314,6 @@
 ||belloneparneve-ai.live^
 ||birke-vermostein.org^
 ||bisdank.cyou^
-||bitbullproltd.com^
 ||bitmaxair9solution.shop^
 ||bitradexpolska.com^
 ||bittomorena.pro^
@@ -361,7 +360,6 @@
 ||cindermarble.top^
 ||clamorcapital.com^
 ||claracontalia-br.com^
-||clarfondavia.pro^
 ||coassistingvaxxnadates.info^
 ||comizcepha.store^
 ||commercial-waste-removal.com^
@@ -728,7 +726,6 @@
 ||personelsecme.com^
 ||petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev^
 ||pewnytokenex-ai.com^
-||phontesystem.com^
 ||pinebronze.top^
 ||pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev^
 ||pko-poland-casino.tigrozavr.com^

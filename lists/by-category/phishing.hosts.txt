@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-30
-# Domains: 1078
+# Domains: 1075
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -314,7 +314,6 @@
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 birke-vermostein.org
 0.0.0.0 bisdank.cyou
-0.0.0.0 bitbullproltd.com
 0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitradexpolska.com
 0.0.0.0 bittomorena.pro
@@ -361,7 +360,6 @@
 0.0.0.0 cindermarble.top
 0.0.0.0 clamorcapital.com
 0.0.0.0 claracontalia-br.com
-0.0.0.0 clarfondavia.pro
 0.0.0.0 coassistingvaxxnadates.info
 0.0.0.0 comizcepha.store
 0.0.0.0 commercial-waste-removal.com
@@ -728,7 +726,6 @@
 0.0.0.0 personelsecme.com
 0.0.0.0 petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev
 0.0.0.0 pewnytokenex-ai.com
-0.0.0.0 phontesystem.com
 0.0.0.0 pinebronze.top
 0.0.0.0 pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev
 0.0.0.0 pko-poland-casino.tigrozavr.com

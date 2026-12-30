@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-30
-; Domains: 1078
+; Domains: 1075
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798612383 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798624591 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -624,8 +624,6 @@ birke-vermostein.org CNAME .
 *.birke-vermostein.org CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
-bitbullproltd.com CNAME .
-*.bitbullproltd.com CNAME .
 bitmaxair9solution.shop CNAME .
 *.bitmaxair9solution.shop CNAME .
 bitradexpolska.com CNAME .
@@ -718,8 +716,6 @@ clamorcapital.com CNAME .
 *.clamorcapital.com CNAME .
 claracontalia-br.com CNAME .
 *.claracontalia-br.com CNAME .
-clarfondavia.pro CNAME .
-*.clarfondavia.pro CNAME .
 coassistingvaxxnadates.info CNAME .
 *.coassistingvaxxnadates.info CNAME .
 comizcepha.store CNAME .
@@ -1452,8 +1448,6 @@ petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev CNAME .
 *.petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev CNAME .
 pewnytokenex-ai.com CNAME .
 *.pewnytokenex-ai.com CNAME .
-phontesystem.com CNAME .
-*.phontesystem.com CNAME .
 pinebronze.top CNAME .
 *.pinebronze.top CNAME .
 pitch-practice-tw-20261229-dppym3nedr8m.edgeone.dev CNAME .

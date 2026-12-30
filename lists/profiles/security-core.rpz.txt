@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-30
-; Domains: 1942
+; Domains: 1891
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798612383 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798624591 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -431,8 +431,6 @@ $TTL 3600
 *.188tyesy.vercel.app CNAME .
 189tyesy.vercel.app CNAME .
 *.189tyesy.vercel.app CNAME .
-18tllktok.xyz CNAME .
-*.18tllktok.xyz CNAME .
 1907453.my.id CNAME .
 *.1907453.my.id CNAME .
 190tyesy.vercel.app CNAME .
@@ -443,8 +441,6 @@ $TTL 3600
 *.1cftplatforma.digital CNAME .
 1earthliving.org CNAME .
 *.1earthliving.org CNAME .
-1wvfp73huh.ufs.sh CNAME .
-*.1wvfp73huh.ufs.sh CNAME .
 22lp1.784bcct.life CNAME .
 *.22lp1.784bcct.life CNAME .
 22qq-client.com CNAME .
@@ -455,8 +451,6 @@ $TTL 3600
 *.26usdm.oss-cn-beijing.aliyuncs.com CNAME .
 2goelectricity.cloud CNAME .
 *.2goelectricity.cloud CNAME .
-3byy0j.oss-cn-beijing.aliyuncs.com CNAME .
-*.3byy0j.oss-cn-beijing.aliyuncs.com CNAME .
 4eclient.com CNAME .
 *.4eclient.com CNAME .
 4eclient.org CNAME .
@@ -497,8 +491,6 @@ abudhabiwinch.com CNAME .
 *.abudhabiwinch.com CNAME .
 acc.jiangsujiaxue.com CNAME .
 *.acc.jiangsujiaxue.com CNAME .
-acd.munber.life CNAME .
-*.acd.munber.life CNAME .
 acms.saleseos.com CNAME .
 *.acms.saleseos.com CNAME .
 acrilicoporto.pt CNAME .
@@ -523,8 +515,6 @@ adzvelo.com CNAME .
 *.adzvelo.com CNAME .
 aegis.best CNAME .
 *.aegis.best CNAME .
-aetherius.live CNAME .
-*.aetherius.live CNAME .
 aftelecom.com.br CNAME .
 *.aftelecom.com.br CNAME .
 ahmedsaidlalna1798350977286.0840056.misitiohostgator.com CNAME .
@@ -643,8 +633,6 @@ antibotchecker.pro CNAME .
 *.antibotchecker.pro CNAME .
 anubis-client.net CNAME .
 *.anubis-client.net CNAME .
-anubisclient.net CNAME .
-*.anubisclient.net CNAME .
 anvil13.com CNAME .
 *.anvil13.com CNAME .
 apartsbook.pl CNAME .
@@ -739,8 +727,6 @@ backupso.com CNAME .
 *.backupso.com CNAME .
 bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link CNAME .
 *.bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link CNAME .
-balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev CNAME .
-*.balanced-red-emhnkdfj-dp7g2kvqxx8n.edgeone.dev CNAME .
 balladquartz.com CNAME .
 *.balladquartz.com CNAME .
 ballmos-versions.firebaseapp.com CNAME .
@@ -789,18 +775,12 @@ birke-vermostein.org CNAME .
 *.birke-vermostein.org CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
-bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
-*.bitbrowse.oss-cn-hongkong.aliyuncs.com CNAME .
-bitbullproltd.com CNAME .
-*.bitbullproltd.com CNAME .
 bitmaxair9solution.shop CNAME .
 *.bitmaxair9solution.shop CNAME .
 bitradexpolska.com CNAME .
 *.bitradexpolska.com CNAME .
 bittomorena.pro CNAME .
 *.bittomorena.pro CNAME .
-bkktech-thai.com CNAME .
-*.bkktech-thai.com CNAME .
 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev CNAME .
 *.blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev CNAME .
 blankeyeo.com CNAME .
@@ -923,8 +903,6 @@ casapepepuertosherry.es CNAME .
 *.casapepepuertosherry.es CNAME .
 casasmediterraneas.com CNAME .
 *.casasmediterraneas.com CNAME .
-cat.dashabi.in CNAME .
-*.cat.dashabi.in CNAME .
 cat.xiaojiji.nl CNAME .
 *.cat.xiaojiji.nl CNAME .
 cat.xiaoshabi.nl CNAME .
@@ -939,8 +917,6 @@ cdn.etbs.store CNAME .
 *.cdn.etbs.store CNAME .
 cdn.file6.goodid.com CNAME .
 *.cdn.file6.goodid.com CNAME .
-cdn.gomlab.com CNAME .
-*.cdn.gomlab.com CNAME .
 cdn.xiaoduoai.com CNAME .
 *.cdn.xiaoduoai.com CNAME .
 cebjiankb6.web.app CNAME .
@@ -963,14 +939,10 @@ cetteplateforme.digital CNAME .
 *.cetteplateforme.digital CNAME .
 cf99a7.yl029.com CNAME .
 *.cf99a7.yl029.com CNAME .
-cfs10.blog.daum.net CNAME .
-*.cfs10.blog.daum.net CNAME .
 cfs13.tistory.com CNAME .
 *.cfs13.tistory.com CNAME .
 cfs7.blog.daum.net CNAME .
 *.cfs7.blog.daum.net CNAME .
-cfs9.blog.daum.net CNAME .
-*.cfs9.blog.daum.net CNAME .
 chant66.com CNAME .
 *.chant66.com CNAME .
 chant98.com CNAME .
@@ -1007,8 +979,6 @@ clamorcapital.com CNAME .
 *.clamorcapital.com CNAME .
 claracontalia-br.com CNAME .
 *.claracontalia-br.com CNAME .
-clarfondavia.pro CNAME .
-*.clarfondavia.pro CNAME .
 class1004.dothome.co.kr CNAME .
 *.class1004.dothome.co.kr CNAME .
 cliffg.me CNAME .
@@ -1225,8 +1195,6 @@ dongyu.us CNAME .
 *.dongyu.us CNAME .
 donkeytourscroatia.com CNAME .
 *.donkeytourscroatia.com CNAME .
-donutclient.de CNAME .
-*.donutclient.de CNAME .
 donutclients.st CNAME .
 *.donutclients.st CNAME .
 donutdupe.org CNAME .
@@ -1435,8 +1403,6 @@ falsetry.com CNAME .
 *.falsetry.com CNAME .
 farmhelpersb.com CNAME .
 *.farmhelpersb.com CNAME .
-farmutils.com CNAME .
-*.farmutils.com CNAME .
 fcitantibot.pro CNAME .
 *.fcitantibot.pro CNAME .
 fd.v2downf.shop CNAME .
@@ -1493,8 +1459,6 @@ fishydial.paibakskamir.com CNAME .
 *.fishydial.paibakskamir.com CNAME .
 fkaopj.shop CNAME .
 *.fkaopj.shop CNAME .
-flexsportpools.com CNAME .
-*.flexsportpools.com CNAME .
 floppaclient.com CNAME .
 *.floppaclient.com CNAME .
 flowcore-express24.cfd CNAME .
@@ -1517,8 +1481,6 @@ form.nawpxp.com CNAME .
 *.form.nawpxp.com CNAME .
 formule-retractionprime.com CNAME .
 *.formule-retractionprime.com CNAME .
-forspeed.onlinedown.net CNAME .
-*.forspeed.onlinedown.net CNAME .
 forterendovale-nl.live CNAME .
 *.forterendovale-nl.live CNAME .
 forterichvere-fr.com CNAME .
@@ -1571,8 +1533,6 @@ furniupliving.com CNAME .
 *.furniupliving.com CNAME .
 fz.tiansys.cn CNAME .
 *.fz.tiansys.cn CNAME .
-gabyagozetim.com CNAME .
-*.gabyagozetim.com CNAME .
 galeri3.arkitera.com CNAME .
 *.galeri3.arkitera.com CNAME .
 galerisenimutiara.com CNAME .
@@ -1673,8 +1633,6 @@ h1aa5m.dooropeneracademy.com CNAME .
 *.h1aa5m.dooropeneracademy.com CNAME .
 hadescheats.cc CNAME .
 *.hadescheats.cc CNAME .
-haeum.nfile.net CNAME .
-*.haeum.nfile.net CNAME .
 halkiaslaw.screenconnect.com CNAME .
 *.halkiaslaw.screenconnect.com CNAME .
 halkidiki-realestate.gr CNAME .
@@ -1691,8 +1649,6 @@ hannahiokamoto.pages.dev CNAME .
 *.hannahiokamoto.pages.dev CNAME .
 happynewyearhehe.com CNAME .
 *.happynewyearhehe.com CNAME .
-hasalltalent.com CNAME .
-*.hasalltalent.com CNAME .
 haven-post.com CNAME .
 *.haven-post.com CNAME .
 heartdebts.com CNAME .
@@ -1723,8 +1679,6 @@ home-client-stetament.online CNAME .
 *.home-client-stetament.online CNAME .
 homlaokazjes.shop CNAME .
 *.homlaokazjes.shop CNAME .
-horizonlauncher.net CNAME .
-*.horizonlauncher.net CNAME .
 horno-rafelet.es CNAME .
 *.horno-rafelet.es CNAME .
 host-195-103-203-106.business.telecomitalia.it CNAME .
@@ -1743,8 +1697,6 @@ hseda.com CNAME .
 *.hseda.com CNAME .
 hsgaoxcs.my.id CNAME .
 *.hsgaoxcs.my.id CNAME .
-hskstrading.com CNAME .
-*.hskstrading.com CNAME .
 htdentshop.com CNAME .
 *.htdentshop.com CNAME .
 hukosop.digital CNAME .
@@ -1755,6 +1707,8 @@ hummertrackining.firebaseapp.com CNAME .
 *.hummertrackining.firebaseapp.com CNAME .
 huzz-client.com CNAME .
 *.huzz-client.com CNAME .
+hyperbeamparty.com CNAME .
+*.hyperbeamparty.com CNAME .
 hypixelrewardclaim.com CNAME .
 *.hypixelrewardclaim.com CNAME .
 i107695-nodevar-l6kw-dprupo753pje.edgeone.dev CNAME .
@@ -1793,8 +1747,6 @@ infringe-appeal-form-46401.web.app CNAME .
 *.infringe-appeal-form-46401.web.app CNAME .
 infrwin.ink CNAME .
 *.infrwin.ink CNAME .
-inkember2.com CNAME .
-*.inkember2.com CNAME .
 inpolst.2j1ka2d.click CNAME .
 *.inpolst.2j1ka2d.click CNAME .
 instagram-five-gamma.vercel.app CNAME .
@@ -1935,10 +1887,6 @@ konsor.ru CNAME .
 *.konsor.ru CNAME .
 konyakutuharf.net CNAME .
 *.konyakutuharf.net CNAME .
-kplks.hypstok.info CNAME .
-*.kplks.hypstok.info CNAME .
-kplkss.hypstok.info CNAME .
-*.kplkss.hypstok.info CNAME .
 kramersmarionnettes.com CNAME .
 *.kramersmarionnettes.com CNAME .
 kravexvynosvanz.com CNAME .
@@ -1993,8 +1941,6 @@ ledgeranity.cloud CNAME .
 *.ledgeranity.cloud CNAME .
 ledgior-live.weebly.com CNAME .
 *.ledgior-live.weebly.com CNAME .
-leisureconnecting.com CNAME .
-*.leisureconnecting.com CNAME .
 lesoirwarldyq.pro CNAME .
 *.lesoirwarldyq.pro CNAME .
 letak.zoom-apps.cz CNAME .
@@ -2149,12 +2095,8 @@ marlowclient.com CNAME .
 *.marlowclient.com CNAME .
 marlowclient.net CNAME .
 *.marlowclient.net CNAME .
-mccl.com.vn CNAME .
-*.mccl.com.vn CNAME .
 meadow-onyx.com CNAME .
 *.meadow-onyx.com CNAME .
-mebel-leningradka.ru CNAME .
-*.mebel-leningradka.ru CNAME .
 mebledfgesign.shop CNAME .
 *.mebledfgesign.shop CNAME .
 medises.co.kr CNAME .
@@ -2175,8 +2117,6 @@ meteorclients.com CNAME .
 *.meteorclients.com CNAME .
 metrics.gocloudmaps.com CNAME .
 *.metrics.gocloudmaps.com CNAME .
-mibd.org CNAME .
-*.mibd.org CNAME .
 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br CNAME .
 *.mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br CNAME .
 mikjv2zuc2ct-pages-dev.translate.goog CNAME .
@@ -2185,8 +2125,6 @@ mininews.kpzip.com CNAME .
 *.mininews.kpzip.com CNAME .
 miriamgualda.com.br CNAME .
 *.miriamgualda.com.br CNAME .
-misamasupply.com CNAME .
-*.misamasupply.com CNAME .
 missileperformance.hu CNAME .
 *.missileperformance.hu CNAME .
 mitreart.com CNAME .
@@ -2381,8 +2319,6 @@ nova-client.com CNAME .
 *.nova-client.com CNAME .
 nova-client.st CNAME .
 *.nova-client.st CNAME .
-novasms.com.mx CNAME .
-*.novasms.com.mx CNAME .
 now-07-12-26.click CNAME .
 *.now-07-12-26.click CNAME .
 nowdiario.click CNAME .
@@ -2431,8 +2367,6 @@ okhan.net CNAME .
 *.okhan.net CNAME .
 oknoplastik.sk CNAME .
 *.oknoplastik.sk CNAME .
-old.bullydog.com CNAME .
-*.old.bullydog.com CNAME .
 old.umcl.us CNAME .
 *.old.umcl.us CNAME .
 olx.171328482-wszystkie.shop CNAME .
@@ -2449,6 +2383,8 @@ omeldrane.com CNAME .
 *.omeldrane.com CNAME .
 onfiltre.com.tr CNAME .
 *.onfiltre.com.tr CNAME .
+onixone.com.co CNAME .
+*.onixone.com.co CNAME .
 onkomuzyk.pages.dev CNAME .
 *.onkomuzyk.pages.dev CNAME .
 onmobile.co.za CNAME .
@@ -2471,8 +2407,6 @@ ornavkastlund.net CNAME .
 *.ornavkastlund.net CNAME .
 orrderss942393id.eu.cc CNAME .
 *.orrderss942393id.eu.cc CNAME .
-ossapp.suning.com CNAME .
-*.ossapp.suning.com CNAME .
 outletklockow.pl CNAME .
 *.outletklockow.pl CNAME .
 outlook4-de.weebly.com CNAME .
@@ -2545,8 +2479,6 @@ phonemod.net CNAME .
 *.phonemod.net CNAME .
 phonepay.digital CNAME .
 *.phonepay.digital CNAME .
-phontesystem.com CNAME .
-*.phontesystem.com CNAME .
 pictureurl.com CNAME .
 *.pictureurl.com CNAME .
 pinebronze.top CNAME .
@@ -2597,8 +2529,6 @@ polinex.org CNAME .
 *.polinex.org CNAME .
 polinexclient.sbs CNAME .
 *.polinexclient.sbs CNAME .
-polyaris-beta.com CNAME .
-*.polyaris-beta.com CNAME .
 porsche-careers.com CNAME .
 *.porsche-careers.com CNAME .
 portbitsolution.com CNAME .
@@ -2623,8 +2553,6 @@ preciosasjoyitas.com.mx CNAME .
 *.preciosasjoyitas.com.mx CNAME .
 premier-send-post-2024.web.app CNAME .
 *.premier-send-post-2024.web.app CNAME .
-prepstarcenter.com CNAME .
-*.prepstarcenter.com CNAME .
 prestigeclient.net CNAME .
 *.prestigeclient.net CNAME .
 prestigeclient.st CNAME .
@@ -2639,8 +2567,6 @@ priskkak264.eu.cc CNAME .
 *.priskkak264.eu.cc CNAME .
 procuratio.nu CNAME .
 *.procuratio.nu CNAME .
-profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev CNAME .
-*.profitable-pink-0y9btnew-dpk6vqe6eheo.edgeone.dev CNAME .
 programandojuntos.us.tempcloudsite.com CNAME .
 *.programandojuntos.us.tempcloudsite.com CNAME .
 programloader.click CNAME .
@@ -2819,8 +2745,6 @@ reserve-night-here.com CNAME .
 *.reserve-night-here.com CNAME .
 reserve.xingchuanxiang.com CNAME .
 *.reserve.xingchuanxiang.com CNAME .
-reshow35.com CNAME .
-*.reshow35.com CNAME .
 residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev CNAME .
 *.residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev CNAME .
 reutilizemais.co.mz CNAME .
@@ -2871,8 +2795,6 @@ runelite.cc CNAME .
 *.runelite.cc CNAME .
 runeliteplus.net CNAME .
 *.runeliteplus.net CNAME .
-ruthaiv.com CNAME .
-*.ruthaiv.com CNAME .
 rwetadfopniyg.lovable.app CNAME .
 *.rwetadfopniyg.lovable.app CNAME .
 rz5a0h.0571zkfk.com CNAME .
@@ -2887,14 +2809,10 @@ s3.jkhfsadlkjk.rodeo CNAME .
 *.s3.jkhfsadlkjk.rodeo CNAME .
 s53.eu CNAME .
 *.s53.eu CNAME .
-s6k.hypstock.info CNAME .
-*.s6k.hypstock.info CNAME .
 sablethriftimance.net CNAME .
 *.sablethriftimance.net CNAME .
 saf-oil.ru CNAME .
 *.saf-oil.ru CNAME .
-safeifm.com CNAME .
-*.safeifm.com CNAME .
 safewatertech.com CNAME .
 *.safewatertech.com CNAME .
 safirioncorretora.com CNAME .
@@ -2923,14 +2841,10 @@ scompscarr.store CNAME .
 *.scompscarr.store CNAME .
 scope68.com CNAME .
 *.scope68.com CNAME .
-scrroeder.com CNAME .
-*.scrroeder.com CNAME .
 sdimemanov.casa CNAME .
 *.sdimemanov.casa CNAME .
 sdnau254.com CNAME .
 *.sdnau254.com CNAME .
-sec.dashabi.in CNAME .
-*.sec.dashabi.in CNAME .
 sec.xiaojiji.nl CNAME .
 *.sec.xiaojiji.nl CNAME .
 sec.xiaoshabi.nl CNAME .
@@ -3035,8 +2949,6 @@ skyblockprofileviewer.com CNAME .
 *.skyblockprofileviewer.com CNAME .
 skyblockriftmod.com CNAME .
 *.skyblockriftmod.com CNAME .
-skyblockrpc.com CNAME .
-*.skyblockrpc.com CNAME .
 skyhanni.dev CNAME .
 *.skyhanni.dev CNAME .
 skyhanni.me CNAME .
@@ -3163,8 +3075,6 @@ static.ilclock.com CNAME .
 *.static.ilclock.com CNAME .
 static.topxgun.com CNAME .
 *.static.topxgun.com CNAME .
-static.youdm.cn CNAME .
-*.static.youdm.cn CNAME .
 stationnement-antai-gouv-infractions.g-stav.eu CNAME .
 *.stationnement-antai-gouv-infractions.g-stav.eu CNAME .
 status.calis.exchange CNAME .
@@ -3421,6 +3331,8 @@ traveqinorux.pro CNAME .
 *.traveqinorux.pro CNAME .
 trazmion.shop CNAME .
 *.trazmion.shop CNAME .
+trek-pearl.com CNAME .
+*.trek-pearl.com CNAME .
 treuzinsorplatform.com CNAME .
 *.treuzinsorplatform.com CNAME .
 trevlico.cyou CNAME .
@@ -3529,8 +3441,6 @@ ukrainian-queens.com CNAME .
 *.ukrainian-queens.com CNAME .
 ultracloses.space CNAME .
 *.ultracloses.space CNAME .
-umutlukoop.com CNAME .
-*.umutlukoop.com CNAME .
 uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev CNAME .
 *.uneven-black-5xdy2tkb-dppc0h7mrpxy.edgeone.dev CNAME .
 unhaisomeg.store CNAME .
@@ -3551,8 +3461,6 @@ unityxprofit.net CNAME .
 *.unityxprofit.net CNAME .
 unogames.fun CNAME .
 *.unogames.fun CNAME .
-unojoin.com CNAME .
-*.unojoin.com CNAME .
 upaicdn.xinmei365.com CNAME .
 *.upaicdn.xinmei365.com CNAME .
 upchemicals.co.in CNAME .
@@ -3579,8 +3487,6 @@ uvv36gsbdd.cfd CNAME .
 *.uvv36gsbdd.cfd CNAME .
 uyotrasel.click CNAME .
 *.uyotrasel.click CNAME .
-v120733.dpvps.com.au CNAME .
-*.v120733.dpvps.com.au CNAME .
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
 *.v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
 vaibhavtripathi.in CNAME .
@@ -3621,8 +3527,6 @@ vexonmods.shop CNAME .
 *.vexonmods.shop CNAME .
 vgtwlrlx.shop CNAME .
 *.vgtwlrlx.shop CNAME .
-vinacomelectric.top CNAME .
-*.vinacomelectric.top CNAME .
 vine-linen.com CNAME .
 *.vine-linen.com CNAME .
 vineflick.digital CNAME .
@@ -3679,8 +3583,6 @@ wearsilent.com CNAME .
 *.wearsilent.com CNAME .
 webcontent-general-16cc.2600713026.workers.dev CNAME .
 *.webcontent-general-16cc.2600713026.workers.dev CNAME .
-websenorllc.com CNAME .
-*.websenorllc.com CNAME .
 website.mypetapp.co.za CNAME .
 *.website.mypetapp.co.za CNAME .
 weco2.oss-me-east-1.aliyuncs.com CNAME .
@@ -3723,14 +3625,10 @@ windo.oss-cn-hongkong.aliyuncs.com CNAME .
 *.windo.oss-cn-hongkong.aliyuncs.com CNAME .
 windomstatetheater.com CNAME .
 *.windomstatetheater.com CNAME .
-windriversfiles.imeitools.com CNAME .
-*.windriversfiles.imeitools.com CNAME .
 windstable.company CNAME .
 *.windstable.company CNAME .
 windthistle.glazepro.info CNAME .
 *.windthistle.glazepro.info CNAME .
-wintweakers.com CNAME .
-*.wintweakers.com CNAME .
 wirespacep.site CNAME .
 *.wirespacep.site CNAME .
 withdrawast-dpf5kpiguwr2.edgeone.dev CNAME .
