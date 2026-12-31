@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-31
-; Domains: 1095
+; Domains: 1086
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798698346 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798710827 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -520,8 +520,6 @@ allegro.safasdws.top CNAME .
 *.allegro.safasdws.top CNAME .
 allegrolokalnie.aukcja522.shop CNAME .
 *.allegrolokalnie.aukcja522.shop CNAME .
-allegrolokalnie.dawdaw.sbs CNAME .
-*.allegrolokalnie.dawdaw.sbs CNAME .
 allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
 *.allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
 allegrolokalnie.id-jkf8fgh3ib.rest CNAME .
@@ -714,8 +712,6 @@ chey-luxe-platform-pro.pages.dev CNAME .
 *.chey-luxe-platform-pro.pages.dev CNAME .
 chivukuvuku.com CNAME .
 *.chivukuvuku.com CNAME .
-chocolate-ilove.sbs CNAME .
-*.chocolate-ilove.sbs CNAME .
 cindermarble.top CNAME .
 *.cindermarble.top CNAME .
 civiltechc.com CNAME .
@@ -770,8 +766,6 @@ dakloun.firebaseapp.com CNAME .
 *.dakloun.firebaseapp.com CNAME .
 datasarcti.casa CNAME .
 *.datasarcti.casa CNAME .
-davidmcgibney.org CNAME .
-*.davidmcgibney.org CNAME .
 dekyrie-entry-gate.base44.app CNAME .
 *.dekyrie-entry-gate.base44.app CNAME .
 delivery-dhlswitzerland.web.app CNAME .
@@ -950,8 +944,6 @@ finvardo.net CNAME .
 *.finvardo.net CNAME .
 finzy8-ut19.sbs CNAME .
 *.finzy8-ut19.sbs CNAME .
-fiord-coinmere.org CNAME .
-*.fiord-coinmere.org CNAME .
 fipoxoo.com CNAME .
 *.fipoxoo.com CNAME .
 fkaopj.shop CNAME .
@@ -1294,8 +1286,6 @@ mof-gov.web.app CNAME .
 *.mof-gov.web.app CNAME .
 moganstvo-rastic.live CNAME .
 *.moganstvo-rastic.live CNAME .
-motufondura.pro CNAME .
-*.motufondura.pro CNAME .
 movingbtrades.net CNAME .
 *.movingbtrades.net CNAME .
 moyazi-kayizi.info CNAME .
@@ -1578,8 +1568,6 @@ quantgptv5-click.pages.dev CNAME .
 *.quantgptv5-click.pages.dev CNAME .
 quantum-capital.live CNAME .
 *.quantum-capital.live CNAME .
-quantumaitechnology.digital CNAME .
-*.quantumaitechnology.digital CNAME .
 quiglyai.net CNAME .
 *.quiglyai.net CNAME .
 qvantaro-digital.pages.dev CNAME .
@@ -1842,8 +1830,6 @@ telecorexo.help CNAME .
 *.telecorexo.help CNAME .
 teleevatex.club CNAME .
 *.teleevatex.club CNAME .
-teleocatxr.icu CNAME .
-*.teleocatxr.icu CNAME .
 telephoexs.help CNAME .
 *.telephoexs.help CNAME .
 teleshadoi.help CNAME .
@@ -1992,8 +1978,6 @@ usabotposhmark.com CNAME .
 *.usabotposhmark.com CNAME .
 ushaui.pages.dev CNAME .
 *.ushaui.pages.dev CNAME .
-uvv36gsbdd.cfd CNAME .
-*.uvv36gsbdd.cfd CNAME .
 uyotrasel.click CNAME .
 *.uyotrasel.click CNAME .
 valenzaalpha-aiv.org CNAME .
@@ -2028,8 +2012,6 @@ vinstvera-se.net CNAME .
 *.vinstvera-se.net CNAME .
 vinted.etnie-okazje6271392.shop CNAME .
 *.vinted.etnie-okazje6271392.shop CNAME .
-vinted.pl-zamowienie192391238.cfd CNAME .
-*.vinted.pl-zamowienie192391238.cfd CNAME .
 virgin-ai.click CNAME .
 *.virgin-ai.click CNAME .
 visionkeflexfin-digital.pages.dev CNAME .

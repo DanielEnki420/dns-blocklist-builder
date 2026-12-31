@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2026-12-31
-# Domains: 1095
+# Domains: 1086
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -262,7 +262,6 @@
 ||allegro.pl-ogloszezenie12489187.shop^
 ||allegro.safasdws.top^
 ||allegrolokalnie.aukcja522.shop^
-||allegrolokalnie.dawdaw.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
@@ -359,7 +358,6 @@
 ||cf99a7.yl029.com^
 ||chey-luxe-platform-pro.pages.dev^
 ||chivukuvuku.com^
-||chocolate-ilove.sbs^
 ||cindermarble.top^
 ||civiltechc.com^
 ||clamorcapital.com^
@@ -387,7 +385,6 @@
 ||d8199v.motefapakufinani.info^
 ||dakloun.firebaseapp.com^
 ||datasarcti.casa^
-||davidmcgibney.org^
 ||dekyrie-entry-gate.base44.app^
 ||delivery-dhlswitzerland.web.app^
 ||desmoinesiaseamlessgutters.com^
@@ -477,7 +474,6 @@
 ||finmanage.live^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
-||fiord-coinmere.org^
 ||fipoxoo.com^
 ||fkaopj.shop^
 ||flowcore-express24.cfd^
@@ -649,7 +645,6 @@
 ||modigborsvik.com^
 ||mof-gov.web.app^
 ||moganstvo-rastic.live^
-||motufondura.pro^
 ||movingbtrades.net^
 ||moyazi-kayizi.info^
 ||msgvpop.wixsite.com^
@@ -791,7 +786,6 @@
 ||quantezorio.live^
 ||quantgptv5-click.pages.dev^
 ||quantum-capital.live^
-||quantumaitechnology.digital^
 ||quiglyai.net^
 ||qvantaro-digital.pages.dev^
 ||qwyg9j.gans-law.com^
@@ -923,7 +917,6 @@
 ||telecisxsu.love^
 ||telecorexo.help^
 ||teleevatex.club^
-||teleocatxr.icu^
 ||telephoexs.help^
 ||teleshadoi.help^
 ||teletlnexs.beer^
@@ -998,7 +991,6 @@
 ||urbotrade.com^
 ||usabotposhmark.com^
 ||ushaui.pages.dev^
-||uvv36gsbdd.cfd^
 ||uyotrasel.click^
 ||valenzaalpha-aiv.org^
 ||valimoreza-ai.com^
@@ -1016,7 +1008,6 @@
 ||vineflick.digital^
 ||vinstvera-se.net^
 ||vinted.etnie-okazje6271392.shop^
-||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
 ||visionkeflexfin-digital.pages.dev^
 ||vlamwaardiek.net^

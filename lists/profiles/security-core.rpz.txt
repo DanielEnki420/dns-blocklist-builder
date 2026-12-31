@@ -4,12 +4,12 @@
 ; Categories: malware, phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-31
-; Domains: 1911
+; Domains: 1892
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798698346 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798710827 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -581,8 +581,6 @@ allegro.wicreset.pl CNAME .
 *.allegro.wicreset.pl CNAME .
 allegrolokalnie.aukcja522.shop CNAME .
 *.allegrolokalnie.aukcja522.shop CNAME .
-allegrolokalnie.dawdaw.sbs CNAME .
-*.allegrolokalnie.dawdaw.sbs CNAME .
 allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
 *.allegrolokalnie.id-7543n283sjd4lk2.club CNAME .
 allegrolokalnie.id-jkf8fgh3ib.rest CNAME .
@@ -767,8 +765,6 @@ beoauto.alexion.rs CNAME .
 *.beoauto.alexion.rs CNAME .
 best.obs.cn-sz1.ctyun.cn CNAME .
 *.best.obs.cn-sz1.ctyun.cn CNAME .
-bestdog.cfd CNAME .
-*.bestdog.cfd CNAME .
 bhenchod.rabinda-sarobar.online CNAME .
 *.bhenchod.rabinda-sarobar.online CNAME .
 bigs.bikershop.biz CNAME .
@@ -971,8 +967,6 @@ chisel60.com CNAME .
 *.chisel60.com CNAME .
 chivukuvuku.com CNAME .
 *.chivukuvuku.com CNAME .
-chocolate-ilove.sbs CNAME .
-*.chocolate-ilove.sbs CNAME .
 chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 *.chromesex64.oss-cn-hongkong.aliyuncs.com CNAME .
 churchinmanila.org CNAME .
@@ -1115,8 +1109,6 @@ datasarcti.casa CNAME .
 *.datasarcti.casa CNAME .
 dav.aventura-valet-parking.com CNAME .
 *.dav.aventura-valet-parking.com CNAME .
-davidmcgibney.org CNAME .
-*.davidmcgibney.org CNAME .
 dcrun.co.uk CNAME .
 *.dcrun.co.uk CNAME .
 dcwblida.dz CNAME .
@@ -1467,8 +1459,6 @@ finvardo.net CNAME .
 *.finvardo.net CNAME .
 finzy8-ut19.sbs CNAME .
 *.finzy8-ut19.sbs CNAME .
-fiord-coinmere.org CNAME .
-*.fiord-coinmere.org CNAME .
 fipoxoo.com CNAME .
 *.fipoxoo.com CNAME .
 firmamentclient.com CNAME .
@@ -2069,8 +2059,6 @@ mail.nflsunday.shop CNAME .
 *.mail.nflsunday.shop CNAME .
 mail.one-piece.live CNAME .
 *.mail.one-piece.live CNAME .
-mail.one-piece.sbs CNAME .
-*.mail.one-piece.sbs CNAME .
 mail.pokemonetb.shop CNAME .
 *.mail.pokemonetb.shop CNAME .
 mail.pokemonetb.store CNAME .
@@ -2171,8 +2159,6 @@ mogimall.com CNAME .
 *.mogimall.com CNAME .
 moniquejhingon.com CNAME .
 *.moniquejhingon.com CNAME .
-motufondura.pro CNAME .
-*.motufondura.pro CNAME .
 movingbtrades.net CNAME .
 *.movingbtrades.net CNAME .
 moyazi-kayizi.info CNAME .
@@ -2493,8 +2479,6 @@ pewnytokenex-ai.com CNAME .
 *.pewnytokenex-ai.com CNAME .
 pfatrivandrum.org CNAME .
 *.pfatrivandrum.org CNAME .
-phonemod.net CNAME .
-*.phonemod.net CNAME .
 phonepay.digital CNAME .
 *.phonepay.digital CNAME .
 pictureurl.com CNAME .
@@ -2547,8 +2531,6 @@ polarclient.net CNAME .
 *.polarclient.net CNAME .
 polinex.org CNAME .
 *.polinex.org CNAME .
-polinexclient.sbs CNAME .
-*.polinexclient.sbs CNAME .
 porsche-careers.com CNAME .
 *.porsche-careers.com CNAME .
 portbitsolution.com CNAME .
@@ -2665,8 +2647,6 @@ quantgptv5-click.pages.dev CNAME .
 *.quantgptv5-click.pages.dev CNAME .
 quantum-capital.live CNAME .
 *.quantum-capital.live CNAME .
-quantumaitechnology.digital CNAME .
-*.quantumaitechnology.digital CNAME .
 quartz-opal.com CNAME .
 *.quartz-opal.com CNAME .
 quiclkq.com CNAME .
@@ -2817,8 +2797,6 @@ rwetadfopniyg.lovable.app CNAME .
 *.rwetadfopniyg.lovable.app CNAME .
 rz5a0h.0571zkfk.com CNAME .
 *.rz5a0h.0571zkfk.com CNAME .
-s.grea2t.cfd CNAME .
-*.s.grea2t.cfd CNAME .
 s1.jkhfsadlkjk.rodeo CNAME .
 *.s1.jkhfsadlkjk.rodeo CNAME .
 s2.jkhfsadlkjk.rodeo CNAME .
@@ -2907,8 +2885,6 @@ sgraturedi.casa CNAME .
 *.sgraturedi.casa CNAME .
 shaderzone.org CNAME .
 *.shaderzone.org CNAME .
-shcmd.cfd CNAME .
-*.shcmd.cfd CNAME .
 shiksharatna.com CNAME .
 *.shiksharatna.com CNAME .
 shipminttracking.net CNAME .
@@ -3063,8 +3039,6 @@ spotlexapronx-digital.pages.dev CNAME .
 *.spotlexapronx-digital.pages.dev CNAME .
 sprucewillow17.com CNAME .
 *.sprucewillow17.com CNAME .
-src1.minibai.com CNAME .
-*.src1.minibai.com CNAME .
 srrealestate.techzonecam.com CNAME .
 *.srrealestate.techzonecam.com CNAME .
 srsorvete.com.br CNAME .
@@ -3233,8 +3207,6 @@ telecorexo.help CNAME .
 *.telecorexo.help CNAME .
 teleevatex.club CNAME .
 *.teleevatex.club CNAME .
-teleocatxr.icu CNAME .
-*.teleocatxr.icu CNAME .
 telephoexs.help CNAME .
 *.telephoexs.help CNAME .
 teleshadoi.help CNAME .
@@ -3397,10 +3369,6 @@ truvantamarnoxispulse.com CNAME .
 *.truvantamarnoxispulse.com CNAME .
 truvantamarnoxisventure.com CNAME .
 *.truvantamarnoxisventure.com CNAME .
-tunnel-pw.sbs CNAME .
-*.tunnel-pw.sbs CNAME .
-tunnel-silent.sbs CNAME .
-*.tunnel-silent.sbs CNAME .
 tuzkohozamvar.net CNAME .
 *.tuzkohozamvar.net CNAME .
 twitch.tj CNAME .
@@ -3429,8 +3397,6 @@ u.nflsunday.shop CNAME .
 *.u.nflsunday.shop CNAME .
 u.one-piece.live CNAME .
 *.u.one-piece.live CNAME .
-u.one-piece.sbs CNAME .
-*.u.one-piece.sbs CNAME .
 u.pokemonetb.shop CNAME .
 *.u.pokemonetb.shop CNAME .
 u.pokemonetb.store CNAME .
@@ -3515,8 +3481,6 @@ ushaui.pages.dev CNAME .
 *.ushaui.pages.dev CNAME .
 utparral.edu.mx CNAME .
 *.utparral.edu.mx CNAME .
-uvv36gsbdd.cfd CNAME .
-*.uvv36gsbdd.cfd CNAME .
 uyotrasel.click CNAME .
 *.uyotrasel.click CNAME .
 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com CNAME .
@@ -3565,8 +3529,6 @@ vinstvera-se.net CNAME .
 *.vinstvera-se.net CNAME .
 vinted.etnie-okazje6271392.shop CNAME .
 *.vinted.etnie-okazje6271392.shop CNAME .
-vinted.pl-zamowienie192391238.cfd CNAME .
-*.vinted.pl-zamowienie192391238.cfd CNAME .
 virgin-ai.click CNAME .
 *.virgin-ai.click CNAME .
 visam.info CNAME .

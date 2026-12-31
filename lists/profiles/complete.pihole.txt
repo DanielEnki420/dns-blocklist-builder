@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2026-12-31
-# Domains: 2871
+# Domains: 2852
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -481,7 +481,6 @@
 ||allegro.safasdws.top^
 ||allegro.wicreset.pl^
 ||allegrolokalnie.aukcja522.shop^
-||allegrolokalnie.dawdaw.sbs^
 ||allegrolokalnie.id-7543n283sjd4lk2.club^
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
@@ -623,7 +622,6 @@
 ||benshamcentre.co.uk^
 ||beoauto.alexion.rs^
 ||best.obs.cn-sz1.ctyun.cn^
-||bestdog.cfd^
 ||bhenchod.rabinda-sarobar.online^
 ||bidclix.com^
 ||bidpapers.com^
@@ -769,7 +767,6 @@
 ||chiptune.com^
 ||chisel60.com^
 ||chivukuvuku.com^
-||chocolate-ilove.sbs^
 ||chromesex64.oss-cn-hongkong.aliyuncs.com^
 ||churchinmanila.org^
 ||cindermarble.top^
@@ -898,7 +895,6 @@
 ||data.yhydl.com^
 ||datasarcti.casa^
 ||dav.aventura-valet-parking.com^
-||davidmcgibney.org^
 ||dcrun.co.uk^
 ||dcwblida.dz^
 ||de-rt.com^
@@ -1133,7 +1129,6 @@
 ||finmanage.live^
 ||finvardo.net^
 ||finzy8-ut19.sbs^
-||fiord-coinmere.org^
 ||fipoxoo.com^
 ||fireads.org^
 ||firmamentclient.com^
@@ -1576,7 +1571,6 @@
 ||mail.nflrestock.store^
 ||mail.nflsunday.shop^
 ||mail.one-piece.live^
-||mail.one-piece.sbs^
 ||mail.pokemonetb.shop^
 ||mail.pokemonetb.store^
 ||mail.portablespeakers.shop^
@@ -1666,7 +1660,6 @@
 ||moniquejhingon.com^
 ||monkeyapes.com^
 ||motionspots.com^
-||motufondura.pro^
 ||movingbtrades.net^
 ||moyazi-kayizi.info^
 ||mparivahan-challanlink.org^
@@ -1895,7 +1888,6 @@
 ||pewnytokenex-ai.com^
 ||pfatrivandrum.org^
 ||philosophia-perennis.com^
-||phonemod.net^
 ||phonepay.digital^
 ||pi-news.net^
 ||pictureurl.com^
@@ -1930,7 +1922,6 @@
 ||poland-corepay4.eu.cc^
 ||polarclient.net^
 ||polinex.org^
-||polinexclient.sbs^
 ||polishedfolly.com^
 ||politikstube.com^
 ||popup.msn.com^
@@ -2019,7 +2010,6 @@
 ||quantgptv5-click.pages.dev^
 ||quantserve.com^
 ||quantum-capital.live^
-||quantumaitechnology.digital^
 ||quartz-opal.com^
 ||quiclkq.com^
 ||quiglyai.net^
@@ -2145,7 +2135,6 @@
 ||russiatoday.ru^
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
-||s.grea2t.cfd^
 ||s.onlinharshmadia.com^
 ||s1.jkhfsadlkjk.rodeo^
 ||s2.jkhfsadlkjk.rodeo^
@@ -2209,7 +2198,6 @@
 ||sgraturedi.casa^
 ||shaderzone.org^
 ||sharethrough.com^
-||shcmd.cfd^
 ||shiksharatna.com^
 ||shine.cn^
 ||shinystat.com^
@@ -2336,7 +2324,6 @@
 ||sputniknewslv.com^
 ||sputnikportal.rs^
 ||spywords.com^
-||src1.minibai.com^
 ||srrealestate.techzonecam.com^
 ||srsorvete.com.br^
 ||srvmath.com^
@@ -2463,7 +2450,6 @@
 ||telecisxsu.love^
 ||telecorexo.help^
 ||teleevatex.club^
-||teleocatxr.icu^
 ||telephoexs.help^
 ||teleshadoi.help^
 ||teletlnexs.beer^
@@ -2597,8 +2583,6 @@
 ||tsa-f.webex.com^
 ||tsargrad.tv^
 ||tsyndicate.com^
-||tunnel-pw.sbs^
-||tunnel-silent.sbs^
 ||turn.com^
 ||tuzkohozamvar.net^
 ||tvc.ru^
@@ -2617,7 +2601,6 @@
 ||u.nflrestock.store^
 ||u.nflsunday.shop^
 ||u.one-piece.live^
-||u.one-piece.sbs^
 ||u.pokemonetb.shop^
 ||u.pokemonetb.store^
 ||u.portablespeakers.shop^
@@ -2672,7 +2655,6 @@
 ||userreplay.com^
 ||ushaui.pages.dev^
 ||utparral.edu.mx^
-||uvv36gsbdd.cfd^
 ||uyotrasel.click^
 ||v2rabhrpc.oss-ap-southeast-1.aliyuncs.com^
 ||vaibhavtripathi.in^
@@ -2705,7 +2687,6 @@
 ||vineflick.digital^
 ||vinstvera-se.net^
 ||vinted.etnie-okazje6271392.shop^
-||vinted.pl-zamowienie192391238.cfd^
 ||virgin-ai.click^
 ||visam.info^
 ||visionkeflexfin-digital.pages.dev^

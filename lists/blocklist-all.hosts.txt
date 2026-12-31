@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-31
 # Categories: 11
-# Domains: 2871
+# Domains: 2852
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -481,7 +481,6 @@
 0.0.0.0 allegro.safasdws.top
 0.0.0.0 allegro.wicreset.pl
 0.0.0.0 allegrolokalnie.aukcja522.shop
-0.0.0.0 allegrolokalnie.dawdaw.sbs
 0.0.0.0 allegrolokalnie.id-7543n283sjd4lk2.club
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
@@ -623,7 +622,6 @@
 0.0.0.0 benshamcentre.co.uk
 0.0.0.0 beoauto.alexion.rs
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
-0.0.0.0 bestdog.cfd
 0.0.0.0 bhenchod.rabinda-sarobar.online
 0.0.0.0 bidclix.com
 0.0.0.0 bidpapers.com
@@ -769,7 +767,6 @@
 0.0.0.0 chiptune.com
 0.0.0.0 chisel60.com
 0.0.0.0 chivukuvuku.com
-0.0.0.0 chocolate-ilove.sbs
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 churchinmanila.org
 0.0.0.0 cindermarble.top
@@ -898,7 +895,6 @@
 0.0.0.0 data.yhydl.com
 0.0.0.0 datasarcti.casa
 0.0.0.0 dav.aventura-valet-parking.com
-0.0.0.0 davidmcgibney.org
 0.0.0.0 dcrun.co.uk
 0.0.0.0 dcwblida.dz
 0.0.0.0 de-rt.com
@@ -1133,7 +1129,6 @@
 0.0.0.0 finmanage.live
 0.0.0.0 finvardo.net
 0.0.0.0 finzy8-ut19.sbs
-0.0.0.0 fiord-coinmere.org
 0.0.0.0 fipoxoo.com
 0.0.0.0 fireads.org
 0.0.0.0 firmamentclient.com
@@ -1576,7 +1571,6 @@
 0.0.0.0 mail.nflrestock.store
 0.0.0.0 mail.nflsunday.shop
 0.0.0.0 mail.one-piece.live
-0.0.0.0 mail.one-piece.sbs
 0.0.0.0 mail.pokemonetb.shop
 0.0.0.0 mail.pokemonetb.store
 0.0.0.0 mail.portablespeakers.shop
@@ -1666,7 +1660,6 @@
 0.0.0.0 moniquejhingon.com
 0.0.0.0 monkeyapes.com
 0.0.0.0 motionspots.com
-0.0.0.0 motufondura.pro
 0.0.0.0 movingbtrades.net
 0.0.0.0 moyazi-kayizi.info
 0.0.0.0 mparivahan-challanlink.org
@@ -1895,7 +1888,6 @@
 0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 philosophia-perennis.com
-0.0.0.0 phonemod.net
 0.0.0.0 phonepay.digital
 0.0.0.0 pi-news.net
 0.0.0.0 pictureurl.com
@@ -1930,7 +1922,6 @@
 0.0.0.0 poland-corepay4.eu.cc
 0.0.0.0 polarclient.net
 0.0.0.0 polinex.org
-0.0.0.0 polinexclient.sbs
 0.0.0.0 polishedfolly.com
 0.0.0.0 politikstube.com
 0.0.0.0 popup.msn.com
@@ -2019,7 +2010,6 @@
 0.0.0.0 quantgptv5-click.pages.dev
 0.0.0.0 quantserve.com
 0.0.0.0 quantum-capital.live
-0.0.0.0 quantumaitechnology.digital
 0.0.0.0 quartz-opal.com
 0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
@@ -2145,7 +2135,6 @@
 0.0.0.0 russiatoday.ru
 0.0.0.0 rwetadfopniyg.lovable.app
 0.0.0.0 rz5a0h.0571zkfk.com
-0.0.0.0 s.grea2t.cfd
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s1.jkhfsadlkjk.rodeo
 0.0.0.0 s2.jkhfsadlkjk.rodeo
@@ -2209,7 +2198,6 @@
 0.0.0.0 sgraturedi.casa
 0.0.0.0 shaderzone.org
 0.0.0.0 sharethrough.com
-0.0.0.0 shcmd.cfd
 0.0.0.0 shiksharatna.com
 0.0.0.0 shine.cn
 0.0.0.0 shinystat.com
@@ -2336,7 +2324,6 @@
 0.0.0.0 sputniknewslv.com
 0.0.0.0 sputnikportal.rs
 0.0.0.0 spywords.com
-0.0.0.0 src1.minibai.com
 0.0.0.0 srrealestate.techzonecam.com
 0.0.0.0 srsorvete.com.br
 0.0.0.0 srvmath.com
@@ -2463,7 +2450,6 @@
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
 0.0.0.0 teleevatex.club
-0.0.0.0 teleocatxr.icu
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help
 0.0.0.0 teletlnexs.beer
@@ -2597,8 +2583,6 @@
 0.0.0.0 tsa-f.webex.com
 0.0.0.0 tsargrad.tv
 0.0.0.0 tsyndicate.com
-0.0.0.0 tunnel-pw.sbs
-0.0.0.0 tunnel-silent.sbs
 0.0.0.0 turn.com
 0.0.0.0 tuzkohozamvar.net
 0.0.0.0 tvc.ru
@@ -2617,7 +2601,6 @@
 0.0.0.0 u.nflrestock.store
 0.0.0.0 u.nflsunday.shop
 0.0.0.0 u.one-piece.live
-0.0.0.0 u.one-piece.sbs
 0.0.0.0 u.pokemonetb.shop
 0.0.0.0 u.pokemonetb.store
 0.0.0.0 u.portablespeakers.shop
@@ -2672,7 +2655,6 @@
 0.0.0.0 userreplay.com
 0.0.0.0 ushaui.pages.dev
 0.0.0.0 utparral.edu.mx
-0.0.0.0 uvv36gsbdd.cfd
 0.0.0.0 uyotrasel.click
 0.0.0.0 v2rabhrpc.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 vaibhavtripathi.in
@@ -2705,7 +2687,6 @@
 0.0.0.0 vineflick.digital
 0.0.0.0 vinstvera-se.net
 0.0.0.0 vinted.etnie-okazje6271392.shop
-0.0.0.0 vinted.pl-zamowienie192391238.cfd
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
 0.0.0.0 visionkeflexfin-digital.pages.dev
