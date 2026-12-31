@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2026-12-31
-# Domains: 1892
+# Domains: 1917
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -311,6 +311,7 @@
 0.0.0.0 amaz0n.com-verification-need-update.162-222-205-219.cpanel.site
 0.0.0.0 amazonwebmailhosting.s3.us-east-1.amazonaws.com
 0.0.0.0 amcchina.com
+0.0.0.0 amegyfrost.com
 0.0.0.0 aneoosthesia.info
 0.0.0.0 annadegismen.com
 0.0.0.0 annlivesley.wixsite.com
@@ -333,6 +334,7 @@
 0.0.0.0 apps-ledgrr-live.wixstudio.com
 0.0.0.0 apptool63.cc
 0.0.0.0 aqianniao.com
+0.0.0.0 arabepolyr.casa
 0.0.0.0 aralufe.com
 0.0.0.0 ardguisser.com
 0.0.0.0 arditopossedurio.org
@@ -354,6 +356,7 @@
 0.0.0.0 audicontadores.com
 0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 auntrixcipherai.com
+0.0.0.0 aurextradeai.net
 0.0.0.0 aurilinebtc82trade.com
 0.0.0.0 aurinmovia.net
 0.0.0.0 auroralinkplatform.com
@@ -368,9 +371,11 @@
 0.0.0.0 balladquartz.com
 0.0.0.0 ballmos-versions.firebaseapp.com
 0.0.0.0 bamautzky.de
+0.0.0.0 banglabadminton-dphvuzve8hxq.edgeone.dev
 0.0.0.0 banglatigers.ae
 0.0.0.0 baolongwes.oss-ap-southeast-1.aliyuncs.com
 0.0.0.0 baritoneclient.net
+0.0.0.0 bass.ipos.mu
 0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
 0.0.0.0 bazaarflipper.com
@@ -384,7 +389,9 @@
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 benshamcentre.co.uk
 0.0.0.0 beoauto.alexion.rs
+0.0.0.0 besalouleve.autos
 0.0.0.0 best.obs.cn-sz1.ctyun.cn
+0.0.0.0 bexchatforember-dpa86j2a3eki.edgeone.dev
 0.0.0.0 bhenchod.rabinda-sarobar.online
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 birke-vermostein.org
@@ -448,8 +455,10 @@
 0.0.0.0 cachedview.com
 0.0.0.0 cadgemmsjazzing.info
 0.0.0.0 caishouyadoru.com
+0.0.0.0 calverospark-ai.com
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
+0.0.0.0 can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev
 0.0.0.0 captcha.trip-79.at
 0.0.0.0 captcha.trip81co.co
 0.0.0.0 carmine-sandals.shop
@@ -563,6 +572,7 @@
 0.0.0.0 deathtools.space
 0.0.0.0 dekyrie-entry-gate.base44.app
 0.0.0.0 del.sou.pp.ua
+0.0.0.0 delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev
 0.0.0.0 delivery-dhlswitzerland.web.app
 0.0.0.0 delp-heizungsbau.de
 0.0.0.0 delta-canvas.com
@@ -595,6 +605,7 @@
 0.0.0.0 dlied6.yz.tcdnos.com
 0.0.0.0 dmoneii.com
 0.0.0.0 dnlstic.eu.cc
+0.0.0.0 dnlvstc.eu.cc
 0.0.0.0 dogeurl.com
 0.0.0.0 doktor-42.pages.dev
 0.0.0.0 dokumenten-zustellung.com
@@ -690,6 +701,7 @@
 0.0.0.0 eu.makeforms.io
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 everydayvista.com
+0.0.0.0 exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev
 0.0.0.0 exchange-pairs.live
 0.0.0.0 exelonplatformaia.net
 0.0.0.0 exothermisscally.info
@@ -737,6 +749,7 @@
 0.0.0.0 firo.to
 0.0.0.0 first-security-verden.de
 0.0.0.0 fishydial.paibakskamir.com
+0.0.0.0 fisio7-temporibus18.sbs
 0.0.0.0 fkaopj.shop
 0.0.0.0 floppaclient.com
 0.0.0.0 flowcore-express24.cfd
@@ -801,6 +814,7 @@
 0.0.0.0 gls-grobap.eu.cc
 0.0.0.0 glyphsrc.net
 0.0.0.0 goldqueen.net
+0.0.0.0 golzani.com
 0.0.0.0 goodlandfp.com
 0.0.0.0 gosunbarsko.com
 0.0.0.0 goto.stnts.com
@@ -880,6 +894,7 @@
 0.0.0.0 infomaker.jp
 0.0.0.0 infringe-appeal-form-46401.web.app
 0.0.0.0 infrwin.ink
+0.0.0.0 ingratorme.casa
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
 0.0.0.0 instantcapextech.com
@@ -941,6 +956,7 @@
 0.0.0.0 khavar.com
 0.0.0.0 kiki-delhado.hstn.me
 0.0.0.0 kimyen.net
+0.0.0.0 kindleputaly.info
 0.0.0.0 kits.frog.tw
 0.0.0.0 kittycraftplugins.net
 0.0.0.0 kjernefinevox-engine.com
@@ -1055,6 +1071,7 @@
 0.0.0.0 maradomessiano.firebaseapp.com
 0.0.0.0 marlowclient.com
 0.0.0.0 marlowclient.net
+0.0.0.0 maxis.mycnixn.com
 0.0.0.0 meadow-onyx.com
 0.0.0.0 mebledfgesign.shop
 0.0.0.0 medises.co.kr
@@ -1066,6 +1083,7 @@
 0.0.0.0 metamask-connect.vercel.app
 0.0.0.0 meteorclients.com
 0.0.0.0 metrics.gocloudmaps.com
+0.0.0.0 mienoskarb.net
 0.0.0.0 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 mininews.kpzip.com
@@ -1103,6 +1121,7 @@
 0.0.0.0 multipleffxedpaan.info
 0.0.0.0 munihuacho.gob.pe
 0.0.0.0 murflek.shop
+0.0.0.0 mushroomsshops.com
 0.0.0.0 muza-gdansk.eu
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
@@ -1111,6 +1130,7 @@
 0.0.0.0 my.robifirex.com
 0.0.0.0 mygovv-online-website.web.app
 0.0.0.0 mystcore-client.com
+0.0.0.0 mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev
 0.0.0.0 mysura.it
 0.0.0.0 mytenders-confirmation.com
 0.0.0.0 myupdateonmail.weebly.com
@@ -1121,6 +1141,7 @@
 0.0.0.0 namuvpn.com
 0.0.0.0 nanscouch.wixsite.com
 0.0.0.0 nasmel.com
+0.0.0.0 naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev
 0.0.0.0 nawa-rendvik.net
 0.0.0.0 nb1d5v.com
 0.0.0.0 ncxps.com
@@ -1363,6 +1384,7 @@
 0.0.0.0 rebuildinbbg.info
 0.0.0.0 records.dennisign.se
 0.0.0.0 rectdskbg1.firebaseapp.com
+0.0.0.0 redebrasilconsulteagora.vercel.app
 0.0.0.0 reebokshoe.shop
 0.0.0.0 refuge-chisel.com
 0.0.0.0 reidafop.lovable.app
@@ -1421,6 +1443,7 @@
 0.0.0.0 schwabach.xn--schlsseldienst-service-portal-obd.de
 0.0.0.0 scoala1gherla.ro
 0.0.0.0 scompscarr.store
+0.0.0.0 sconftorci.click
 0.0.0.0 scope68.com
 0.0.0.0 sdimemanov.casa
 0.0.0.0 sdnau254.com
@@ -1457,6 +1480,7 @@
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
 0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
+0.0.0.0 single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 sitedoroxinho.pages.dev
 0.0.0.0 sk-comtel.com
@@ -1605,6 +1629,7 @@
 0.0.0.0 teilpragur.net
 0.0.0.0 telecisxsu.love
 0.0.0.0 telecorexo.help
+0.0.0.0 teled64765.editorx.io
 0.0.0.0 teleevatex.club
 0.0.0.0 telephoexs.help
 0.0.0.0 teleshadoi.help

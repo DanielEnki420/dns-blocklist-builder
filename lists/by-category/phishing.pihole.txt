@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2026-12-31
-# Domains: 1086
+# Domains: 1111
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -276,6 +276,7 @@
 ||alyamamavillage.com^
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
+||amegyfrost.com^
 ||aneoosthesia.info^
 ||annlivesley.wixsite.com^
 ||ansmedtraininginstitute.com^
@@ -284,6 +285,7 @@
 ||aperoto.wixstudio.com^
 ||apogee-dexlink-platform.com^
 ||apps-ledgrr-live.wixstudio.com^
+||arabepolyr.casa^
 ||aralufe.com^
 ||arditopossedurio.org^
 ||armed-moccasin-q0ms4wtt-dp2h2ezn1za1.edgeone.dev^
@@ -296,13 +298,16 @@
 ||atpartlvip.shop^
 ||auctisfin.com^
 ||auntrixcipherai.com^
+||aurextradeai.net^
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
 ||b41480912-a2f6-44ae-87fa-3b0fed837a10.edgeone.dev^
 ||bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link^
 ||ballmos-versions.firebaseapp.com^
+||banglabadminton-dphvuzve8hxq.edgeone.dev^
 ||banglatigers.ae^
+||bass.ipos.mu^
 ||bastionyielmere.net^
 ||baxleri.shop^
 ||bci-cl.vercel.app^
@@ -312,6 +317,8 @@
 ||becudgelledooecholalic.info^
 ||beinverontrade.com^
 ||belloneparneve-ai.live^
+||besalouleve.autos^
+||bexchatforember-dpa86j2a3eki.edgeone.dev^
 ||birke-vermostein.org^
 ||bisdank.cyou^
 ||bitmaxair9solution.shop^
@@ -346,7 +353,9 @@
 ||cachedview.com^
 ||cadgemmsjazzing.info^
 ||caishouyadoru.com^
+||calverospark-ai.com^
 ||calyptra.pro^
+||can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev^
 ||carmine-sandals.shop^
 ||cautious-olive-a2twpggd-dp6qkngq6cp8.edgeone.dev^
 ||cebjiankb6.web.app^
@@ -386,6 +395,7 @@
 ||dakloun.firebaseapp.com^
 ||datasarcti.casa^
 ||dekyrie-entry-gate.base44.app^
+||delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev^
 ||delivery-dhlswitzerland.web.app^
 ||desmoinesiaseamlessgutters.com^
 ||device.authorization17-ledger.com^
@@ -398,6 +408,7 @@
 ||dividuotaje.com^
 ||dlairevoi.net^
 ||dnlstic.eu.cc^
+||dnlvstc.eu.cc^
 ||dogeurl.com^
 ||doktor-42.pages.dev^
 ||domachetendi3.web.app^
@@ -449,6 +460,7 @@
 ||eu.makeforms.io^
 ||euywhq.mkaffiliateinc.com^
 ||everydayvista.com^
+||exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev^
 ||exchange-pairs.live^
 ||exelonplatformaia.net^
 ||exothermisscally.info^
@@ -475,6 +487,7 @@
 ||finvardo.net^
 ||finzy8-ut19.sbs^
 ||fipoxoo.com^
+||fisio7-temporibus18.sbs^
 ||fkaopj.shop^
 ||flowcore-express24.cfd^
 ||flutterkin.vercel.app^
@@ -509,6 +522,7 @@
 ||globaltraderscorporation.net^
 ||gls-grobap.eu.cc^
 ||goldqueen.net^
+||golzani.com^
 ||gosunbarsko.com^
 ||gowenze.com^
 ||gpt-3vadipex-platform.shop^
@@ -543,6 +557,7 @@
 ||index-page-redirect-2kbe.bolt.host^
 ||inf9273298-fktdsplus.pl^
 ||infringe-appeal-form-46401.web.app^
+||ingratorme.casa^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
@@ -583,6 +598,7 @@
 ||keratin-and-frizz-control-dpapjq923y3l.edgeone.dev^
 ||kghmf4tfds.lovable.app^
 ||kiki-delhado.hstn.me^
+||kindleputaly.info^
 ||kjernefinevox-engine.com^
 ||kkydas.shop^
 ||klondiketradeai.net^
@@ -633,12 +649,14 @@
 ||mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||maradomessiano.firebaseapp.com^
+||maxis.mycnixn.com^
 ||mebledfgesign.shop^
 ||mesocarpsttphytogeographic.info^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
 ||metafb-tttjcn8.web.app^
 ||metamask-connect.vercel.app^
+||mienoskarb.net^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||mlbvcdrey.web.app^
@@ -652,15 +670,18 @@
 ||multi.sfucsoofs.eu.cc^
 ||multipleffxedpaan.info^
 ||murflek.shop^
+||mushroomsshops.com^
 ||muza-gdansk.eu^
 ||mx-flow.de^
 ||mxk-762399649109.southamerica-east1.run.app^
 ||my-gift-king-center.pages.dev^
 ||mygovv-online-website.web.app^
+||mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev^
 ||myupdateonmail.weebly.com^
 ||myworkspacefax.myclickfunnels.com^
 ||nanscouch.wixsite.com^
 ||nasmel.com^
+||naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev^
 ||nawa-rendvik.net^
 ||nest-trad.com^
 ||net-aqua-rkmcsfhn-dpk5s6bx0wu2.edgeone.dev^
@@ -802,6 +823,7 @@
 ||realgar-transom.shop^
 ||rebuildinbbg.info^
 ||rectdskbg1.firebaseapp.com^
+||redebrasilconsulteagora.vercel.app^
 ||reebokshoe.shop^
 ||reidafop.lovable.app^
 ||rendel.shop^
@@ -830,6 +852,7 @@
 ||scandalinen.live^
 ||schwabach.xn--schlsseldienst-service-portal-obd.de^
 ||scompscarr.store^
+||sconftorci.click^
 ||sdimemanov.casa^
 ||secureprizmexsolution-com.pages.dev^
 ||segelrendiheim.net^
@@ -846,6 +869,7 @@
 ||silvermapleunion.digital^
 ||simoningag.store^
 ||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
+||single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev^
 ||sinoper-pantoufle.shop^
 ||sitedoroxinho.pages.dev^
 ||skellig-capithorn.net^
@@ -916,6 +940,7 @@
 ||teilpragur.net^
 ||telecisxsu.love^
 ||telecorexo.help^
+||teled64765.editorx.io^
 ||teleevatex.club^
 ||telephoexs.help^
 ||teleshadoi.help^

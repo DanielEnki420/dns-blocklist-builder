@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2026-12-31
-; Domains: 1086
+; Domains: 1111
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798710827 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798746780 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -548,6 +548,8 @@ amaz0n.com-verification-need-update.162-222-205-219.cpanel.site CNAME .
 *.amaz0n.com-verification-need-update.162-222-205-219.cpanel.site CNAME .
 amazonwebmailhosting.s3.us-east-1.amazonaws.com CNAME .
 *.amazonwebmailhosting.s3.us-east-1.amazonaws.com CNAME .
+amegyfrost.com CNAME .
+*.amegyfrost.com CNAME .
 aneoosthesia.info CNAME .
 *.aneoosthesia.info CNAME .
 annlivesley.wixsite.com CNAME .
@@ -564,6 +566,8 @@ apogee-dexlink-platform.com CNAME .
 *.apogee-dexlink-platform.com CNAME .
 apps-ledgrr-live.wixstudio.com CNAME .
 *.apps-ledgrr-live.wixstudio.com CNAME .
+arabepolyr.casa CNAME .
+*.arabepolyr.casa CNAME .
 aralufe.com CNAME .
 *.aralufe.com CNAME .
 arditopossedurio.org CNAME .
@@ -588,6 +592,8 @@ auctisfin.com CNAME .
 *.auctisfin.com CNAME .
 auntrixcipherai.com CNAME .
 *.auntrixcipherai.com CNAME .
+aurextradeai.net CNAME .
+*.aurextradeai.net CNAME .
 aurilinebtc82trade.com CNAME .
 *.aurilinebtc82trade.com CNAME .
 aurinmovia.net CNAME .
@@ -600,8 +606,12 @@ bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link 
 *.bafybeie5zvbjs2myhazfvp3tb5jwrzbmmjcsktuydbeaas67anhpkm4bpi.ipfs.inbrowser.link CNAME .
 ballmos-versions.firebaseapp.com CNAME .
 *.ballmos-versions.firebaseapp.com CNAME .
+banglabadminton-dphvuzve8hxq.edgeone.dev CNAME .
+*.banglabadminton-dphvuzve8hxq.edgeone.dev CNAME .
 banglatigers.ae CNAME .
 *.banglatigers.ae CNAME .
+bass.ipos.mu CNAME .
+*.bass.ipos.mu CNAME .
 bastionyielmere.net CNAME .
 *.bastionyielmere.net CNAME .
 baxleri.shop CNAME .
@@ -620,6 +630,10 @@ beinverontrade.com CNAME .
 *.beinverontrade.com CNAME .
 belloneparneve-ai.live CNAME .
 *.belloneparneve-ai.live CNAME .
+besalouleve.autos CNAME .
+*.besalouleve.autos CNAME .
+bexchatforember-dpa86j2a3eki.edgeone.dev CNAME .
+*.bexchatforember-dpa86j2a3eki.edgeone.dev CNAME .
 birke-vermostein.org CNAME .
 *.birke-vermostein.org CNAME .
 bisdank.cyou CNAME .
@@ -688,8 +702,12 @@ cadgemmsjazzing.info CNAME .
 *.cadgemmsjazzing.info CNAME .
 caishouyadoru.com CNAME .
 *.caishouyadoru.com CNAME .
+calverospark-ai.com CNAME .
+*.calverospark-ai.com CNAME .
 calyptra.pro CNAME .
 *.calyptra.pro CNAME .
+can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev CNAME .
+*.can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev CNAME .
 carmine-sandals.shop CNAME .
 *.carmine-sandals.shop CNAME .
 cautious-olive-a2twpggd-dp6qkngq6cp8.edgeone.dev CNAME .
@@ -768,6 +786,8 @@ datasarcti.casa CNAME .
 *.datasarcti.casa CNAME .
 dekyrie-entry-gate.base44.app CNAME .
 *.dekyrie-entry-gate.base44.app CNAME .
+delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev CNAME .
+*.delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev CNAME .
 delivery-dhlswitzerland.web.app CNAME .
 *.delivery-dhlswitzerland.web.app CNAME .
 desmoinesiaseamlessgutters.com CNAME .
@@ -792,6 +812,8 @@ dlairevoi.net CNAME .
 *.dlairevoi.net CNAME .
 dnlstic.eu.cc CNAME .
 *.dnlstic.eu.cc CNAME .
+dnlvstc.eu.cc CNAME .
+*.dnlvstc.eu.cc CNAME .
 dogeurl.com CNAME .
 *.dogeurl.com CNAME .
 doktor-42.pages.dev CNAME .
@@ -894,6 +916,8 @@ euywhq.mkaffiliateinc.com CNAME .
 *.euywhq.mkaffiliateinc.com CNAME .
 everydayvista.com CNAME .
 *.everydayvista.com CNAME .
+exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev CNAME .
+*.exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev CNAME .
 exchange-pairs.live CNAME .
 *.exchange-pairs.live CNAME .
 exelonplatformaia.net CNAME .
@@ -946,6 +970,8 @@ finzy8-ut19.sbs CNAME .
 *.finzy8-ut19.sbs CNAME .
 fipoxoo.com CNAME .
 *.fipoxoo.com CNAME .
+fisio7-temporibus18.sbs CNAME .
+*.fisio7-temporibus18.sbs CNAME .
 fkaopj.shop CNAME .
 *.fkaopj.shop CNAME .
 flowcore-express24.cfd CNAME .
@@ -1014,6 +1040,8 @@ gls-grobap.eu.cc CNAME .
 *.gls-grobap.eu.cc CNAME .
 goldqueen.net CNAME .
 *.goldqueen.net CNAME .
+golzani.com CNAME .
+*.golzani.com CNAME .
 gosunbarsko.com CNAME .
 *.gosunbarsko.com CNAME .
 gowenze.com CNAME .
@@ -1082,6 +1110,8 @@ inf9273298-fktdsplus.pl CNAME .
 *.inf9273298-fktdsplus.pl CNAME .
 infringe-appeal-form-46401.web.app CNAME .
 *.infringe-appeal-form-46401.web.app CNAME .
+ingratorme.casa CNAME .
+*.ingratorme.casa CNAME .
 inpolst.2j1ka2d.click CNAME .
 *.inpolst.2j1ka2d.click CNAME .
 instagram-five-gamma.vercel.app CNAME .
@@ -1162,6 +1192,8 @@ kghmf4tfds.lovable.app CNAME .
 *.kghmf4tfds.lovable.app CNAME .
 kiki-delhado.hstn.me CNAME .
 *.kiki-delhado.hstn.me CNAME .
+kindleputaly.info CNAME .
+*.kindleputaly.info CNAME .
 kjernefinevox-engine.com CNAME .
 *.kjernefinevox-engine.com CNAME .
 kkydas.shop CNAME .
@@ -1262,6 +1294,8 @@ managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd CNAME .
 *.managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd CNAME .
 maradomessiano.firebaseapp.com CNAME .
 *.maradomessiano.firebaseapp.com CNAME .
+maxis.mycnixn.com CNAME .
+*.maxis.mycnixn.com CNAME .
 mebledfgesign.shop CNAME .
 *.mebledfgesign.shop CNAME .
 mesocarpsttphytogeographic.info CNAME .
@@ -1274,6 +1308,8 @@ metafb-tttjcn8.web.app CNAME .
 *.metafb-tttjcn8.web.app CNAME .
 metamask-connect.vercel.app CNAME .
 *.metamask-connect.vercel.app CNAME .
+mienoskarb.net CNAME .
+*.mienoskarb.net CNAME .
 mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br CNAME .
 *.mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br CNAME .
 mikjv2zuc2ct-pages-dev.translate.goog CNAME .
@@ -1300,6 +1336,8 @@ multipleffxedpaan.info CNAME .
 *.multipleffxedpaan.info CNAME .
 murflek.shop CNAME .
 *.murflek.shop CNAME .
+mushroomsshops.com CNAME .
+*.mushroomsshops.com CNAME .
 muza-gdansk.eu CNAME .
 *.muza-gdansk.eu CNAME .
 mx-flow.de CNAME .
@@ -1310,6 +1348,8 @@ my-gift-king-center.pages.dev CNAME .
 *.my-gift-king-center.pages.dev CNAME .
 mygovv-online-website.web.app CNAME .
 *.mygovv-online-website.web.app CNAME .
+mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev CNAME .
+*.mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev CNAME .
 myupdateonmail.weebly.com CNAME .
 *.myupdateonmail.weebly.com CNAME .
 myworkspacefax.myclickfunnels.com CNAME .
@@ -1318,6 +1358,8 @@ nanscouch.wixsite.com CNAME .
 *.nanscouch.wixsite.com CNAME .
 nasmel.com CNAME .
 *.nasmel.com CNAME .
+naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev CNAME .
+*.naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev CNAME .
 nawa-rendvik.net CNAME .
 *.nawa-rendvik.net CNAME .
 nest-trad.com CNAME .
@@ -1600,6 +1642,8 @@ rebuildinbbg.info CNAME .
 *.rebuildinbbg.info CNAME .
 rectdskbg1.firebaseapp.com CNAME .
 *.rectdskbg1.firebaseapp.com CNAME .
+redebrasilconsulteagora.vercel.app CNAME .
+*.redebrasilconsulteagora.vercel.app CNAME .
 reebokshoe.shop CNAME .
 *.reebokshoe.shop CNAME .
 reidafop.lovable.app CNAME .
@@ -1656,6 +1700,8 @@ schwabach.xn--schlsseldienst-service-portal-obd.de CNAME .
 *.schwabach.xn--schlsseldienst-service-portal-obd.de CNAME .
 scompscarr.store CNAME .
 *.scompscarr.store CNAME .
+sconftorci.click CNAME .
+*.sconftorci.click CNAME .
 sdimemanov.casa CNAME .
 *.sdimemanov.casa CNAME .
 secureprizmexsolution-com.pages.dev CNAME .
@@ -1688,6 +1734,8 @@ simoningag.store CNAME .
 *.simoningag.store CNAME .
 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev CNAME .
 *.single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev CNAME .
+single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev CNAME .
+*.single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev CNAME .
 sinoper-pantoufle.shop CNAME .
 *.sinoper-pantoufle.shop CNAME .
 sitedoroxinho.pages.dev CNAME .
@@ -1828,6 +1876,8 @@ telecisxsu.love CNAME .
 *.telecisxsu.love CNAME .
 telecorexo.help CNAME .
 *.telecorexo.help CNAME .
+teled64765.editorx.io CNAME .
+*.teled64765.editorx.io CNAME .
 teleevatex.club CNAME .
 *.teleevatex.club CNAME .
 telephoexs.help CNAME .

@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2026-12-31
-# Domains: 2852
+# Domains: 2877
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -504,6 +504,7 @@
 ||amazon-adsystem.com^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
+||amegyfrost.com^
 ||americanthinker.com^
 ||analytics.algoepico.net^
 ||analytics.google.com^
@@ -542,6 +543,7 @@
 ||apsalar.com^
 ||aptabase.com^
 ||aqianniao.com^
+||arabepolyr.casa^
 ||aralufe.com^
 ||ardguisser.com^
 ||arditopossedurio.org^
@@ -572,6 +574,7 @@
 ||auf1.tv^
 ||auntieschaikhana.co.uk^
 ||auntrixcipherai.com^
+||aurextradeai.net^
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
@@ -590,6 +593,7 @@
 ||ballmos-versions.firebaseapp.com^
 ||baltnews.com^
 ||bamautzky.de^
+||banglabadminton-dphvuzve8hxq.edgeone.dev^
 ||banglatigers.ae^
 ||banner.reinstil.de^
 ||bannerads.de^
@@ -606,6 +610,7 @@
 ||bannersng.yell.com^
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baritoneclient.net^
+||bass.ipos.mu^
 ||bastionyielmere.net^
 ||baxleri.shop^
 ||bazaarflipper.com^
@@ -621,7 +626,9 @@
 ||belstat.nl^
 ||benshamcentre.co.uk^
 ||beoauto.alexion.rs^
+||besalouleve.autos^
 ||best.obs.cn-sz1.ctyun.cn^
+||bexchatforember-dpa86j2a3eki.edgeone.dev^
 ||bhenchod.rabinda-sarobar.online^
 ||bidclix.com^
 ||bidpapers.com^
@@ -712,8 +719,10 @@
 ||cachedview.com^
 ||cadgemmsjazzing.info^
 ||caishouyadoru.com^
+||calverospark-ai.com^
 ||calyptra.pro^
 ||cambodiatouristservice.com^
+||can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev^
 ||captcha.trip-79.at^
 ||captcha.trip81co.co^
 ||carambo.la^
@@ -903,6 +912,7 @@
 ||deathtools.space^
 ||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
+||delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev^
 ||delivery-dhlswitzerland.web.app^
 ||delp-heizungsbau.de^
 ||delta-canvas.com^
@@ -943,6 +953,7 @@
 ||dlied6.yz.tcdnos.com^
 ||dmoneii.com^
 ||dnlstic.eu.cc^
+||dnlvstc.eu.cc^
 ||do-global.com^
 ||dogeurl.com^
 ||doktor-42.pages.dev^
@@ -1072,6 +1083,7 @@
 ||evencoating.com^
 ||everesttech.net^
 ||everydayvista.com^
+||exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev^
 ||exchange-it.com^
 ||exchange-pairs.live^
 ||exchangeclicksonline.com^
@@ -1135,6 +1147,7 @@
 ||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
+||fisio7-temporibus18.sbs^
 ||fjordsand.com^
 ||fkaopj.shop^
 ||fleshlightcash.com^
@@ -1228,6 +1241,7 @@
 ||go-rank.de^
 ||goldqueen.net^
 ||goldstats.com^
+||golzani.com^
 ||gondolagnome.com^
 ||goodlandfp.com^
 ||google-analytics.com^
@@ -1356,6 +1370,7 @@
 ||infowars.com^
 ||infringe-appeal-form-46401.web.app^
 ||infrwin.ink^
+||ingratorme.casa^
 ||inmobi.com^
 ||inner-active.com^
 ||inotv.rt.com^
@@ -1445,6 +1460,7 @@
 ||kickoffo.site^
 ||kiki-delhado.hstn.me^
 ||kimyen.net^
+||kindleputaly.info^
 ||kissmetrics.com^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
@@ -1601,6 +1617,7 @@
 ||mathtag.com^
 ||matomo.crossiety.app^
 ||max.i12.de^
+||maxis.mycnixn.com^
 ||mcs-va.tiktok.com^
 ||mcs-va.tiktokv.com^
 ||meadow-onyx.com^
@@ -1633,6 +1650,7 @@
 ||mg2connext.com^
 ||michael-mannheimer.net^
 ||microticker.com^
+||mienoskarb.net^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||minewhat.com^
@@ -1683,6 +1701,7 @@
 ||multipleffxedpaan.info^
 ||munihuacho.gob.pe^
 ||murflek.shop^
+||mushroomsshops.com^
 ||muteknife.com^
 ||muza-gdansk.eu^
 ||mwgfd.org^
@@ -1697,6 +1716,7 @@
 ||mystat-in.net^
 ||mystat.pl^
 ||mystcore-client.com^
+||mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev^
 ||mysura.it^
 ||mytenders-confirmation.com^
 ||mytop-in.net^
@@ -1712,6 +1732,7 @@
 ||nationalfile.com^
 ||nationalvanguard.org^
 ||naturalnews.com^
+||naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev^
 ||nawa-rendvik.net^
 ||nb1d5v.com^
 ||ncxps.com^
@@ -2055,6 +2076,7 @@
 ||rebuildinbbg.info^
 ||records.dennisign.se^
 ||rectdskbg1.firebaseapp.com^
+||redebrasilconsulteagora.vercel.app^
 ||reebokshoe.shop^
 ||refuge-chisel.com^
 ||reidafop.lovable.app^
@@ -2161,6 +2183,7 @@
 ||schwabach.xn--schlsseldienst-service-portal-obd.de^
 ||scoala1gherla.ro^
 ||scompscarr.store^
+||sconftorci.click^
 ||scope68.com^
 ||scorecardresearch.com^
 ||sdimemanov.casa^
@@ -2213,6 +2236,7 @@
 ||silvermapleunion.digital^
 ||simoningag.store^
 ||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
+||single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev^
 ||sinoa.com^
 ||sinoper-pantoufle.shop^
 ||sitedoroxinho.pages.dev^
@@ -2449,6 +2473,7 @@
 ||teilpragur.net^
 ||telecisxsu.love^
 ||telecorexo.help^
+||teled64765.editorx.io^
 ||teleevatex.club^
 ||telephoexs.help^
 ||teleshadoi.help^

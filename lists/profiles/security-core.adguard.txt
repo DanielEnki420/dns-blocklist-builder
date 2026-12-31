@@ -4,7 +4,7 @@
 # Categories: malware, phishing
 # Format: AdGuard Home
 # Generated: 2026-12-31
-# Domains: 1892
+# Domains: 1917
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -311,6 +311,7 @@
 ||amaz0n.com-verification-need-update.162-222-205-219.cpanel.site^
 ||amazonwebmailhosting.s3.us-east-1.amazonaws.com^
 ||amcchina.com^
+||amegyfrost.com^
 ||aneoosthesia.info^
 ||annadegismen.com^
 ||annlivesley.wixsite.com^
@@ -333,6 +334,7 @@
 ||apps-ledgrr-live.wixstudio.com^
 ||apptool63.cc^
 ||aqianniao.com^
+||arabepolyr.casa^
 ||aralufe.com^
 ||ardguisser.com^
 ||arditopossedurio.org^
@@ -354,6 +356,7 @@
 ||audicontadores.com^
 ||auntieschaikhana.co.uk^
 ||auntrixcipherai.com^
+||aurextradeai.net^
 ||aurilinebtc82trade.com^
 ||aurinmovia.net^
 ||auroralinkplatform.com^
@@ -368,9 +371,11 @@
 ||balladquartz.com^
 ||ballmos-versions.firebaseapp.com^
 ||bamautzky.de^
+||banglabadminton-dphvuzve8hxq.edgeone.dev^
 ||banglatigers.ae^
 ||baolongwes.oss-ap-southeast-1.aliyuncs.com^
 ||baritoneclient.net^
+||bass.ipos.mu^
 ||bastionyielmere.net^
 ||baxleri.shop^
 ||bazaarflipper.com^
@@ -384,7 +389,9 @@
 ||belloneparneve-ai.live^
 ||benshamcentre.co.uk^
 ||beoauto.alexion.rs^
+||besalouleve.autos^
 ||best.obs.cn-sz1.ctyun.cn^
+||bexchatforember-dpa86j2a3eki.edgeone.dev^
 ||bhenchod.rabinda-sarobar.online^
 ||bigs.bikershop.biz^
 ||birke-vermostein.org^
@@ -448,8 +455,10 @@
 ||cachedview.com^
 ||cadgemmsjazzing.info^
 ||caishouyadoru.com^
+||calverospark-ai.com^
 ||calyptra.pro^
 ||cambodiatouristservice.com^
+||can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev^
 ||captcha.trip-79.at^
 ||captcha.trip81co.co^
 ||carmine-sandals.shop^
@@ -563,6 +572,7 @@
 ||deathtools.space^
 ||dekyrie-entry-gate.base44.app^
 ||del.sou.pp.ua^
+||delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev^
 ||delivery-dhlswitzerland.web.app^
 ||delp-heizungsbau.de^
 ||delta-canvas.com^
@@ -595,6 +605,7 @@
 ||dlied6.yz.tcdnos.com^
 ||dmoneii.com^
 ||dnlstic.eu.cc^
+||dnlvstc.eu.cc^
 ||dogeurl.com^
 ||doktor-42.pages.dev^
 ||dokumenten-zustellung.com^
@@ -690,6 +701,7 @@
 ||eu.makeforms.io^
 ||euywhq.mkaffiliateinc.com^
 ||everydayvista.com^
+||exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev^
 ||exchange-pairs.live^
 ||exelonplatformaia.net^
 ||exothermisscally.info^
@@ -737,6 +749,7 @@
 ||firo.to^
 ||first-security-verden.de^
 ||fishydial.paibakskamir.com^
+||fisio7-temporibus18.sbs^
 ||fkaopj.shop^
 ||floppaclient.com^
 ||flowcore-express24.cfd^
@@ -801,6 +814,7 @@
 ||gls-grobap.eu.cc^
 ||glyphsrc.net^
 ||goldqueen.net^
+||golzani.com^
 ||goodlandfp.com^
 ||gosunbarsko.com^
 ||goto.stnts.com^
@@ -880,6 +894,7 @@
 ||infomaker.jp^
 ||infringe-appeal-form-46401.web.app^
 ||infrwin.ink^
+||ingratorme.casa^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
 ||instantcapextech.com^
@@ -941,6 +956,7 @@
 ||khavar.com^
 ||kiki-delhado.hstn.me^
 ||kimyen.net^
+||kindleputaly.info^
 ||kits.frog.tw^
 ||kittycraftplugins.net^
 ||kjernefinevox-engine.com^
@@ -1055,6 +1071,7 @@
 ||maradomessiano.firebaseapp.com^
 ||marlowclient.com^
 ||marlowclient.net^
+||maxis.mycnixn.com^
 ||meadow-onyx.com^
 ||mebledfgesign.shop^
 ||medises.co.kr^
@@ -1066,6 +1083,7 @@
 ||metamask-connect.vercel.app^
 ||meteorclients.com^
 ||metrics.gocloudmaps.com^
+||mienoskarb.net^
 ||mijn.overheid.nl.berichtenbox.l1tjxkgmdqghekubdurkea68msnzfea6kx1u2q2s9pwpvurkzexb.luizmatoso.com.br^
 ||mikjv2zuc2ct-pages-dev.translate.goog^
 ||mininews.kpzip.com^
@@ -1103,6 +1121,7 @@
 ||multipleffxedpaan.info^
 ||munihuacho.gob.pe^
 ||murflek.shop^
+||mushroomsshops.com^
 ||muza-gdansk.eu^
 ||mx-flow.de^
 ||mx9x.com^
@@ -1111,6 +1130,7 @@
 ||my.robifirex.com^
 ||mygovv-online-website.web.app^
 ||mystcore-client.com^
+||mysterious-violet-zco8cwnk-dprmo42d4jnb.edgeone.dev^
 ||mysura.it^
 ||mytenders-confirmation.com^
 ||myupdateonmail.weebly.com^
@@ -1121,6 +1141,7 @@
 ||namuvpn.com^
 ||nanscouch.wixsite.com^
 ||nasmel.com^
+||naughty-fuchsia-nlb54vym-dpcgscgbh387.edgeone.dev^
 ||nawa-rendvik.net^
 ||nb1d5v.com^
 ||ncxps.com^
@@ -1363,6 +1384,7 @@
 ||rebuildinbbg.info^
 ||records.dennisign.se^
 ||rectdskbg1.firebaseapp.com^
+||redebrasilconsulteagora.vercel.app^
 ||reebokshoe.shop^
 ||refuge-chisel.com^
 ||reidafop.lovable.app^
@@ -1421,6 +1443,7 @@
 ||schwabach.xn--schlsseldienst-service-portal-obd.de^
 ||scoala1gherla.ro^
 ||scompscarr.store^
+||sconftorci.click^
 ||scope68.com^
 ||sdimemanov.casa^
 ||sdnau254.com^
@@ -1457,6 +1480,7 @@
 ||silvermapleunion.digital^
 ||simoningag.store^
 ||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
+||single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev^
 ||sinoper-pantoufle.shop^
 ||sitedoroxinho.pages.dev^
 ||sk-comtel.com^
@@ -1605,6 +1629,7 @@
 ||teilpragur.net^
 ||telecisxsu.love^
 ||telecorexo.help^
+||teled64765.editorx.io^
 ||teleevatex.club^
 ||telephoexs.help^
 ||teleshadoi.help^
