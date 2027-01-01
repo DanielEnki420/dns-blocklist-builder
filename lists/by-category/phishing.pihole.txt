@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: Pi-hole adlist
 # Generated: 2027-01-01
-# Domains: 1121
+# Domains: 1108
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -348,7 +348,6 @@
 ||busy-olive-hht9qpbd-dpl7df91cfzu.edgeone.dev^
 ||byrenolivar.info^
 ||bzmufhqtybi.firebaseapp.com^
-||c31kcg.quantumfuturedev.buzz^
 ||cachedview.com^
 ||cadgemmsjazzing.info^
 ||caishouyadoru.com^
@@ -498,7 +497,6 @@
 ||formule-retractionprime.com^
 ||forterendovale-nl.live^
 ||forterichvere-fr.com^
-||fortezcapitoriaai.digital^
 ||fpv6dk.elceego.pl^
 ||fr-mirabelles-89d18.web.app^
 ||franolonyx.click^
@@ -507,7 +505,6 @@
 ||friendsmeal.cyou^
 ||friumectam.lovable.app^
 ||frvncou.web.app^
-||fundpilotaianalisis.pro^
 ||furniavelo.com^
 ||furniupliving.com^
 ||g1nz36.webwave.dev^
@@ -611,11 +608,9 @@
 ||kuldra.shop^
 ||kuvrothelx-ai.live^
 ||l7l73t.etap38.garden^
-||larg-profitarian.pro^
 ||laxizentovexotavo.click^
 ||lb1vso.sbs^
 ||lead.recasset.click^
-||ledgeranity.cloud^
 ||ledgior-live.weebly.com^
 ||lesoirwarldyq.pro^
 ||letak.zoom-apps.cz^
@@ -758,7 +753,6 @@
 ||pl-mobywatel.me^
 ||pl-payu-paczka.eu.cc^
 ||plarken.shop^
-||plataline-ai.digital^
 ||platalineaipro.com^
 ||playffarena.vercel.app^
 ||plendrik.com^
@@ -864,7 +858,6 @@
 ||segelrendiheim.net^
 ||selfish-white-v4bee6g0-dpjb6hl0d1v1.edgeone.dev^
 ||senwixtrade.com^
-||sermazade-app.shop^
 ||sesja-0y4s-pkobiznes-firma.lapaxe.com^
 ||sesja-9f7l-pkobiznes-firma.lapaxe.com^
 ||setesdalmonitor.info^
@@ -928,7 +921,6 @@
 ||sunridge-pyrvox.live^
 ||supenshophot.shop^
 ||support-auth-network-login.web.app^
-||support-portal.vu^
 ||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
 ||surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev^
 ||swapavoirance-fr.live^
@@ -942,7 +934,6 @@
 ||tariralodevaden.sbs^
 ||tarnfundvane.online^
 ||tatto-travel.com^
-||tavresquarosolution.pro^
 ||taxonepath.digital^
 ||tebyatirim.org^
 ||teilpragur.net^
@@ -1036,7 +1027,6 @@
 ||ventroviabexia.net^
 ||veritasorb.digital^
 ||veroflux.site^
-||vestagioren-tech.com^
 ||vestodigitalplatform.online^
 ||vgtwlrlx.shop^
 ||vineflick.digital^
@@ -1048,10 +1038,8 @@
 ||vocal-heliotrope-da3972.netlify.app^
 ||vreloprinosin.net^
 ||vruktazelin.net^
-||vurigmonerix.click^
 ||wagabonpolar.base44.app^
 ||wallet.ledger.vu^
-||walnuhtperch.shop^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
 ||wavvrdresses.info^
@@ -1123,7 +1111,6 @@
 ||zerokplum.loveombia.com^
 ||zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev^
 ||zhbmusical.com^
-||zhcn-event-kaiyunsports.com^
 ||zinnianame.com^
 ||zlatnariznavana.net^
 ||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^

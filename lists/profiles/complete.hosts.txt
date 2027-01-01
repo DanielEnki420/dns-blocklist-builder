@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: hosts (/etc/hosts)
 # Generated: 2027-01-01
-# Domains: 2887
+# Domains: 2871
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -517,8 +517,8 @@
 0.0.0.0 ansage.org
 0.0.0.0 ansmedtraininginstitute.com
 0.0.0.0 anti-robot-3abf.firebaseapp.com
-0.0.0.0 antibotchecker.pro
 0.0.0.0 anubis-client.net
+0.0.0.0 anubisclient.cc
 0.0.0.0 anvil13.com
 0.0.0.0 apartsbook.pl
 0.0.0.0 aperoto.wixstudio.com
@@ -526,6 +526,7 @@
 0.0.0.0 api.affiliations.site
 0.0.0.0 api.wipmania.net
 0.0.0.0 apk.amanatgold.work
+0.0.0.0 apk.ayodati.app
 0.0.0.0 apk.maarifnucore.biz.id
 0.0.0.0 apk.penpalapp.me
 0.0.0.0 apka1.mewin.cc
@@ -658,7 +659,6 @@
 0.0.0.0 blogherads.com
 0.0.0.0 blogs.sokun.jp
 0.0.0.0 bloom-88.com
-0.0.0.0 bloombertrading.com
 0.0.0.0 bluekai.com
 0.0.0.0 bluelithium.com
 0.0.0.0 blushingbeast.com
@@ -672,7 +672,6 @@
 0.0.0.0 book.rollingvideogames.com
 0.0.0.0 booking.gospagnahoms.com
 0.0.0.0 booking.lan.si
-0.0.0.0 boowellness.screenconnect.com
 0.0.0.0 boramar.es
 0.0.0.0 bostonrelocationcenter.com
 0.0.0.0 bounceexchange.com
@@ -713,7 +712,6 @@
 0.0.0.0 bzmufhqtybi.firebaseapp.com
 0.0.0.0 c.trkn.it
 0.0.0.0 c2.hostcon.st
-0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 c3headlines.com
 0.0.0.0 cachedview.com
 0.0.0.0 cadgemmsjazzing.info
@@ -773,7 +771,6 @@
 0.0.0.0 chinamil.com.cn
 0.0.0.0 chinanews.com.cn
 0.0.0.0 chiptune.com
-0.0.0.0 chisel60.com
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 churchinmanila.org
@@ -965,6 +962,7 @@
 0.0.0.0 dominant-apricot-hou63re5-dp68e2hgcjjw.edgeone.dev
 0.0.0.0 dongyu.us
 0.0.0.0 donkeytourscroatia.com
+0.0.0.0 donutclient.top
 0.0.0.0 donutclients.st
 0.0.0.0 donutdupe.org
 0.0.0.0 donutsmp-clients.xyz
@@ -988,6 +986,7 @@
 0.0.0.0 download.kaobeitu.com
 0.0.0.0 download.pdf00.cn
 0.0.0.0 download.pdf00.com
+0.0.0.0 download119.lol
 0.0.0.0 download2.huduntech.com
 0.0.0.0 draft-loop.com
 0.0.0.0 drakefundelis.net
@@ -1118,7 +1117,6 @@
 0.0.0.0 farmhelpersb.com
 0.0.0.0 fastertrain.com
 0.0.0.0 fastly-insights.com
-0.0.0.0 fcitantibot.pro
 0.0.0.0 fd.v2downf.shop
 0.0.0.0 fd1c90.lovessparkle.com
 0.0.0.0 fd2.eu
@@ -1128,6 +1126,7 @@
 0.0.0.0 fern46.com
 0.0.0.0 feronixprime74-ai.com
 0.0.0.0 ferrorendoriatm.com
+0.0.0.0 ffokikll.cliudbet.com
 0.0.0.0 fg2345cfy.web.app
 0.0.0.0 fgvwfa.shop
 0.0.0.0 fikolorew.com
@@ -1135,7 +1134,6 @@
 0.0.0.0 file.uhsea.com
 0.0.0.0 filerit.com
 0.0.0.0 files.kaiten.ru
-0.0.0.0 files.trade4rex.com
 0.0.0.0 files.zeroday.st
 0.0.0.0 filestoragenterprise.com
 0.0.0.0 filipesantoswp.com
@@ -1163,15 +1161,14 @@
 0.0.0.0 flyingmutts.com
 0.0.0.0 fmrio.com
 0.0.0.0 fondsk.ru
+0.0.0.0 fordem.buzz
 0.0.0.0 foresee.com
 0.0.0.0 forex-affiliate.net
-0.0.0.0 forge-88.com
 0.0.0.0 forge-copper.com
 0.0.0.0 form.nawpxp.com
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forterendovale-nl.live
 0.0.0.0 forterichvere-fr.com
-0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpjs.io
 0.0.0.0 fpv6dk.elceego.pl
@@ -1195,12 +1192,12 @@
 0.0.0.0 fukt.link
 0.0.0.0 fullstacknir.com
 0.0.0.0 functionalfeather.com
-0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 funny-map.org
 0.0.0.0 funnymap.org
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 fusionquest.com
+0.0.0.0 fyner.space
 0.0.0.0 fz.tiansys.cn
 0.0.0.0 g1nz36.webwave.dev
 0.0.0.0 g2.gumgum.com
@@ -1231,7 +1228,6 @@
 0.0.0.0 global-finances.com.co
 0.0.0.0 globalbank.us
 0.0.0.0 globalismedia.com
-0.0.0.0 globaloneassist.com
 0.0.0.0 globalresearch.ca
 0.0.0.0 globaltimes.cn
 0.0.0.0 globaltraderscorporation.net
@@ -1328,7 +1324,6 @@
 0.0.0.0 hregafitep.lovable.app
 0.0.0.0 hs-analytics.net
 0.0.0.0 hsadspixel.net
-0.0.0.0 hseda.com
 0.0.0.0 hsgaoxcs.my.id
 0.0.0.0 hsn.uqhv.net
 0.0.0.0 htdentshop.com
@@ -1357,6 +1352,7 @@
 0.0.0.0 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 immediate-edge.co
 0.0.0.0 immediateluminaryaiplatform.digital
+0.0.0.0 imnotabotcheck.com
 0.0.0.0 impactclient.org
 0.0.0.0 impectorinternational.com
 0.0.0.0 imperia243.com
@@ -1369,7 +1365,6 @@
 0.0.0.0 infomaker.jp
 0.0.0.0 infowars.com
 0.0.0.0 infringe-appeal-form-46401.web.app
-0.0.0.0 infrwin.ink
 0.0.0.0 ingratorme.casa
 0.0.0.0 inmobi.com
 0.0.0.0 inner-active.com
@@ -1491,10 +1486,10 @@
 0.0.0.0 kuphela.com.mx
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 l7l73t.etap38.garden
+0.0.0.0 laborpartyjo.com
 0.0.0.0 lahoreshoes.com
 0.0.0.0 lake-90.com
 0.0.0.0 landonirwin.com
-0.0.0.0 larg-profitarian.pro
 0.0.0.0 larpcity-download.com
 0.0.0.0 lawfirm.paperbirdtech.com
 0.0.0.0 laxizentovexotavo.click
@@ -1504,7 +1499,7 @@
 0.0.0.0 lead.recasset.click
 0.0.0.0 leadclick.com
 0.0.0.0 leap-bronze.com
-0.0.0.0 ledgeranity.cloud
+0.0.0.0 leathercares.com
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 legaldaily.com.cn
 0.0.0.0 legitim.ch
@@ -1604,7 +1599,6 @@
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
-0.0.0.0 mandarin.net.au
 0.0.0.0 maple30.com
 0.0.0.0 maradomessiano.firebaseapp.com
 0.0.0.0 marketing.nyi.net
@@ -1654,6 +1648,7 @@
 0.0.0.0 mikjv2zuc2ct-pages-dev.translate.goog
 0.0.0.0 minewhat.com
 0.0.0.0 mininews.kpzip.com
+0.0.0.0 minishop.in
 0.0.0.0 miriamgualda.com.br
 0.0.0.0 missileperformance.hu
 0.0.0.0 mitreart.com
@@ -1689,14 +1684,12 @@
 0.0.0.0 mparivahannextgenm.org
 0.0.0.0 mparivahannxtgen-m.org
 0.0.0.0 mparivahannxtgen-mm.net
-0.0.0.0 mrkhalednasr.com
 0.0.0.0 mrsweaterltd.com
 0.0.0.0 msgvpop.wixsite.com
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 mtree.com
 0.0.0.0 mtrtb.com
 0.0.0.0 muledo.com
-0.0.0.0 multi-roblox.cc
 0.0.0.0 multi.sfucsoofs.eu.cc
 0.0.0.0 multipleffxedpaan.info
 0.0.0.0 munihuacho.gob.pe
@@ -1709,6 +1702,7 @@
 0.0.0.0 mx9x.com
 0.0.0.0 mxk-762399649109.southamerica-east1.run.app
 0.0.0.0 my-gift-king-center.pages.dev
+0.0.0.0 my.cliudbet.com
 0.0.0.0 my.robifirex.com
 0.0.0.0 myaffiliateprogram.com
 0.0.0.0 mybuys.com
@@ -1925,7 +1919,6 @@
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plain-wnam-prod-public.komododecks.com
 0.0.0.0 plarken.shop
-0.0.0.0 plataline-ai.digital
 0.0.0.0 platalineaipro.com
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 playpark.com.tr
@@ -1942,7 +1935,6 @@
 0.0.0.0 pointtohealth.com
 0.0.0.0 poland-corepay4.eu.cc
 0.0.0.0 polarclient.net
-0.0.0.0 polinex.org
 0.0.0.0 polishedfolly.com
 0.0.0.0 politikstube.com
 0.0.0.0 popup.msn.com
@@ -2023,7 +2015,6 @@
 0.0.0.0 qerilii.com
 0.0.0.0 qiniuyunxz.yxflzs.com
 0.0.0.0 qmap.pub
-0.0.0.0 qqqwww2222222.tos-cn-shanghai.volces.com
 0.0.0.0 qqwwaa.tos-cn-hongkong.volces.com
 0.0.0.0 qstheory.cn
 0.0.0.0 quantarillaz.net
@@ -2055,13 +2046,13 @@
 0.0.0.0 rapidcounter.com
 0.0.0.0 rassadormi.casa
 0.0.0.0 raster15.com
+0.0.0.0 rathodsoftware.in
 0.0.0.0 ratty-tan-4foif19m-dpcbiz5z2lo6.edgeone.dev
 0.0.0.0 ravennaguadagivonai-it.live
 0.0.0.0 ravioncryptiqaitrade.com
 0.0.0.0 ravolizio-it.net
 0.0.0.0 rayjump.com
 0.0.0.0 razao.pt
-0.0.0.0 rbx-executor.com
 0.0.0.0 rbxaim.cc
 0.0.0.0 rbxmulti.at
 0.0.0.0 rbxmulti.cv
@@ -2128,7 +2119,6 @@
 0.0.0.0 rominvestitor.com
 0.0.0.0 romulti.me
 0.0.0.0 roriverwoodlane.com
-0.0.0.0 roshade.to
 0.0.0.0 rossiyasegodnya.com
 0.0.0.0 rotabanner.com
 0.0.0.0 rovemarketing-de.com
@@ -2194,7 +2184,6 @@
 0.0.0.0 scorecardresearch.com
 0.0.0.0 sdimemanov.casa
 0.0.0.0 sdk.51.la
-0.0.0.0 sdnau254.com
 0.0.0.0 sec.xiaojiji.nl
 0.0.0.0 sec.xiaoshabi.nl
 0.0.0.0 secretnot.com
@@ -2208,7 +2197,6 @@
 0.0.0.0 sendmepixel.com
 0.0.0.0 senwixtrade.com
 0.0.0.0 seputartuban.com
-0.0.0.0 sermazade-app.shop
 0.0.0.0 servedby-buysellads.com
 0.0.0.0 servedbyadbutler.com
 0.0.0.0 server.toeicswt.co.kr
@@ -2226,6 +2214,7 @@
 0.0.0.0 sgranbozzo.casa
 0.0.0.0 sgraturedi.casa
 0.0.0.0 shaderzone.org
+0.0.0.0 shadowsplay.io
 0.0.0.0 sharethrough.com
 0.0.0.0 shiksharatna.com
 0.0.0.0 shine.cn
@@ -2256,7 +2245,6 @@
 0.0.0.0 skryptonite-pl.cc
 0.0.0.0 skx47.link
 0.0.0.0 skyblock-addons.com
-0.0.0.0 skyblock-addons.org
 0.0.0.0 skyblock-extras.org
 0.0.0.0 skyblockaddons.org
 0.0.0.0 skyblockautoslayer.com
@@ -2361,6 +2349,7 @@
 0.0.0.0 srvmath.com
 0.0.0.0 sskzlabs.com
 0.0.0.0 stabilkapital.live
+0.0.0.0 stackapk.com
 0.0.0.0 stacysublett.com
 0.0.0.0 staerkvaekstelse.net
 0.0.0.0 standardsformentoring.com
@@ -2423,7 +2412,6 @@
 0.0.0.0 supersonicads.com
 0.0.0.0 supertop100.com
 0.0.0.0 support-auth-network-login.web.app
-0.0.0.0 support-portal.vu
 0.0.0.0 support.clz.kr
 0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 surveygizmobeacon.s3.amazonaws.com
@@ -2466,7 +2454,6 @@
 0.0.0.0 tatto-travel.com
 0.0.0.0 taunahi.st
 0.0.0.0 taunahi.us
-0.0.0.0 tavresquarosolution.pro
 0.0.0.0 taxonepath.digital
 0.0.0.0 teads.tv
 0.0.0.0 tealeaf.com
@@ -2542,6 +2529,7 @@
 0.0.0.0 tiptayatirimlar.net
 0.0.0.0 tired-harlequin-smpj5qvq-dpdkhcyffrsx.edgeone.dev
 0.0.0.0 tiwofiana8.web.app
+0.0.0.0 tkfiles.com
 0.0.0.0 tkp.at
 0.0.0.0 tm-women.ca
 0.0.0.0 tmcksa.com
@@ -2710,12 +2698,12 @@
 0.0.0.0 verticalmass.com
 0.0.0.0 vervewireless.com
 0.0.0.0 veryboys.com
-0.0.0.0 vestagioren-tech.com
 0.0.0.0 vesti.ru
 0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vexonmods.shop
 0.0.0.0 vgtrk.ru
 0.0.0.0 vgtwlrlx.shop
+0.0.0.0 vidalperez.com
 0.0.0.0 vidoomy.com
 0.0.0.0 vine-linen.com
 0.0.0.0 vineflick.digital
@@ -2730,7 +2718,6 @@
 0.0.0.0 vizyonuniversitesi.web.tr
 0.0.0.0 vlamwaardiek.net
 0.0.0.0 vocal-heliotrope-da3972.netlify.app
-0.0.0.0 vodkalauncher.com
 0.0.0.0 voice.calis.exchange
 0.0.0.0 vpn-online-free.click
 0.0.0.0 vrajras.com
@@ -2739,13 +2726,12 @@
 0.0.0.0 vtrk.dv.tech
 0.0.0.0 vuelaviajero.com
 0.0.0.0 vungle.com
-0.0.0.0 vurigmonerix.click
+0.0.0.0 w1.2088x.com
 0.0.0.0 w4party.com
 0.0.0.0 w5q.eu
 0.0.0.0 waardex.com
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 wallet.ledger.vu
-0.0.0.0 walnuhtperch.shop
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wattsupwiththat.com
@@ -2778,7 +2764,6 @@
 0.0.0.0 win-download.org
 0.0.0.0 win.down.55kantu.com
 0.0.0.0 win.host67.pl
-0.0.0.0 windo.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 windomstatetheater.com
 0.0.0.0 windstable.company
 0.0.0.0 windthistle.glazepro.info
@@ -2827,6 +2812,7 @@
 0.0.0.0 xamsconect.firebaseapp.com
 0.0.0.0 xapads.com
 0.0.0.0 xdrig.com
+0.0.0.0 xdyx.eu.cc
 0.0.0.0 xenon.studio
 0.0.0.0 xenonclient.com
 0.0.0.0 xertive.com
@@ -2856,7 +2842,6 @@
 0.0.0.0 yandexmetrica.com
 0.0.0.0 yarnawharf.digital
 0.0.0.0 ybgctdtbzvgpdxjivafy.supabase.co
-0.0.0.0 yegkjasgjsg.club
 0.0.0.0 yektamehr.com
 0.0.0.0 yellow-frame-menagerie.lovable.app
 0.0.0.0 yieldads.com
@@ -2885,7 +2870,6 @@
 0.0.0.0 zerokplum.loveombia.com
 0.0.0.0 zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev
 0.0.0.0 zhbmusical.com
-0.0.0.0 zhcn-event-kaiyunsports.com
 0.0.0.0 zhigao5191.com
 0.0.0.0 zhikey.com
 0.0.0.0 zinnianame.com

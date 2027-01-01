@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2027-01-01
-; Domains: 1121
+; Domains: 1108
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798786677 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798798567 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -692,8 +692,6 @@ byrenolivar.info CNAME .
 *.byrenolivar.info CNAME .
 bzmufhqtybi.firebaseapp.com CNAME .
 *.bzmufhqtybi.firebaseapp.com CNAME .
-c31kcg.quantumfuturedev.buzz CNAME .
-*.c31kcg.quantumfuturedev.buzz CNAME .
 cachedview.com CNAME .
 *.cachedview.com CNAME .
 cadgemmsjazzing.info CNAME .
@@ -992,8 +990,6 @@ forterendovale-nl.live CNAME .
 *.forterendovale-nl.live CNAME .
 forterichvere-fr.com CNAME .
 *.forterichvere-fr.com CNAME .
-fortezcapitoriaai.digital CNAME .
-*.fortezcapitoriaai.digital CNAME .
 fpv6dk.elceego.pl CNAME .
 *.fpv6dk.elceego.pl CNAME .
 fr-mirabelles-89d18.web.app CNAME .
@@ -1010,8 +1006,6 @@ friumectam.lovable.app CNAME .
 *.friumectam.lovable.app CNAME .
 frvncou.web.app CNAME .
 *.frvncou.web.app CNAME .
-fundpilotaianalisis.pro CNAME .
-*.fundpilotaianalisis.pro CNAME .
 furniavelo.com CNAME .
 *.furniavelo.com CNAME .
 furniupliving.com CNAME .
@@ -1218,16 +1212,12 @@ kuvrothelx-ai.live CNAME .
 *.kuvrothelx-ai.live CNAME .
 l7l73t.etap38.garden CNAME .
 *.l7l73t.etap38.garden CNAME .
-larg-profitarian.pro CNAME .
-*.larg-profitarian.pro CNAME .
 laxizentovexotavo.click CNAME .
 *.laxizentovexotavo.click CNAME .
 lb1vso.sbs CNAME .
 *.lb1vso.sbs CNAME .
 lead.recasset.click CNAME .
 *.lead.recasset.click CNAME .
-ledgeranity.cloud CNAME .
-*.ledgeranity.cloud CNAME .
 ledgior-live.weebly.com CNAME .
 *.ledgior-live.weebly.com CNAME .
 lesoirwarldyq.pro CNAME .
@@ -1512,8 +1502,6 @@ pl-payu-paczka.eu.cc CNAME .
 *.pl-payu-paczka.eu.cc CNAME .
 plarken.shop CNAME .
 *.plarken.shop CNAME .
-plataline-ai.digital CNAME .
-*.plataline-ai.digital CNAME .
 platalineaipro.com CNAME .
 *.platalineaipro.com CNAME .
 playffarena.vercel.app CNAME .
@@ -1724,8 +1712,6 @@ selfish-white-v4bee6g0-dpjb6hl0d1v1.edgeone.dev CNAME .
 *.selfish-white-v4bee6g0-dpjb6hl0d1v1.edgeone.dev CNAME .
 senwixtrade.com CNAME .
 *.senwixtrade.com CNAME .
-sermazade-app.shop CNAME .
-*.sermazade-app.shop CNAME .
 sesja-0y4s-pkobiznes-firma.lapaxe.com CNAME .
 *.sesja-0y4s-pkobiznes-firma.lapaxe.com CNAME .
 sesja-9f7l-pkobiznes-firma.lapaxe.com CNAME .
@@ -1852,8 +1838,6 @@ supenshophot.shop CNAME .
 *.supenshophot.shop CNAME .
 support-auth-network-login.web.app CNAME .
 *.support-auth-network-login.web.app CNAME .
-support-portal.vu CNAME .
-*.support-portal.vu CNAME .
 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev CNAME .
 *.sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev CNAME .
 surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev CNAME .
@@ -1880,8 +1864,6 @@ tarnfundvane.online CNAME .
 *.tarnfundvane.online CNAME .
 tatto-travel.com CNAME .
 *.tatto-travel.com CNAME .
-tavresquarosolution.pro CNAME .
-*.tavresquarosolution.pro CNAME .
 taxonepath.digital CNAME .
 *.taxonepath.digital CNAME .
 tebyatirim.org CNAME .
@@ -2068,8 +2050,6 @@ veritasorb.digital CNAME .
 *.veritasorb.digital CNAME .
 veroflux.site CNAME .
 *.veroflux.site CNAME .
-vestagioren-tech.com CNAME .
-*.vestagioren-tech.com CNAME .
 vestodigitalplatform.online CNAME .
 *.vestodigitalplatform.online CNAME .
 vgtwlrlx.shop CNAME .
@@ -2092,14 +2072,10 @@ vreloprinosin.net CNAME .
 *.vreloprinosin.net CNAME .
 vruktazelin.net CNAME .
 *.vruktazelin.net CNAME .
-vurigmonerix.click CNAME .
-*.vurigmonerix.click CNAME .
 wagabonpolar.base44.app CNAME .
 *.wagabonpolar.base44.app CNAME .
 wallet.ledger.vu CNAME .
 *.wallet.ledger.vu CNAME .
-walnuhtperch.shop CNAME .
-*.walnuhtperch.shop CNAME .
 walstenmarkets.com CNAME .
 *.walstenmarkets.com CNAME .
 warsawexpo.smarttechempower.de CNAME .
@@ -2242,8 +2218,6 @@ zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev CNAME .
 *.zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev CNAME .
 zhbmusical.com CNAME .
 *.zhbmusical.com CNAME .
-zhcn-event-kaiyunsports.com CNAME .
-*.zhcn-event-kaiyunsports.com CNAME .
 zinnianame.com CNAME .
 *.zinnianame.com CNAME .
 zlatnariznavana.net CNAME .

@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2027-01-01
-# Domains: 1121
+# Domains: 1108
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -348,7 +348,6 @@
 0.0.0.0 busy-olive-hht9qpbd-dpl7df91cfzu.edgeone.dev
 0.0.0.0 byrenolivar.info
 0.0.0.0 bzmufhqtybi.firebaseapp.com
-0.0.0.0 c31kcg.quantumfuturedev.buzz
 0.0.0.0 cachedview.com
 0.0.0.0 cadgemmsjazzing.info
 0.0.0.0 caishouyadoru.com
@@ -498,7 +497,6 @@
 0.0.0.0 formule-retractionprime.com
 0.0.0.0 forterendovale-nl.live
 0.0.0.0 forterichvere-fr.com
-0.0.0.0 fortezcapitoriaai.digital
 0.0.0.0 fpv6dk.elceego.pl
 0.0.0.0 fr-mirabelles-89d18.web.app
 0.0.0.0 franolonyx.click
@@ -507,7 +505,6 @@
 0.0.0.0 friendsmeal.cyou
 0.0.0.0 friumectam.lovable.app
 0.0.0.0 frvncou.web.app
-0.0.0.0 fundpilotaianalisis.pro
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 g1nz36.webwave.dev
@@ -611,11 +608,9 @@
 0.0.0.0 kuldra.shop
 0.0.0.0 kuvrothelx-ai.live
 0.0.0.0 l7l73t.etap38.garden
-0.0.0.0 larg-profitarian.pro
 0.0.0.0 laxizentovexotavo.click
 0.0.0.0 lb1vso.sbs
 0.0.0.0 lead.recasset.click
-0.0.0.0 ledgeranity.cloud
 0.0.0.0 ledgior-live.weebly.com
 0.0.0.0 lesoirwarldyq.pro
 0.0.0.0 letak.zoom-apps.cz
@@ -758,7 +753,6 @@
 0.0.0.0 pl-mobywatel.me
 0.0.0.0 pl-payu-paczka.eu.cc
 0.0.0.0 plarken.shop
-0.0.0.0 plataline-ai.digital
 0.0.0.0 platalineaipro.com
 0.0.0.0 playffarena.vercel.app
 0.0.0.0 plendrik.com
@@ -864,7 +858,6 @@
 0.0.0.0 segelrendiheim.net
 0.0.0.0 selfish-white-v4bee6g0-dpjb6hl0d1v1.edgeone.dev
 0.0.0.0 senwixtrade.com
-0.0.0.0 sermazade-app.shop
 0.0.0.0 sesja-0y4s-pkobiznes-firma.lapaxe.com
 0.0.0.0 sesja-9f7l-pkobiznes-firma.lapaxe.com
 0.0.0.0 setesdalmonitor.info
@@ -928,7 +921,6 @@
 0.0.0.0 sunridge-pyrvox.live
 0.0.0.0 supenshophot.shop
 0.0.0.0 support-auth-network-login.web.app
-0.0.0.0 support-portal.vu
 0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev
 0.0.0.0 swapavoirance-fr.live
@@ -942,7 +934,6 @@
 0.0.0.0 tariralodevaden.sbs
 0.0.0.0 tarnfundvane.online
 0.0.0.0 tatto-travel.com
-0.0.0.0 tavresquarosolution.pro
 0.0.0.0 taxonepath.digital
 0.0.0.0 tebyatirim.org
 0.0.0.0 teilpragur.net
@@ -1036,7 +1027,6 @@
 0.0.0.0 ventroviabexia.net
 0.0.0.0 veritasorb.digital
 0.0.0.0 veroflux.site
-0.0.0.0 vestagioren-tech.com
 0.0.0.0 vestodigitalplatform.online
 0.0.0.0 vgtwlrlx.shop
 0.0.0.0 vineflick.digital
@@ -1048,10 +1038,8 @@
 0.0.0.0 vocal-heliotrope-da3972.netlify.app
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
-0.0.0.0 vurigmonerix.click
 0.0.0.0 wagabonpolar.base44.app
 0.0.0.0 wallet.ledger.vu
-0.0.0.0 walnuhtperch.shop
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de
 0.0.0.0 wavvrdresses.info
@@ -1123,7 +1111,6 @@
 0.0.0.0 zerokplum.loveombia.com
 0.0.0.0 zestful-coffee-y6n02z3g-dpwb08woll8g.edgeone.dev
 0.0.0.0 zhbmusical.com
-0.0.0.0 zhcn-event-kaiyunsports.com
 0.0.0.0 zinnianame.com
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev
