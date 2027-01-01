@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
 # Generated: 2027-01-01
-# Domains: 2871
+# Domains: 2896
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -89,6 +89,7 @@
 ||1.mojakarta.shop^
 ||1.mojprogram.shop^
 ||10.tilitysupplements.date^
+||1009.198651.xyz^
 ||100percentfedup.com^
 ||100responsible.com^
 ||101.immrtl-hlpr.shop^
@@ -487,6 +488,7 @@
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
+||allegrolokalnie.pl-4417813.my^
 ||allegrolokalnie.pl-checkout72813.com^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
 ||allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs^
@@ -698,6 +700,7 @@
 ||btc-melora254.live^
 ||btc-sincello.live^
 ||btcdaltros32.com^
+||btcdrevola72.net^
 ||btcunitary177v-ai.com^
 ||btrll.com^
 ||bullseye.backbeatmedia.com^
@@ -720,6 +723,7 @@
 ||calyptra.pro^
 ||cambodiatouristservice.com^
 ||can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev^
+||capitalguardrecoverytrade.com^
 ||captcha.trip-79.at^
 ||captcha.trip81co.co^
 ||carambo.la^
@@ -1003,6 +1007,7 @@
 ||dsp.io^
 ||du-pa-co-online.weebly.com^
 ||dubapkg.cmcmcdn.com^
+||dubbiripro.casa^
 ||duelvalenza.it^
 ||dunecliffshale.bond^
 ||duranepoli.pro^
@@ -1245,6 +1250,7 @@
 ||googleadservices.com^
 ||googleanalytics.com^
 ||googlesyndication.com^
+||gorzuno.shop^
 ||gosunbarsko.com^
 ||goto.stnts.com^
 ||gowenze.com^
@@ -1262,14 +1268,17 @@
 ||grotuxiv-nl.live^
 ||groverudder12.com^
 ||growthpoint.co.tz^
+||gryvongridai.com^
 ||gscontxt.net^
 ||gsports.info^
 ||gtvinerti.com^
 ||gutschein-heute.com^
 ||gxd.bgplay.cn^
+||gymtownlahore-dpn6nemup8du.edgeone.dev^
 ||gyromsmode.casa^
 ||h-bid.com^
 ||h1aa5m.dooropeneracademy.com^
+||h2lacindex.com^
 ||hadescheats.cc^
 ||halkiaslaw.screenconnect.com^
 ||halkidiki-realestate.gr^
@@ -1395,6 +1404,7 @@
 ||ireklama.cz^
 ||ironcredmere.org^
 ||irpo812029.help^
+||isabella-foster.blog^
 ||isabelline-soutache.shop^
 ||isiore.com.co^
 ||isostradio.store^
@@ -1462,6 +1472,7 @@
 ||kjernefinevox-engine.com^
 ||kkydas.shop^
 ||kla.tv^
+||kleinanzeigen-bestellung.drewreports.com^
 ||klondiketradeai.net^
 ||kneyinvrd.study^
 ||knorex.com^
@@ -1615,6 +1626,7 @@
 ||meadow-onyx.com^
 ||meadowcairnpath.life^
 ||mebledfgesign.shop^
+||mebora.shop^
 ||media.funpic.de^
 ||media6degrees.com^
 ||mediafuse.com^
@@ -1788,6 +1800,7 @@
 ||nowdiario.click^
 ||nowe-08-07-26.click^
 ||ns1p.net^
+||nscoolnest.com^
 ||ntd.com^
 ||ntdtv.com^
 ||ntv.ru^
@@ -1824,6 +1837,7 @@
 ||olx.171328482-wszystkie.shop^
 ||olx.my-paycore.shop^
 ||olx.oferta23974.click^
+||olx.oferta837133.click^
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omeldrane.com^
@@ -1949,6 +1963,7 @@
 ||postap.qpon^
 ||postbank-id268.web.app^
 ||postelnini.mk^
+||posylka24pl.eu.cc^
 ||poweredbyvr.com^
 ||praviavextorai.com^
 ||prchecker.info^
@@ -2144,6 +2159,7 @@
 ||rubaltic.ru^
 ||rubiconproject.com^
 ||rubikon.news^
+||rukikyo.pro^
 ||rum-openway.guance.com^
 ||rumormillnews.com^
 ||runelight.net^
@@ -2216,6 +2232,7 @@
 ||shaderzone.org^
 ||shadowsplay.io^
 ||sharethrough.com^
+||shermanmarkets.com^
 ||shiksharatna.com^
 ||shine.cn^
 ||shinystat.com^
@@ -2227,6 +2244,7 @@
 ||siedle-balkan.com^
 ||sigmaclient.net^
 ||sigmaclient.st^
+||sijdonosnik.net^
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
@@ -2272,6 +2290,7 @@
 ||smetrics.foxnews.com^
 ||smilewanted.com^
 ||smilingdead.com^
+||smoggy-blush-hqorwxh2-dpuyt7w7hl8c.edgeone.dev^
 ||smotrim.ru^
 ||smoulknhyztra.web.app^
 ||smrtb.com^
@@ -2296,6 +2315,7 @@
 ||soniamart.com^
 ||sonobi.com^
 ||sooyun-hongkong.com.cn^
+||sorry-shona-dp8ayemyz7c6.edgeone.dev^
 ||sorvelutic-de.live^
 ||sorvelutic-nl.live^
 ||soundaccruverance.store^
@@ -2348,6 +2368,7 @@
 ||srsorvete.com.br^
 ||srvmath.com^
 ||sskzlabs.com^
+||ssostarted-ledzercdn.wixstudio.com^
 ||stabilkapital.live^
 ||stackapk.com^
 ||stacysublett.com^
@@ -2427,6 +2448,7 @@
 ||sygniaai.net^
 ||syncpopcorn.com^
 ||synergyconsulting.us^
+||system-7u1a-aliorbank.yogisens.com^
 ||t.appsflyer.com^
 ||t.marketing.goindigo.in^
 ||t.visit.disneydestinations.com^
@@ -2595,6 +2617,7 @@
 ||truly0-illum26.cfd^
 ||truly2-odit29.cfd^
 ||truly3-harum26.cfd^
+||truly4-velit6.cfd^
 ||truly5-corrupti28.cfd^
 ||truly5-illum34.cfd^
 ||truly7-qui48.cfd^
@@ -2711,6 +2734,7 @@
 ||vinted.etnie-okazje6271392.shop^
 ||virgin-ai.click^
 ||visam.info^
+||visionembolexhex.net^
 ||visionkeflexfin-digital.pages.dev^
 ||visiontimes.com^
 ||vivads.net^
@@ -2878,4 +2902,5 @@
 ||zmedia.com^
 ||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^
 ||zuawjtuceszhrdvkgsrd.supabase.co^
+||zyncore.live^
 ||zynelopattern.click^

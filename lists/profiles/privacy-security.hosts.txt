@@ -4,7 +4,7 @@
 # Categories: malware, phishing, tracking
 # Format: hosts (/etc/hosts)
 # Generated: 2027-01-01
-# Domains: 2646
+# Domains: 2671
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -89,6 +89,7 @@
 0.0.0.0 1.mojakarta.shop
 0.0.0.0 1.mojprogram.shop
 0.0.0.0 10.tilitysupplements.date
+0.0.0.0 1009.198651.xyz
 0.0.0.0 100responsible.com
 0.0.0.0 101.immrtl-hlpr.shop
 0.0.0.0 101.press2lo.shop
@@ -479,6 +480,7 @@
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
+0.0.0.0 allegrolokalnie.pl-4417813.my
 0.0.0.0 allegrolokalnie.pl-checkout72813.com
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
 0.0.0.0 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
@@ -679,6 +681,7 @@
 0.0.0.0 btc-melora254.live
 0.0.0.0 btc-sincello.live
 0.0.0.0 btcdaltros32.com
+0.0.0.0 btcdrevola72.net
 0.0.0.0 btcunitary177v-ai.com
 0.0.0.0 btrll.com
 0.0.0.0 bullseye.backbeatmedia.com
@@ -700,6 +703,7 @@
 0.0.0.0 calyptra.pro
 0.0.0.0 cambodiatouristservice.com
 0.0.0.0 can-i-have-an-iphone-dpa6yu49i2bx.edgeone.dev
+0.0.0.0 capitalguardrecoverytrade.com
 0.0.0.0 captcha.trip-79.at
 0.0.0.0 captcha.trip81co.co
 0.0.0.0 carambo.la
@@ -955,6 +959,7 @@
 0.0.0.0 dsp.io
 0.0.0.0 du-pa-co-online.weebly.com
 0.0.0.0 dubapkg.cmcmcdn.com
+0.0.0.0 dubbiripro.casa
 0.0.0.0 duelvalenza.it
 0.0.0.0 dunecliffshale.bond
 0.0.0.0 duranepoli.pro
@@ -1182,6 +1187,7 @@
 0.0.0.0 googleadservices.com
 0.0.0.0 googleanalytics.com
 0.0.0.0 googlesyndication.com
+0.0.0.0 gorzuno.shop
 0.0.0.0 gosunbarsko.com
 0.0.0.0 goto.stnts.com
 0.0.0.0 gowenze.com
@@ -1198,14 +1204,17 @@
 0.0.0.0 grotuxiv-nl.live
 0.0.0.0 groverudder12.com
 0.0.0.0 growthpoint.co.tz
+0.0.0.0 gryvongridai.com
 0.0.0.0 gscontxt.net
 0.0.0.0 gsports.info
 0.0.0.0 gtvinerti.com
 0.0.0.0 gutschein-heute.com
 0.0.0.0 gxd.bgplay.cn
+0.0.0.0 gymtownlahore-dpn6nemup8du.edgeone.dev
 0.0.0.0 gyromsmode.casa
 0.0.0.0 h-bid.com
 0.0.0.0 h1aa5m.dooropeneracademy.com
+0.0.0.0 h2lacindex.com
 0.0.0.0 hadescheats.cc
 0.0.0.0 halkiaslaw.screenconnect.com
 0.0.0.0 halkidiki-realestate.gr
@@ -1320,6 +1329,7 @@
 0.0.0.0 ireklama.cz
 0.0.0.0 ironcredmere.org
 0.0.0.0 irpo812029.help
+0.0.0.0 isabella-foster.blog
 0.0.0.0 isabelline-soutache.shop
 0.0.0.0 isiore.com.co
 0.0.0.0 isostradio.store
@@ -1381,6 +1391,7 @@
 0.0.0.0 kittycraftplugins.net
 0.0.0.0 kjernefinevox-engine.com
 0.0.0.0 kkydas.shop
+0.0.0.0 kleinanzeigen-bestellung.drewreports.com
 0.0.0.0 klondiketradeai.net
 0.0.0.0 kneyinvrd.study
 0.0.0.0 knorex.com
@@ -1529,6 +1540,7 @@
 0.0.0.0 meadow-onyx.com
 0.0.0.0 meadowcairnpath.life
 0.0.0.0 mebledfgesign.shop
+0.0.0.0 mebora.shop
 0.0.0.0 media.funpic.de
 0.0.0.0 media6degrees.com
 0.0.0.0 mediafuse.com
@@ -1685,6 +1697,7 @@
 0.0.0.0 nowdiario.click
 0.0.0.0 nowe-08-07-26.click
 0.0.0.0 ns1p.net
+0.0.0.0 nscoolnest.com
 0.0.0.0 ntvk1.ru
 0.0.0.0 numoves.net
 0.0.0.0 nx.tn
@@ -1716,6 +1729,7 @@
 0.0.0.0 olx.171328482-wszystkie.shop
 0.0.0.0 olx.my-paycore.shop
 0.0.0.0 olx.oferta23974.click
+0.0.0.0 olx.oferta837133.click
 0.0.0.0 olx.pay-u495328.cc
 0.0.0.0 olx.pl-oqloszenie3843577879234523764.com
 0.0.0.0 omeldrane.com
@@ -1834,6 +1848,7 @@
 0.0.0.0 postap.qpon
 0.0.0.0 postbank-id268.web.app
 0.0.0.0 postelnini.mk
+0.0.0.0 posylka24pl.eu.cc
 0.0.0.0 poweredbyvr.com
 0.0.0.0 praviavextorai.com
 0.0.0.0 prchecker.info
@@ -1996,6 +2011,7 @@
 0.0.0.0 rqqnohhi.shop
 0.0.0.0 rtb.gumgum.com
 0.0.0.0 rubiconproject.com
+0.0.0.0 rukikyo.pro
 0.0.0.0 rum-openway.guance.com
 0.0.0.0 runelight.net
 0.0.0.0 runelite.cc
@@ -2065,6 +2081,7 @@
 0.0.0.0 shaderzone.org
 0.0.0.0 shadowsplay.io
 0.0.0.0 sharethrough.com
+0.0.0.0 shermanmarkets.com
 0.0.0.0 shiksharatna.com
 0.0.0.0 shinystat.com
 0.0.0.0 shipminttracking.net
@@ -2075,6 +2092,7 @@
 0.0.0.0 siedle-balkan.com
 0.0.0.0 sigmaclient.net
 0.0.0.0 sigmaclient.st
+0.0.0.0 sijdonosnik.net
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
@@ -2118,6 +2136,7 @@
 0.0.0.0 smetrics.foxnews.com
 0.0.0.0 smilewanted.com
 0.0.0.0 smilingdead.com
+0.0.0.0 smoggy-blush-hqorwxh2-dpuyt7w7hl8c.edgeone.dev
 0.0.0.0 smoulknhyztra.web.app
 0.0.0.0 smrtb.com
 0.0.0.0 smthemebazar.com
@@ -2141,6 +2160,7 @@
 0.0.0.0 soniamart.com
 0.0.0.0 sonobi.com
 0.0.0.0 sooyun-hongkong.com.cn
+0.0.0.0 sorry-shona-dp8ayemyz7c6.edgeone.dev
 0.0.0.0 sorvelutic-de.live
 0.0.0.0 sorvelutic-nl.live
 0.0.0.0 soundaccruverance.store
@@ -2171,6 +2191,7 @@
 0.0.0.0 srsorvete.com.br
 0.0.0.0 srvmath.com
 0.0.0.0 sskzlabs.com
+0.0.0.0 ssostarted-ledzercdn.wixstudio.com
 0.0.0.0 stabilkapital.live
 0.0.0.0 stackapk.com
 0.0.0.0 stacysublett.com
@@ -2244,6 +2265,7 @@
 0.0.0.0 sygniaai.net
 0.0.0.0 syncpopcorn.com
 0.0.0.0 synergyconsulting.us
+0.0.0.0 system-7u1a-aliorbank.yogisens.com
 0.0.0.0 t.appsflyer.com
 0.0.0.0 t.marketing.goindigo.in
 0.0.0.0 t.visit.disneydestinations.com
@@ -2393,6 +2415,7 @@
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly2-odit29.cfd
 0.0.0.0 truly3-harum26.cfd
+0.0.0.0 truly4-velit6.cfd
 0.0.0.0 truly5-corrupti28.cfd
 0.0.0.0 truly5-illum34.cfd
 0.0.0.0 truly7-qui48.cfd
@@ -2499,6 +2522,7 @@
 0.0.0.0 vinted.etnie-okazje6271392.shop
 0.0.0.0 virgin-ai.click
 0.0.0.0 visam.info
+0.0.0.0 visionembolexhex.net
 0.0.0.0 visionkeflexfin-digital.pages.dev
 0.0.0.0 vivads.net
 0.0.0.0 vizyonuniversitesi.com.tr
@@ -2653,4 +2677,5 @@
 0.0.0.0 zmedia.com
 0.0.0.0 zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zyncore.live
 0.0.0.0 zynelopattern.click
