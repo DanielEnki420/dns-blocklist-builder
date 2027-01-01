@@ -1,9 +1,9 @@
 # ============================================================
 # DNS Blocklist Builder – All Categories
 # Format: hosts (/etc/hosts)
-# Generated: 2026-12-31
+# Generated: 2027-01-01
 # Categories: 11
-# Domains: 2877
+# Domains: 2887
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -86,7 +86,6 @@
 0.0.0.0 0y2fhqi25k.valleyhiddenpaths.de
 0.0.0.0 0yox-qau8bq4.wr8mhs.cfd
 0.0.0.0 1-0-001.s3.eu-north-1.amazonaws.com
-0.0.0.0 1-nqpcotpdem-fesa5.f9tvsl.casa
 0.0.0.0 1.mojakarta.shop
 0.0.0.0 1.mojprogram.shop
 0.0.0.0 10.tilitysupplements.date
@@ -167,7 +166,6 @@
 0.0.0.0 158-158-47-200.cprapid.com
 0.0.0.0 158-158-48-230.cprapid.com
 0.0.0.0 158-158-51-198.cprapid.com
-0.0.0.0 158-158-74-174.cprapid.com
 0.0.0.0 158-158-76-144.cprapid.com
 0.0.0.0 158-158-76-195.cprapid.com
 0.0.0.0 15c8d9e0f1a2.activegym.nl
@@ -333,6 +331,7 @@
 0.0.0.0 adpepper.dk
 0.0.0.0 adpepper.nl
 0.0.0.0 adpia.vn
+0.0.0.0 adriaticaicapital.digital
 0.0.0.0 adriatradeai.net
 0.0.0.0 adrivesthr.live
 0.0.0.0 adrotate.de
@@ -490,6 +489,7 @@
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
 0.0.0.0 allegrolokalnie.pl-checkout72813.com
 0.0.0.0 allegrolokalnie.pl-oferta018272938000173718.shop
+0.0.0.0 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 allegrolokalnie.pl01.rest
 0.0.0.0 allendostmen.com
 0.0.0.0 allergenqr.co.uk
@@ -565,6 +565,7 @@
 0.0.0.0 atasapka.com.tr
 0.0.0.0 atbells576.square.site
 0.0.0.0 athena-ads.wikia.com
+0.0.0.0 atlas-1740.pages.dev
 0.0.0.0 atomicplanets.cc
 0.0.0.0 atpartlvip.shop
 0.0.0.0 attach.66rpg.com
@@ -647,7 +648,6 @@
 0.0.0.0 bizographics.com
 0.0.0.0 bizzclick.com
 0.0.0.0 bkrtx.com
-0.0.0.0 blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev
 0.0.0.0 blankeyeo.com
 0.0.0.0 blessdayservices.org
 0.0.0.0 blingbucks.com
@@ -678,7 +678,6 @@
 0.0.0.0 bounceexchange.com
 0.0.0.0 bov-signin.web.app
 0.0.0.0 bpu.samsungelectronics.com
-0.0.0.0 bradesco.atualize-acesso.click
 0.0.0.0 bratusferramentas.grupomoltz.com.br
 0.0.0.0 breeze-client.com
 0.0.0.0 breezeclient.com
@@ -778,6 +777,7 @@
 0.0.0.0 chivukuvuku.com
 0.0.0.0 chromesex64.oss-cn-hongkong.aliyuncs.com
 0.0.0.0 churchinmanila.org
+0.0.0.0 cibc.at
 0.0.0.0 cindermarble.top
 0.0.0.0 civiltechc.com
 0.0.0.0 cjlog.com
@@ -812,6 +812,7 @@
 0.0.0.0 co2science.org
 0.0.0.0 coalmerchants.com
 0.0.0.0 coassistingvaxxnadates.info
+0.0.0.0 coinbase.securelinkvault.com
 0.0.0.0 cointraffic.io
 0.0.0.0 collector.cdp.cnn.com
 0.0.0.0 coloroptimizer.com
@@ -884,7 +885,6 @@
 0.0.0.0 customad.cnn.com
 0.0.0.0 cutting-edge.in
 0.0.0.0 cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app
-0.0.0.0 cyclic.sh
 0.0.0.0 cytadelaskarbur.net
 0.0.0.0 d.14yaa.com
 0.0.0.0 d.kpzip.com
@@ -897,6 +897,7 @@
 0.0.0.0 dailywire.com
 0.0.0.0 dakloun.firebaseapp.com
 0.0.0.0 dallaswebserv.com
+0.0.0.0 daloneri.net
 0.0.0.0 damiancollier.com
 0.0.0.0 dapper.net
 0.0.0.0 dashijie2026.oss-ap-southeast-7.aliyuncs.com
@@ -932,6 +933,7 @@
 0.0.0.0 dialer.calis.exchange
 0.0.0.0 dinamikakargo.com
 0.0.0.0 dinfotechs.com
+0.0.0.0 dino-mecha-island-v68-dpx7rbiamb8q.edgeone.dev
 0.0.0.0 directaclick.com
 0.0.0.0 discernreport.com
 0.0.0.0 discover-tech.io
@@ -956,7 +958,6 @@
 0.0.0.0 dnlvstc.eu.cc
 0.0.0.0 do-global.com
 0.0.0.0 dogeurl.com
-0.0.0.0 doktor-42.pages.dev
 0.0.0.0 dokumenten-zustellung.com
 0.0.0.0 domachetendi3.web.app
 0.0.0.0 domainmob.com
@@ -991,6 +992,7 @@
 0.0.0.0 draft-loop.com
 0.0.0.0 drakefundelis.net
 0.0.0.0 dreamwatchevent.com
+0.0.0.0 drevoria.digital
 0.0.0.0 drgenov.com
 0.0.0.0 drpbxlgn92q.alert-notifications.app
 0.0.0.0 drrobertyoung.com
@@ -1028,7 +1030,6 @@
 0.0.0.0 ecvk5p.odcinek86.forum
 0.0.0.0 edge-official.com
 0.0.0.0 edgearbit-romania.com
-0.0.0.0 edgeone-hf2bmy5w-dp5xwz14us0m.edgeone.dev
 0.0.0.0 educacom.com.br
 0.0.0.0 educational-blush-ooupnjp2.edgeone.dev
 0.0.0.0 eidoss.mx
@@ -1082,7 +1083,9 @@
 0.0.0.0 euywhq.mkaffiliateinc.com
 0.0.0.0 evencoating.com
 0.0.0.0 everesttech.net
+0.0.0.0 everydayacademy.online
 0.0.0.0 everydayvista.com
+0.0.0.0 ew-uniswap.vercel.app
 0.0.0.0 exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev
 0.0.0.0 exchange-it.com
 0.0.0.0 exchange-pairs.live
@@ -1169,7 +1172,6 @@
 0.0.0.0 forterendovale-nl.live
 0.0.0.0 forterichvere-fr.com
 0.0.0.0 fortezcapitoriaai.digital
-0.0.0.0 fortksa.com
 0.0.0.0 foxxdentalpbx.mtechli.com
 0.0.0.0 fpjs.io
 0.0.0.0 fpv6dk.elceego.pl
@@ -1211,7 +1213,6 @@
 0.0.0.0 gaode11223.oss-ap-southeast-7.aliyuncs.com
 0.0.0.0 garantesure.live
 0.0.0.0 garden-82.com
-0.0.0.0 gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev
 0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gealpha.shop
 0.0.0.0 gennarodvlaw.pages.dev
@@ -1265,7 +1266,6 @@
 0.0.0.0 grotuxiv-nl.live
 0.0.0.0 groverudder12.com
 0.0.0.0 growthpoint.co.tz
-0.0.0.0 grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev
 0.0.0.0 gscontxt.net
 0.0.0.0 gsports.info
 0.0.0.0 gtvinerti.com
@@ -1535,12 +1535,12 @@
 0.0.0.0 liveweb-ledge.wixstudio.com
 0.0.0.0 living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev
 0.0.0.0 livinginpurpose.co.za
-0.0.0.0 ll48868584.cn
 0.0.0.0 lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev
 0.0.0.0 lnpoct.d9vfhy.top
 0.0.0.0 lnpostpols2ka-web-kavo7.v8lpvx.casa
 0.0.0.0 local-update.com
 0.0.0.0 locali.hub5783549.pro
+0.0.0.0 locksmart.shop
 0.0.0.0 log.btopenworld.com
 0.0.0.0 login-prod.mobaro.com
 0.0.0.0 logsss.com
@@ -1568,7 +1568,6 @@
 0.0.0.0 m-parivahannxtgen.org
 0.0.0.0 m.jkoa.co.kr
 0.0.0.0 m.meta-dm.com
-0.0.0.0 m.whcore.com
 0.0.0.0 m32.media
 0.0.0.0 m4nlpd.casa
 0.0.0.0 m5trce.mkaffiliateinc.com
@@ -1604,7 +1603,6 @@
 0.0.0.0 maliva-mcs.byteoversea.com
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
-0.0.0.0 mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
 0.0.0.0 mandarin.net.au
 0.0.0.0 maple30.com
@@ -1621,6 +1619,7 @@
 0.0.0.0 mcs-va.tiktok.com
 0.0.0.0 mcs-va.tiktokv.com
 0.0.0.0 meadow-onyx.com
+0.0.0.0 meadowcairnpath.life
 0.0.0.0 mebledfgesign.shop
 0.0.0.0 media.funpic.de
 0.0.0.0 media6degrees.com
@@ -1680,6 +1679,7 @@
 0.0.0.0 motionspots.com
 0.0.0.0 movingbtrades.net
 0.0.0.0 moyazi-kayizi.info
+0.0.0.0 moznyskarbiton.net
 0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-nextgen-m.org
 0.0.0.0 mparivahan-nextgen.org
@@ -1804,6 +1804,7 @@
 0.0.0.0 nylexexecutoroffical-dp575xod9gwu.edgeone.dev
 0.0.0.0 oakbridgeliving.com
 0.0.0.0 oann.com
+0.0.0.0 objective-beige-a9ckmdlt-dpm91w9qbwno.edgeone.dev
 0.0.0.0 obsidianmesa.com
 0.0.0.0 ochre-scaffold.shop
 0.0.0.0 odin-mod.com
@@ -1819,6 +1820,7 @@
 0.0.0.0 offerforge.com
 0.0.0.0 office.calis.services
 0.0.0.0 offshoregeology.com
+0.0.0.0 ogkyby.webwave.dev
 0.0.0.0 ogury.com
 0.0.0.0 ojang.pe.kr
 0.0.0.0 ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev
@@ -1836,7 +1838,6 @@
 0.0.0.0 onestat.com
 0.0.0.0 onfiltre.com.tr
 0.0.0.0 onixone.com.co
-0.0.0.0 onkomuzyk.pages.dev
 0.0.0.0 onlinecash.com
 0.0.0.0 onlinerewardcenter.com
 0.0.0.0 onmobile.co.za
@@ -1904,7 +1905,6 @@
 0.0.0.0 perfectaudience.com
 0.0.0.0 perfiliate.com
 0.0.0.0 personalfinance-guard.live
-0.0.0.0 personelsecme.com
 0.0.0.0 petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev
 0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 pfatrivandrum.org
@@ -1949,6 +1949,7 @@
 0.0.0.0 popupnation.com
 0.0.0.0 popuptraffic.com
 0.0.0.0 porsche-careers.com
+0.0.0.0 portal-meryal920.com
 0.0.0.0 portbitsolution.com
 0.0.0.0 pos.nittosupport.ca
 0.0.0.0 possecircu.store
@@ -2050,6 +2051,7 @@
 0.0.0.0 rankchamp.de
 0.0.0.0 ranking-hits.de
 0.0.0.0 rannedisco.rest
+0.0.0.0 rantiwecs.digital
 0.0.0.0 rapidcounter.com
 0.0.0.0 rassadormi.casa
 0.0.0.0 raster15.com
@@ -2096,9 +2098,11 @@
 0.0.0.0 residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev
 0.0.0.0 resonate.com
 0.0.0.0 responsiveads.com
+0.0.0.0 retorhorsi.casa
 0.0.0.0 reutilizemais.co.mz
 0.0.0.0 review-549e3.firebaseapp.com
 0.0.0.0 review-d4b2d.web.app
+0.0.0.0 rexosuu.com
 0.0.0.0 reyden-x.com
 0.0.0.0 rg.ru
 0.0.0.0 rheddh.com
@@ -2109,6 +2113,7 @@
 0.0.0.0 rightstats.com
 0.0.0.0 rimpicoagu.store
 0.0.0.0 ringrchitc.store
+0.0.0.0 ritualsofficial.shop
 0.0.0.0 ritualsonline.shop
 0.0.0.0 ritzyrepresentative.com
 0.0.0.0 riznacnik-hr.com
@@ -2164,6 +2169,7 @@
 0.0.0.0 s53.eu
 0.0.0.0 sabio.us
 0.0.0.0 sablethriftimance.net
+0.0.0.0 sabopfilf.lovable.app
 0.0.0.0 saf-oil.ru
 0.0.0.0 safewatertech.com
 0.0.0.0 safirioncorretora.com
@@ -2239,6 +2245,7 @@
 0.0.0.0 single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev
 0.0.0.0 sinoa.com
 0.0.0.0 sinoper-pantoufle.shop
+0.0.0.0 siroamolten.pro
 0.0.0.0 sitedoroxinho.pages.dev
 0.0.0.0 sixthtone.com
 0.0.0.0 sizmek.com
@@ -2273,6 +2280,7 @@
 0.0.0.0 smart-futura-ai.live
 0.0.0.0 smartadserver.com
 0.0.0.0 smartermail.host
+0.0.0.0 smartringhub.shop
 0.0.0.0 smetrics.foxnews.com
 0.0.0.0 smilewanted.com
 0.0.0.0 smilingdead.com
@@ -2551,6 +2559,7 @@
 0.0.0.0 topwar.ru
 0.0.0.0 toravelysai-fr.com
 0.0.0.0 torrentmac.co
+0.0.0.0 totalinversenca-ai.com
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townhall.com
@@ -2735,6 +2744,7 @@
 0.0.0.0 w5q.eu
 0.0.0.0 waardex.com
 0.0.0.0 wagabonpolar.base44.app
+0.0.0.0 wallet.ledger.vu
 0.0.0.0 walnuhtperch.shop
 0.0.0.0 walstenmarkets.com
 0.0.0.0 warsawexpo.smarttechempower.de

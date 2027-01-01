@@ -2,8 +2,8 @@
 # DNS Blocklist Builder – Investment Fraud & Crypto Scam
 # Category: phishing
 # Format: AdGuard Home
-# Generated: 2026-12-31
-# Domains: 1111
+# Generated: 2027-01-01
+# Domains: 1121
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -85,7 +85,6 @@
 ||0y2fhqi25k.valleyhiddenpaths.de^
 ||0yox-qau8bq4.wr8mhs.cfd^
 ||1-0-001.s3.eu-north-1.amazonaws.com^
-||1-nqpcotpdem-fesa5.f9tvsl.casa^
 ||1.mojakarta.shop^
 ||1.mojprogram.shop^
 ||10.tilitysupplements.date^
@@ -162,7 +161,6 @@
 ||158-158-47-200.cprapid.com^
 ||158-158-48-230.cprapid.com^
 ||158-158-51-198.cprapid.com^
-||158-158-74-174.cprapid.com^
 ||158-158-76-144.cprapid.com^
 ||158-158-76-195.cprapid.com^
 ||15c8d9e0f1a2.activegym.nl^
@@ -229,6 +227,7 @@
 ||activitydocfresh.firebaseapp.com^
 ||addmeononoutllokpositionlist-dpu6dy3fqowd.edgeone.dev^
 ||addwets.top^
+||adriaticaicapital.digital^
 ||adriatradeai.net^
 ||adrivesthr.live^
 ||adzvelo.com^
@@ -271,6 +270,7 @@
 ||allegrolokalnie.pk-dosataw24inpost.rest^
 ||allegrolokalnie.pl-checkout72813.com^
 ||allegrolokalnie.pl-oferta018272938000173718.shop^
+||allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs^
 ||allegrolokalnie.pl01.rest^
 ||allmediasuppliesinc.com^
 ||alyamamavillage.com^
@@ -295,6 +295,7 @@
 ||assault-fire-free-weapons-giveaway.weebly.com^
 ||assentfund.click^
 ||atbells576.square.site^
+||atlas-1740.pages.dev^
 ||atpartlvip.shop^
 ||auctisfin.com^
 ||auntrixcipherai.com^
@@ -324,7 +325,6 @@
 ||bitmaxair9solution.shop^
 ||bitradexpolska.com^
 ||bittomorena.pro^
-||blank-magenta-ljrr6hob-dpjqenlydpmk.edgeone.dev^
 ||blockhcair.github.io^
 ||bnpbancoit.web.app^
 ||bohemiumrobo.com^
@@ -333,7 +333,6 @@
 ||booking.lan.si^
 ||bostonrelocationcenter.com^
 ||bov-signin.web.app^
-||bradesco.atualize-acesso.click^
 ||brelzunki.net^
 ||bremasor.com^
 ||bretatib.web.app^
@@ -367,11 +366,13 @@
 ||cf99a7.yl029.com^
 ||chey-luxe-platform-pro.pages.dev^
 ||chivukuvuku.com^
+||cibc.at^
 ||cindermarble.top^
 ||civiltechc.com^
 ||clamorcapital.com^
 ||claracontalia-br.com^
 ||coassistingvaxxnadates.info^
+||coinbase.securelinkvault.com^
 ||comizcepha.store^
 ||commercial-waste-removal.com^
 ||complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev^
@@ -389,10 +390,10 @@
 ||credito-pichincha-seguro-facil.lovable.app^
 ||creepy-green-f0trjdde-dpyrlb95g9ok.edgeone.dev^
 ||cwy28igordc5sw7zi3hxxmkktbirqlx870s1-h06.vercel.app^
-||cyclic.sh^
 ||cytadelaskarbur.net^
 ||d8199v.motefapakufinani.info^
 ||dakloun.firebaseapp.com^
+||daloneri.net^
 ||datasarcti.casa^
 ||dekyrie-entry-gate.base44.app^
 ||delightful-green-b0jpcmtz-dpm2b821a1uq.edgeone.dev^
@@ -402,6 +403,7 @@
 ||dharma-hospital-dpn8arowc1gx.edgeone.dev^
 ||dhlcyoa.eu.cc^
 ||dhlgajin.eu.cc^
+||dino-mecha-island-v68-dpx7rbiamb8q.edgeone.dev^
 ||displsfrom.casa^
 ||distinguished-gold-5phsbuuz-dpyn1jwxwd0i.edgeone.dev^
 ||distrdisch.store^
@@ -410,12 +412,12 @@
 ||dnlstic.eu.cc^
 ||dnlvstc.eu.cc^
 ||dogeurl.com^
-||doktor-42.pages.dev^
 ||domachetendi3.web.app^
 ||dominant-apricot-hou63re5-dp68e2hgcjjw.edgeone.dev^
 ||doralumind.shop^
 ||doriomavuel.info^
 ||drakefundelis.net^
+||drevoria.digital^
 ||drpbxlgn92q.alert-notifications.app^
 ||druvani.shop^
 ||dseulm.shop^
@@ -434,7 +436,6 @@
 ||ecvk5p.odcinek86.forum^
 ||edge-official.com^
 ||edgearbit-romania.com^
-||edgeone-hf2bmy5w-dp5xwz14us0m.edgeone.dev^
 ||educational-blush-ooupnjp2.edgeone.dev^
 ||elegant-frock.shop^
 ||eloreance.net^
@@ -459,7 +460,9 @@
 ||ethnic-jade-pbpiaowz-dp2fr2xeuby2.edgeone.dev^
 ||eu.makeforms.io^
 ||euywhq.mkaffiliateinc.com^
+||everydayacademy.online^
 ||everydayvista.com^
+||ew-uniswap.vercel.app^
 ||exact-gray-eyfubkof-dpk30wmxcmhn.edgeone.dev^
 ||exchange-pairs.live^
 ||exelonplatformaia.net^
@@ -496,7 +499,6 @@
 ||forterendovale-nl.live^
 ||forterichvere-fr.com^
 ||fortezcapitoriaai.digital^
-||fortksa.com^
 ||fpv6dk.elceego.pl^
 ||fr-mirabelles-89d18.web.app^
 ||franolonyx.click^
@@ -511,7 +513,6 @@
 ||g1nz36.webwave.dev^
 ||game3-dpqr2lflocne.edgeone.dev^
 ||garantesure.live^
-||gay-bronze-ulhryykr-dprpzv37tknl.edgeone.dev^
 ||gealpha.shop^
 ||gennarodvlaw.pages.dev^
 ||gewinnekta.live^
@@ -531,7 +532,6 @@
 ||grandepargence.com^
 ||greekdispatch.digital^
 ||grotuxiv-nl.live^
-||grubby-copper-wfcgrq8h-dp4quki02ush.edgeone.dev^
 ||gsports.info^
 ||gtvinerti.com^
 ||gyromsmode.casa^
@@ -625,11 +625,11 @@
 ||lit-software-services.firebaseapp.com^
 ||liveweb-ledge.wixstudio.com^
 ||living-scarlet-cppym3ur-dpbaz652nhk2.edgeone.dev^
-||ll48868584.cn^
 ||lmrxr-l9e-u1wj-d7dtm-28-09-2026-hh.pages.dev^
 ||lnpoct.d9vfhy.top^
 ||lnpostpols2ka-web-kavo7.v8lpvx.casa^
 ||locali.hub5783549.pro^
+||locksmart.shop^
 ||login-prod.mobaro.com^
 ||lolawendell133rls1-183.workers.dev^
 ||losadi-lasono.info^
@@ -641,15 +641,14 @@
 ||lymmfyjd.com^
 ||lynpj.com^
 ||lythavo.vip^
-||m.whcore.com^
 ||m4nlpd.casa^
 ||m5trce.mkaffiliateinc.com^
 ||mahlazkikadyalo.blogspot.com^
 ||maisonettea.vip^
-||mammoth-amethyst-naun7nye-dpkcrnufouxo.edgeone.dev^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
 ||maradomessiano.firebaseapp.com^
 ||maxis.mycnixn.com^
+||meadowcairnpath.life^
 ||mebledfgesign.shop^
 ||mesocarpsttphytogeographic.info^
 ||metafb-c7517ar.web.app^
@@ -665,6 +664,7 @@
 ||moganstvo-rastic.live^
 ||movingbtrades.net^
 ||moyazi-kayizi.info^
+||moznyskarbiton.net^
 ||msgvpop.wixsite.com^
 ||mt8743-53e1d.web.app^
 ||multi.sfucsoofs.eu.cc^
@@ -709,12 +709,14 @@
 ||nx.tn^
 ||nylexexecutoroffical-dp575xod9gwu.edgeone.dev^
 ||oakbridgeliving.com^
+||objective-beige-a9ckmdlt-dpm91w9qbwno.edgeone.dev^
 ||obsidianmesa.com^
 ||ochre-scaffold.shop^
 ||oferta-1038.sbs^
 ||oferta4920175402.com^
 ||oferta792341.shop^
 ||offer-vinted.com^
+||ogkyby.webwave.dev^
 ||ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev^
 ||olx.171328482-wszystkie.shop^
 ||olx.my-paycore.shop^
@@ -722,7 +724,6 @@
 ||olx.pay-u495328.cc^
 ||olx.pl-oqloszenie3843577879234523764.com^
 ||omeldrane.com^
-||onkomuzyk.pages.dev^
 ||openprojecto.store^
 ||orbistack.site^
 ||orlen.click^
@@ -748,7 +749,6 @@
 ||penky.shop^
 ||pensiotrade.com^
 ||personalfinance-guard.live^
-||personelsecme.com^
 ||petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev^
 ||pewnytokenex-ai.com^
 ||pinebronze.top^
@@ -769,6 +769,7 @@
 ||podslyszanezparapetuobokpiekarninowej.pro^
 ||poland-corepay4.eu.cc^
 ||porsche-careers.com^
+||portal-meryal920.com^
 ||portbitsolution.com^
 ||possecircu.store^
 ||postap.qpon^
@@ -814,6 +815,7 @@
 ||ramiadison.cyou^
 ||randamira-ro.com^
 ||rannedisco.rest^
+||rantiwecs.digital^
 ||rassadormi.casa^
 ||ratty-tan-4foif19m-dpcbiz5z2lo6.edgeone.dev^
 ||ravennaguadagivonai-it.live^
@@ -831,11 +833,14 @@
 ||reserve-night-here.com^
 ||reserve.xingchuanxiang.com^
 ||residential-sapphire-biwjh6vn-dpanvg3vzals.edgeone.dev^
+||retorhorsi.casa^
 ||review-549e3.firebaseapp.com^
 ||review-d4b2d.web.app^
+||rexosuu.com^
 ||ricofondaolma.digital^
 ||rimpicoagu.store^
 ||ringrchitc.store^
+||ritualsofficial.shop^
 ||ritualsonline.shop^
 ||riznacnik-hr.com^
 ||roadrunnermailer.weebly.com^
@@ -846,6 +851,7 @@
 ||rwetadfopniyg.lovable.app^
 ||rz5a0h.0571zkfk.com^
 ||sablethriftimance.net^
+||sabopfilf.lovable.app^
 ||safirioncorretora.com^
 ||sascucom.gr.com^
 ||sawmumkis.firebaseapp.com^
@@ -871,11 +877,13 @@
 ||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
 ||single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev^
 ||sinoper-pantoufle.shop^
+||siroamolten.pro^
 ||sitedoroxinho.pages.dev^
 ||skellig-capithorn.net^
 ||skrovendiq-it.live^
 ||skryptonite-pl.cc^
 ||smart-futura-ai.live^
+||smartringhub.shop^
 ||smilingdead.com^
 ||smoulknhyztra.web.app^
 ||snerventos.casa^
@@ -967,6 +975,7 @@
 ||tokyoforum-dpuw1bbe43fa.edgeone.dev^
 ||toravelysai-fr.com^
 ||torrentmac.co^
+||totalinversenca-ai.com^
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townlifejournal.live^
@@ -1041,6 +1050,7 @@
 ||vruktazelin.net^
 ||vurigmonerix.click^
 ||wagabonpolar.base44.app^
+||wallet.ledger.vu^
 ||walnuhtperch.shop^
 ||walstenmarkets.com^
 ||warsawexpo.smarttechempower.de^
