@@ -4,12 +4,12 @@
 ; Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 ; Format: RPZ (BIND9)
 ; Generated: 2027-01-02
-; Domains: 2911
+; Domains: 2900
 ; License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798870909 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798882692 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -195,8 +195,6 @@ $TTL 3600
 *.105419.cc CNAME .
 106b.com CNAME .
 *.106b.com CNAME .
-10killawm-awm.digital CNAME .
-*.10killawm-awm.digital CNAME .
 10killawmawm.live CNAME .
 *.10killawmawm.live CNAME .
 10s1gy.lampyswiatlo.pl CNAME .
@@ -425,8 +423,6 @@ $TTL 3600
 *.1907453.my.id CNAME .
 190tyesy.vercel.app CNAME .
 *.190tyesy.vercel.app CNAME .
-198-macros.com CNAME .
-*.198-macros.com CNAME .
 1cftplatforma.digital CNAME .
 *.1cftplatforma.digital CNAME .
 1earthliving.org CNAME .
@@ -437,10 +433,6 @@ $TTL 3600
 *.1tv.ru CNAME .
 22lp1.784bcct.life CNAME .
 *.22lp1.784bcct.life CNAME .
-22qq-client.com CNAME .
-*.22qq-client.com CNAME .
-22qqclient.com CNAME .
-*.22qqclient.com CNAME .
 24log.com CNAME .
 *.24log.com CNAME .
 26usdm.oss-cn-beijing.aliyuncs.com CNAME .
@@ -1233,8 +1225,6 @@ bastionyielmere.net CNAME .
 *.bastionyielmere.net CNAME .
 baxleri.shop CNAME .
 *.baxleri.shop CNAME .
-bazaarflipper.com CNAME .
-*.bazaarflipper.com CNAME .
 bci-cl.vercel.app CNAME .
 *.bci-cl.vercel.app CNAME .
 bciserv-90d7c.firebaseapp.com CNAME .
@@ -1289,8 +1279,6 @@ birke-vermostein.org CNAME .
 *.birke-vermostein.org CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
-bitmaxair9solution.shop CNAME .
-*.bitmaxair9solution.shop CNAME .
 bitmedianetwork.com CNAME .
 *.bitmedianetwork.com CNAME .
 bitradexpolska.com CNAME .
@@ -1935,6 +1923,8 @@ dongyu.us CNAME .
 *.dongyu.us CNAME .
 donkeytourscroatia.com CNAME .
 *.donkeytourscroatia.com CNAME .
+donutbasefinder.com CNAME .
+*.donutbasefinder.com CNAME .
 donutclient.top CNAME .
 *.donutclient.top CNAME .
 donutclients.st CNAME .
@@ -2317,8 +2307,6 @@ fkaopj.shop CNAME .
 *.fkaopj.shop CNAME .
 fleshlightcash.com CNAME .
 *.fleshlightcash.com CNAME .
-floppaclient.com CNAME .
-*.floppaclient.com CNAME .
 flowcore-express24.cfd CNAME .
 *.flowcore-express24.cfd CNAME .
 fluidfilm.bg CNAME .
@@ -2399,8 +2387,6 @@ functionalfeather.com CNAME .
 *.functionalfeather.com CNAME .
 funny-map.org CNAME .
 *.funny-map.org CNAME .
-funnymap.org CNAME .
-*.funnymap.org CNAME .
 furniavelo.com CNAME .
 *.furniavelo.com CNAME .
 furniupliving.com CNAME .
@@ -2507,14 +2493,14 @@ gosunbarsko.com CNAME .
 *.gosunbarsko.com CNAME .
 goto.stnts.com CNAME .
 *.goto.stnts.com CNAME .
+govcertatapp.com CNAME .
+*.govcertatapp.com CNAME .
 gowenze.com CNAME .
 *.gowenze.com CNAME .
 goxlr.ai CNAME .
 *.goxlr.ai CNAME .
 gp.dejanews.com CNAME .
 *.gp.dejanews.com CNAME .
-gpt-3vadipex-platform.shop CNAME .
-*.gpt-3vadipex-platform.shop CNAME .
 gpt3v-app-cyou.pages.dev CNAME .
 *.gpt3v-app-cyou.pages.dev CNAME .
 gptforgetrade.com CNAME .
@@ -2769,10 +2755,6 @@ inspectlet.com CNAME .
 *.inspectlet.com CNAME .
 instagram-five-gamma.vercel.app CNAME .
 *.instagram-five-gamma.vercel.app CNAME .
-instantcapextech.com CNAME .
-*.instantcapextech.com CNAME .
-instantprofit2.pro CNAME .
-*.instantprofit2.pro CNAME .
 instapaybd.top CNAME .
 *.instapaybd.top CNAME .
 intelli-sys.co.zw CNAME .
@@ -2787,14 +2769,10 @@ interreklame.de CNAME .
 *.interreklame.de CNAME .
 investmentwatchblog.com CNAME .
 *.investmentwatchblog.com CNAME .
-invmove.com CNAME .
-*.invmove.com CNAME .
 io-simplswep-apps.wixstudio.com CNAME .
 *.io-simplswep-apps.wixstudio.com CNAME .
 ioontrinsically.info CNAME .
 *.ioontrinsically.info CNAME .
-ios.qnios.cn CNAME .
-*.ios.qnios.cn CNAME .
 ip7091.craftum.io CNAME .
 *.ip7091.craftum.io CNAME .
 iperceptions.com CNAME .
@@ -3043,8 +3021,6 @@ lesoirwarldyq.pro CNAME .
 *.lesoirwarldyq.pro CNAME .
 letak.zoom-apps.cz CNAME .
 *.letak.zoom-apps.cz CNAME .
-lgokkgg.top CNAME .
-*.lgokkgg.top CNAME .
 liadm.com CNAME .
 *.liadm.com CNAME .
 libraryfacts.com CNAME .
@@ -3139,8 +3115,6 @@ luizmatoso.com.br CNAME .
 *.luizmatoso.com.br CNAME .
 lumacrea.com CNAME .
 *.lumacrea.com CNAME .
-luminexclient.net CNAME .
-*.luminexclient.net CNAME .
 luminouspower.com.pk CNAME .
 *.luminouspower.com.pk CNAME .
 luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev CNAME .
@@ -3337,6 +3311,8 @@ mininews.kpzip.com CNAME .
 *.mininews.kpzip.com CNAME .
 minishop.in CNAME .
 *.minishop.in CNAME .
+minishotx.top CNAME .
+*.minishotx.top CNAME .
 miriamgualda.com.br CNAME .
 *.miriamgualda.com.br CNAME .
 missileperformance.hu CNAME .
@@ -3395,6 +3371,8 @@ mparivahan-nextgen-m.org CNAME .
 *.mparivahan-nextgen-m.org CNAME .
 mparivahan-nextgen.org CNAME .
 *.mparivahan-nextgen.org CNAME .
+mparivahan-nx1gen.org CNAME .
+*.mparivahan-nx1gen.org CNAME .
 mparivahan-nxtgen.org CNAME .
 *.mparivahan-nxtgen.org CNAME .
 mparivahangovt.org CNAME .
@@ -3411,6 +3389,8 @@ mrsweaterltd.com CNAME .
 *.mrsweaterltd.com CNAME .
 msgvpop.wixsite.com CNAME .
 *.msgvpop.wixsite.com CNAME .
+mssqlok.load230713.ru CNAME .
+*.mssqlok.load230713.ru CNAME .
 mt8743-53e1d.web.app CNAME .
 *.mt8743-53e1d.web.app CNAME .
 mtree.com CNAME .
@@ -3525,8 +3505,6 @@ neuralprofit.net CNAME .
 *.neuralprofit.net CNAME .
 neustrade.com CNAME .
 *.neustrade.com CNAME .
-neuvefondvrac.digital CNAME .
-*.neuvefondvrac.digital CNAME .
 newkey.co.kr CNAME .
 *.newkey.co.kr CNAME .
 newly6-dolore89.cfd CNAME .
@@ -3567,6 +3545,8 @@ nj-vanwardheater.com CNAME .
 *.nj-vanwardheater.com CNAME .
 nmparivahan-nxtgen.org CNAME .
 *.nmparivahan-nxtgen.org CNAME .
+noamm-addons.com CNAME .
+*.noamm-addons.com CNAME .
 noammaddons.org CNAME .
 *.noammaddons.org CNAME .
 noamskyblock.com CNAME .
@@ -4093,6 +4073,8 @@ quantum-capital.live CNAME .
 *.quantum-capital.live CNAME .
 quartz-opal.com CNAME .
 *.quartz-opal.com CNAME .
+queshh.com CNAME .
+*.queshh.com CNAME .
 quiclkq.com CNAME .
 *.quiclkq.com CNAME .
 quiglyai.net CNAME .
@@ -4161,6 +4143,8 @@ rbxnexus.pro CNAME .
 *.rbxnexus.pro CNAME .
 rbxo.net CNAME .
 *.rbxo.net CNAME .
+rbxtool.to CNAME .
+*.rbxtool.to CNAME .
 rbxtools.to CNAME .
 *.rbxtools.to CNAME .
 rcf.co.mz CNAME .
@@ -5165,8 +5149,6 @@ townhall.com CNAME .
 *.townhall.com CNAME .
 townlifejournal.live CNAME .
 *.townlifejournal.live CNAME .
-tpaohisseleri.pro CNAME .
-*.tpaohisseleri.pro CNAME .
 tpaoyatirimplatformu-pro.pages.dev CNAME .
 *.tpaoyatirimplatformu-pro.pages.dev CNAME .
 tpp.om-stock.com CNAME .
@@ -5563,8 +5545,6 @@ wenweipo.com CNAME .
 *.wenweipo.com CNAME .
 weps.org CNAME .
 *.weps.org CNAME .
-wert-vision-gpt.click CNAME .
-*.wert-vision-gpt.click CNAME .
 weryf-x629n.eu.cc CNAME .
 *.weryf-x629n.eu.cc CNAME .
 westernjournal.com CNAME .
@@ -5581,8 +5561,6 @@ wicresetconnect.com CNAME .
 *.wicresetconnect.com CNAME .
 widexenmexico.com.mx CNAME .
 *.widexenmexico.com.mx CNAME .
-wielixclient.com CNAME .
-*.wielixclient.com CNAME .
 wildthreadstudio.blogspot.com CNAME .
 *.wildthreadstudio.blogspot.com CNAME .
 williamhomespace.com CNAME .
@@ -5691,6 +5669,8 @@ wyvlyn.info CNAME .
 *.wyvlyn.info CNAME .
 x0fs1t.webwave.dev CNAME .
 *.x0fs1t.webwave.dev CNAME .
+x3u.eu CNAME .
+*.x3u.eu CNAME .
 xamsconect.firebaseapp.com CNAME .
 *.xamsconect.firebaseapp.com CNAME .
 xapads.com CNAME .
@@ -5715,8 +5695,6 @@ xinwenlook.com CNAME .
 *.xinwenlook.com CNAME .
 xiti.com CNAME .
 *.xiti.com CNAME .
-xmods.co CNAME .
-*.xmods.co CNAME .
 xmods.vg CNAME .
 *.xmods.vg CNAME .
 xn--on3b15m2lco2u.com CNAME .

@@ -3,12 +3,12 @@
 ; Category: phishing
 ; Format: RPZ (BIND9)
 ; Generated: 2027-01-02
-; Domains: 1148
+; Domains: 1140
 ; License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 ; Source: https://github.com/DanielEnki420/dns-blocklist-builder
 ; ============================================================
 $TTL 3600
-@ IN SOA localhost. hostmaster.localhost. 1798870909 86400 900 2592000 7200
+@ IN SOA localhost. hostmaster.localhost. 1798882692 86400 900 2592000 7200
 @ IN NS localhost.
 0002985647.weebly.com CNAME .
 *.0002985647.weebly.com CNAME .
@@ -190,8 +190,6 @@ $TTL 3600
 *.104-237-141-143.cprapid.com CNAME .
 105419.cc CNAME .
 *.105419.cc CNAME .
-10killawm-awm.digital CNAME .
-*.10killawm-awm.digital CNAME .
 10killawmawm.live CNAME .
 *.10killawmawm.live CNAME .
 10s1gy.lampyswiatlo.pl CNAME .
@@ -650,8 +648,6 @@ birke-vermostein.org CNAME .
 *.birke-vermostein.org CNAME .
 bisdank.cyou CNAME .
 *.bisdank.cyou CNAME .
-bitmaxair9solution.shop CNAME .
-*.bitmaxair9solution.shop CNAME .
 bitradexpolska.com CNAME .
 *.bitradexpolska.com CNAME .
 bittomorena.pro CNAME .
@@ -1060,8 +1056,6 @@ gosunbarsko.com CNAME .
 *.gosunbarsko.com CNAME .
 gowenze.com CNAME .
 *.gowenze.com CNAME .
-gpt-3vadipex-platform.shop CNAME .
-*.gpt-3vadipex-platform.shop CNAME .
 gpt3v-app-cyou.pages.dev CNAME .
 *.gpt3v-app-cyou.pages.dev CNAME .
 gptforgetrade.com CNAME .
@@ -1140,10 +1134,6 @@ inpolst.2j1ka2d.click CNAME .
 *.inpolst.2j1ka2d.click CNAME .
 instagram-five-gamma.vercel.app CNAME .
 *.instagram-five-gamma.vercel.app CNAME .
-instantcapextech.com CNAME .
-*.instantcapextech.com CNAME .
-instantprofit2.pro CNAME .
-*.instantprofit2.pro CNAME .
 internetmarketercenter.com CNAME .
 *.internetmarketercenter.com CNAME .
 io-simplswep-apps.wixstudio.com CNAME .
@@ -1406,8 +1396,6 @@ neuralprofit.net CNAME .
 *.neuralprofit.net CNAME .
 neustrade.com CNAME .
 *.neustrade.com CNAME .
-neuvefondvrac.digital CNAME .
-*.neuvefondvrac.digital CNAME .
 newly6-dolore89.cfd CNAME .
 *.newly6-dolore89.cfd CNAME .
 nexellenergy.com CNAME .
@@ -2002,8 +1990,6 @@ tourvaloria.store CNAME .
 *.tourvaloria.store CNAME .
 townlifejournal.live CNAME .
 *.townlifejournal.live CNAME .
-tpaohisseleri.pro CNAME .
-*.tpaohisseleri.pro CNAME .
 tpaoyatirimplatformu-pro.pages.dev CNAME .
 *.tpaoyatirimplatformu-pro.pages.dev CNAME .
 tradegpt-es.live CNAME .
@@ -2164,8 +2150,6 @@ wenge-backpack.shop CNAME .
 *.wenge-backpack.shop CNAME .
 weps.org CNAME .
 *.weps.org CNAME .
-wert-vision-gpt.click CNAME .
-*.wert-vision-gpt.click CNAME .
 weryf-x629n.eu.cc CNAME .
 *.weryf-x629n.eu.cc CNAME .
 wfor.cc CNAME .

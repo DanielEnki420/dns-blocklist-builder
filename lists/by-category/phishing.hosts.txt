@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: hosts (/etc/hosts)
 # Generated: 2027-01-02
-# Domains: 1148
+# Domains: 1140
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -97,7 +97,6 @@
 0.0.0.0 104-237-130-180.cprapid.com
 0.0.0.0 104-237-141-143.cprapid.com
 0.0.0.0 105419.cc
-0.0.0.0 10killawm-awm.digital
 0.0.0.0 10killawmawm.live
 0.0.0.0 10s1gy.lampyswiatlo.pl
 0.0.0.0 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
@@ -327,7 +326,6 @@
 0.0.0.0 bexchatforember-dpa86j2a3eki.edgeone.dev
 0.0.0.0 birke-vermostein.org
 0.0.0.0 bisdank.cyou
-0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitradexpolska.com
 0.0.0.0 bittomorena.pro
 0.0.0.0 blockhcair.github.io
@@ -532,7 +530,6 @@
 0.0.0.0 gorzuno.shop
 0.0.0.0 gosunbarsko.com
 0.0.0.0 gowenze.com
-0.0.0.0 gpt-3vadipex-platform.shop
 0.0.0.0 gpt3v-app-cyou.pages.dev
 0.0.0.0 gptforgetrade.com
 0.0.0.0 grandepargence.com
@@ -572,8 +569,6 @@
 0.0.0.0 ingratorme.casa
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 instagram-five-gamma.vercel.app
-0.0.0.0 instantcapextech.com
-0.0.0.0 instantprofit2.pro
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
@@ -705,7 +700,6 @@
 0.0.0.0 netflix.gr.com
 0.0.0.0 neuralprofit.net
 0.0.0.0 neustrade.com
-0.0.0.0 neuvefondvrac.digital
 0.0.0.0 newly6-dolore89.cfd
 0.0.0.0 nexellenergy.com
 0.0.0.0 nexiabitreich.digital
@@ -1003,7 +997,6 @@
 0.0.0.0 touesquestiondossier.web.app
 0.0.0.0 tourvaloria.store
 0.0.0.0 townlifejournal.live
-0.0.0.0 tpaohisseleri.pro
 0.0.0.0 tpaoyatirimplatformu-pro.pages.dev
 0.0.0.0 tradegpt-es.live
 0.0.0.0 tradeprofiting.net
@@ -1084,7 +1077,6 @@
 0.0.0.0 weizihua.github.io
 0.0.0.0 wenge-backpack.shop
 0.0.0.0 weps.org
-0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 wfor.cc
 0.0.0.0 wildthreadstudio.blogspot.com

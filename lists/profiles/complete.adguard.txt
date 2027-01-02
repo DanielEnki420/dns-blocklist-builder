@@ -4,7 +4,7 @@
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: AdGuard Home
 # Generated: 2027-01-02
-# Domains: 2911
+# Domains: 2900
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -100,7 +100,6 @@
 ||104-237-141-143.cprapid.com^
 ||105419.cc^
 ||106b.com^
-||10killawm-awm.digital^
 ||10killawmawm.live^
 ||10s1gy.lampyswiatlo.pl^
 ||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
@@ -215,14 +214,11 @@
 ||189tyesy.vercel.app^
 ||1907453.my.id^
 ||190tyesy.vercel.app^
-||198-macros.com^
 ||1cftplatforma.digital^
 ||1earthliving.org^
 ||1tv.com^
 ||1tv.ru^
 ||22lp1.784bcct.life^
-||22qq-client.com^
-||22qqclient.com^
 ||24log.com^
 ||26usdm.oss-cn-beijing.aliyuncs.com^
 ||2goelectricity.cloud^
@@ -619,7 +615,6 @@
 ||bass.ipos.mu^
 ||bastionyielmere.net^
 ||baxleri.shop^
-||bazaarflipper.com^
 ||bci-cl.vercel.app^
 ||bciserv-90d7c.firebaseapp.com^
 ||bd-digital.store^
@@ -647,7 +642,6 @@
 ||bigs.bikershop.biz^
 ||birke-vermostein.org^
 ||bisdank.cyou^
-||bitmaxair9solution.shop^
 ||bitmedianetwork.com^
 ||bitradexpolska.com^
 ||bittomorena.pro^
@@ -970,6 +964,7 @@
 ||dominant-apricot-hou63re5-dp68e2hgcjjw.edgeone.dev^
 ||dongyu.us^
 ||donkeytourscroatia.com^
+||donutbasefinder.com^
 ||donutclient.top^
 ||donutclients.st^
 ||donutdupe.org^
@@ -1161,7 +1156,6 @@
 ||fjordsand.com^
 ||fkaopj.shop^
 ||fleshlightcash.com^
-||floppaclient.com^
 ||flowcore-express24.cfd^
 ||fluidfilm.bg^
 ||flurry.com^
@@ -1202,7 +1196,6 @@
 ||fullstacknir.com^
 ||functionalfeather.com^
 ||funny-map.org^
-||funnymap.org^
 ||furniavelo.com^
 ||furniupliving.com^
 ||fusionquest.com^
@@ -1256,10 +1249,10 @@
 ||gorzuno.shop^
 ||gosunbarsko.com^
 ||goto.stnts.com^
+||govcertatapp.com^
 ||gowenze.com^
 ||goxlr.ai^
 ||gp.dejanews.com^
-||gpt-3vadipex-platform.shop^
 ||gpt3v-app-cyou.pages.dev^
 ||gptforgetrade.com^
 ||grandepargence.com^
@@ -1387,8 +1380,6 @@
 ||inpolst.2j1ka2d.click^
 ||inspectlet.com^
 ||instagram-five-gamma.vercel.app^
-||instantcapextech.com^
-||instantprofit2.pro^
 ||instapaybd.top^
 ||intelli-sys.co.zw^
 ||intelligradeeducation.vicentecisnerospub.com^
@@ -1396,10 +1387,8 @@
 ||internetmarketercenter.com^
 ||interreklame.de^
 ||investmentwatchblog.com^
-||invmove.com^
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
-||ios.qnios.cn^
 ||ip7091.craftum.io^
 ||iperceptions.com^
 ||ipoutcomes.com^
@@ -1524,7 +1513,6 @@
 ||lenta.ru^
 ||lesoirwarldyq.pro^
 ||letak.zoom-apps.cz^
-||lgokkgg.top^
 ||liadm.com^
 ||libraryfacts.com^
 ||librecreditance.live^
@@ -1572,7 +1560,6 @@
 ||luckyorange.com^
 ||luizmatoso.com.br^
 ||lumacrea.com^
-||luminexclient.net^
 ||luminouspower.com.pk^
 ||luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev^
 ||luquno.pro^
@@ -1671,6 +1658,7 @@
 ||minewhat.com^
 ||mininews.kpzip.com^
 ||minishop.in^
+||minishotx.top^
 ||miriamgualda.com.br^
 ||missileperformance.hu^
 ||mitreart.com^
@@ -1700,6 +1688,7 @@
 ||mparivahan-challanlink.org^
 ||mparivahan-nextgen-m.org^
 ||mparivahan-nextgen.org^
+||mparivahan-nx1gen.org^
 ||mparivahan-nxtgen.org^
 ||mparivahangovt.org^
 ||mparivahannextgen-m.org^
@@ -1708,6 +1697,7 @@
 ||mparivahannxtgen-mm.net^
 ||mrsweaterltd.com^
 ||msgvpop.wixsite.com^
+||mssqlok.load230713.ru^
 ||mt8743-53e1d.web.app^
 ||mtree.com^
 ||mtrtb.com^
@@ -1765,7 +1755,6 @@
 ||netshelter.net^
 ||neuralprofit.net^
 ||neustrade.com^
-||neuvefondvrac.digital^
 ||newkey.co.kr^
 ||newly6-dolore89.cfd^
 ||newnet.qsrch.com^
@@ -1786,6 +1775,7 @@
 ||nimbus-loft.com^
 ||nj-vanwardheater.com^
 ||nmparivahan-nxtgen.org^
+||noamm-addons.com^
 ||noammaddons.org^
 ||noamskyblock.com^
 ||noithaticon.vn^
@@ -2049,6 +2039,7 @@
 ||quantserve.com^
 ||quantum-capital.live^
 ||quartz-opal.com^
+||queshh.com^
 ||quiclkq.com^
 ||quiglyai.net^
 ||quill-95.com^
@@ -2083,6 +2074,7 @@
 ||rbxmulti.cv^
 ||rbxnexus.pro^
 ||rbxo.net^
+||rbxtool.to^
 ||rbxtools.to^
 ||rcf.co.mz^
 ||rconinatpon.lovable.app^
@@ -2585,7 +2577,6 @@
 ||tourvaloria.store^
 ||townhall.com^
 ||townlifejournal.live^
-||tpaohisseleri.pro^
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tpp.om-stock.com^
 ||track.anchorfree.com^
@@ -2784,7 +2775,6 @@
 ||wenge-backpack.shop^
 ||wenweipo.com^
 ||weps.org^
-||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
 ||westernjournal.com^
 ||wfor.cc^
@@ -2793,7 +2783,6 @@
 ||wicreset.online^
 ||wicresetconnect.com^
 ||widexenmexico.com.mx^
-||wielixclient.com^
 ||wildthreadstudio.blogspot.com^
 ||williamhomespace.com^
 ||wimegeunlei.click^
@@ -2848,6 +2837,7 @@
 ||wydarzenia-ai.live^
 ||wyvlyn.info^
 ||x0fs1t.webwave.dev^
+||x3u.eu^
 ||xamsconect.firebaseapp.com^
 ||xapads.com^
 ||xdrig.com^
@@ -2860,7 +2850,6 @@
 ||xinhuanet.com^
 ||xinwenlook.com^
 ||xiti.com^
-||xmods.co^
 ||xmods.vg^
 ||xn--on3b15m2lco2u.com^
 ||xn--yh4bx88a.com^

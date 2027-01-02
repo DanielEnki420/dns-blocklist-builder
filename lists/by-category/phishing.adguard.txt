@@ -3,7 +3,7 @@
 # Category: phishing
 # Format: AdGuard Home
 # Generated: 2027-01-02
-# Domains: 1148
+# Domains: 1140
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -97,7 +97,6 @@
 ||104-237-130-180.cprapid.com^
 ||104-237-141-143.cprapid.com^
 ||105419.cc^
-||10killawm-awm.digital^
 ||10killawmawm.live^
 ||10s1gy.lampyswiatlo.pl^
 ||111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com^
@@ -327,7 +326,6 @@
 ||bexchatforember-dpa86j2a3eki.edgeone.dev^
 ||birke-vermostein.org^
 ||bisdank.cyou^
-||bitmaxair9solution.shop^
 ||bitradexpolska.com^
 ||bittomorena.pro^
 ||blockhcair.github.io^
@@ -532,7 +530,6 @@
 ||gorzuno.shop^
 ||gosunbarsko.com^
 ||gowenze.com^
-||gpt-3vadipex-platform.shop^
 ||gpt3v-app-cyou.pages.dev^
 ||gptforgetrade.com^
 ||grandepargence.com^
@@ -572,8 +569,6 @@
 ||ingratorme.casa^
 ||inpolst.2j1ka2d.click^
 ||instagram-five-gamma.vercel.app^
-||instantcapextech.com^
-||instantprofit2.pro^
 ||internetmarketercenter.com^
 ||io-simplswep-apps.wixstudio.com^
 ||ioontrinsically.info^
@@ -705,7 +700,6 @@
 ||netflix.gr.com^
 ||neuralprofit.net^
 ||neustrade.com^
-||neuvefondvrac.digital^
 ||newly6-dolore89.cfd^
 ||nexellenergy.com^
 ||nexiabitreich.digital^
@@ -1003,7 +997,6 @@
 ||touesquestiondossier.web.app^
 ||tourvaloria.store^
 ||townlifejournal.live^
-||tpaohisseleri.pro^
 ||tpaoyatirimplatformu-pro.pages.dev^
 ||tradegpt-es.live^
 ||tradeprofiting.net^
@@ -1084,7 +1077,6 @@
 ||weizihua.github.io^
 ||wenge-backpack.shop^
 ||weps.org^
-||wert-vision-gpt.click^
 ||weryf-x629n.eu.cc^
 ||wfor.cc^
 ||wildthreadstudio.blogspot.com^

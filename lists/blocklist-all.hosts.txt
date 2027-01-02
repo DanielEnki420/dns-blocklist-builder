@@ -3,7 +3,7 @@
 # Format: hosts (/etc/hosts)
 # Generated: 2027-01-02
 # Categories: 11
-# Domains: 2911
+# Domains: 2900
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # Issues: https://github.com/DanielEnki420/dns-blocklist-builder/issues
@@ -100,7 +100,6 @@
 0.0.0.0 104-237-141-143.cprapid.com
 0.0.0.0 105419.cc
 0.0.0.0 106b.com
-0.0.0.0 10killawm-awm.digital
 0.0.0.0 10killawmawm.live
 0.0.0.0 10s1gy.lampyswiatlo.pl
 0.0.0.0 111111webbbbmailllllllllllllauthenticatorrrrrrrrrrrrrrrrrrrske.s3.eu-central-3.ionoscloud.com
@@ -215,14 +214,11 @@
 0.0.0.0 189tyesy.vercel.app
 0.0.0.0 1907453.my.id
 0.0.0.0 190tyesy.vercel.app
-0.0.0.0 198-macros.com
 0.0.0.0 1cftplatforma.digital
 0.0.0.0 1earthliving.org
 0.0.0.0 1tv.com
 0.0.0.0 1tv.ru
 0.0.0.0 22lp1.784bcct.life
-0.0.0.0 22qq-client.com
-0.0.0.0 22qqclient.com
 0.0.0.0 24log.com
 0.0.0.0 26usdm.oss-cn-beijing.aliyuncs.com
 0.0.0.0 2goelectricity.cloud
@@ -619,7 +615,6 @@
 0.0.0.0 bass.ipos.mu
 0.0.0.0 bastionyielmere.net
 0.0.0.0 baxleri.shop
-0.0.0.0 bazaarflipper.com
 0.0.0.0 bci-cl.vercel.app
 0.0.0.0 bciserv-90d7c.firebaseapp.com
 0.0.0.0 bd-digital.store
@@ -647,7 +642,6 @@
 0.0.0.0 bigs.bikershop.biz
 0.0.0.0 birke-vermostein.org
 0.0.0.0 bisdank.cyou
-0.0.0.0 bitmaxair9solution.shop
 0.0.0.0 bitmedianetwork.com
 0.0.0.0 bitradexpolska.com
 0.0.0.0 bittomorena.pro
@@ -970,6 +964,7 @@
 0.0.0.0 dominant-apricot-hou63re5-dp68e2hgcjjw.edgeone.dev
 0.0.0.0 dongyu.us
 0.0.0.0 donkeytourscroatia.com
+0.0.0.0 donutbasefinder.com
 0.0.0.0 donutclient.top
 0.0.0.0 donutclients.st
 0.0.0.0 donutdupe.org
@@ -1161,7 +1156,6 @@
 0.0.0.0 fjordsand.com
 0.0.0.0 fkaopj.shop
 0.0.0.0 fleshlightcash.com
-0.0.0.0 floppaclient.com
 0.0.0.0 flowcore-express24.cfd
 0.0.0.0 fluidfilm.bg
 0.0.0.0 flurry.com
@@ -1202,7 +1196,6 @@
 0.0.0.0 fullstacknir.com
 0.0.0.0 functionalfeather.com
 0.0.0.0 funny-map.org
-0.0.0.0 funnymap.org
 0.0.0.0 furniavelo.com
 0.0.0.0 furniupliving.com
 0.0.0.0 fusionquest.com
@@ -1256,10 +1249,10 @@
 0.0.0.0 gorzuno.shop
 0.0.0.0 gosunbarsko.com
 0.0.0.0 goto.stnts.com
+0.0.0.0 govcertatapp.com
 0.0.0.0 gowenze.com
 0.0.0.0 goxlr.ai
 0.0.0.0 gp.dejanews.com
-0.0.0.0 gpt-3vadipex-platform.shop
 0.0.0.0 gpt3v-app-cyou.pages.dev
 0.0.0.0 gptforgetrade.com
 0.0.0.0 grandepargence.com
@@ -1387,8 +1380,6 @@
 0.0.0.0 inpolst.2j1ka2d.click
 0.0.0.0 inspectlet.com
 0.0.0.0 instagram-five-gamma.vercel.app
-0.0.0.0 instantcapextech.com
-0.0.0.0 instantprofit2.pro
 0.0.0.0 instapaybd.top
 0.0.0.0 intelli-sys.co.zw
 0.0.0.0 intelligradeeducation.vicentecisnerospub.com
@@ -1396,10 +1387,8 @@
 0.0.0.0 internetmarketercenter.com
 0.0.0.0 interreklame.de
 0.0.0.0 investmentwatchblog.com
-0.0.0.0 invmove.com
 0.0.0.0 io-simplswep-apps.wixstudio.com
 0.0.0.0 ioontrinsically.info
-0.0.0.0 ios.qnios.cn
 0.0.0.0 ip7091.craftum.io
 0.0.0.0 iperceptions.com
 0.0.0.0 ipoutcomes.com
@@ -1524,7 +1513,6 @@
 0.0.0.0 lenta.ru
 0.0.0.0 lesoirwarldyq.pro
 0.0.0.0 letak.zoom-apps.cz
-0.0.0.0 lgokkgg.top
 0.0.0.0 liadm.com
 0.0.0.0 libraryfacts.com
 0.0.0.0 librecreditance.live
@@ -1572,7 +1560,6 @@
 0.0.0.0 luckyorange.com
 0.0.0.0 luizmatoso.com.br
 0.0.0.0 lumacrea.com
-0.0.0.0 luminexclient.net
 0.0.0.0 luminouspower.com.pk
 0.0.0.0 luongtuyenanh6chientien-dp07i4u1ztox.edgeone.dev
 0.0.0.0 luquno.pro
@@ -1671,6 +1658,7 @@
 0.0.0.0 minewhat.com
 0.0.0.0 mininews.kpzip.com
 0.0.0.0 minishop.in
+0.0.0.0 minishotx.top
 0.0.0.0 miriamgualda.com.br
 0.0.0.0 missileperformance.hu
 0.0.0.0 mitreart.com
@@ -1700,6 +1688,7 @@
 0.0.0.0 mparivahan-challanlink.org
 0.0.0.0 mparivahan-nextgen-m.org
 0.0.0.0 mparivahan-nextgen.org
+0.0.0.0 mparivahan-nx1gen.org
 0.0.0.0 mparivahan-nxtgen.org
 0.0.0.0 mparivahangovt.org
 0.0.0.0 mparivahannextgen-m.org
@@ -1708,6 +1697,7 @@
 0.0.0.0 mparivahannxtgen-mm.net
 0.0.0.0 mrsweaterltd.com
 0.0.0.0 msgvpop.wixsite.com
+0.0.0.0 mssqlok.load230713.ru
 0.0.0.0 mt8743-53e1d.web.app
 0.0.0.0 mtree.com
 0.0.0.0 mtrtb.com
@@ -1765,7 +1755,6 @@
 0.0.0.0 netshelter.net
 0.0.0.0 neuralprofit.net
 0.0.0.0 neustrade.com
-0.0.0.0 neuvefondvrac.digital
 0.0.0.0 newkey.co.kr
 0.0.0.0 newly6-dolore89.cfd
 0.0.0.0 newnet.qsrch.com
@@ -1786,6 +1775,7 @@
 0.0.0.0 nimbus-loft.com
 0.0.0.0 nj-vanwardheater.com
 0.0.0.0 nmparivahan-nxtgen.org
+0.0.0.0 noamm-addons.com
 0.0.0.0 noammaddons.org
 0.0.0.0 noamskyblock.com
 0.0.0.0 noithaticon.vn
@@ -2049,6 +2039,7 @@
 0.0.0.0 quantserve.com
 0.0.0.0 quantum-capital.live
 0.0.0.0 quartz-opal.com
+0.0.0.0 queshh.com
 0.0.0.0 quiclkq.com
 0.0.0.0 quiglyai.net
 0.0.0.0 quill-95.com
@@ -2083,6 +2074,7 @@
 0.0.0.0 rbxmulti.cv
 0.0.0.0 rbxnexus.pro
 0.0.0.0 rbxo.net
+0.0.0.0 rbxtool.to
 0.0.0.0 rbxtools.to
 0.0.0.0 rcf.co.mz
 0.0.0.0 rconinatpon.lovable.app
@@ -2585,7 +2577,6 @@
 0.0.0.0 tourvaloria.store
 0.0.0.0 townhall.com
 0.0.0.0 townlifejournal.live
-0.0.0.0 tpaohisseleri.pro
 0.0.0.0 tpaoyatirimplatformu-pro.pages.dev
 0.0.0.0 tpp.om-stock.com
 0.0.0.0 track.anchorfree.com
@@ -2784,7 +2775,6 @@
 0.0.0.0 wenge-backpack.shop
 0.0.0.0 wenweipo.com
 0.0.0.0 weps.org
-0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 westernjournal.com
 0.0.0.0 wfor.cc
@@ -2793,7 +2783,6 @@
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
-0.0.0.0 wielixclient.com
 0.0.0.0 wildthreadstudio.blogspot.com
 0.0.0.0 williamhomespace.com
 0.0.0.0 wimegeunlei.click
@@ -2848,6 +2837,7 @@
 0.0.0.0 wydarzenia-ai.live
 0.0.0.0 wyvlyn.info
 0.0.0.0 x0fs1t.webwave.dev
+0.0.0.0 x3u.eu
 0.0.0.0 xamsconect.firebaseapp.com
 0.0.0.0 xapads.com
 0.0.0.0 xdrig.com
@@ -2860,7 +2850,6 @@
 0.0.0.0 xinhuanet.com
 0.0.0.0 xinwenlook.com
 0.0.0.0 xiti.com
-0.0.0.0 xmods.co
 0.0.0.0 xmods.vg
 0.0.0.0 xn--on3b15m2lco2u.com
 0.0.0.0 xn--yh4bx88a.com
