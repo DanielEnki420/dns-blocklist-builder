@@ -3,8 +3,8 @@
 # Profile: complete
 # Categories: rt, epoch, compact, farright_intl, conspiracy, antivax, chinese_state, climate_denial, tracking, phishing, malware
 # Format: Pi-hole adlist
-# Generated: 2027-01-01
-# Domains: 2896
+# Generated: 2027-01-02
+# Domains: 2911
 # License: MIT for the hand-curated categories. The categories tracking, phishing and malware come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -73,7 +73,6 @@
 ||0nedrive.dropcloud.it^
 ||0nllnec0mm0nbiank.weebly.com^
 ||0pcskr.renwenshuyuan.com^
-||0q36wp-624423-waq6ul-btq5.pages.dev^
 ||0qs656.lampyswiatlo.pl^
 ||0t4wa.slthenny.com^
 ||0todm-info291.shop^
@@ -454,6 +453,7 @@
 ||airpush.com^
 ||ajaranet.cc^
 ||aktinafm.net^
+||aktualisierung.github.io^
 ||aktualizacja-platnosci.com^
 ||alarmline.com.br^
 ||alaseeldates.com^
@@ -485,6 +485,7 @@
 ||allegrolokalnie.id-jkf8fgh3ib.rest^
 ||allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop^
 ||allegrolokalnie.lokalna-ofeta56438769712.shop^
+||allegrolokalnie.oferta-1096897.icu^
 ||allegrolokalnie.oferta109238129038.cfd^
 ||allegrolokalnie.ogloszenie7417624561.shop^
 ||allegrolokalnie.pk-dosataw24inpost.rest^
@@ -576,6 +577,7 @@
 ||audicontadores.com^
 ||auf1.info^
 ||auf1.tv^
+||aukcja-6782351.icu^
 ||auntieschaikhana.co.uk^
 ||auntrixcipherai.com^
 ||aurextradeai.net^
@@ -626,6 +628,7 @@
 ||becudgelledooecholalic.info^
 ||behavioralengine.com^
 ||beinverontrade.com^
+||beiqfbu.pages.dev^
 ||belloneparneve-ai.live^
 ||belstat.nl^
 ||benshamcentre.co.uk^
@@ -686,6 +689,7 @@
 ||breitbart.com^
 ||brelzunki.net^
 ||bremasor.com^
+||breqovianinvest.net^
 ||bretatib.web.app^
 ||briannacorporation.com^
 ||bridge73.com^
@@ -819,6 +823,7 @@
 ||coloroptimizer.com^
 ||comizcepha.store^
 ||commercial-waste-removal.com^
+||common-ivory-bpfp6lpo-dpep0qg7p32b.edgeone.dev^
 ||compact-online.de^
 ||compactbanner.com^
 ||complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev^
@@ -921,7 +926,6 @@
 ||deltaoutline8.com^
 ||demo.opengist.io^
 ||der-dritte-weg.info^
-||desmoinesiaseamlessgutters.com^
 ||dev.visualwebsiteoptimizer.com^
 ||device.authorization17-ledger.com^
 ||dex.cali-corp.cv^
@@ -1217,7 +1221,6 @@
 ||garden-82.com^
 ||gboutros.howto.rocks^
 ||gealpha.shop^
-||gennarodvlaw.pages.dev^
 ||geoxsecurity.ro^
 ||gestroom.it^
 ||get.activiated.win^
@@ -1314,6 +1317,7 @@
 ||hits.informer.com^
 ||hits.sh^
 ||hitstation.nl^
+||hiusop.minhkhangkkkk.cc^
 ||hkcd.com^
 ||hnjgdl.geps.glodon.com^
 ||hobobot.net^
@@ -1346,6 +1350,7 @@
 ||hypertracker.com^
 ||hypixelrewardclaim.com^
 ||i107695-nodevar-l6kw-dprupo753pje.edgeone.dev^
+||i118891-nfs-boundary-dpm654ud851n.edgeone.dev^
 ||iad.anm.co.uk^
 ||iadnet.com^
 ||icoffeecloud.com^
@@ -1353,6 +1358,7 @@
 ||idealadvertising.net^
 ||identitaere-bewegung.at^
 ||idevaffiliate.com^
+||idkbr.pages.dev^
 ||idtargeting.com^
 ||idwiyp.thelowendtheoryfilm.com^
 ||ifsgroup.co.zw^
@@ -1429,6 +1435,7 @@
 ||jenniferloeffler.com^
 ||jessespridecharters.com^
 ||jevuwim.ddnss.org^
+||jhfkjshfkge.shop^
 ||jinxclothing.com^
 ||jmqctu.vn-88aa.net^
 ||joetec.net^
@@ -1526,6 +1533,7 @@
 ||ligatus.com^
 ||lighteatery.com^
 ||lijit.com^
+||lilremzy.github.io^
 ||lindnerelektroanlagen.de^
 ||linenquill.com^
 ||linkbuddies.com^
@@ -1610,6 +1618,7 @@
 ||malupieng.com.br^
 ||mamabearcoffee.com^
 ||managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd^
+||many-jade-ntqdrcea-dpsbxdoj8rl5.edgeone.dev^
 ||maple30.com^
 ||maradomessiano.firebaseapp.com^
 ||marketing.nyi.net^
@@ -1643,6 +1652,7 @@
 ||merequartz.com^
 ||mersped.mycpanel.rs^
 ||mesocarpsttphytogeographic.info^
+||messagerlev0cal8883900.fo.team^
 ||metafb-c7517ar.web.app^
 ||metafb-jhyeins.firebaseapp.com^
 ||metafb-tttjcn8.web.app^
@@ -1709,11 +1719,11 @@
 ||mushroomsshops.com^
 ||muteknife.com^
 ||muza-gdansk.eu^
+||mwebonliine.weebly.com^
 ||mwgfd.org^
 ||mx-flow.de^
 ||mx9x.com^
 ||mxk-762399649109.southamerica-east1.run.app^
-||my-gift-king-center.pages.dev^
 ||my.cliudbet.com^
 ||my.robifirex.com^
 ||myaffiliateprogram.com^
@@ -1825,12 +1835,12 @@
 ||oferta792341.shop^
 ||offer-vinted.com^
 ||offerforge.com^
+||offerworld.shop^
 ||office.calis.services^
 ||offshoregeology.com^
 ||ogkyby.webwave.dev^
 ||ogury.com^
 ||ojang.pe.kr^
-||ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev^
 ||okhan.net^
 ||oknoplastik.sk^
 ||old.umcl.us^
@@ -1914,6 +1924,7 @@
 ||perfiliate.com^
 ||personalfinance-guard.live^
 ||petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev^
+||petronasai.net^
 ||pewnytokenex-ai.com^
 ||pfatrivandrum.org^
 ||philosophia-perennis.com^
@@ -1960,7 +1971,6 @@
 ||pos.nittosupport.ca^
 ||possecircu.store^
 ||post-49.com^
-||postap.qpon^
 ||postbank-id268.web.app^
 ||postelnini.mk^
 ||posylka24pl.eu.cc^
@@ -2248,7 +2258,6 @@
 ||silver-hubdachwohnwagen.de^
 ||silvermapleunion.digital^
 ||simoningag.store^
-||single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev^
 ||single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev^
 ||sinoa.com^
 ||sinoper-pantoufle.shop^
@@ -2429,12 +2438,12 @@
 ||sumome.com^
 ||sunridge-pyrvox.live^
 ||supenshophot.shop^
+||supercarpi.store^
 ||superclix.de^
 ||supersonicads.com^
 ||supertop100.com^
 ||support-auth-network-login.web.app^
 ||support.clz.kr^
-||sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev^
 ||surveygizmobeacon.s3.amazonaws.com^
 ||surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev^
 ||sutterpoint.com^
@@ -2442,6 +2451,7 @@
 ||swapavoirance-fr.live^
 ||sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev^
 ||swentr.site^
+||swiat-krzesel.live^
 ||swiftfusion.tech^
 ||swiftonyx16.com^
 ||switchhubapp.net^
@@ -2505,6 +2515,7 @@
 ||ter-dexlink.net^
 ||ter-jrnl-oc.vidaahub.com^
 ||tereqazxwp.beer^
+||territorial-coral-klf0y7po-dppf75lvng0s.edgeone.dev^
 ||tessboost.info^
 ||tewznvqlka.shop^
 ||texemxxoxs.click^
@@ -2706,6 +2717,7 @@
 ||valenzaalpha-aiv.org^
 ||validardispositivos.com^
 ||valimoreza-ai.com^
+||valorlab.info^
 ||valueclick.com^
 ||valutorretrade.com^
 ||varied-salmon-uihpsigi-dptw8tcjzaeb.edgeone.dev^
@@ -2750,6 +2762,7 @@
 ||vtrk.dv.tech^
 ||vuelaviajero.com^
 ||vungle.com^
+||vyranivotrade-de.com^
 ||w1.2088x.com^
 ||w4party.com^
 ||w5q.eu^
@@ -2776,7 +2789,6 @@
 ||westernjournal.com^
 ||wfor.cc^
 ||whatdoesitmean.com^
-||whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev^
 ||wickedreports.com^
 ||wicreset.online^
 ||wicresetconnect.com^
@@ -2808,6 +2820,7 @@
 ||wurstclient.org^
 ||www-banner.chat.ru^
 ||www-connect-secure-wellcfargo.sekolahkejarpaket.com^
+||www.8o0.powerplatekonya.com^
 ||www.ankers.pl^
 ||www.brt-asv.eu.cc^
 ||www.brt-nau.eu.cc^
@@ -2818,6 +2831,7 @@
 ||www.facebook-ilham.blogspot.com^
 ||www.fugglerspolska.pl^
 ||www.hauteelegasnce.shop^
+||www.jdpaintingmultiservice.com^
 ||www.kaiserkicks.site^
 ||www.loftbedexport.com^
 ||www.lucovia.shop^
@@ -2829,6 +2843,7 @@
 ||www.stussy-polska.pl^
 ||www.trackmyway.pl^
 ||www.verif-log.com^
+||www.vtg.de^
 ||wwxhajudjgwjklckvzgs3.web.app^
 ||wydarzenia-ai.live^
 ||wyvlyn.info^
@@ -2858,7 +2873,6 @@
 ||xtendmedia.com^
 ||xuexi.cn^
 ||xuvrel.click^
-||xwprdter.shop^
 ||yab-adimages.s3.amazonaws.com^
 ||yabbering-aqua-uwa65eea-dp7696byobli.edgeone.dev^
 ||yahoostorage.weebly.com^
@@ -2902,5 +2916,6 @@
 ||zmedia.com^
 ||zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev^
 ||zuawjtuceszhrdvkgsrd.supabase.co^
+||zurorenivavifexuvapa.life^
 ||zyncore.live^
 ||zynelopattern.click^

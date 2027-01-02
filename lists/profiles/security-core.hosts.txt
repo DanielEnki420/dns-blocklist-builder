@@ -3,8 +3,8 @@
 # Profile: security-core
 # Categories: malware, phishing
 # Format: hosts (/etc/hosts)
-# Generated: 2027-01-01
-# Domains: 1936
+# Generated: 2027-01-02
+# Domains: 1951
 # License: not MIT. These domains come from third-party lists with their own terms: https://github.com/DanielEnki420/dns-blocklist-builder#license
 # Source: https://github.com/DanielEnki420/dns-blocklist-builder
 # ============================================================
@@ -73,7 +73,6 @@
 0.0.0.0 0nedrive.dropcloud.it
 0.0.0.0 0nllnec0mm0nbiank.weebly.com
 0.0.0.0 0pcskr.renwenshuyuan.com
-0.0.0.0 0q36wp-624423-waq6ul-btq5.pages.dev
 0.0.0.0 0qs656.lampyswiatlo.pl
 0.0.0.0 0t4wa.slthenny.com
 0.0.0.0 0todm-info291.shop
@@ -266,6 +265,7 @@
 0.0.0.0 ainelcrypto.live
 0.0.0.0 ajaranet.cc
 0.0.0.0 aktinafm.net
+0.0.0.0 aktualisierung.github.io
 0.0.0.0 aktualizacja-platnosci.com
 0.0.0.0 alarmline.com.br
 0.0.0.0 alaseeldates.com
@@ -297,6 +297,7 @@
 0.0.0.0 allegrolokalnie.id-jkf8fgh3ib.rest
 0.0.0.0 allegrolokalnie.lokalna-ofeta10x3v0yj034b75v4.shop
 0.0.0.0 allegrolokalnie.lokalna-ofeta56438769712.shop
+0.0.0.0 allegrolokalnie.oferta-1096897.icu
 0.0.0.0 allegrolokalnie.oferta109238129038.cfd
 0.0.0.0 allegrolokalnie.ogloszenie7417624561.shop
 0.0.0.0 allegrolokalnie.pk-dosataw24inpost.rest
@@ -358,6 +359,7 @@
 0.0.0.0 attach.66rpg.com
 0.0.0.0 auctisfin.com
 0.0.0.0 audicontadores.com
+0.0.0.0 aukcja-6782351.icu
 0.0.0.0 auntieschaikhana.co.uk
 0.0.0.0 auntrixcipherai.com
 0.0.0.0 aurextradeai.net
@@ -390,6 +392,7 @@
 0.0.0.0 beanpulse.shop
 0.0.0.0 becudgelledooecholalic.info
 0.0.0.0 beinverontrade.com
+0.0.0.0 beiqfbu.pages.dev
 0.0.0.0 belloneparneve-ai.live
 0.0.0.0 benshamcentre.co.uk
 0.0.0.0 beoauto.alexion.rs
@@ -428,6 +431,7 @@
 0.0.0.0 breezeclient.org
 0.0.0.0 brelzunki.net
 0.0.0.0 bremasor.com
+0.0.0.0 breqovianinvest.net
 0.0.0.0 bretatib.web.app
 0.0.0.0 briannacorporation.com
 0.0.0.0 bridge73.com
@@ -515,6 +519,7 @@
 0.0.0.0 coinbase.securelinkvault.com
 0.0.0.0 comizcepha.store
 0.0.0.0 commercial-waste-removal.com
+0.0.0.0 common-ivory-bpfp6lpo-dpep0qg7p32b.edgeone.dev
 0.0.0.0 complete-coral-dnvpjsoi-dp28e83ukd1r.edgeone.dev
 0.0.0.0 compuserviceonline.com.br
 0.0.0.0 conexionfuturo.com
@@ -580,7 +585,6 @@
 0.0.0.0 delta-canvas.com
 0.0.0.0 deltaoutline8.com
 0.0.0.0 demo.opengist.io
-0.0.0.0 desmoinesiaseamlessgutters.com
 0.0.0.0 device.authorization17-ledger.com
 0.0.0.0 dex.cali-corp.cv
 0.0.0.0 dezcom.com
@@ -800,7 +804,6 @@
 0.0.0.0 garden-82.com
 0.0.0.0 gboutros.howto.rocks
 0.0.0.0 gealpha.shop
-0.0.0.0 gennarodvlaw.pages.dev
 0.0.0.0 geoxsecurity.ro
 0.0.0.0 gestroom.it
 0.0.0.0 get.activiated.win
@@ -859,6 +862,7 @@
 0.0.0.0 hirsiz.receptayyiperdogan.top
 0.0.0.0 hitman-pro.ru
 0.0.0.0 hitstation.nl
+0.0.0.0 hiusop.minhkhangkkkk.cc
 0.0.0.0 hnjgdl.geps.glodon.com
 0.0.0.0 hobobot.net
 0.0.0.0 hochvermenz.de
@@ -881,8 +885,10 @@
 0.0.0.0 hyperbeamparty.com
 0.0.0.0 hypixelrewardclaim.com
 0.0.0.0 i107695-nodevar-l6kw-dprupo753pje.edgeone.dev
+0.0.0.0 i118891-nfs-boundary-dpm654ud851n.edgeone.dev
 0.0.0.0 icoffeecloud.com
 0.0.0.0 id-review-case-10004285.firebaseapp.com
+0.0.0.0 idkbr.pages.dev
 0.0.0.0 idwiyp.thelowendtheoryfilm.com
 0.0.0.0 ifsgroup.co.zw
 0.0.0.0 ihmmkvkaiwnilneauhfn.supabase.co
@@ -936,6 +942,7 @@
 0.0.0.0 jenniferloeffler.com
 0.0.0.0 jessespridecharters.com
 0.0.0.0 jevuwim.ddnss.org
+0.0.0.0 jhfkjshfkge.shop
 0.0.0.0 jinxclothing.com
 0.0.0.0 jmqctu.vn-88aa.net
 0.0.0.0 johnmatthewalden.com
@@ -1004,6 +1011,7 @@
 0.0.0.0 lgokkgg.top
 0.0.0.0 librecreditance.live
 0.0.0.0 lifeofarebel.com
+0.0.0.0 lilremzy.github.io
 0.0.0.0 lindnerelektroanlagen.de
 0.0.0.0 linenquill.com
 0.0.0.0 liquidspace.ng
@@ -1070,6 +1078,7 @@
 0.0.0.0 malupieng.com.br
 0.0.0.0 mamabearcoffee.com
 0.0.0.0 managewaansdgy90yh2posdg.webapapbsd9gy93poihjsdhg.cc.cd
+0.0.0.0 many-jade-ntqdrcea-dpsbxdoj8rl5.edgeone.dev
 0.0.0.0 maple30.com
 0.0.0.0 maradomessiano.firebaseapp.com
 0.0.0.0 marlowclient.com
@@ -1082,6 +1091,7 @@
 0.0.0.0 medises.co.kr
 0.0.0.0 mersped.mycpanel.rs
 0.0.0.0 mesocarpsttphytogeographic.info
+0.0.0.0 messagerlev0cal8883900.fo.team
 0.0.0.0 metafb-c7517ar.web.app
 0.0.0.0 metafb-jhyeins.firebaseapp.com
 0.0.0.0 metafb-tttjcn8.web.app
@@ -1128,10 +1138,10 @@
 0.0.0.0 murflek.shop
 0.0.0.0 mushroomsshops.com
 0.0.0.0 muza-gdansk.eu
+0.0.0.0 mwebonliine.weebly.com
 0.0.0.0 mx-flow.de
 0.0.0.0 mx9x.com
 0.0.0.0 mxk-762399649109.southamerica-east1.run.app
-0.0.0.0 my-gift-king-center.pages.dev
 0.0.0.0 my.cliudbet.com
 0.0.0.0 my.robifirex.com
 0.0.0.0 mygovv-online-website.web.app
@@ -1212,10 +1222,10 @@
 0.0.0.0 oferta4920175402.com
 0.0.0.0 oferta792341.shop
 0.0.0.0 offer-vinted.com
+0.0.0.0 offerworld.shop
 0.0.0.0 office.calis.services
 0.0.0.0 ogkyby.webwave.dev
 0.0.0.0 ojang.pe.kr
-0.0.0.0 ok-aquamarine-v1e9hopu-dpfuqxjwflp4.edgeone.dev
 0.0.0.0 okhan.net
 0.0.0.0 oknoplastik.sk
 0.0.0.0 old.umcl.us
@@ -1269,6 +1279,7 @@
 0.0.0.0 pentest-pages.six-two.dev
 0.0.0.0 personalfinance-guard.live
 0.0.0.0 petite-amaranth-megkhamj-dpg0rdautcn3.edgeone.dev
+0.0.0.0 petronasai.net
 0.0.0.0 pewnytokenex-ai.com
 0.0.0.0 pfatrivandrum.org
 0.0.0.0 phonepay.digital
@@ -1301,7 +1312,6 @@
 0.0.0.0 pos.nittosupport.ca
 0.0.0.0 possecircu.store
 0.0.0.0 post-49.com
-0.0.0.0 postap.qpon
 0.0.0.0 postbank-id268.web.app
 0.0.0.0 postelnini.mk
 0.0.0.0 posylka24pl.eu.cc
@@ -1492,7 +1502,6 @@
 0.0.0.0 silver-hubdachwohnwagen.de
 0.0.0.0 silvermapleunion.digital
 0.0.0.0 simoningag.store
-0.0.0.0 single-chocolate-iua9olaq-dp0s17blma8y.edgeone.dev
 0.0.0.0 single-crimson-8u4yyirm-dpjggm6jmmjw.edgeone.dev
 0.0.0.0 sinoper-pantoufle.shop
 0.0.0.0 siroamolten.pro
@@ -1607,14 +1616,15 @@
 0.0.0.0 sultanaexecutive.com
 0.0.0.0 sunridge-pyrvox.live
 0.0.0.0 supenshophot.shop
+0.0.0.0 supercarpi.store
 0.0.0.0 support-auth-network-login.web.app
 0.0.0.0 support.clz.kr
-0.0.0.0 sure-scarlet-rlckbsts-dp70hayzpdnv.edgeone.dev
 0.0.0.0 surviving-blue-8syiysnq-dpngi4jgvvvl.edgeone.dev
 0.0.0.0 sutterpoint.com
 0.0.0.0 svirtual.sanviatorperu.edu.pe
 0.0.0.0 swapavoirance-fr.live
 0.0.0.0 sweet-lake-3415.tamicho740472gwx3s2xr-b17.workers.dev
+0.0.0.0 swiat-krzesel.live
 0.0.0.0 swiftfusion.tech
 0.0.0.0 swiftonyx16.com
 0.0.0.0 switchhubapp.net
@@ -1659,6 +1669,7 @@
 0.0.0.0 tenutaaurelia.live
 0.0.0.0 ter-dexlink.net
 0.0.0.0 tereqazxwp.beer
+0.0.0.0 territorial-coral-klf0y7po-dppf75lvng0s.edgeone.dev
 0.0.0.0 tessboost.info
 0.0.0.0 tewznvqlka.shop
 0.0.0.0 texemxxoxs.click
@@ -1794,6 +1805,7 @@
 0.0.0.0 valenzaalpha-aiv.org
 0.0.0.0 validardispositivos.com
 0.0.0.0 valimoreza-ai.com
+0.0.0.0 valorlab.info
 0.0.0.0 valutorretrade.com
 0.0.0.0 varied-salmon-uihpsigi-dptw8tcjzaeb.edgeone.dev
 0.0.0.0 vasterendesse.com
@@ -1826,6 +1838,7 @@
 0.0.0.0 vreloprinosin.net
 0.0.0.0 vruktazelin.net
 0.0.0.0 vuelaviajero.com
+0.0.0.0 vyranivotrade-de.com
 0.0.0.0 w1.2088x.com
 0.0.0.0 w4party.com
 0.0.0.0 w5q.eu
@@ -1845,7 +1858,6 @@
 0.0.0.0 wert-vision-gpt.click
 0.0.0.0 weryf-x629n.eu.cc
 0.0.0.0 wfor.cc
-0.0.0.0 whispering-amethyst-ybgvwia5-dpc88ezkfq8y.edgeone.dev
 0.0.0.0 wicreset.online
 0.0.0.0 wicresetconnect.com
 0.0.0.0 widexenmexico.com.mx
@@ -1869,6 +1881,7 @@
 0.0.0.0 wtsvzt.click
 0.0.0.0 wurstclient.org
 0.0.0.0 www-connect-secure-wellcfargo.sekolahkejarpaket.com
+0.0.0.0 www.8o0.powerplatekonya.com
 0.0.0.0 www.ankers.pl
 0.0.0.0 www.brt-asv.eu.cc
 0.0.0.0 www.brt-nau.eu.cc
@@ -1879,6 +1892,7 @@
 0.0.0.0 www.facebook-ilham.blogspot.com
 0.0.0.0 www.fugglerspolska.pl
 0.0.0.0 www.hauteelegasnce.shop
+0.0.0.0 www.jdpaintingmultiservice.com
 0.0.0.0 www.kaiserkicks.site
 0.0.0.0 www.loftbedexport.com
 0.0.0.0 www.lucovia.shop
@@ -1890,6 +1904,7 @@
 0.0.0.0 www.stussy-polska.pl
 0.0.0.0 www.trackmyway.pl
 0.0.0.0 www.verif-log.com
+0.0.0.0 www.vtg.de
 0.0.0.0 wwxhajudjgwjklckvzgs3.web.app
 0.0.0.0 wydarzenia-ai.live
 0.0.0.0 wyvlyn.info
@@ -1911,7 +1926,6 @@
 0.0.0.0 xs--ee.blogspot.com
 0.0.0.0 xshop.com.tr
 0.0.0.0 xuvrel.click
-0.0.0.0 xwprdter.shop
 0.0.0.0 yabbering-aqua-uwa65eea-dp7696byobli.edgeone.dev
 0.0.0.0 yahoostorage.weebly.com
 0.0.0.0 yakult-hk.com
@@ -1942,5 +1956,6 @@
 0.0.0.0 zlatnariznavana.net
 0.0.0.0 zor-xqrc8c-04k-nzv0-k0q5nq.pages.dev
 0.0.0.0 zuawjtuceszhrdvkgsrd.supabase.co
+0.0.0.0 zurorenivavifexuvapa.life
 0.0.0.0 zyncore.live
 0.0.0.0 zynelopattern.click
